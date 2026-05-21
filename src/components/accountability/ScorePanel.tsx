@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import type { AccountabilityScore } from "@/types/accountability";
+import type { DeliveryScore } from "@/types/accountability";
 import {
   getCommitment,
   governmentScore,
@@ -59,7 +59,7 @@ function Gauge({ rate, size = 72 }: { rate: number; size?: number }) {
 }
 
 type ScoreCardProps = {
-  score: AccountabilityScore;
+  score: DeliveryScore;
   /** Render with a larger gauge / heading (used for the government score). */
   prominent?: boolean;
 };

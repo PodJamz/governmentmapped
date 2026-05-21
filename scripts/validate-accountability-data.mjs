@@ -463,6 +463,7 @@ if (manifestoCommitments !== null) {
 
 // --- Scores (optional until generated) ------------------------------------
 const VALID_ENTITY_TYPES = ["party", "officeholder", "body", "government"];
+const VALID_DIMENSIONS = ["delivery", "diligence", "mandate-fulfilment", "fiscal-stewardship"];
 
 function validateScores() {
   const dataset = readOptionalJson("scores.json");
@@ -491,25 +492,20 @@ function validateScores() {
     (Array.isArray(prodOfficeholders) ? prodOfficeholders : []).map((o) => o?.id),
   );
 
+  // Resolve division and budget-vote ids for the diligence / fiscal scorers.
+  const divisions = readOptionalJson("divisions.json");
+  const divisionIds = new Set((Array.isArray(divisions) ? divisions : []).map((d) => d?.id));
+  const spending = readOptionalJson("spending.json");
+  const budgetVotes =
+    spending && !Array.isArray(spending) && Array.isArray(spending.votes) ? spending.votes : [];
+  const budgetVoteIds = new Set(budgetVotes.map((v) => v?.id));
+
   const inRange = (v) => typeof v === "number" && Number.isFinite(v) && v >= 0 && v <= 1;
+  const isCount = (v) => typeof v === "number" && Number.isInteger(v) && v >= 0;
+  const voteChoices = new Set(["ta", "nil", "staon", "absent"]);
 
-  dataset.scores.forEach((s, i) => {
-    const where = `scores[${i}] (${s?.entityType ?? "?"}:${s?.entityId ?? "?"})`;
-    if (!VALID_ENTITY_TYPES.includes(s?.entityType)) {
-      fail(`${where}: invalid entityType "${s?.entityType}"`);
-    }
-    requireString(s, "entityId", where);
-    if (s?.dimension !== "delivery") fail(`${where}: dimension must be "delivery"`);
-    requireString(s, "methodologyVersion", where);
-    if (!isIsoDate(s?.asOf)) fail(`${where}: asOf is not an ISO date`);
-    if (!inRange(s?.deliveryRate)) fail(`${where}: deliveryRate must be in [0,1]`);
-    if (!inRange(s?.onTrackRate)) fail(`${where}: onTrackRate must be in [0,1]`);
-    if (!inRange(s?.coverage)) fail(`${where}: coverage must be in [0,1]`);
-    if (typeof s?.commitmentCount !== "number" || s.commitmentCount < 0) {
-      fail(`${where}: commitmentCount must be a non-negative number`);
-    }
-
-    // entityId must resolve to a real entity of the declared type.
+  // entityId must resolve to a real entity of the declared type.
+  function checkEntity(s, where) {
     if (s?.entityType === "party" && !scorerPartyIds.has(s.entityId)) {
       fail(`${where}: entityId does not resolve to a party`);
     }
@@ -522,25 +518,109 @@ function validateScores() {
     if (s?.entityType === "government" && s.entityId !== "government") {
       fail(`${where}: government score must have entityId "government"`);
     }
+  }
 
+  // --- Delivery / mandate-fulfilment: commitment-based breakdown ---
+  function checkCommitmentBreakdown(s, where, expectedRate) {
+    if (!inRange(s?.[expectedRate])) fail(`${where}: ${expectedRate} must be in [0,1]`);
+    if (!isCount(s?.commitmentCount)) fail(`${where}: commitmentCount must be a non-negative integer`);
     if (!Array.isArray(s?.breakdown)) {
       fail(`${where}: breakdown must be an array`);
-    } else {
-      if (s.breakdown.length !== s.commitmentCount) {
-        fail(`${where}: breakdown length ${s.breakdown.length} != commitmentCount ${s.commitmentCount}`);
+      return;
+    }
+    if (s.breakdown.length !== s.commitmentCount) {
+      fail(`${where}: breakdown length ${s.breakdown.length} != commitmentCount ${s.commitmentCount}`);
+    }
+    s.breakdown.forEach((b, bi) => {
+      const bw = `${where}.breakdown[${bi}]`;
+      if (!commitmentIds.has(b?.commitmentId)) {
+        fail(`${bw}: commitmentId "${b?.commitmentId}" does not resolve to a commitment`);
       }
-      s.breakdown.forEach((b, bi) => {
-        const bw = `${where}.breakdown[${bi}]`;
-        if (!commitmentIds.has(b?.commitmentId)) {
-          fail(`${bw}: commitmentId "${b?.commitmentId}" does not resolve to a commitment`);
+      if (!VALID_STATUS.includes(b?.status)) fail(`${bw}: invalid status "${b?.status}"`);
+      if (typeof b?.weight !== "number" || b.weight <= 0) fail(`${bw}: weight must be positive`);
+      if (typeof b?.value !== "number" || b.value < 0 || b.value > 1) {
+        fail(`${bw}: value must be in [0,1]`);
+      }
+      if (typeof b?.counted !== "boolean") fail(`${bw}: counted must be a boolean`);
+    });
+  }
+
+  dataset.scores.forEach((s, i) => {
+    const where = `scores[${i}] (${s?.dimension ?? "?"}:${s?.entityType ?? "?"}:${s?.entityId ?? "?"})`;
+    if (!VALID_ENTITY_TYPES.includes(s?.entityType)) {
+      fail(`${where}: invalid entityType "${s?.entityType}"`);
+    }
+    requireString(s, "entityId", where);
+    if (!VALID_DIMENSIONS.includes(s?.dimension)) {
+      fail(`${where}: invalid dimension "${s?.dimension}"`);
+    }
+    requireString(s, "methodologyVersion", where);
+    if (!isIsoDate(s?.asOf)) fail(`${where}: asOf is not an ISO date`);
+    if (!inRange(s?.coverage)) fail(`${where}: coverage must be in [0,1]`);
+    checkEntity(s, where);
+
+    if (s?.dimension === "delivery") {
+      if (!inRange(s?.onTrackRate)) fail(`${where}: onTrackRate must be in [0,1]`);
+      checkCommitmentBreakdown(s, where, "deliveryRate");
+    } else if (s?.dimension === "mandate-fulfilment") {
+      if (s?.entityType !== "body") fail(`${where}: mandate-fulfilment must be a body score`);
+      if (!isCount(s?.mandateCount)) fail(`${where}: mandateCount must be a non-negative integer`);
+      checkCommitmentBreakdown(s, where, "fulfilmentRate");
+    } else if (s?.dimension === "diligence") {
+      if (s?.entityType !== "officeholder") fail(`${where}: diligence must be an officeholder score`);
+      if (!inRange(s?.participationRate)) fail(`${where}: participationRate must be in [0,1]`);
+      if (!isCount(s?.divisionCount)) fail(`${where}: divisionCount must be a non-negative integer`);
+      if (!isCount(s?.votedCount)) fail(`${where}: votedCount must be a non-negative integer`);
+      if (s?.votedCount > s?.divisionCount) fail(`${where}: votedCount exceeds divisionCount`);
+      if (!Array.isArray(s?.breakdown)) {
+        fail(`${where}: breakdown must be an array`);
+      } else {
+        if (s.breakdown.length !== s.divisionCount) {
+          fail(`${where}: breakdown length ${s.breakdown.length} != divisionCount ${s.divisionCount}`);
         }
-        if (!VALID_STATUS.includes(b?.status)) fail(`${bw}: invalid status "${b?.status}"`);
-        if (typeof b?.weight !== "number" || b.weight <= 0) fail(`${bw}: weight must be positive`);
-        if (typeof b?.value !== "number" || b.value < 0 || b.value > 1) {
-          fail(`${bw}: value must be in [0,1]`);
+        s.breakdown.forEach((b, bi) => {
+          const bw = `${where}.breakdown[${bi}]`;
+          if (!divisionIds.has(b?.divisionId)) {
+            fail(`${bw}: divisionId "${b?.divisionId}" does not resolve to a division`);
+          }
+          if (!voteChoices.has(b?.vote)) fail(`${bw}: invalid vote "${b?.vote}"`);
+          if (b?.value !== 0 && b?.value !== 1) fail(`${bw}: value must be 0 or 1`);
+          if (typeof b?.counted !== "boolean") fail(`${bw}: counted must be a boolean`);
+        });
+      }
+    } else if (s?.dimension === "fiscal-stewardship") {
+      if (s?.entityType !== "body") fail(`${where}: fiscal-stewardship must be a body score`);
+      if (!inRange(s?.stewardshipRate)) fail(`${where}: stewardshipRate must be in [0,1]`);
+      if (!isCount(s?.voteCount)) fail(`${where}: voteCount must be a non-negative integer`);
+      if (!isCount(s?.outturnVoteCount)) {
+        fail(`${where}: outturnVoteCount must be a non-negative integer`);
+      }
+      if (s?.outturnVoteCount > s?.voteCount) fail(`${where}: outturnVoteCount exceeds voteCount`);
+      if (!Array.isArray(s?.breakdown)) {
+        fail(`${where}: breakdown must be an array`);
+      } else {
+        if (s.breakdown.length !== s.voteCount) {
+          fail(`${where}: breakdown length ${s.breakdown.length} != voteCount ${s.voteCount}`);
         }
-        if (typeof b?.counted !== "boolean") fail(`${bw}: counted must be a boolean`);
-      });
+        s.breakdown.forEach((b, bi) => {
+          const bw = `${where}.breakdown[${bi}]`;
+          if (!budgetVoteIds.has(b?.voteId)) {
+            fail(`${bw}: voteId "${b?.voteId}" does not resolve to a budget vote`);
+          }
+          if (!isNonNegNumber(b?.allocation)) fail(`${bw}: allocation must be a non-negative number`);
+          if (b?.outturn !== null && !isNonNegNumber(b?.outturn)) {
+            fail(`${bw}: outturn must be null or a non-negative number`);
+          }
+          if (b?.variance !== null && !(typeof b?.variance === "number" && b.variance >= 0)) {
+            fail(`${bw}: variance must be null or a non-negative number`);
+          }
+          if (!inRange(b?.value)) fail(`${bw}: value must be in [0,1]`);
+          if (typeof b?.counted !== "boolean") fail(`${bw}: counted must be a boolean`);
+          if (b?.counted && b?.outturn === null) {
+            fail(`${bw}: counted row must have a published outturn`);
+          }
+        });
+      }
     }
   });
   return dataset.scores.length;

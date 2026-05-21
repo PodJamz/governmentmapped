@@ -9,6 +9,7 @@ import type {
   AccountabilityScore,
   Commitment,
   CommitmentStatus,
+  DeliveryScore,
   GovLevel,
   Mandate,
   Officeholder,
@@ -130,14 +131,19 @@ export function commitmentsForBody(bodyId: string): Commitment[] {
   return commitments.filter((c) => c.responsibleBodyId === bodyId);
 }
 
-/** The single government-level delivery score, if present. */
-export function governmentScore(): AccountabilityScore | undefined {
-  return scores.find((s) => s.entityType === "government");
+/** Every Delivery-dimension score. */
+export const deliveryScores: DeliveryScore[] = scores.filter(
+  (s): s is DeliveryScore => s.dimension === "delivery",
+);
+
+/** The single government-level Delivery score, if present. */
+export function governmentScore(): DeliveryScore | undefined {
+  return deliveryScores.find((s) => s.entityType === "government");
 }
 
-/** Scores filtered by entity type. */
-export function scoresByType(type: AccountabilityScore["entityType"]): AccountabilityScore[] {
-  return scores.filter((s) => s.entityType === type);
+/** Delivery scores filtered by entity type. */
+export function scoresByType(type: AccountabilityScore["entityType"]): DeliveryScore[] {
+  return deliveryScores.filter((s) => s.entityType === type);
 }
 
 /**

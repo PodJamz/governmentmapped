@@ -1,12 +1,15 @@
 /**
- * Computes the Delivery accountability scoring dimension.
- * Reads commitments + reference data, applies a deterministic rules function,
+ * Computes the accountability scoring dimensions.
+ * Reads commitments + reference data, applies deterministic rules functions,
  * and writes data/accountability/scores.json (a ScoresDataset).
  * Run: node scripts/compute-scores.mjs
  *
- * Design: the scorer is a deterministic, decomposable rules function (not a
- * learned model). Every emitted score expands into the exact commitments that
+ * Design: every scorer is a deterministic, decomposable rules function (not a
+ * learned model). Every emitted score expands into the exact records that
  * produced it (see breakdown[]). See data/accountability/scoring-methodology.md.
+ *
+ * Dimensions emitted: delivery, diligence, mandate-fulfilment, fiscal-stewardship.
+ * Each dimension is scored on its own and never blended into a composite.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -16,9 +19,10 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.join(__dirname, "..");
 const dataDir = path.join(rootDir, "data", "accountability");
 
-/** Bump when the mapping, weights, time-awareness rule or coverage rule change. */
-const METHODOLOGY_VERSION = "delivery-1.0.0";
+/** Bump when any dimension's mapping, weights or coverage rule changes. */
+const METHODOLOGY_VERSION = "accountability-2.0.0";
 const AS_OF = new Date().toISOString().slice(0, 10);
+const round = (n) => Math.round(n * 10000) / 10000;
 
 /** CommitmentStatus -> delivery value in [0,1]. `promised` is excluded entirely. */
 const STATUS_DELIVERY_VALUE = {
@@ -137,7 +141,6 @@ function scoreEntity(entityType, entityId, commitments) {
   const coveredCount = sorted.filter(isCovered).length;
   const coverage = sorted.length > 0 ? coveredCount / sorted.length : 0;
 
-  const round = (n) => Math.round(n * 10000) / 10000;
   return {
     entityType,
     entityId,
@@ -146,6 +149,178 @@ function scoreEntity(entityType, entityId, commitments) {
     onTrackRate: round(onTrackRate),
     coverage: round(coverage),
     commitmentCount: sorted.length,
+    methodologyVersion: METHODOLOGY_VERSION,
+    asOf: AS_OF,
+    breakdown,
+  };
+}
+
+// --- Diligence ------------------------------------------------------------
+// An officeholder's parliamentary participation: divisions they cast a vote in
+// (ta/nil/staon) ÷ divisions held during their term. Absence is the lack of a
+// member-vote row. Decomposed by division.
+
+/** Vote choices that count as participation in a division. */
+const PARTICIPATION_VOTES = new Set(["ta", "nil", "staon"]);
+
+/**
+ * The [from,to] window covering every term an officeholder served. A division
+ * counts toward an officeholder only if it falls inside one of their terms.
+ */
+function termWindows(officeholder) {
+  return (officeholder.terms ?? []).map((t) => ({
+    from: t.from ?? null,
+    to: t.to ?? null,
+  }));
+}
+
+/** True if ISO date `d` falls within any of the officeholder's term windows. */
+function inTerm(windows, d) {
+  return windows.some((w) => (w.from == null || d >= w.from) && (w.to == null || d <= w.to));
+}
+
+/** Computes a Diligence score for one officeholder over their term's divisions. */
+function scoreDiligence(officeholder, divisions, votesByOfficeholder) {
+  const windows = termWindows(officeholder);
+  const heldDivisions = divisions
+    .filter((d) => inTerm(windows, d.date))
+    .sort((a, b) => a.id.localeCompare(b.id));
+  const ownVotes = votesByOfficeholder.get(officeholder.id) ?? new Map();
+
+  const breakdown = heldDivisions.map((d) => {
+    const vote = ownVotes.get(d.id) ?? "absent";
+    const participated = PARTICIPATION_VOTES.has(vote);
+    return {
+      divisionId: d.id,
+      vote,
+      value: participated ? 1 : 0,
+      counted: true,
+      ...(participated ? {} : { note: "no member-vote row: recorded as absent" }),
+    };
+  });
+
+  const votedCount = breakdown.filter((r) => r.value === 1).length;
+  const divisionCount = breakdown.length;
+  const participationRate = divisionCount > 0 ? votedCount / divisionCount : 0;
+  // Coverage: share of term divisions with a member-vote row of any choice
+  // (including an explicit `absent` row, if upstream ever records one).
+  const recordedCount = breakdown.filter((r) => ownVotes.has(r.divisionId)).length;
+  const coverage = divisionCount > 0 ? recordedCount / divisionCount : 0;
+
+  return {
+    entityType: "officeholder",
+    entityId: officeholder.id,
+    dimension: "diligence",
+    participationRate: round(participationRate),
+    divisionCount,
+    votedCount,
+    coverage: round(coverage),
+    methodologyVersion: METHODOLOGY_VERSION,
+    asOf: AS_OF,
+    breakdown,
+  };
+}
+
+// --- Mandate-fulfilment ---------------------------------------------------
+// For each body, how well the commitments linked to its mandates are being
+// delivered. Reuses the Delivery status->value mapping. Decomposed by commitment.
+
+/** Computes a Mandate-fulfilment score for one body from its mandate-linked commitments. */
+function scoreMandateFulfilment(bodyId, mandateIds, commitments) {
+  const sorted = [...commitments].sort((a, b) => a.id.localeCompare(b.id));
+  const breakdown = sorted.map(contributionFor);
+
+  let weightedValue = 0;
+  let weightedTotal = 0;
+  for (const row of breakdown) {
+    if (!row.counted) continue;
+    weightedValue += row.value * row.weight;
+    weightedTotal += row.weight;
+  }
+  const fulfilmentRate = weightedTotal > 0 ? weightedValue / weightedTotal : 0;
+
+  const coveredCount = sorted.filter(isCovered).length;
+  const coverage = sorted.length > 0 ? coveredCount / sorted.length : 0;
+
+  return {
+    entityType: "body",
+    entityId: bodyId,
+    dimension: "mandate-fulfilment",
+    fulfilmentRate: round(fulfilmentRate),
+    mandateCount: mandateIds.size,
+    commitmentCount: sorted.length,
+    coverage: round(coverage),
+    methodologyVersion: METHODOLOGY_VERSION,
+    asOf: AS_OF,
+    breakdown,
+  };
+}
+
+// --- Fiscal-stewardship ---------------------------------------------------
+// For each body, allocation-vs-outturn variance across its budget votes. Where
+// no outturn is published the vote is uncovered and scores 0 (no fabrication).
+// Decomposed by budget vote.
+
+/** Variance -> stewardship value in [0,1]: 0% variance => 1.0, >=20% => 0.0. */
+const VARIANCE_TOLERANCE = 0.2;
+function stewardshipValue(variance) {
+  if (variance >= VARIANCE_TOLERANCE) return 0;
+  return 1 - variance / VARIANCE_TOLERANCE;
+}
+
+/** Computes a Fiscal-stewardship score for one body from its budget votes. */
+function scoreFiscalStewardship(bodyId, votes) {
+  const sorted = [...votes].sort((a, b) => a.id.localeCompare(b.id));
+
+  const breakdown = sorted.map((v) => {
+    const allocation = typeof v.grossAllocation === "number" ? v.grossAllocation : 0;
+    const hasOutturn = typeof v.outturn === "number";
+    if (!hasOutturn || allocation <= 0) {
+      return {
+        voteId: v.id,
+        allocation,
+        outturn: hasOutturn ? v.outturn : null,
+        variance: null,
+        value: 0,
+        counted: false,
+        note: "no published outturn: excluded from stewardship rate, lowers coverage",
+      };
+    }
+    const variance = Math.abs(allocation - v.outturn) / allocation;
+    return {
+      voteId: v.id,
+      allocation,
+      outturn: v.outturn,
+      variance: round(variance),
+      value: round(stewardshipValue(variance)),
+      counted: true,
+    };
+  });
+
+  let weightedValue = 0;
+  let weightedTotal = 0;
+  for (const row of breakdown) {
+    if (!row.counted) continue;
+    weightedValue += row.value * row.allocation;
+    weightedTotal += row.allocation;
+  }
+  const stewardshipRate = weightedTotal > 0 ? weightedValue / weightedTotal : 0;
+
+  // Coverage: allocation share of votes that have a published outturn.
+  const totalAllocation = breakdown.reduce((s, r) => s + r.allocation, 0);
+  const coveredAllocation = breakdown
+    .filter((r) => r.counted)
+    .reduce((s, r) => s + r.allocation, 0);
+  const coverage = totalAllocation > 0 ? coveredAllocation / totalAllocation : 0;
+
+  return {
+    entityType: "body",
+    entityId: bodyId,
+    dimension: "fiscal-stewardship",
+    stewardshipRate: round(stewardshipRate),
+    voteCount: sorted.length,
+    outturnVoteCount: breakdown.filter((r) => r.counted).length,
+    coverage: round(coverage),
     methodologyVersion: METHODOLOGY_VERSION,
     asOf: AS_OF,
     breakdown,
@@ -205,6 +380,57 @@ for (const [partyId, list] of [...groupBy(manifestoC, (c) => c.partyId)].sort((a
   scores.push(scoreEntity("party", partyId, list));
 }
 
+// --- Diligence: per officeholder -----------------------------------------
+const divisions = readOptionalJson("divisions.json");
+const memberVotes = readOptionalJson("member-votes.json");
+const officeholders = readOptionalJson("officeholders.json");
+
+// divisionId -> vote, indexed per officeholder.
+const votesByOfficeholder = new Map();
+for (const v of memberVotes) {
+  if (!votesByOfficeholder.has(v.officeholderId)) {
+    votesByOfficeholder.set(v.officeholderId, new Map());
+  }
+  votesByOfficeholder.get(v.officeholderId).set(v.divisionId, v.vote);
+}
+
+// Score every officeholder who held at least one division during a term.
+for (const oh of [...officeholders].sort((a, b) => a.id.localeCompare(b.id))) {
+  const s = scoreDiligence(oh, divisions, votesByOfficeholder);
+  if (s.divisionCount > 0) scores.push(s);
+}
+
+// --- Mandate-fulfilment: per body ----------------------------------------
+const mandates = readOptionalJson("mandates.json");
+const mandateBodyById = new Map(mandates.map((m) => [m.id, m.bodyId]));
+
+// bodyId -> { commitments, mandateIds } for every mandate-linked PfG commitment.
+const mandateLinkedByBody = new Map();
+for (const c of pfgC) {
+  if (c.mandateId == null) continue;
+  const bodyId = mandateBodyById.get(c.mandateId);
+  if (bodyId == null) continue;
+  if (!mandateLinkedByBody.has(bodyId)) {
+    mandateLinkedByBody.set(bodyId, { commitments: [], mandateIds: new Set() });
+  }
+  const entry = mandateLinkedByBody.get(bodyId);
+  entry.commitments.push(c);
+  entry.mandateIds.add(c.mandateId);
+}
+for (const [bodyId, entry] of [...mandateLinkedByBody].sort((a, b) =>
+  a[0].localeCompare(b[0]),
+)) {
+  scores.push(scoreMandateFulfilment(bodyId, entry.mandateIds, entry.commitments));
+}
+
+// --- Fiscal-stewardship: per body ----------------------------------------
+const spending = readOptionalJson("spending.json");
+const budgetVotes = Array.isArray(spending) ? [] : (spending.votes ?? []);
+const votesByBody = groupBy(budgetVotes, (v) => v.bodyId);
+for (const [bodyId, list] of [...votesByBody].sort((a, b) => a[0].localeCompare(b[0]))) {
+  scores.push(scoreFiscalStewardship(bodyId, list));
+}
+
 // --- Write ----------------------------------------------------------------
 const dataset = {
   methodologyVersion: METHODOLOGY_VERSION,
@@ -215,15 +441,15 @@ const outPath = path.join(dataDir, "scores.json");
 fs.writeFileSync(outPath, `${JSON.stringify(dataset, null, 2)}\n`, "utf8");
 
 // --- Summary --------------------------------------------------------------
-const byType = {};
-for (const s of scores) byType[s.entityType] = (byType[s.entityType] ?? 0) + 1;
+const byDimension = {};
+for (const s of scores) byDimension[s.dimension] = (byDimension[s.dimension] ?? 0) + 1;
 console.log("Wrote", path.relative(rootDir, outPath));
 console.log(`  methodologyVersion: ${METHODOLOGY_VERSION}, asOf: ${AS_OF}`);
 console.log(`  scores emitted: ${scores.length}`);
-for (const [type, n] of Object.entries(byType).sort()) {
-  console.log(`    ${type}: ${n}`);
+for (const [dim, n] of Object.entries(byDimension).sort()) {
+  console.log(`    ${dim}: ${n}`);
 }
-const gov = scores.find((s) => s.entityType === "government");
+const gov = scores.find((s) => s.entityType === "government" && s.dimension === "delivery");
 if (gov) {
   console.log(
     `  government delivery: deliveryRate=${gov.deliveryRate}, onTrackRate=${gov.onTrackRate}, coverage=${gov.coverage}, commitments=${gov.commitmentCount}`,

@@ -394,10 +394,17 @@ export type SpendingDataset = {
   subheads: BudgetSubhead[];
 };
 
+/** Scoring dimensions emitted by scripts/compute-scores.mjs. */
+export type ScoreDimension =
+  | 'delivery'
+  | 'diligence'
+  | 'mandate-fulfilment'
+  | 'fiscal-stewardship';
+
 /**
- * One commitment's contribution to an aggregate delivery score. The scorer is
- * decomposable: every `AccountabilityScore` expands into exactly these rows, so
- * any number can be traced back to the commitments that produced it.
+ * One commitment's contribution to a delivery or mandate-fulfilment score. The
+ * scorer is decomposable: every commitment-based score expands into exactly
+ * these rows, so any number can be traced back to the commitments behind it.
  */
 export type ScoreContribution = {
   /** The commitment this row accounts for. */
@@ -408,37 +415,146 @@ export type ScoreContribution = {
   weight: number;
   /** Status-derived delivery value in [0,1] (0 for an excluded `promised`). */
   value: number;
-  /** True if this row counts toward `deliveryRate`; false if excluded (not yet due). */
+  /** True if this row counts toward the score; false if excluded (not yet due). */
   counted: boolean;
   /** Optional explanation, e.g. why the row was excluded. */
   note?: string;
 };
 
 /**
- * A versioned, deterministic delivery score for one entity. Produced by
- * scripts/compute-scores.mjs from a rules function, never a learned model.
+ * One division's contribution to a Diligence score. Every Diligence score
+ * expands into exactly these rows, one per division held during the
+ * officeholder's term.
  */
-export type AccountabilityScore = {
+export type DivisionContribution = {
+  /** The division this row accounts for. */
+  divisionId: string;
+  /** How the officeholder voted (`absent` when no member-vote row exists). */
+  vote: VoteChoice;
+  /** 1 when the officeholder participated (`ta`/`nil`/`staon`), else 0. */
+  value: number;
+  /** True if this division counts toward the participation rate. */
+  counted: boolean;
+  /** Optional explanation. */
+  note?: string;
+};
+
+/**
+ * One budget vote's contribution to a Fiscal-stewardship score. Every
+ * Fiscal-stewardship score expands into exactly these rows, one per budget
+ * vote attributed to the body.
+ */
+export type BudgetContribution = {
+  /** The budget vote this row accounts for. */
+  voteId: string;
+  /** Gross allocation (estimate) for the vote, in euros. */
+  allocation: number;
+  /** Actual gross outturn for the vote, in euros, or null when not yet published. */
+  outturn: number | null;
+  /** |allocation - outturn| / allocation, or null when outturn is unknown. */
+  variance: number | null;
+  /** Stewardship value in [0,1] derived from variance, or 0 when uncovered. */
+  value: number;
+  /** True if this row is backed by a published outturn. */
+  counted: boolean;
+  /** Optional explanation, e.g. that outturn is not yet published. */
+  note?: string;
+};
+
+/**
+ * A versioned, deterministic accountability score for one entity, produced by
+ * scripts/compute-scores.mjs from a rules function (never a learned model).
+ *
+ * This is a discriminated union on `dimension`. Every member shares the common
+ * envelope (`entityType`, `entityId`, `coverage`, `methodologyVersion`,
+ * `asOf`); each dimension then carries its own metric fields and its own
+ * decomposition array. The `delivery` member is unchanged from methodology
+ * version `delivery-1.0.0`, so existing Delivery scores and the UI that reads
+ * `deliveryRate`/`onTrackRate`/`commitmentCount`/`breakdown` keep working.
+ */
+export type AccountabilityScore =
+  | DeliveryScore
+  | DiligenceScore
+  | MandateFulfilmentScore
+  | FiscalStewardshipScore;
+
+/** Fields shared by every scoring dimension. */
+type ScoreBase = {
   /** What kind of entity this score describes. */
   entityType: 'party' | 'officeholder' | 'body' | 'government';
   /** Id of the scored entity (party/officeholder/body id, or "government"). */
   entityId: string;
-  /** Scoring dimension; this layer only emits `delivery`. */
+  /** Data completeness for this score (in [0,1]). Never omitted. */
+  coverage: number;
+  /** Version of the scoring methodology used. */
+  methodologyVersion: string;
+  /** ISO date (YYYY-MM-DD) the score was computed. */
+  asOf: string;
+};
+
+/**
+ * Delivery dimension: weighted commitment delivery for an entity. Unchanged
+ * shape from `delivery-1.0.0`.
+ */
+export type DeliveryScore = ScoreBase & {
   dimension: 'delivery';
   /** Weighted delivery value over commitments that are due (in [0,1]). */
   deliveryRate: number;
   /** Share of not-yet-due `promised` commitments still on track (in [0,1]). */
   onTrackRate: number;
-  /** Data completeness: share of commitments backed by credible evidence (in [0,1]). */
-  coverage: number;
   /** Total commitments attributed to this entity. */
   commitmentCount: number;
-  /** Version of the scoring methodology used. */
-  methodologyVersion: string;
-  /** ISO date (YYYY-MM-DD) the score was computed. */
-  asOf: string;
   /** Per-commitment decomposition of the score. */
   breakdown: ScoreContribution[];
+};
+
+/**
+ * Diligence dimension: an officeholder's parliamentary participation rate over
+ * the divisions held during their term.
+ */
+export type DiligenceScore = ScoreBase & {
+  dimension: 'diligence';
+  /** Divisions voted in ÷ divisions held during the term (in [0,1]). */
+  participationRate: number;
+  /** Total divisions held during the officeholder's term. */
+  divisionCount: number;
+  /** Divisions the officeholder cast a vote in (`ta`/`nil`/`staon`). */
+  votedCount: number;
+  /** Per-division decomposition of the score. */
+  breakdown: DivisionContribution[];
+};
+
+/**
+ * Mandate-fulfilment dimension: how well a body's mandate-linked commitments
+ * are being delivered. Reuses the Delivery status→value mapping.
+ */
+export type MandateFulfilmentScore = ScoreBase & {
+  dimension: 'mandate-fulfilment';
+  /** Weighted delivery value over the body's due mandate-linked commitments (in [0,1]). */
+  fulfilmentRate: number;
+  /** Distinct mandates of this body that have at least one linked commitment. */
+  mandateCount: number;
+  /** Total mandate-linked commitments attributed to this body. */
+  commitmentCount: number;
+  /** Per-commitment decomposition of the score. */
+  breakdown: ScoreContribution[];
+};
+
+/**
+ * Fiscal-stewardship dimension: allocation-vs-outturn variance for a body's
+ * budget votes. Where outturn is not yet published the vote is uncovered and
+ * scores zero; coverage flags how much of the budget is verifiable.
+ */
+export type FiscalStewardshipScore = ScoreBase & {
+  dimension: 'fiscal-stewardship';
+  /** Allocation-weighted stewardship value over votes with a published outturn (in [0,1]). */
+  stewardshipRate: number;
+  /** Total budget votes attributed to this body. */
+  voteCount: number;
+  /** Budget votes that have a published outturn. */
+  outturnVoteCount: number;
+  /** Per-budget-vote decomposition of the score. */
+  breakdown: BudgetContribution[];
 };
 
 /** Top-level aggregate of all computed accountability scores. */

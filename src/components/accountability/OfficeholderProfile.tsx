@@ -6,7 +6,7 @@ import {
   getOfficeholder,
   getParty,
   levelLabel,
-  scores,
+  deliveryScores,
 } from "@/lib/accountability-data";
 import { SourceCitations } from "@/components/SourceCitations";
 import { PartyBadge } from "./PartyBadge";
@@ -40,7 +40,7 @@ export function OfficeholderProfile({ officeholderId, onClose }: Props) {
 
   const party = getParty(officeholder.partyId);
   const responsible = commitmentsForOfficeholder(officeholder.id);
-  const score = scores.find(
+  const score = deliveryScores.find(
     (s) => s.entityType === "officeholder" && s.entityId === officeholder.id,
   );
   const currentTerm = officeholder.terms.find((t) => t.to === null);
