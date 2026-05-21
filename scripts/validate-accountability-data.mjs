@@ -548,6 +548,116 @@ function validateScores() {
 
 const scoresCount = validateScores();
 
+// --- Voting & legislation (optional until published) ----------------------
+const VALID_CHAMBERS = ["dail", "seanad"];
+const VALID_DIVISION_OUTCOMES = ["carried", "lost", "tied", "unknown"];
+const VALID_SPONSOR_TYPES = ["government", "private-member", "committee", "unknown"];
+const VALID_VOTE_CHOICES = ["ta", "nil", "staon", "absent"];
+
+/**
+ * Validates the voting & legislation trio (bills, divisions, member-votes).
+ * Each file is optional until published. Returns per-file counts (or null).
+ */
+function validateVotingLegislation() {
+  const bills = readOptionalJson("bills.json");
+  const divisions = readOptionalJson("divisions.json");
+  const memberVotes = readOptionalJson("member-votes.json");
+  if (bills === null && divisions === null && memberVotes === null) return null;
+
+  // --- Bills ---
+  const billIds = new Set();
+  const billList = Array.isArray(bills) ? bills : [];
+  if (bills !== null && !Array.isArray(bills)) fail("bills.json: must be a JSON array");
+  const seenBillIds = new Set();
+  billList.forEach((b, i) => {
+    const where = `bills[${i}] (${b?.id ?? "?"})`;
+    requireString(b, "id", where);
+    requireString(b, "title", where);
+    requireString(b, "billNumber", where);
+    requireString(b, "status", where);
+    if (b && typeof b.id === "string") {
+      if (seenBillIds.has(b.id)) fail(`${where}: duplicate bill id "${b.id}"`);
+      seenBillIds.add(b.id);
+      billIds.add(b.id);
+    }
+    if (!VALID_SPONSOR_TYPES.includes(b?.sponsorType)) {
+      fail(`${where}: invalid sponsorType "${b?.sponsorType}"`);
+    }
+    if (b?.sponsor !== null && (typeof b?.sponsor !== "string" || b.sponsor.trim() === "")) {
+      fail(`${where}: sponsor must be a non-empty string or null`);
+    }
+    checkSources(b?.sources, where);
+  });
+
+  // --- Divisions ---
+  const divisionIds = new Set();
+  const divisionList = Array.isArray(divisions) ? divisions : [];
+  if (divisions !== null && !Array.isArray(divisions)) fail("divisions.json: must be a JSON array");
+  const seenDivisionIds = new Set();
+  divisionList.forEach((d, i) => {
+    const where = `divisions[${i}] (${d?.id ?? "?"})`;
+    requireString(d, "id", where);
+    requireString(d, "subject", where);
+    if (d && typeof d.id === "string") {
+      if (seenDivisionIds.has(d.id)) fail(`${where}: duplicate division id "${d.id}"`);
+      seenDivisionIds.add(d.id);
+      divisionIds.add(d.id);
+    }
+    if (!VALID_CHAMBERS.includes(d?.chamber)) fail(`${where}: invalid chamber "${d?.chamber}"`);
+    if (!isIsoDate(d?.date)) fail(`${where}: date is not an ISO date`);
+    if (!VALID_DIVISION_OUTCOMES.includes(d?.outcome)) {
+      fail(`${where}: invalid outcome "${d?.outcome}"`);
+    }
+    if (d?.billId !== null && !billIds.has(d?.billId)) {
+      fail(`${where}: billId "${d?.billId}" does not resolve to a bill`);
+    }
+    const t = d?.tallies;
+    if (!t || typeof t !== "object") {
+      fail(`${where}: tallies must be an object`);
+    } else {
+      for (const k of ["ta", "nil", "staon"]) {
+        if (typeof t[k] !== "number" || !Number.isInteger(t[k]) || t[k] < 0) {
+          fail(`${where}: tallies.${k} must be a non-negative integer`);
+        }
+      }
+    }
+    checkSources(d?.sources, where);
+  });
+
+  // --- Member votes ---
+  const voteList = Array.isArray(memberVotes) ? memberVotes : [];
+  if (memberVotes !== null && !Array.isArray(memberVotes)) {
+    fail("member-votes.json: must be a JSON array");
+  }
+  // Resolve officeholder ids across every published officeholder set.
+  const prodOfficeholders = readOptionalJson("officeholders.json");
+  const localOfficeholders = readOptionalJson("officeholders-local.json");
+  const localList = Array.isArray(localOfficeholders)
+    ? localOfficeholders
+    : Array.isArray(localOfficeholders?.officeholders)
+      ? localOfficeholders.officeholders
+      : [];
+  const voterOfficeholderIds = new Set([
+    ...(Array.isArray(prodOfficeholders) ? prodOfficeholders : []).map((o) => o?.id),
+    ...localList.map((o) => o?.id),
+    ...sampleOfficeholders.map((o) => o?.id),
+  ]);
+  voteList.forEach((v, i) => {
+    const where = `member-votes[${i}]`;
+    if (!divisionIds.has(v?.divisionId)) {
+      fail(`${where}: divisionId "${v?.divisionId}" does not resolve to a division`);
+    }
+    if (!voterOfficeholderIds.has(v?.officeholderId)) {
+      fail(`${where}: officeholderId "${v?.officeholderId}" does not resolve to an officeholder`);
+    }
+    if (!VALID_VOTE_CHOICES.includes(v?.vote)) fail(`${where}: invalid vote "${v?.vote}"`);
+  });
+
+  return { bills: billList.length, divisions: divisionList.length, memberVotes: voteList.length };
+}
+
+const votingCounts = validateVotingLegislation();
+
 // --- Report ---------------------------------------------------------------
 if (errors.length > 0) {
   console.error(`Accountability data validation FAILED with ${errors.length} error(s):`);
@@ -579,5 +689,11 @@ if (localCount !== null) {
 }
 if (scoresCount !== null) {
   console.log(`  scores: ${scoresCount}`);
+}
+if (votingCounts !== null) {
+  console.log(
+    `  voting: bills: ${votingCounts.bills}, divisions: ${votingCounts.divisions}, ` +
+      `member-votes: ${votingCounts.memberVotes}`,
+  );
 }
 process.exit(0);
