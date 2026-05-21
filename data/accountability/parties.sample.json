@@ -1,0 +1,29 @@
+[
+  {
+    "id": "fianna-fail",
+    "name": "Fianna Fáil",
+    "abbreviation": "FF",
+    "colour": "#66BB66",
+    "currentLeaderId": "micheal-martin"
+  },
+  {
+    "id": "fine-gael",
+    "name": "Fine Gael",
+    "abbreviation": "FG",
+    "colour": "#6699FF",
+    "currentLeaderId": "simon-harris"
+  },
+  {
+    "id": "sinn-fein",
+    "name": "Sinn Féin",
+    "abbreviation": "SF",
+    "colour": "#326760",
+    "currentLeaderId": "mary-lou-mcdonald"
+  },
+  {
+    "id": "labour",
+    "name": "The Labour Party",
+    "abbreviation": "LAB",
+    "colour": "#CC0000"
+  }
+]

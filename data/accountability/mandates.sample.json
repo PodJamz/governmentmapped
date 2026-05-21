@@ -1,0 +1,69 @@
+[
+  {
+    "id": "mandate-revenue-collection",
+    "bodyId": "revenue",
+    "title": "Assessment and collection of taxes and duties",
+    "description": "The Revenue Commissioners are charged with the assessment, collection and management of taxes, duties and customs on behalf of the State.",
+    "legislativeReferences": [
+      "Ministers and Secretaries Act 1924, s.9",
+      "Taxes Consolidation Act 1997"
+    ],
+    "sources": [
+      {
+        "url": "https://www.revenue.ie/en/corporate/information-about-revenue/role-of-revenue/index.aspx",
+        "title": "The role of Revenue",
+        "publisher": "Revenue Commissioners",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-ntma-debt",
+    "bodyId": "ntma",
+    "title": "Management of the National Debt",
+    "description": "The National Treasury Management Agency borrows for the Exchequer and manages the National Debt with the objective of ensuring liquidity and keeping costs low over the medium term.",
+    "legislativeReferences": ["National Treasury Management Agency Act 1990"],
+    "sources": [
+      {
+        "url": "https://www.ntma.ie/business-areas/funding-and-debt-management",
+        "title": "Funding and Debt Management",
+        "publisher": "National Treasury Management Agency",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-hse-health-services",
+    "bodyId": "hse",
+    "title": "Provision of health and personal social services",
+    "description": "The Health Service Executive is responsible for the provision of public health and personal social services in Ireland.",
+    "legislativeReferences": ["Health Act 2004"],
+    "sources": [
+      {
+        "url": "https://www.hse.ie/eng/about/who/",
+        "title": "About the HSE",
+        "publisher": "Health Service Executive",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-garda-policing",
+    "bodyId": "garda",
+    "title": "Preservation of peace and public order",
+    "description": "An Garda Síochána is responsible for policing the State, preserving peace and public order, protecting life and property, and preventing and detecting crime.",
+    "legislativeReferences": ["Garda Síochána Act 2005, s.7"],
+    "sources": [
+      {
+        "url": "https://www.garda.ie/en/about-us/",
+        "title": "About Us — An Garda Síochána",
+        "publisher": "An Garda Síochána",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  }
+]
