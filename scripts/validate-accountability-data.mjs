@@ -401,6 +401,31 @@ if (prodCommitments !== null) {
   }
 }
 
+// --- Commitments: manifesto (optional until published) --------------------
+const manifestoCommitments = readOptionalJson("commitments-manifesto.json");
+let manifestoCommitmentCount = null;
+if (manifestoCommitments !== null) {
+  if (!Array.isArray(manifestoCommitments)) {
+    fail("commitments-manifesto.json: must be a JSON array");
+  } else {
+    const prodParties = readOptionalJson("parties.json");
+    const prodOfficeholders = readOptionalJson("officeholders.json");
+    const prodMandates = readOptionalJson("mandates.json");
+    manifestoCommitmentCount = validateCommitments(
+      "manifesto.commitments",
+      manifestoCommitments,
+      {
+        partyIds: new Set((Array.isArray(prodParties) ? prodParties : []).map((p) => p?.id)),
+        officeholderIds: new Set(
+          (Array.isArray(prodOfficeholders) ? prodOfficeholders : []).map((o) => o?.id),
+        ),
+        mandateIds: new Set((Array.isArray(prodMandates) ? prodMandates : []).map((m) => m?.id)),
+      },
+      { policyAreaRequired: true },
+    );
+  }
+}
+
 // --- Report ---------------------------------------------------------------
 if (errors.length > 0) {
   console.error(`Accountability data validation FAILED with ${errors.length} error(s):`);
@@ -420,6 +445,9 @@ if (prodCounts !== null) {
 }
 if (prodCommitmentCount !== null) {
   console.log(`  production: commitments: ${prodCommitmentCount}`);
+}
+if (manifestoCommitmentCount !== null) {
+  console.log(`  manifesto: commitments: ${manifestoCommitmentCount}`);
 }
 if (localCount !== null) {
   console.log(`  local: officeholders: ${localCount}`);
