@@ -7,15 +7,21 @@
  */
 import type {
   AccountabilityScore,
+  Bill,
   Commitment,
   CommitmentStatus,
   DeliveryScore,
+  DiligenceScore,
+  Division,
+  FiscalStewardshipScore,
   GovLevel,
+  MandateFulfilmentScore,
   Mandate,
   Officeholder,
   Party,
   PolicyArea,
   ScoresDataset,
+  BudgetVote,
 } from "@/types/accountability";
 import partiesJson from "../../data/accountability/parties.json";
 import officeholdersJson from "../../data/accountability/officeholders.json";
@@ -24,6 +30,9 @@ import commitmentsJson from "../../data/accountability/commitments.json";
 import commitmentsManifestoJson from "../../data/accountability/commitments-manifesto.json";
 import mandatesJson from "../../data/accountability/mandates.json";
 import scoresJson from "../../data/accountability/scores.json";
+import divisionsJson from "../../data/accountability/divisions.json";
+import billsJson from "../../data/accountability/bills.json";
+import spendingJson from "../../data/accountability/spending.json";
 import graphJson from "../../data/irish-public-sector.json";
 
 /** Parties as imported. Independents are represented by a null partyId, not a record. */
@@ -43,6 +52,15 @@ export const commitments: Commitment[] = [
 
 /** Statutory and constitutional mandates. */
 export const mandates: Mandate[] = mandatesJson as Mandate[];
+
+/** Every recorded Dáil/Seanad division. */
+export const divisions: Division[] = divisionsJson as Division[];
+
+/** Every bill referenced by a division. */
+export const bills: Bill[] = billsJson as Bill[];
+
+/** Vote-level budget allocations from the Estimates of Public Expenditure. */
+export const budgetVotes: BudgetVote[] = (spendingJson as { votes: BudgetVote[] }).votes;
 
 /** The computed delivery scores dataset. */
 export const scoresDataset: ScoresDataset = scoresJson as ScoresDataset;
@@ -73,6 +91,9 @@ const partyById = new Map(parties.map((p) => [p.id, p]));
 const officeholderById = new Map(officeholders.map((o) => [o.id, o]));
 const commitmentById = new Map(commitments.map((c) => [c.id, c]));
 const mandateById = new Map(mandates.map((m) => [m.id, m]));
+const divisionById = new Map(divisions.map((d) => [d.id, d]));
+const billById = new Map(bills.map((b) => [b.id, b]));
+const budgetVoteById = new Map(budgetVotes.map((v) => [v.id, v]));
 
 /** Resolve a party by id; returns undefined for unknown ids or independents. */
 export function getParty(id: string | null | undefined): Party | undefined {
@@ -92,6 +113,21 @@ export function getCommitment(id: string | null | undefined): Commitment | undef
 /** Resolve a mandate by id. */
 export function getMandate(id: string | null | undefined): Mandate | undefined {
   return id ? mandateById.get(id) : undefined;
+}
+
+/** Resolve a division by id. */
+export function getDivision(id: string | null | undefined): Division | undefined {
+  return id ? divisionById.get(id) : undefined;
+}
+
+/** Resolve a bill by id. */
+export function getBill(id: string | null | undefined): Bill | undefined {
+  return id ? billById.get(id) : undefined;
+}
+
+/** Resolve a budget vote by id. */
+export function getBudgetVote(id: string | null | undefined): BudgetVote | undefined {
+  return id ? budgetVoteById.get(id) : undefined;
 }
 
 // --- joins -----------------------------------------------------------------
@@ -136,6 +172,21 @@ export const deliveryScores: DeliveryScore[] = scores.filter(
   (s): s is DeliveryScore => s.dimension === "delivery",
 );
 
+/** Every Diligence-dimension score (one per officeholder with in-term divisions). */
+export const diligenceScores: DiligenceScore[] = scores.filter(
+  (s): s is DiligenceScore => s.dimension === "diligence",
+);
+
+/** Every Mandate-fulfilment-dimension score (one per body with mandate-linked commitments). */
+export const mandateFulfilmentScores: MandateFulfilmentScore[] = scores.filter(
+  (s): s is MandateFulfilmentScore => s.dimension === "mandate-fulfilment",
+);
+
+/** Every Fiscal-stewardship-dimension score (one per body with a budget vote). */
+export const fiscalStewardshipScores: FiscalStewardshipScore[] = scores.filter(
+  (s): s is FiscalStewardshipScore => s.dimension === "fiscal-stewardship",
+);
+
 /** The single government-level Delivery score, if present. */
 export function governmentScore(): DeliveryScore | undefined {
   return deliveryScores.find((s) => s.entityType === "government");
@@ -144,6 +195,62 @@ export function governmentScore(): DeliveryScore | undefined {
 /** Delivery scores filtered by entity type. */
 export function scoresByType(type: AccountabilityScore["entityType"]): DeliveryScore[] {
   return deliveryScores.filter((s) => s.entityType === type);
+}
+
+/** The Delivery score for a given officeholder id, if one exists. */
+export function deliveryScoreForOfficeholder(id: string): DeliveryScore | undefined {
+  return deliveryScores.find((s) => s.entityType === "officeholder" && s.entityId === id);
+}
+
+/** The Diligence score for a given officeholder id, if one exists. */
+export function diligenceScoreForOfficeholder(id: string): DiligenceScore | undefined {
+  return diligenceScores.find((s) => s.entityId === id);
+}
+
+/** The Delivery score for a given body (node id), if one exists. */
+export function deliveryScoreForBody(bodyId: string): DeliveryScore | undefined {
+  return deliveryScores.find((s) => s.entityType === "body" && s.entityId === bodyId);
+}
+
+/** The Mandate-fulfilment score for a given body (node id), if one exists. */
+export function mandateFulfilmentScoreForBody(bodyId: string): MandateFulfilmentScore | undefined {
+  return mandateFulfilmentScores.find((s) => s.entityId === bodyId);
+}
+
+/** The Fiscal-stewardship score for a given body (node id), if one exists. */
+export function fiscalStewardshipScoreForBody(bodyId: string): FiscalStewardshipScore | undefined {
+  return fiscalStewardshipScores.find((s) => s.entityId === bodyId);
+}
+
+/** Distinct body ids that carry at least one body-level score in any dimension. */
+export const SCORED_BODY_IDS: string[] = Array.from(
+  new Set([
+    ...deliveryScores.filter((s) => s.entityType === "body").map((s) => s.entityId),
+    ...mandateFulfilmentScores.map((s) => s.entityId),
+    ...fiscalStewardshipScores.map((s) => s.entityId),
+  ]),
+).sort((a, b) => (getBodyName(a) ?? a).localeCompare(getBodyName(b) ?? b));
+
+/** Human-readable label for a score dimension. */
+export const DIMENSION_LABELS: Record<AccountabilityScore["dimension"], string> = {
+  delivery: "Delivery",
+  diligence: "Diligence",
+  "mandate-fulfilment": "Mandate fulfilment",
+  "fiscal-stewardship": "Fiscal stewardship",
+};
+
+/** The headline rate metric of any score, regardless of dimension. */
+export function scoreHeadlineRate(score: AccountabilityScore): number {
+  switch (score.dimension) {
+    case "delivery":
+      return score.deliveryRate;
+    case "diligence":
+      return score.participationRate;
+    case "mandate-fulfilment":
+      return score.fulfilmentRate;
+    case "fiscal-stewardship":
+      return score.stewardshipRate;
+  }
 }
 
 /**

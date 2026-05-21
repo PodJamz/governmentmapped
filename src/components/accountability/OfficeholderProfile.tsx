@@ -2,11 +2,12 @@
 
 import {
   commitmentsForOfficeholder,
+  deliveryScoreForOfficeholder,
+  diligenceScoreForOfficeholder,
   getBodyName,
   getOfficeholder,
   getParty,
   levelLabel,
-  deliveryScores,
 } from "@/lib/accountability-data";
 import { SourceCitations } from "@/components/SourceCitations";
 import { PartyBadge } from "./PartyBadge";
@@ -40,9 +41,8 @@ export function OfficeholderProfile({ officeholderId, onClose }: Props) {
 
   const party = getParty(officeholder.partyId);
   const responsible = commitmentsForOfficeholder(officeholder.id);
-  const score = deliveryScores.find(
-    (s) => s.entityType === "officeholder" && s.entityId === officeholder.id,
-  );
+  const deliveryScore = deliveryScoreForOfficeholder(officeholder.id);
+  const diligenceScore = diligenceScoreForOfficeholder(officeholder.id);
   const currentTerm = officeholder.terms.find((t) => t.to === null);
 
   return (
@@ -94,10 +94,21 @@ export function OfficeholderProfile({ officeholderId, onClose }: Props) {
         <SourceCitations sources={officeholder.sources} />
       </section>
 
-      {score && (
-        <section>
-          <p className="codex-label mb-2">Delivery score</p>
-          <ScoreCard score={score} />
+      {(deliveryScore || diligenceScore) && (
+        <section className="space-y-3">
+          <p className="codex-label">Accountability scores</p>
+          {deliveryScore && <ScoreCard score={deliveryScore} />}
+          {diligenceScore && <ScoreCard score={diligenceScore} />}
+          {!deliveryScore && (
+            <p className="text-[13px] text-[var(--codex-ink-muted)]">
+              No Delivery score: no commitments are attributed to this officeholder.
+            </p>
+          )}
+          {!diligenceScore && (
+            <p className="text-[13px] text-[var(--codex-ink-muted)]">
+              No Diligence score: this officeholder&rsquo;s terms cover no recorded division.
+            </p>
+          )}
         </section>
       )}
 

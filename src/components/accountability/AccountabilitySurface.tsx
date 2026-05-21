@@ -5,28 +5,71 @@ import Link from "next/link";
 import { CommitmentList } from "./CommitmentList";
 import { OfficeholderList } from "./OfficeholderList";
 import { OfficeholderProfile } from "./OfficeholderProfile";
+import { BodyList } from "./BodyList";
+import { BodyProfile } from "./BodyProfile";
 import { ScorePanel } from "./ScorePanel";
 import { AccountabilityFilters, EMPTY_FILTERS, FilterControls } from "./FilterControls";
 
-type Tab = "scores" | "commitments" | "officeholders";
+type Tab = "scores" | "commitments" | "officeholders" | "bodies";
 
 const TABS: { id: Tab; label: string }[] = [
-  { id: "scores", label: "Delivery scores" },
+  { id: "scores", label: "Scores" },
   { id: "commitments", label: "Commitments" },
   { id: "officeholders", label: "Officeholders" },
+  { id: "bodies", label: "Bodies" },
 ];
 
+/** Which filter groups each tab shows (and which therefore actually apply). */
+const FILTER_VISIBILITY: Record<Tab, Required<NonNullable<Parameters<typeof FilterControls>[0]["show"]>>> = {
+  scores: { party: true, level: false, constituency: false, policyArea: false, status: false },
+  commitments: { party: true, level: false, constituency: false, policyArea: true, status: true },
+  officeholders: { party: true, level: true, constituency: true, policyArea: false, status: false },
+  bodies: { party: false, level: false, constituency: false, policyArea: true, status: false },
+};
+
 /**
- * The integrated accountability surface: delivery scores (#15), commitment
- * views (#14) and officeholder profiles (#13), all driven by composable party
- * (#12) and level / constituency (#16) filters.
+ * Drop any filter the target tab does not expose, so no filter can silently
+ * constrain a view it is not shown on, nor silently do nothing.
+ */
+function pruneFilters(filters: AccountabilityFilters, tab: Tab): AccountabilityFilters {
+  const v = FILTER_VISIBILITY[tab];
+  return {
+    partyIds: v.party ? filters.partyIds : [],
+    levels: v.level ? filters.levels : [],
+    constituency: v.constituency ? filters.constituency : "",
+    policyAreas: v.policyArea ? filters.policyAreas : [],
+    statuses: v.status ? filters.statuses : [],
+  };
+}
+
+/**
+ * The integrated accountability surface: four-dimension scores, commitment
+ * views, officeholder profiles and body drill-downs, all driven by composable
+ * party / level / constituency / policy-area / status filters.
  */
 export function AccountabilitySurface() {
   const [tab, setTab] = useState<Tab>("scores");
   const [filters, setFilters] = useState<AccountabilityFilters>(EMPTY_FILTERS);
   const [profileId, setProfileId] = useState<string | null>(null);
+  const [bodyId, setBodyId] = useState<string | null>(null);
 
-  const showFilters = tab !== "scores" && !profileId;
+  // The scores tab uses only the party filter (it narrows party/officeholder
+  // scores); a profile/drill-down view hides the filter rail entirely.
+  const showFilters = !profileId && !bodyId;
+
+  const switchTab = (next: Tab) => {
+    setFilters((f) => pruneFilters(f, next));
+    setTab(next);
+    setProfileId(null);
+    setBodyId(null);
+  };
+
+  const openOfficeholder = (id: string) => {
+    setFilters((f) => pruneFilters(f, "officeholders"));
+    setBodyId(null);
+    setProfileId(id);
+    setTab("officeholders");
+  };
 
   return (
     <div className="codex-page codex-page--ink min-h-dvh flex-1">
@@ -42,7 +85,7 @@ export function AccountabilitySurface() {
                 ccountability ledger
               </h1>
               <p className="codex-label mt-2">
-                Commitments, officeholders and delivery scores
+                Commitments, officeholders, bodies and four-dimension accountability scores
               </p>
             </div>
             <Link href="/" className="codex-btn px-3 py-1.5">
@@ -59,10 +102,7 @@ export function AccountabilitySurface() {
             <button
               key={t.id}
               type="button"
-              onClick={() => {
-                setTab(t.id);
-                setProfileId(null);
-              }}
+              onClick={() => switchTab(t.id)}
               className={
                 "border-b-2 px-3 py-2 font-[family-name:var(--font-cinzel)] text-[0.7rem] font-semibold uppercase tracking-[0.12em] transition-colors " +
                 (tab === t.id
@@ -82,26 +122,16 @@ export function AccountabilitySurface() {
               <FilterControls
                 filters={filters}
                 onChange={setFilters}
-                show={
-                  tab === "commitments"
-                    ? { party: true, level: false, constituency: false, policyArea: true, status: true }
-                    : { party: true, level: true, constituency: true, policyArea: false, status: false }
-                }
+                show={FILTER_VISIBILITY[tab]}
               />
             </aside>
           )}
 
           <main className="min-w-0">
-            {tab === "scores" && <ScorePanel />}
+            {tab === "scores" && <ScorePanel filters={filters} />}
 
             {tab === "commitments" && (
-              <CommitmentList
-                filters={filters}
-                onOpenOfficeholder={(id) => {
-                  setProfileId(id);
-                  setTab("officeholders");
-                }}
-              />
+              <CommitmentList filters={filters} onOpenOfficeholder={openOfficeholder} />
             )}
 
             {tab === "officeholders" &&
@@ -112,6 +142,17 @@ export function AccountabilitySurface() {
                 />
               ) : (
                 <OfficeholderList filters={filters} onOpenOfficeholder={setProfileId} />
+              ))}
+
+            {tab === "bodies" &&
+              (bodyId ? (
+                <BodyProfile
+                  bodyId={bodyId}
+                  onClose={() => setBodyId(null)}
+                  onOpenOfficeholder={openOfficeholder}
+                />
+              ) : (
+                <BodyList filters={filters} onOpenBody={setBodyId} />
               ))}
           </main>
         </div>
