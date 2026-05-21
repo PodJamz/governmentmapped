@@ -461,6 +461,93 @@ if (manifestoCommitments !== null) {
   }
 }
 
+// --- Scores (optional until generated) ------------------------------------
+const VALID_ENTITY_TYPES = ["party", "officeholder", "body", "government"];
+
+function validateScores() {
+  const dataset = readOptionalJson("scores.json");
+  if (dataset === null) return null;
+  if (typeof dataset !== "object" || Array.isArray(dataset)) {
+    fail("scores.json: must be a JSON object { methodologyVersion, generatedAt, scores }");
+    return null;
+  }
+  requireString(dataset, "methodologyVersion", "scores");
+  if (!isIsoDate(dataset.generatedAt)) fail("scores: generatedAt is not an ISO date");
+  if (!Array.isArray(dataset.scores)) {
+    fail("scores.json: scores must be an array");
+    return null;
+  }
+
+  // Resolve commitment and entity ids across every published commitment set.
+  const allCommitments = [
+    ...(Array.isArray(prodCommitments) ? prodCommitments : []),
+    ...(Array.isArray(manifestoCommitments) ? manifestoCommitments : []),
+  ];
+  const commitmentIds = new Set(allCommitments.map((c) => c?.id));
+  const prodParties = readOptionalJson("parties.json");
+  const prodOfficeholders = readOptionalJson("officeholders.json");
+  const scorerPartyIds = new Set((Array.isArray(prodParties) ? prodParties : []).map((p) => p?.id));
+  const scorerOfficeholderIds = new Set(
+    (Array.isArray(prodOfficeholders) ? prodOfficeholders : []).map((o) => o?.id),
+  );
+
+  const inRange = (v) => typeof v === "number" && Number.isFinite(v) && v >= 0 && v <= 1;
+
+  dataset.scores.forEach((s, i) => {
+    const where = `scores[${i}] (${s?.entityType ?? "?"}:${s?.entityId ?? "?"})`;
+    if (!VALID_ENTITY_TYPES.includes(s?.entityType)) {
+      fail(`${where}: invalid entityType "${s?.entityType}"`);
+    }
+    requireString(s, "entityId", where);
+    if (s?.dimension !== "delivery") fail(`${where}: dimension must be "delivery"`);
+    requireString(s, "methodologyVersion", where);
+    if (!isIsoDate(s?.asOf)) fail(`${where}: asOf is not an ISO date`);
+    if (!inRange(s?.deliveryRate)) fail(`${where}: deliveryRate must be in [0,1]`);
+    if (!inRange(s?.onTrackRate)) fail(`${where}: onTrackRate must be in [0,1]`);
+    if (!inRange(s?.coverage)) fail(`${where}: coverage must be in [0,1]`);
+    if (typeof s?.commitmentCount !== "number" || s.commitmentCount < 0) {
+      fail(`${where}: commitmentCount must be a non-negative number`);
+    }
+
+    // entityId must resolve to a real entity of the declared type.
+    if (s?.entityType === "party" && !scorerPartyIds.has(s.entityId)) {
+      fail(`${where}: entityId does not resolve to a party`);
+    }
+    if (s?.entityType === "officeholder" && !scorerOfficeholderIds.has(s.entityId)) {
+      fail(`${where}: entityId does not resolve to an officeholder`);
+    }
+    if (s?.entityType === "body" && !bodyIds.has(s.entityId)) {
+      fail(`${where}: entityId does not resolve to a body in the structural tree`);
+    }
+    if (s?.entityType === "government" && s.entityId !== "government") {
+      fail(`${where}: government score must have entityId "government"`);
+    }
+
+    if (!Array.isArray(s?.breakdown)) {
+      fail(`${where}: breakdown must be an array`);
+    } else {
+      if (s.breakdown.length !== s.commitmentCount) {
+        fail(`${where}: breakdown length ${s.breakdown.length} != commitmentCount ${s.commitmentCount}`);
+      }
+      s.breakdown.forEach((b, bi) => {
+        const bw = `${where}.breakdown[${bi}]`;
+        if (!commitmentIds.has(b?.commitmentId)) {
+          fail(`${bw}: commitmentId "${b?.commitmentId}" does not resolve to a commitment`);
+        }
+        if (!VALID_STATUS.includes(b?.status)) fail(`${bw}: invalid status "${b?.status}"`);
+        if (typeof b?.weight !== "number" || b.weight <= 0) fail(`${bw}: weight must be positive`);
+        if (typeof b?.value !== "number" || b.value < 0 || b.value > 1) {
+          fail(`${bw}: value must be in [0,1]`);
+        }
+        if (typeof b?.counted !== "boolean") fail(`${bw}: counted must be a boolean`);
+      });
+    }
+  });
+  return dataset.scores.length;
+}
+
+const scoresCount = validateScores();
+
 // --- Report ---------------------------------------------------------------
 if (errors.length > 0) {
   console.error(`Accountability data validation FAILED with ${errors.length} error(s):`);
@@ -489,5 +576,8 @@ if (manifestoCommitmentCount !== null) {
 }
 if (localCount !== null) {
   console.log(`  local: officeholders: ${localCount}`);
+}
+if (scoresCount !== null) {
+  console.log(`  scores: ${scoresCount}`);
 }
 process.exit(0);

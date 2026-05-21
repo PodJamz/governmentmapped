@@ -220,6 +220,14 @@ export type Commitment = {
    * with existing sample data; populated on all production commitments.
    */
   policyArea?: PolicyArea;
+  /** ISO date (YYYY-MM-DD) the commitment is expected to be delivered by, or null. */
+  expectedDeliveryBy?: string | null;
+  /** Relative importance, used to weight the commitment in delivery scoring. */
+  significance?: 'flagship' | 'standard' | 'minor';
+  /** Whether the commitment states a measurable numeric target. */
+  hasNumericTarget?: boolean;
+  /** Whether the commitment states a delivery deadline. */
+  hasDeadline?: boolean;
 };
 
 /** Top-level aggregate of all accountability records. */
@@ -228,4 +236,61 @@ export type AccountabilityDataset = {
   officeholders: Officeholder[];
   mandates: Mandate[];
   commitments: Commitment[];
+};
+
+/**
+ * One commitment's contribution to an aggregate delivery score. The scorer is
+ * decomposable: every `AccountabilityScore` expands into exactly these rows, so
+ * any number can be traced back to the commitments that produced it.
+ */
+export type ScoreContribution = {
+  /** The commitment this row accounts for. */
+  commitmentId: string;
+  /** Commitment status at scoring time. */
+  status: CommitmentStatus;
+  /** Significance weight applied to this commitment. */
+  weight: number;
+  /** Status-derived delivery value in [0,1] (0 for an excluded `promised`). */
+  value: number;
+  /** True if this row counts toward `deliveryRate`; false if excluded (not yet due). */
+  counted: boolean;
+  /** Optional explanation, e.g. why the row was excluded. */
+  note?: string;
+};
+
+/**
+ * A versioned, deterministic delivery score for one entity. Produced by
+ * scripts/compute-scores.mjs from a rules function, never a learned model.
+ */
+export type AccountabilityScore = {
+  /** What kind of entity this score describes. */
+  entityType: 'party' | 'officeholder' | 'body' | 'government';
+  /** Id of the scored entity (party/officeholder/body id, or "government"). */
+  entityId: string;
+  /** Scoring dimension; this layer only emits `delivery`. */
+  dimension: 'delivery';
+  /** Weighted delivery value over commitments that are due (in [0,1]). */
+  deliveryRate: number;
+  /** Share of not-yet-due `promised` commitments still on track (in [0,1]). */
+  onTrackRate: number;
+  /** Data completeness: share of commitments backed by credible evidence (in [0,1]). */
+  coverage: number;
+  /** Total commitments attributed to this entity. */
+  commitmentCount: number;
+  /** Version of the scoring methodology used. */
+  methodologyVersion: string;
+  /** ISO date (YYYY-MM-DD) the score was computed. */
+  asOf: string;
+  /** Per-commitment decomposition of the score. */
+  breakdown: ScoreContribution[];
+};
+
+/** Top-level aggregate of all computed accountability scores. */
+export type ScoresDataset = {
+  /** Version of the scoring methodology used for every score below. */
+  methodologyVersion: string;
+  /** ISO date (YYYY-MM-DD) the scores were generated. */
+  generatedAt: string;
+  /** Every computed score. */
+  scores: AccountabilityScore[];
 };

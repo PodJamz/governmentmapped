@@ -1,0 +1,2660 @@
+{
+  "methodologyVersion": "delivery-1.0.0",
+  "generatedAt": "2026-05-21",
+  "scores": [
+    {
+      "entityType": "government",
+      "entityId": "government",
+      "dimension": "delivery",
+      "deliveryRate": 0.325,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 66,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-agriculture-forestry",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-agriculture-income-supports",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-agriculture-nitrates-derogation",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-arts-basic-income",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-children-child-poverty",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-children-childcare-fees",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-children-eece-hour",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-children-state-childcare",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-climate-annual-plan",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-climate-emissions-2030",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-climate-net-zero-2050",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-defence-loa2",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-defence-radar",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-disability-autism-hubs",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-disability-capital-investment",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-disability-personal-assistance",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-education-hot-meals",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-education-ptr",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-education-special-classes",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-energy-district-heating",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-energy-offshore-wind",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-energy-retrofit",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-enterprise-ida-regional",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-enterprise-jobs-2030",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-enterprise-sme-costs",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-finance-hospitality-vat",
+          "status": "delivered",
+          "weight": 1,
+          "value": 1,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-finance-savings-funds",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-finance-tax-indexation",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-foreign-overseas-aid",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-foreign-shared-island",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-health-childrens-hospital",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-health-elective-hospitals",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-health-icu-beds",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-health-inpatient-beds",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-health-waiting-times",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-highered-apprenticeships",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-highered-student-fees",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-highered-therapy-places",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-housing-300k",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-housing-cpo-powers",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-housing-housing-first",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-housing-social-homes",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-housing-starter-homes",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-housing-vacancy-grants",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-housing-water-investment",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-justice-domestic-violence",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-justice-garda-5000",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-justice-thornton-hall",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-justice-training-college",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-mental-health-mbu",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-mental-health-youth-autism",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-migration-asylum-reform",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-migration-eu-pact",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-psr-infrastructure-division",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-psr-planning-reform",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-rural-local-link",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-rural-regional-balance",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-social-carers-means-test",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-social-pay-related-benefit",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-social-pension-age",
+          "status": "delivered",
+          "weight": 1,
+          "value": 1,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-sport-physical-activity",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-transport-bus-fleet",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-transport-contactless-fares",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-transport-metrolink",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-transport-rail-review",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-transport-security-force",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "dept-agriculture",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 3,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-agriculture-forestry",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-agriculture-income-supports",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-agriculture-nitrates-derogation",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "dept-children",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 6,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-children-childcare-fees",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-children-eece-hour",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-children-state-childcare",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-disability-autism-hubs",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-disability-capital-investment",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-disability-personal-assistance",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "dept-defence",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 2,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-defence-loa2",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-defence-radar",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "dept-education",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 2,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-education-ptr",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-education-special-classes",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "dept-enterprise",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 2,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-enterprise-jobs-2030",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-enterprise-sme-costs",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "dept-environment",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 8,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-arts-basic-income",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-climate-annual-plan",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-climate-emissions-2030",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-climate-net-zero-2050",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-energy-district-heating",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-energy-offshore-wind",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-energy-retrofit",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-sport-physical-activity",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "dept-expenditure",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 1,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-psr-infrastructure-division",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "dept-finance",
+      "dimension": "delivery",
+      "deliveryRate": 0.5333,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 3,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-finance-hospitality-vat",
+          "status": "delivered",
+          "weight": 1,
+          "value": 1,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-finance-savings-funds",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-finance-tax-indexation",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "dept-foreign",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 1,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-foreign-overseas-aid",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "dept-further",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 3,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-highered-apprenticeships",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-highered-student-fees",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-highered-therapy-places",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "dept-health",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 7,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-health-childrens-hospital",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-health-elective-hospitals",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-health-icu-beds",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-health-inpatient-beds",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-health-waiting-times",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-mental-health-mbu",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-mental-health-youth-autism",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "dept-housing",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 8,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-housing-300k",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-housing-cpo-powers",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-housing-housing-first",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-housing-social-homes",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-housing-starter-homes",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-housing-vacancy-grants",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-housing-water-investment",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-psr-planning-reform",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "dept-justice",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 3,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-justice-domestic-violence",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-migration-asylum-reform",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-migration-eu-pact",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "dept-rural",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 2,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-rural-local-link",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-rural-regional-balance",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "dept-social",
+      "dimension": "delivery",
+      "deliveryRate": 0.475,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 4,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-education-hot-meals",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-social-carers-means-test",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-social-pay-related-benefit",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-social-pension-age",
+          "status": "delivered",
+          "weight": 1,
+          "value": 1,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "dept-taoiseach",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 2,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-children-child-poverty",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-foreign-shared-island",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "dept-transport",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 3,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-transport-bus-fleet",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-transport-metrolink",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-transport-rail-review",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "garda",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 2,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-justice-garda-5000",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-justice-training-college",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "ida",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 1,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-enterprise-ida-regional",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "ips",
+      "dimension": "delivery",
+      "deliveryRate": 0,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 1,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-justice-thornton-hall",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        }
+      ]
+    },
+    {
+      "entityType": "body",
+      "entityId": "nta",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 2,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-transport-contactless-fares",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-transport-security-force",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        }
+      ]
+    },
+    {
+      "entityType": "officeholder",
+      "entityId": "dara-calleary",
+      "dimension": "delivery",
+      "deliveryRate": 0.4167,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 6,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-education-hot-meals",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-rural-local-link",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-rural-regional-balance",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-social-carers-means-test",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-social-pay-related-benefit",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-social-pension-age",
+          "status": "delivered",
+          "weight": 1,
+          "value": 1,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "officeholder",
+      "entityId": "darragh-obrien",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 11,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-climate-annual-plan",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-climate-emissions-2030",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-climate-net-zero-2050",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-energy-district-heating",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-energy-offshore-wind",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-energy-retrofit",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-transport-bus-fleet",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-transport-contactless-fares",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-transport-metrolink",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-transport-rail-review",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-transport-security-force",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        }
+      ]
+    },
+    {
+      "entityType": "officeholder",
+      "entityId": "helen-mcentee",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 3,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-defence-loa2",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-defence-radar",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-foreign-overseas-aid",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "officeholder",
+      "entityId": "hildegarde-naughton",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 2,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-education-ptr",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-education-special-classes",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "officeholder",
+      "entityId": "jack-chambers",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 1,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-psr-infrastructure-division",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "officeholder",
+      "entityId": "james-browne",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 8,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-housing-300k",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-housing-cpo-powers",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-housing-housing-first",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-housing-social-homes",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-housing-starter-homes",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-housing-vacancy-grants",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-housing-water-investment",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-psr-planning-reform",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "officeholder",
+      "entityId": "james-lawless",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 3,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-highered-apprenticeships",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-highered-student-fees",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-highered-therapy-places",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "officeholder",
+      "entityId": "jennifer-carroll-macneill",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 5,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-health-childrens-hospital",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-health-elective-hospitals",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-health-icu-beds",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-health-inpatient-beds",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-health-waiting-times",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "officeholder",
+      "entityId": "jim-ocallaghan",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 6,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-justice-domestic-violence",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-justice-garda-5000",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-justice-thornton-hall",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-justice-training-college",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-migration-asylum-reform",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-migration-eu-pact",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "officeholder",
+      "entityId": "martin-heydon",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 3,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-agriculture-forestry",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-agriculture-income-supports",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-agriculture-nitrates-derogation",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "officeholder",
+      "entityId": "mary-butler",
+      "dimension": "delivery",
+      "deliveryRate": 0,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 2,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-mental-health-mbu",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-mental-health-youth-autism",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        }
+      ]
+    },
+    {
+      "entityType": "officeholder",
+      "entityId": "micheal-martin",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 2,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-children-child-poverty",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-foreign-shared-island",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "officeholder",
+      "entityId": "norma-foley",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 6,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-children-childcare-fees",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-children-eece-hour",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "pfg-2025-children-state-childcare",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-disability-autism-hubs",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-disability-capital-investment",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-disability-personal-assistance",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "officeholder",
+      "entityId": "patrick-odonovan",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 2,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-arts-basic-income",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-sport-physical-activity",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        }
+      ]
+    },
+    {
+      "entityType": "officeholder",
+      "entityId": "peter-burke",
+      "dimension": "delivery",
+      "deliveryRate": 0.3,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 3,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-enterprise-ida-regional",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-enterprise-jobs-2030",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-enterprise-sme-costs",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "officeholder",
+      "entityId": "simon-harris",
+      "dimension": "delivery",
+      "deliveryRate": 0.5333,
+      "onTrackRate": 0,
+      "coverage": 1,
+      "commitmentCount": 3,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "pfg-2025-finance-hospitality-vat",
+          "status": "delivered",
+          "weight": 1,
+          "value": 1,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-finance-savings-funds",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        },
+        {
+          "commitmentId": "pfg-2025-finance-tax-indexation",
+          "status": "in-progress",
+          "weight": 1,
+          "value": 0.3,
+          "counted": true
+        }
+      ]
+    },
+    {
+      "entityType": "party",
+      "entityId": "aontu",
+      "dimension": "delivery",
+      "deliveryRate": 0,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 10,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "ge2024-aon-border-agency",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-aon-child-benefit-tier",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-aon-childcare-cap",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-aon-consultants",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-aon-housing-15k",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-aon-nurses-midwives",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-aon-operation-shamrock",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-aon-vacant-grants",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-aon-vat-hospitality",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-aon-zero-vat-electricity",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        }
+      ]
+    },
+    {
+      "entityType": "party",
+      "entityId": "fianna-fail",
+      "dimension": "delivery",
+      "deliveryRate": 0,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 10,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "ge2024-ff-childcare-200",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-ff-energy-grid-investment",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-ff-ev-transition",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-ff-garda-expansion",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-ff-health-gp-under12",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-ff-housing-60k",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-ff-housing-rent-credit",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-ff-pension-350",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-ff-tax-credits-index",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-ff-vacancy-grants",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        }
+      ]
+    },
+    {
+      "entityType": "party",
+      "entityId": "fine-gael",
+      "dimension": "delivery",
+      "deliveryRate": 0,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 10,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "ge2024-fg-carers-means-test",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-fg-childcare-cap",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-fg-college-places-therapy",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-fg-ev-supports",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-fg-garda-6000",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-fg-help-to-buy",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-fg-housing-300k",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-fg-prescription-charges",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-fg-transport-metrolink",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-fg-usc-thresholds",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        }
+      ]
+    },
+    {
+      "entityType": "party",
+      "entityId": "green-party",
+      "dimension": "delivery",
+      "deliveryRate": 0,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 10,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "ge2024-grn-affordable-15k",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-grn-asylum-agency",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-grn-fare-cuts",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-grn-offshore-wind",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-grn-parental-leave",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-grn-retrofit-low-income",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-grn-transport-investment",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-grn-tree-planting",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-grn-vacant-homes",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-grn-welfare-indexation",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        }
+      ]
+    },
+    {
+      "entityType": "party",
+      "entityId": "labour",
+      "dimension": "delivery",
+      "deliveryRate": 0,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 10,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "ge2024-lab-apprenticeship-fees",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-lab-climate-just-transition",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-lab-housing-50k",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-lab-living-wage",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-lab-public-childcare",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-lab-rent-freeze",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-lab-retrofit-50k",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-lab-school-place",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-lab-wealth-tax",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-lab-welfare-protection",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        }
+      ]
+    },
+    {
+      "entityType": "party",
+      "entityId": "people-before-profit",
+      "dimension": "delivery",
+      "deliveryRate": 0,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 10,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "ge2024-pbp-abolish-usc",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-pbp-carers-living-wage",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-pbp-end-private-schools",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-pbp-free-childcare",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-pbp-free-gp-care",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-pbp-living-wage",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-pbp-parental-leave",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-pbp-rent-controls",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-pbp-retrofit-renewables",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-pbp-state-housebuilding",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        }
+      ]
+    },
+    {
+      "entityType": "party",
+      "entityId": "sinn-fein",
+      "dimension": "delivery",
+      "deliveryRate": 0,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 10,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "ge2024-sf-abolish-student-fees",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-sf-abolish-usc",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-sf-carbon-tax-halt",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-sf-carers-means-test",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-sf-childcare-10-day",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-sf-hospital-beds-5000",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-sf-housing-300k",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-sf-pension-65",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-sf-public-homes-125k",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-sf-youth-mental-health",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        }
+      ]
+    },
+    {
+      "entityType": "party",
+      "entityId": "social-democrats",
+      "dimension": "delivery",
+      "deliveryRate": 0,
+      "onTrackRate": 1,
+      "coverage": 1,
+      "commitmentCount": 10,
+      "methodologyVersion": "delivery-1.0.0",
+      "asOf": "2026-05-21",
+      "breakdown": [
+        {
+          "commitmentId": "ge2024-sd-affordable-purchase-50k",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-sd-disability-funding",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-sd-free-transport-under18",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-sd-homeless-prevention",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-sd-mental-health-10pc",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-sd-public-childcare",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-sd-rent-freeze",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-sd-salaried-gps",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-sd-social-homes-70k",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        },
+        {
+          "commitmentId": "ge2024-sd-super-wealth-tax",
+          "status": "promised",
+          "weight": 1,
+          "value": 0,
+          "counted": false,
+          "note": "promised and not yet due: excluded from delivery rate, counted toward onTrackRate"
+        }
+      ]
+    }
+  ]
+}
