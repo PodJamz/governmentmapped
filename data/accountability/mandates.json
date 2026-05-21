@@ -1,0 +1,1145 @@
+[
+  {
+    "id": "mandate-taoiseach-government-formation",
+    "bodyId": "taoiseach",
+    "title": "Head of Government and nomination of Ministers",
+    "description": "The Taoiseach is the head of the Government, presides over its meetings, and nominates members of the Government for appointment by the President with the prior approval of Dáil Éireann.",
+    "legislativeReferences": [
+      "Constitution of Ireland 1937, Article 28",
+      "Constitution of Ireland 1937, Article 13.1"
+    ],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/cons/en/html#article28",
+        "title": "Constitution of Ireland - Article 28 (The Government)",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-tanaiste-deputy-head",
+    "bodyId": "tanaiste",
+    "title": "Deputy head of the Government",
+    "description": "The Tánaiste acts for all purposes in the place of the Taoiseach if the Taoiseach is temporarily absent, and exercises the powers and functions of the Taoiseach should that office become vacant.",
+    "legislativeReferences": ["Constitution of Ireland 1937, Article 28.6"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/cons/en/html#article28",
+        "title": "Constitution of Ireland - Article 28.6 (The Tánaiste)",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-cabinet-collective-executive-power",
+    "bodyId": "cabinet-collective",
+    "title": "Exercise of the executive power of the State",
+    "description": "The Government exercises the executive power of the State, is collectively responsible for the Departments of State, and is responsible to Dáil Éireann.",
+    "legislativeReferences": [
+      "Constitution of Ireland 1937, Article 28.2",
+      "Constitution of Ireland 1937, Article 28.4"
+    ],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/cons/en/html#article28",
+        "title": "Constitution of Ireland - Article 28 (The Government)",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dail-legislation",
+    "bodyId": "dail",
+    "title": "Enactment of legislation and control of public finances",
+    "description": "Dáil Éireann, as the directly elected House of the Oireachtas, makes laws for the State, approves the nomination of the Taoiseach and Government, and must authorise all taxation and public expenditure; money Bills may only be initiated in the Dáil.",
+    "legislativeReferences": [
+      "Constitution of Ireland 1937, Article 15",
+      "Constitution of Ireland 1937, Article 17",
+      "Constitution of Ireland 1937, Article 21"
+    ],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/cons/en/html#article15",
+        "title": "Constitution of Ireland - Articles 15-21 (The National Parliament)",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-seanad-legislative-revision",
+    "bodyId": "seanad",
+    "title": "Revision of legislation as the second House",
+    "description": "Seanad Éireann functions as the second House of the Oireachtas, considering, amending and delaying legislation passed by the Dáil; it cannot indefinitely block Bills but provides a revising role within constitutionally defined time limits.",
+    "legislativeReferences": [
+      "Constitution of Ireland 1937, Article 18",
+      "Constitution of Ireland 1937, Article 23"
+    ],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/cons/en/html#article18",
+        "title": "Constitution of Ireland - Articles 18 and 23 (Seanad Éireann)",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-supreme-court-final-appeal",
+    "bodyId": "courts-sc",
+    "title": "Court of final appeal and constitutional adjudication",
+    "description": "The Supreme Court is the court of final appeal, with appellate jurisdiction from the Court of Appeal and, in cases of general public importance, the High Court; it determines the constitutionality of legislation referred by the President and rules conclusively on the validity of laws.",
+    "legislativeReferences": [
+      "Constitution of Ireland 1937, Article 34",
+      "Constitution of Ireland 1937, Article 26",
+      "Courts (Establishment and Constitution) Act 1961"
+    ],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/cons/en/html#article34",
+        "title": "Constitution of Ireland - Article 34 (The Courts)",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-court-of-appeal-jurisdiction",
+    "bodyId": "courts-co",
+    "title": "Appellate jurisdiction in civil and criminal cases",
+    "description": "The Court of Appeal hears appeals from the High Court in civil matters and from the trial courts in criminal matters, sitting between the High Court and the Supreme Court in the appeals structure.",
+    "legislativeReferences": ["Court of Appeal Act 2014", "Thirty-third Amendment of the Constitution Act 2013"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2014/act/18/enacted/en/html",
+        "title": "Court of Appeal Act 2014",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-high-court-original-jurisdiction",
+    "bodyId": "courts-hc",
+    "title": "Full original jurisdiction in all matters of law and fact",
+    "description": "The High Court has full original jurisdiction in, and power to determine, all matters and questions of law or fact, civil or criminal, including the power to determine the validity of any law having regard to the Constitution.",
+    "legislativeReferences": [
+      "Constitution of Ireland 1937, Article 34.3",
+      "Courts (Establishment and Constitution) Act 1961"
+    ],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/cons/en/html#article34",
+        "title": "Constitution of Ireland - Article 34.3 (High Court jurisdiction)",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-taoiseach-government-support",
+    "bodyId": "dept-taoiseach",
+    "title": "Support to the Taoiseach and the Government",
+    "description": "The Department of the Taoiseach supports the Taoiseach as head of Government, provides the secretariat to the Government and its committees, and co-ordinates cross-government policy, EU and international affairs, and economic and social policy.",
+    "legislativeReferences": ["Ministers and Secretaries Act 1924"],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/",
+        "title": "Department of the Taoiseach - role and responsibilities",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-finance-economic-fiscal-policy",
+    "bodyId": "dept-finance",
+    "title": "Management of public finances and economic policy",
+    "description": "The Department of Finance is responsible for the administration and management of the public finances, advising on economic and fiscal policy, and the preparation of the annual Budget and Finance Bill.",
+    "legislativeReferences": [
+      "Ministers and Secretaries Act 1924, s.1",
+      "Ministers and Secretaries (Amendment) Act 2011"
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-finance/",
+        "title": "Department of Finance - role and responsibilities",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-finance-fiscal-responsibility",
+    "bodyId": "dept-finance",
+    "title": "Compliance with the fiscal responsibility framework",
+    "description": "The Minister for Finance must observe the budgetary and debt rules of the fiscal responsibility framework, including correction of significant deviations and adherence to the medium-term budgetary objective.",
+    "legislativeReferences": ["Fiscal Responsibility Act 2012"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2012/act/39/enacted/en/html",
+        "title": "Fiscal Responsibility Act 2012",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-revenue-collection",
+    "bodyId": "revenue",
+    "title": "Assessment and collection of taxes and duties",
+    "description": "The Revenue Commissioners are charged with the assessment, collection and management of taxes, duties and customs on behalf of the State.",
+    "legislativeReferences": [
+      "Ministers and Secretaries Act 1924, s.9",
+      "Taxes Consolidation Act 1997"
+    ],
+    "sources": [
+      {
+        "url": "https://www.revenue.ie/en/corporate/information-about-revenue/role-of-revenue/index.aspx",
+        "title": "The role of Revenue",
+        "publisher": "Revenue Commissioners",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-revenue-customs-controls",
+    "bodyId": "revenue",
+    "title": "Customs controls and frontier management",
+    "description": "Revenue is the customs authority of the State, responsible for applying customs controls, collecting customs duties and protecting the EU customs frontier under the Union Customs Code.",
+    "legislativeReferences": ["Customs Act 2015", "Regulation (EU) No 952/2013 (Union Customs Code)"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2015/act/18/enacted/en/html",
+        "title": "Customs Act 2015",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-ntma-debt",
+    "bodyId": "ntma",
+    "title": "Management of the National Debt",
+    "description": "The National Treasury Management Agency borrows for the Exchequer and manages the National Debt with the objective of ensuring liquidity and keeping costs low over the medium term.",
+    "legislativeReferences": ["National Treasury Management Agency Act 1990"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1990/act/18/enacted/en/html",
+        "title": "National Treasury Management Agency Act 1990",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-ntma-future-ireland-fund",
+    "bodyId": "ntma",
+    "title": "Management of the Future Ireland Fund and Infrastructure, Climate and Nature Fund",
+    "description": "The NTMA controls and manages the Future Ireland Fund and the Infrastructure, Climate and Nature Fund, investing their assets to support long-term State expenditure pressures and counter-cyclical and climate investment.",
+    "legislativeReferences": ["Future Ireland Fund and Infrastructure, Climate and Nature Fund Act 2024"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2024/act/24/enacted/en/html",
+        "title": "Future Ireland Fund and Infrastructure, Climate and Nature Fund Act 2024",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-ogp-public-procurement",
+    "bodyId": "ogp",
+    "title": "Central procurement of common goods and services",
+    "description": "The Office of Government Procurement is responsible for sourcing common goods and services for the public service, putting in place central framework arrangements and setting public procurement policy and guidance.",
+    "legislativeReferences": ["European Union (Award of Public Authority Contracts) Regulations 2016 (S.I. No. 284 of 2016)"],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/office-of-government-procurement/",
+        "title": "Office of Government Procurement - role and responsibilities",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-expenditure-allocation-control",
+    "bodyId": "dept-expenditure",
+    "title": "Control and allocation of public expenditure",
+    "description": "The Department of Public Expenditure, NDP Delivery and Reform manages the public expenditure framework, allocates departmental Estimates, oversees delivery of the National Development Plan and leads public service reform.",
+    "legislativeReferences": ["Ministers and Secretaries (Amendment) Act 2011"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2011/act/10/enacted/en/html",
+        "title": "Ministers and Secretaries (Amendment) Act 2011",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-expenditure-public-service-management",
+    "bodyId": "dept-expenditure",
+    "title": "Management standards for Departments of State",
+    "description": "The Department sets and oversees the management framework for Departments of State, including the authority, responsibility and accountability of Secretaries General for the management of their Departments.",
+    "legislativeReferences": ["Public Service Management Act 1997"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1997/act/27/enacted/en/html",
+        "title": "Public Service Management Act 1997",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-foreign-external-relations",
+    "bodyId": "dept-foreign",
+    "title": "Conduct of foreign relations and diplomatic representation",
+    "description": "The Department of Foreign Affairs advises on and conducts the State's external relations, manages the diplomatic and consular network, provides passport and consular services, and coordinates Ireland's EU and international engagement.",
+    "legislativeReferences": ["Ministers and Secretaries Act 1924", "Diplomatic Relations and Immunities Act 1967"],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-foreign-affairs/",
+        "title": "Department of Foreign Affairs - role and responsibilities",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-foreign-passport-service",
+    "bodyId": "dept-foreign",
+    "title": "Issue of Irish passports",
+    "description": "The Minister for Foreign Affairs is responsible for the issue of passports to Irish citizens and for determining entitlement to a passport.",
+    "legislativeReferences": ["Passports Act 2008"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2008/act/4/enacted/en/html",
+        "title": "Passports Act 2008",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-foreign-overseas-development",
+    "bodyId": "dept-foreign",
+    "title": "Delivery of the official development assistance programme",
+    "description": "The Department of Foreign Affairs delivers Ireland's official development assistance programme (Irish Aid), funding international development cooperation and humanitarian response.",
+    "sources": [
+      {
+        "url": "https://www.irishaid.ie/about-us/",
+        "title": "About Irish Aid - Ireland's official development assistance",
+        "publisher": "Department of Foreign Affairs",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-health-health-policy",
+    "bodyId": "dept-health",
+    "title": "Formulation and oversight of health policy",
+    "description": "The Department of Health develops national health and social care policy, oversees the legislative framework for the health system, and holds the Health Service Executive to account for service delivery and performance.",
+    "legislativeReferences": ["Health Act 1947", "Health Act 2004"],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-health/",
+        "title": "Department of Health - role and responsibilities",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-hse-health-services",
+    "bodyId": "hse",
+    "title": "Provision of health and personal social services",
+    "description": "The Health Service Executive is responsible for the provision of public health and personal social services in Ireland.",
+    "legislativeReferences": ["Health Act 2004", "Health Act 1970"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2004/act/42/enacted/en/html",
+        "title": "Health Act 2004",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-hse-medical-card-eligibility",
+    "bodyId": "hse",
+    "title": "Determination of eligibility for health services",
+    "description": "The Health Service Executive determines eligibility for medical cards and GP visit cards and arranges the provision of general practitioner, drug and medical appliance services to eligible persons.",
+    "legislativeReferences": ["Health Act 1970, Part IV"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1970/act/1/enacted/en/html",
+        "title": "Health Act 1970",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-hiqa-care-standards",
+    "bodyId": "hiqa",
+    "title": "Setting standards and inspecting health and social care services",
+    "description": "The Health Information and Quality Authority sets standards for, monitors and inspects the safety and quality of health and social care services, and registers and inspects designated centres such as nursing homes and residential disability services.",
+    "legislativeReferences": ["Health Act 2007"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2007/act/23/enacted/en/html",
+        "title": "Health Act 2007",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-hpra-medicines-regulation",
+    "bodyId": "hpra",
+    "title": "Regulation of medicines and medical devices",
+    "description": "The Health Products Regulatory Authority licenses, monitors and regulates the quality, safety and efficacy of medicines, medical devices and other health products available in Ireland.",
+    "legislativeReferences": ["Irish Medicines Board Act 1995", "Irish Medicines Board (Miscellaneous Provisions) Act 2006"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1995/act/29/enacted/en/html",
+        "title": "Irish Medicines Board Act 1995",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-justice-justice-policy",
+    "bodyId": "dept-justice",
+    "title": "Maintenance of the justice, security and immigration systems",
+    "description": "The Department of Justice is responsible for criminal and civil justice policy, the legislative framework for policing and prisons, the courts system, immigration and international protection, and community safety.",
+    "legislativeReferences": ["Ministers and Secretaries Act 1924"],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-justice/",
+        "title": "Department of Justice - role and responsibilities",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-justice-immigration",
+    "bodyId": "dept-justice",
+    "title": "Administration of immigration and international protection",
+    "description": "The Minister for Justice administers the State's immigration system and determines applications for international protection (asylum and subsidiary protection) and permission to remain.",
+    "legislativeReferences": ["Immigration Act 2004", "International Protection Act 2015"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2015/act/66/enacted/en/html",
+        "title": "International Protection Act 2015",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-garda-policing",
+    "bodyId": "garda",
+    "title": "Preservation of peace and public order",
+    "description": "An Garda Síochána is responsible for policing the State, preserving peace and public order, protecting life and property, and preventing and detecting crime.",
+    "legislativeReferences": ["Garda Síochána Act 2005, s.7", "Policing, Security and Community Safety Act 2024"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2005/act/20/enacted/en/html",
+        "title": "Garda Síochána Act 2005",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-garda-state-security",
+    "bodyId": "garda",
+    "title": "Protection of the security of the State",
+    "description": "An Garda Síochána is responsible for safeguarding the security of the State, including counter-terrorism and the protection of the institutions of the State.",
+    "legislativeReferences": ["Garda Síochána Act 2005, s.7"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2005/act/20/section/7/enacted/en/html",
+        "title": "Garda Síochána Act 2005, section 7 (Functions of the Garda Síochána)",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-ips-custody-prisoners",
+    "bodyId": "ips",
+    "title": "Safe and secure custody of prisoners",
+    "description": "The Irish Prison Service manages the prison estate, providing safe and secure custody for people committed to prison by the courts and supporting their rehabilitation and reintegration.",
+    "legislativeReferences": ["Prisons Act 2007", "Prison Rules 2007 (S.I. No. 252 of 2007)"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2007/act/10/enacted/en/html",
+        "title": "Prisons Act 2007",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-legalaid-civil-legal-aid",
+    "bodyId": "lpi",
+    "title": "Provision of civil legal aid and advice",
+    "description": "The Legal Aid Board provides legal aid and advice in civil cases to persons of modest means, and administers the State's family mediation service and certain criminal legal aid schemes.",
+    "legislativeReferences": ["Civil Legal Aid Act 1995"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1995/act/32/enacted/en/html",
+        "title": "Civil Legal Aid Act 1995",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-education-school-system",
+    "bodyId": "dept-education",
+    "title": "Provision and oversight of first- and second-level education",
+    "description": "The Department of Education is responsible for the administration, funding and oversight of the primary and post-primary education system, including the recognition of schools, the curriculum and the inspectorate.",
+    "legislativeReferences": ["Education Act 1998"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1998/act/51/enacted/en/html",
+        "title": "Education Act 1998",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-education-special-education",
+    "bodyId": "dept-education",
+    "title": "Provision of education for children with special educational needs",
+    "description": "The Department of Education must ensure that children with special educational needs are educated in an inclusive environment with appropriate supports, including special classes and special school places.",
+    "legislativeReferences": ["Education for Persons with Special Educational Needs Act 2004"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2004/act/30/enacted/en/html",
+        "title": "Education for Persons with Special Educational Needs Act 2004",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-sec-state-examinations",
+    "bodyId": "sec-exams",
+    "title": "Operation of the State examinations",
+    "description": "The State Examinations Commission is responsible for the development, assessment, accreditation and certification of the State examinations, including the Junior Cycle and Leaving Certificate.",
+    "legislativeReferences": ["State Examinations Commission (Establishment) Order 2003 (S.I. No. 373 of 2003)", "Education Act 1998"],
+    "sources": [
+      {
+        "url": "https://www.examinations.ie/?l=en&mc=ca&sc=r",
+        "title": "About the State Examinations Commission",
+        "publisher": "State Examinations Commission",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-ncca-curriculum-advice",
+    "bodyId": "ncca",
+    "title": "Advice on curriculum and assessment",
+    "description": "The National Council for Curriculum and Assessment advises the Minister for Education on the curriculum for early childhood, primary and post-primary education and on assessment procedures used in schools.",
+    "legislativeReferences": ["Education Act 1998, Part VII"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1998/act/51/enacted/en/html",
+        "title": "Education Act 1998, Part VII (National Council for Curriculum and Assessment)",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-further-higher-education-policy",
+    "bodyId": "dept-further",
+    "title": "Policy and funding for further and higher education and research",
+    "description": "The Department of Further and Higher Education, Research, Innovation and Science is responsible for policy, funding and oversight of the further education and training, higher education, apprenticeship and research and innovation systems.",
+    "legislativeReferences": ["Higher Education Authority Act 2022", "Qualifications and Quality Assurance (Education and Training) Act 2012"],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/",
+        "title": "Department of Further and Higher Education, Research, Innovation and Science - role",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-hea-higher-education-funding",
+    "bodyId": "hei-authority",
+    "title": "Funding and oversight of higher education institutions",
+    "description": "The Higher Education Authority is responsible for the funding, performance oversight and strategic development of designated higher education institutions, and advises the Minister on the sector.",
+    "legislativeReferences": ["Higher Education Authority Act 2022"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2022/act/31/enacted/en/html",
+        "title": "Higher Education Authority Act 2022",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-sfi-research-funding",
+    "bodyId": "sfi",
+    "title": "Funding of scientific and engineering research",
+    "description": "Science Foundation Ireland funds oriented basic and applied research in the areas of science, technology, engineering and mathematics that underpin enterprise and economic development. Functions are being consolidated into Research Ireland.",
+    "legislativeReferences": ["Industrial Development (Science Foundation Ireland) Act 2003"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2003/act/30/enacted/en/html",
+        "title": "Industrial Development (Science Foundation Ireland) Act 2003",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-enterprise-enterprise-policy",
+    "bodyId": "dept-enterprise",
+    "title": "Promotion of enterprise, trade and employment",
+    "description": "The Department of Enterprise, Tourism and Employment develops policy to support enterprise, trade, innovation and quality employment, and oversees the State's industrial development and employment rights agencies.",
+    "legislativeReferences": ["Ministers and Secretaries Act 1924"],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/",
+        "title": "Department of Enterprise, Tourism and Employment - role and responsibilities",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-enterprise-company-law",
+    "bodyId": "dept-enterprise",
+    "title": "Oversight of company law and corporate regulation",
+    "description": "The Department of Enterprise is responsible for the company law framework, including the operation of the Companies Registration Office and the Corporate Enforcement Authority.",
+    "legislativeReferences": ["Companies Act 2014"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2014/act/38/enacted/en/html",
+        "title": "Companies Act 2014",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-enterprise-ireland-indigenous-industry",
+    "bodyId": "enterprise-ireland",
+    "title": "Development of indigenous enterprise and exports",
+    "description": "Enterprise Ireland is responsible for the development and growth of Irish-owned enterprises, supporting their innovation, competitiveness and entry to global markets.",
+    "legislativeReferences": ["Industrial Development (Enterprise Ireland) Act 1998"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1998/act/34/enacted/en/html",
+        "title": "Industrial Development (Enterprise Ireland) Act 1998",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-ida-foreign-investment",
+    "bodyId": "ida",
+    "title": "Attraction of foreign direct investment",
+    "description": "IDA Ireland is responsible for the attraction and development of foreign direct investment into Ireland, and for the promotion of regionally balanced investment and job creation.",
+    "legislativeReferences": ["Industrial Development Act 1986", "Industrial Development (Forfás Dissolution) Act 2014"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1986/act/9/enacted/en/html",
+        "title": "Industrial Development Act 1986",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-wrc-employment-rights",
+    "bodyId": "wrc",
+    "title": "Enforcement of employment rights and resolution of workplace disputes",
+    "description": "The Workplace Relations Commission promotes the improvement of workplace relations, inspects and enforces compliance with employment law, and provides mediation, conciliation and adjudication of employment and equality disputes.",
+    "legislativeReferences": ["Workplace Relations Act 2015"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2015/act/16/enacted/en/html",
+        "title": "Workplace Relations Act 2015",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-transport-transport-policy",
+    "bodyId": "dept-transport",
+    "title": "Development of transport policy and infrastructure",
+    "description": "The Department of Transport develops national policy for land, maritime and aviation transport, oversees road and public transport investment, and is responsible for transport safety and sustainability.",
+    "legislativeReferences": ["Ministers and Secretaries Act 1924"],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-transport/",
+        "title": "Department of Transport - role and responsibilities",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-transport-road-safety",
+    "bodyId": "dept-transport",
+    "title": "Road traffic regulation and road safety",
+    "description": "The Minister for Transport is responsible for the regulation of road traffic and the legislative framework underpinning road safety, including licensing, vehicle standards and penalties.",
+    "legislativeReferences": ["Road Traffic Act 1961", "Road Safety Authority Act 2006"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1961/act/24/enacted/en/html",
+        "title": "Road Traffic Act 1961",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-nta-public-transport",
+    "bodyId": "nta",
+    "title": "Regulation and integration of public transport",
+    "description": "The National Transport Authority secures the provision of public passenger transport services, regulates the licensing of bus services and small public service vehicles, and develops integrated transport in the Greater Dublin Area and nationally.",
+    "legislativeReferences": ["Dublin Transport Authority Act 2008", "Public Transport Regulation Act 2009"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2008/act/15/enacted/en/html",
+        "title": "Dublin Transport Authority Act 2008",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-irishrail-rail-services",
+    "bodyId": "irish-rail",
+    "title": "Operation of the national rail network",
+    "description": "Iarnród Éireann operates and maintains the national railway infrastructure and provides intercity, commuter and DART rail passenger services.",
+    "legislativeReferences": ["Transport (Reorganisation of Córas Iompair Éireann) Act 1986", "Transport (Railway Infrastructure) Act 2001"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1986/act/31/enacted/en/html",
+        "title": "Transport (Reorganisation of Córas Iompair Éireann) Act 1986",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-housing-housing-policy",
+    "bodyId": "dept-housing",
+    "title": "National housing policy and the planning system",
+    "description": "The Department of Housing, Local Government and Heritage is responsible for national housing policy, the planning and development code, the local government system, water services policy and heritage.",
+    "legislativeReferences": ["Housing Act 1966", "Planning and Development Act 2000", "Planning and Development Act 2024"],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/",
+        "title": "Department of Housing, Local Government and Heritage - role and responsibilities",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-housing-social-housing",
+    "bodyId": "dept-housing",
+    "title": "Provision of social housing supports",
+    "description": "The Minister for Housing oversees the provision of social housing supports by housing authorities, including the assessment of housing need and funding of social housing delivery.",
+    "legislativeReferences": ["Housing (Miscellaneous Provisions) Act 2009", "Housing Act 1966"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2009/act/22/enacted/en/html",
+        "title": "Housing (Miscellaneous Provisions) Act 2009",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-housing-local-government",
+    "bodyId": "dept-housing",
+    "title": "Oversight of the local government system",
+    "description": "The Minister for Housing, Local Government and Heritage is responsible for the structures, functions and funding framework of local authorities and for the conduct of local elections.",
+    "legislativeReferences": ["Local Government Act 2001", "Local Government Reform Act 2014"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2001/act/37/enacted/en/html",
+        "title": "Local Government Act 2001",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-housing-agency-housing-support",
+    "bodyId": "housing-agency",
+    "title": "Support for housing delivery and policy",
+    "description": "The Housing Agency works with the Department of Housing, local authorities and approved housing bodies to support the delivery of housing programmes, manage land for housing and provide research and technical advice.",
+    "legislativeReferences": ["Housing (Miscellaneous Provisions) Act 1992", "Housing and Sustainable Communities Agency (Dissolution of Bodies) Act 2024"],
+    "sources": [
+      {
+        "url": "https://www.housingagency.ie/about-us",
+        "title": "About the Housing Agency",
+        "publisher": "The Housing Agency",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ]
+  },
+  {
+    "id": "mandate-lgma-local-government-support",
+    "bodyId": "lgma",
+    "title": "Shared services and support for local government",
+    "description": "The Local Government Management Agency provides shared services, research, training and support to the local government sector and acts as a centre of expertise on local authority operations.",
+    "legislativeReferences": ["Local Government Management Agency (Establishment) Order 2012 (S.I. No. 290 of 2012)"],
+    "sources": [
+      {
+        "url": "https://www.lgma.ie/en/about-us/",
+        "title": "About the Local Government Management Agency",
+        "publisher": "Local Government Management Agency",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-environment-climate-policy",
+    "bodyId": "dept-environment",
+    "title": "Climate action and decarbonisation policy",
+    "description": "The Department of Climate, Energy and the Environment is responsible for climate policy, carbon budgets and sectoral emissions ceilings, and the preparation of the annual climate action plan.",
+    "legislativeReferences": ["Climate Action and Low Carbon Development Act 2015", "Climate Action and Low Carbon Development (Amendment) Act 2021"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2021/act/32/enacted/en/html",
+        "title": "Climate Action and Low Carbon Development (Amendment) Act 2021",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-environment-energy-communications",
+    "bodyId": "dept-environment",
+    "title": "Energy security and communications policy",
+    "description": "The Department is responsible for national energy policy, including security of supply and the transition to renewable energy, and for policy on electronic communications, broadcasting and the postal sector.",
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-climate-energy-and-the-environment/",
+        "title": "Department of Climate, Energy and the Environment - role and responsibilities",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-epa-environmental-protection",
+    "bodyId": "epa",
+    "title": "Environmental protection, licensing and enforcement",
+    "description": "The Environmental Protection Agency licenses and regulates large-scale activities with significant pollution potential, monitors the state of the environment, and reports on Ireland's greenhouse gas emissions and progress against carbon budgets.",
+    "legislativeReferences": ["Environmental Protection Agency Act 1992"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1992/act/7/enacted/en/html",
+        "title": "Environmental Protection Agency Act 1992",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-seai-energy-sustainability",
+    "bodyId": "seai",
+    "title": "Promotion of sustainable energy and energy efficiency",
+    "description": "The Sustainable Energy Authority of Ireland promotes and assists energy efficiency and renewable energy, administers residential and business retrofit and grant schemes, and provides energy statistics and advice.",
+    "legislativeReferences": ["Sustainable Energy Act 2002"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2002/act/2/enacted/en/html",
+        "title": "Sustainable Energy Act 2002",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-agriculture-agri-food-policy",
+    "bodyId": "dept-agriculture",
+    "title": "Agriculture, food, forestry and marine policy",
+    "description": "The Department of Agriculture, Food and the Marine develops and implements policy for the agri-food sector, administers the Common Agricultural Policy in Ireland, and is responsible for food safety controls, forestry and the seafood sector.",
+    "legislativeReferences": ["Ministers and Secretaries Act 1924", "Agriculture Appeals Act 2001"],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/",
+        "title": "Department of Agriculture, Food and the Marine - role and responsibilities",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-agriculture-cap-payments",
+    "bodyId": "dept-agriculture",
+    "title": "Administration of the Common Agricultural Policy in Ireland",
+    "description": "The Department is the accredited paying agency for European Union agricultural funds in Ireland, delivering direct payments and rural development schemes to farmers under the CAP Strategic Plan.",
+    "legislativeReferences": ["Regulation (EU) 2021/2116 (CAP horizontal regulation)"],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/policy-information/common-agricultural-policy/",
+        "title": "Common Agricultural Policy - Department of Agriculture, Food and the Marine",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ]
+  },
+  {
+    "id": "mandate-teagasc-agri-research-advisory",
+    "bodyId": "teagasc",
+    "title": "Agriculture and food research, advisory and training",
+    "description": "Teagasc provides research, advisory and training services to the agriculture and food industry and rural communities to support competitive and sustainable farming.",
+    "legislativeReferences": ["Agriculture (Research, Training and Advice) Act 1988"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1988/act/18/enacted/en/html",
+        "title": "Agriculture (Research, Training and Advice) Act 1988",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-bordbia-food-marketing",
+    "bodyId": "bord-bia",
+    "title": "Promotion and marketing of Irish food, drink and horticulture",
+    "description": "Bord Bia (the Irish Food Board) promotes the sale and marketing of Irish food, drink and horticulture at home and in export markets, and operates quality assurance schemes.",
+    "legislativeReferences": ["An Bord Bia Act 1994"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1994/act/22/enacted/en/html",
+        "title": "An Bord Bia Act 1994",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-social-income-supports",
+    "bodyId": "dept-social",
+    "title": "Provision of social welfare income supports",
+    "description": "The Department of Social Protection administers social insurance and social assistance schemes, providing income supports including pensions, jobseeker's payments, child benefit and disability and carer's payments.",
+    "legislativeReferences": ["Social Welfare Consolidation Act 2005"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2005/act/26/enacted/en/html",
+        "title": "Social Welfare Consolidation Act 2005",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-intreo-employment-services",
+    "bodyId": "intreo",
+    "title": "Delivery of employment and income support services",
+    "description": "Intreo is the Department of Social Protection's integrated employment and income support service, providing a single point of contact for jobseekers for activation supports and welfare payments.",
+    "legislativeReferences": ["Social Welfare Consolidation Act 2005"],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-social-protection/campaigns/intreo/",
+        "title": "Intreo - employment and income support service",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-children-children-equality-policy",
+    "bodyId": "dept-children",
+    "title": "Policy for children, equality, disability and integration",
+    "description": "The Department of Children, Disability and Equality is responsible for policy and services for children and young people, early learning and childcare, disability services, equality and integration.",
+    "legislativeReferences": ["Ministers and Secretaries Act 1924", "Child Care Act 1991"],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-children-disability-and-equality/",
+        "title": "Department of Children, Disability and Equality - role and responsibilities",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-children-early-years-regulation",
+    "bodyId": "dept-children",
+    "title": "Regulation and funding of early learning and childcare",
+    "description": "The Department is responsible for the funding framework for early learning and childcare and for the regulatory regime governing early years services, including the Early Childhood Care and Education programme.",
+    "legislativeReferences": ["Child Care Act 1991, Part VIIA", "Childcare Support Act 2018"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2018/act/11/enacted/en/html",
+        "title": "Childcare Support Act 2018",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-tusla-child-protection",
+    "bodyId": "tusla",
+    "title": "Child protection, welfare and family support",
+    "description": "Tusla, the Child and Family Agency, is responsible for child protection and welfare services, family support services, alternative care, and the regulation of early years and school-age childcare.",
+    "legislativeReferences": ["Child and Family Agency Act 2013", "Child Care Act 1991"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2013/act/40/enacted/en/html",
+        "title": "Child and Family Agency Act 2013",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-defence-defence-policy",
+    "bodyId": "dept-defence",
+    "title": "Defence policy and support to the Defence Forces",
+    "description": "The Department of Defence supports the Minister for Defence in formulating defence policy and provides for the administration, organisation and resourcing of the Defence Forces.",
+    "legislativeReferences": ["Defence Act 1954", "Ministers and Secretaries Act 1924"],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-defence/",
+        "title": "Department of Defence - role and responsibilities",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-df-military-defence",
+    "bodyId": "df",
+    "title": "Military defence of the State",
+    "description": "The Defence Forces are charged with the military defence of the State, supporting An Garda Síochána in aid to the civil power, and contributing to international peace support operations.",
+    "legislativeReferences": ["Defence Act 1954", "Constitution of Ireland 1937, Article 15.6"],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1954/act/18/enacted/en/html",
+        "title": "Defence Act 1954",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-dept-rural-rural-community-policy",
+    "bodyId": "dept-rural",
+    "title": "Rural and community development policy",
+    "description": "The Department of Rural and Community Development supports the economic and social development of rural areas and communities, administering rural development, town regeneration and community support programmes.",
+    "legislativeReferences": ["Ministers and Secretaries Act 1924"],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-rural-and-community-development/",
+        "title": "Department of Rural and Community Development - role and responsibilities",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mandate-pobal-programme-administration",
+    "bodyId": "pobal",
+    "title": "Administration of community and social inclusion programmes",
+    "description": "Pobal supports communities and local agencies in the delivery of Government and EU social inclusion, equality and community development programmes on behalf of funding Departments.",
+    "sources": [
+      {
+        "url": "https://www.pobal.ie/about-us/",
+        "title": "About Pobal",
+        "publisher": "Pobal",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ]
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "micheal-martin",
+    "fullName": "Micheál Martin",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Cork South-Central",
+    "terms": [
+      {
+        "from": "2025-01-23",
+        "to": null,
+        "role": "Taoiseach",
+        "bodyId": "taoiseach"
+      },
+      {
+        "from": "2020-06-27",
+        "to": "2022-12-17",
+        "role": "Taoiseach",
+        "bodyId": "taoiseach"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/organisation-information/9919b-the-taoiseach/",
+        "title": "The Taoiseach",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "simon-harris",
+    "fullName": "Simon Harris",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Wicklow",
+    "terms": [
+      {
+        "from": "2025-01-23",
+        "to": null,
+        "role": "Tánaiste and Minister for Foreign Affairs",
+        "bodyId": "tanaiste"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/organisation-information/0e7f5-the-tanaiste/",
+        "title": "The Tánaiste",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "paschal-donohoe",
+    "fullName": "Paschal Donohoe",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Dublin Central",
+    "terms": [
+      {
+        "from": "2025-01-23",
+        "to": null,
+        "role": "Minister for Finance",
+        "bodyId": "dept-finance"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/organisation/department-of-finance/",
+        "title": "Department of Finance",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "jim-ocallaghan",
+    "fullName": "Jim O'Callaghan",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Dublin Bay South",
+    "terms": [
+      {
+        "from": "2025-01-23",
+        "to": null,
+        "role": "Minister for Justice, Home Affairs and Migration",
+        "bodyId": "dept-justice"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/organisation/department-of-justice/",
+        "title": "Department of Justice",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mary-lou-mcdonald",
+    "fullName": "Mary Lou McDonald",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Dublin Central",
+    "terms": [
+      {
+        "from": "2024-12-18",
+        "to": null,
+        "role": "Teachta Dála (Leader of the Opposition)",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Mary-Lou-McDonald.D.2011-03-09/",
+        "title": "Mary Lou McDonald — Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  }
+]

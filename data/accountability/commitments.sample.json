@@ -1,0 +1,112 @@
+[
+  {
+    "id": "commitment-housing-targets",
+    "title": "Deliver 300,000 new homes by 2030",
+    "description": "The Programme for Government commits to building an average of 60,000 new homes per year, totalling 300,000 by 2030, supported by a revised housing plan.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-housing",
+    "responsibleOfficeholderId": null,
+    "mandateId": null,
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/publication/programme-for-government-2025/",
+        "title": "Programme for Government: Securing Ireland's Future (2025)",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-15",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "commitment-tax-credits-2025",
+    "title": "Index personal income tax credits and bands",
+    "description": "Budget 2025 committed to increasing the main tax credits and widening the standard rate band to reduce the income tax burden on workers.",
+    "origin": "budget",
+    "status": "delivered",
+    "partyId": null,
+    "responsibleBodyId": "dept-finance",
+    "responsibleOfficeholderId": "paschal-donohoe",
+    "mandateId": "mandate-revenue-collection",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/publication/6951f-budget-2025/",
+        "title": "Budget 2025",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2024-10-01",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "commitment-garda-recruitment",
+    "title": "Grow An Garda Síochána to 15,000 members",
+    "description": "Commitment to sustained recruitment to bring Garda numbers towards 15,000 sworn members, supported by expanded Templemore intakes.",
+    "origin": "programme-for-government",
+    "status": "stalled",
+    "partyId": null,
+    "responsibleBodyId": "garda",
+    "responsibleOfficeholderId": "jim-ocallaghan",
+    "mandateId": "mandate-garda-policing",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/publication/programme-for-government-2025/",
+        "title": "Programme for Government: Securing Ireland's Future (2025)",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-15",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "commitment-sf-childcare",
+    "title": "Reduce childcare fees to €10 per day",
+    "description": "Sinn Féin manifesto commitment to cap childcare costs at €10 per child per day, opposed to the government's phased subsidy approach.",
+    "origin": "manifesto",
+    "status": "promised",
+    "partyId": "sinn-fein",
+    "responsibleBodyId": "dept-children",
+    "responsibleOfficeholderId": "mary-lou-mcdonald",
+    "mandateId": null,
+    "evidence": [
+      {
+        "url": "https://www.sinnfein.ie/manifesto-2024",
+        "title": "Sinn Féin General Election Manifesto 2024",
+        "publisher": "Sinn Féin",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2024-11-08",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "commitment-climate-emissions",
+    "title": "Meet legally binding carbon budgets",
+    "description": "Ministerial commitment to deliver the sectoral emissions ceilings required by the Climate Action and Low Carbon Development (Amendment) Act 2021.",
+    "origin": "ministerial-statement",
+    "status": "partially-delivered",
+    "partyId": null,
+    "responsibleBodyId": "dept-environment",
+    "responsibleOfficeholderId": null,
+    "mandateId": null,
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/publication/7bd8c-climate-action-plan-2024/",
+        "title": "Climate Action Plan 2024",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2021-07-23",
+    "lastUpdatedAt": "2026-05-21"
+  }
+]

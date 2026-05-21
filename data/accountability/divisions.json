@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "div-dail-2026-02-25-vote_48",
+    "chamber": "dail",
+    "date": "2026-02-25",
+    "subject": "Amendment put:",
+    "billId": "bill-2026-6",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 53,
+      "nil": 88,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-02-25/vote_48",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-02-25-vote_49",
+    "chamber": "dail",
+    "date": "2026-02-25",
+    "subject": "Amendment put:",
+    "billId": "bill-2026-6",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 46,
+      "nil": 98,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-02-25/vote_49",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-02-25-vote_50",
+    "chamber": "dail",
+    "date": "2026-02-25",
+    "subject": "Amendment put:",
+    "billId": "bill-2026-6",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 67,
+      "nil": 79,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-02-25/vote_50",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-02-25-vote_51",
+    "chamber": "dail",
+    "date": "2026-02-25",
+    "subject": "Amendment put:",
+    "billId": "bill-2026-6",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 61,
+      "nil": 78,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-02-25/vote_51",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-02-25-vote_52",
+    "chamber": "dail",
+    "date": "2026-02-25",
+    "subject": "Amendment put:",
+    "billId": "bill-2026-6",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 63,
+      "nil": 75,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-02-25/vote_52",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-02-25-vote_53",
+    "chamber": "dail",
+    "date": "2026-02-25",
+    "subject": "Question put:",
+    "billId": "bill-2026-6",
+    "outcome": "carried",
+    "tallies": {
+      "ta": 74,
+      "nil": 65,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-02-25/vote_53",
+        "title": "Division: Question put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-02-25-vote_54",
+    "chamber": "dail",
+    "date": "2026-02-25",
+    "subject": "Amendment put:",
+    "billId": "bill-2024-25",
+    "outcome": "carried",
+    "tallies": {
+      "ta": 74,
+      "nil": 64,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-02-25/vote_54",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-02-25-vote_55",
+    "chamber": "dail",
+    "date": "2026-02-25",
+    "subject": "Question put: \"That the motion, as amended, be agreed to.\"",
+    "billId": "bill-2024-25",
+    "outcome": "carried",
+    "tallies": {
+      "ta": 75,
+      "nil": 65,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-02-25/vote_55",
+        "title": "Division: Question put: \"That the motion, as amended, be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-03-vote_1",
+    "chamber": "dail",
+    "date": "2026-03-03",
+    "subject": "Amendment put:",
+    "billId": "bill-2025-82",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 4,
+      "nil": 6,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/committee/dail/34/select_committee_on_justice_home_affairs_and_migration/2026-03-03/vote_1",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-03-vote_2",
+    "chamber": "dail",
+    "date": "2026-03-03",
+    "subject": "Amendment put:",
+    "billId": "bill-2025-82",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 4,
+      "nil": 6,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/committee/dail/34/select_committee_on_justice_home_affairs_and_migration/2026-03-03/vote_2",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-03-vote_57",
+    "chamber": "dail",
+    "date": "2026-03-03",
+    "subject": "Question put: \"That the proposed arrangements for this week's business be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 84,
+      "nil": 68,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-03-03/vote_57",
+        "title": "Division: Question put: \"That the proposed arrangements for this week's business be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-04-vote_58",
+    "chamber": "dail",
+    "date": "2026-03-04",
+    "subject": "Amendment put:",
+    "billId": "bill-2026-7",
+    "outcome": "carried",
+    "tallies": {
+      "ta": 80,
+      "nil": 63,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-03-04/vote_58",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-04-vote_59",
+    "chamber": "dail",
+    "date": "2026-03-04",
+    "subject": "Question put: \"That the motion, as amended, be agreed to.\"",
+    "billId": "bill-2026-7",
+    "outcome": "carried",
+    "tallies": {
+      "ta": 81,
+      "nil": 63,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-03-04/vote_59",
+        "title": "Division: Question put: \"That the motion, as amended, be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-24-vote_60",
+    "chamber": "dail",
+    "date": "2026-03-24",
+    "subject": "Question put: \"That the proposed arrangements for this week's business be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 85,
+      "nil": 63,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-03-24/vote_60",
+        "title": "Division: Question put: \"That the proposed arrangements for this week's business be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-24-vote_61",
+    "chamber": "dail",
+    "date": "2026-03-24",
+    "subject": "Question put:",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 84,
+      "nil": 66,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-03-24/vote_61",
+        "title": "Division: Question put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-24-vote_62",
+    "chamber": "dail",
+    "date": "2026-03-24",
+    "subject": "Amendment put:",
+    "billId": null,
+    "outcome": "lost",
+    "tallies": {
+      "ta": 69,
+      "nil": 88,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-03-24/vote_62",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-24-vote_63",
+    "chamber": "dail",
+    "date": "2026-03-24",
+    "subject": "Question put: \"That amendment No. 2 set down to the motion for Financial Resolution No. 1 is hereby negatived and the motion for Financial Resolution No. 1 is hereby agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 118,
+      "nil": 39,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-03-24/vote_63",
+        "title": "Division: Question put: \"That amendment No. 2 set down to the motion for Financial Resolution No. 1 is hereby negatived and the motion for Financial Resolution No. 1 is hereby agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-25-vote_1",
+    "chamber": "dail",
+    "date": "2026-03-25",
+    "subject": "Question put: \"That the committee agree to the ministerial request to waive pre-legislative scrutiny of the proposed critical infrastructure Bill.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 8,
+      "nil": 6,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/committee/dail/34/joint_committee_on_infrastructure_and_national_development_plan_delivery/2026-03-25/vote_1",
+        "title": "Division: Question put: \"That the committee agree to the ministerial request to waive pre-legislative scrutiny of the proposed critical infrastructure Bill.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-25-vote_64",
+    "chamber": "dail",
+    "date": "2026-03-25",
+    "subject": "Amendment put:",
+    "billId": null,
+    "outcome": "lost",
+    "tallies": {
+      "ta": 58,
+      "nil": 85,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-03-25/vote_64",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-25-vote_65",
+    "chamber": "dail",
+    "date": "2026-03-25",
+    "subject": "Amendment put:",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 79,
+      "nil": 67,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-03-25/vote_65",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-25-vote_66",
+    "chamber": "dail",
+    "date": "2026-03-25",
+    "subject": "Question put: \"That the motion, as amended, be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 79,
+      "nil": 68,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-03-25/vote_66",
+        "title": "Division: Question put: \"That the motion, as amended, be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-25-vote_67",
+    "chamber": "dail",
+    "date": "2026-03-25",
+    "subject": "Amendment put:",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 79,
+      "nil": 69,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-03-25/vote_67",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-25-vote_68",
+    "chamber": "dail",
+    "date": "2026-03-25",
+    "subject": "Question put: \"That the motion, as amended, be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 79,
+      "nil": 69,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-03-25/vote_68",
+        "title": "Division: Question put: \"That the motion, as amended, be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-25-vote_69",
+    "chamber": "dail",
+    "date": "2026-03-25",
+    "subject": "Amendment put:",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 79,
+      "nil": 69,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-03-25/vote_69",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-25-vote_70",
+    "chamber": "dail",
+    "date": "2026-03-25",
+    "subject": "Question put: \"That the motion, as amended, be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 79,
+      "nil": 69,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-03-25/vote_70",
+        "title": "Division: Question put: \"That the motion, as amended, be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-25-vote_71",
+    "chamber": "dail",
+    "date": "2026-03-25",
+    "subject": "Amendment put:",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 79,
+      "nil": 69,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-03-25/vote_71",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-25-vote_72",
+    "chamber": "dail",
+    "date": "2026-03-25",
+    "subject": "Question put: \"That the motion, as amended, be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 79,
+      "nil": 69,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-03-25/vote_72",
+        "title": "Division: Question put: \"That the motion, as amended, be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-25-vote_73",
+    "chamber": "dail",
+    "date": "2026-03-25",
+    "subject": "Amendment put:",
+    "billId": null,
+    "outcome": "lost",
+    "tallies": {
+      "ta": 45,
+      "nil": 103,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-03-25/vote_73",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-03-25-vote_74",
+    "chamber": "dail",
+    "date": "2026-03-25",
+    "subject": "Question put: \"That the motion be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 101,
+      "nil": 45,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-03-25/vote_74",
+        "title": "Division: Question put: \"That the motion be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-14-vote_75",
+    "chamber": "dail",
+    "date": "2026-04-14",
+    "subject": "Question put: \"That the proposed arrangements for this week's business be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 93,
+      "nil": 74,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-14/vote_75",
+        "title": "Division: Question put: \"That the proposed arrangements for this week's business be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-14-vote_76",
+    "chamber": "dail",
+    "date": "2026-04-14",
+    "subject": "Question put:",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 92,
+      "nil": 78,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-14/vote_76",
+        "title": "Division: Question put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-14-vote_77",
+    "chamber": "dail",
+    "date": "2026-04-14",
+    "subject": "Amendment put:",
+    "billId": null,
+    "outcome": "lost",
+    "tallies": {
+      "ta": 52,
+      "nil": 114,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-14/vote_77",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-14-vote_78",
+    "chamber": "dail",
+    "date": "2026-04-14",
+    "subject": "Question put: \"That the motion on Financial Resolution No. 1 be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 113,
+      "nil": 54,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-14/vote_78",
+        "title": "Division: Question put: \"That the motion on Financial Resolution No. 1 be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-14-vote_79",
+    "chamber": "dail",
+    "date": "2026-04-14",
+    "subject": "Question put: \"That amendment No. 1 set down to the motion for Financial Resolution No. 2 is hereby negatived and the motion for Financial Resolution No. 2 is hereby agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 115,
+      "nil": 52,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-14/vote_79",
+        "title": "Division: Question put: \"That amendment No. 1 set down to the motion for Financial Resolution No. 2 is hereby negatived and the motion for Financial Resolution No. 2 is hereby agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-15-vote_80",
+    "chamber": "dail",
+    "date": "2026-04-15",
+    "subject": "Seanad amendment put:",
+    "billId": "bill-2026-6",
+    "outcome": "carried",
+    "tallies": {
+      "ta": 83,
+      "nil": 61,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-15/vote_80",
+        "title": "Division: Seanad amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-15-vote_81",
+    "chamber": "dail",
+    "date": "2026-04-15",
+    "subject": "Seanad amendment put:",
+    "billId": "bill-2026-6",
+    "outcome": "carried",
+    "tallies": {
+      "ta": 86,
+      "nil": 64,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-15/vote_81",
+        "title": "Division: Seanad amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-15-vote_82",
+    "chamber": "dail",
+    "date": "2026-04-15",
+    "subject": "Amendment to amendment put:",
+    "billId": "bill-2026-6",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 62,
+      "nil": 84,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-15/vote_82",
+        "title": "Division: Amendment to amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-15-vote_83",
+    "chamber": "dail",
+    "date": "2026-04-15",
+    "subject": "Question put:",
+    "billId": "bill-2026-6",
+    "outcome": "carried",
+    "tallies": {
+      "ta": 86,
+      "nil": 62,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-15/vote_83",
+        "title": "Division: Question put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-15-vote_84",
+    "chamber": "dail",
+    "date": "2026-04-15",
+    "subject": "Question put:",
+    "billId": "bill-2025-74",
+    "outcome": "carried",
+    "tallies": {
+      "ta": 83,
+      "nil": 64,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-15/vote_84",
+        "title": "Division: Question put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-15-vote_85",
+    "chamber": "dail",
+    "date": "2026-04-15",
+    "subject": "Question put:",
+    "billId": "bill-2025-42",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 65,
+      "nil": 83,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-15/vote_85",
+        "title": "Division: Question put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-15-vote_86",
+    "chamber": "dail",
+    "date": "2026-04-15",
+    "subject": "Amendment put:",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 84,
+      "nil": 65,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-15/vote_86",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-15-vote_87",
+    "chamber": "dail",
+    "date": "2026-04-15",
+    "subject": "Question put: \"That the motion, as amended, be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 84,
+      "nil": 65,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-15/vote_87",
+        "title": "Division: Question put: \"That the motion, as amended, be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-15-vote_88",
+    "chamber": "dail",
+    "date": "2026-04-15",
+    "subject": "Amendment put:",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 84,
+      "nil": 65,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-15/vote_88",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-15-vote_89",
+    "chamber": "dail",
+    "date": "2026-04-15",
+    "subject": "Question put: \"That the motion, as amended, be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 84,
+      "nil": 65,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-15/vote_89",
+        "title": "Division: Question put: \"That the motion, as amended, be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-21-vote_90",
+    "chamber": "dail",
+    "date": "2026-04-21",
+    "subject": "Question put: \"That the amendment to the Order of Business is hereby negatived and the proposed arrangements for the week's business are hereby agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 81,
+      "nil": 66,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-21/vote_90",
+        "title": "Division: Question put: \"That the amendment to the Order of Business is hereby negatived and the proposed arrangements for the week's business are hereby agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-21-vote_91",
+    "chamber": "dail",
+    "date": "2026-04-21",
+    "subject": "Question put:",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 86,
+      "nil": 56,
+      "staon": 1
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-21/vote_91",
+        "title": "Division: Question put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-22-vote_1",
+    "chamber": "dail",
+    "date": "2026-04-22",
+    "subject": "Amendment put:",
+    "billId": "bill-2026-37",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 4,
+      "nil": 6,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/committee/dail/34/select_committee_on_infrastructure_and_national_development_plan_delivery/2026-04-22/vote_1",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-22-vote_2",
+    "chamber": "dail",
+    "date": "2026-04-22",
+    "subject": "Amendment put:",
+    "billId": "bill-2026-37",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 4,
+      "nil": 6,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/committee/dail/34/select_committee_on_infrastructure_and_national_development_plan_delivery/2026-04-22/vote_2",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-22-vote_3",
+    "chamber": "dail",
+    "date": "2026-04-22",
+    "subject": "Amendment put:",
+    "billId": "bill-2026-37",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 4,
+      "nil": 6,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/committee/dail/34/select_committee_on_infrastructure_and_national_development_plan_delivery/2026-04-22/vote_3",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-22-vote_4",
+    "chamber": "dail",
+    "date": "2026-04-22",
+    "subject": "Question put: :",
+    "billId": "bill-2026-37",
+    "outcome": "carried",
+    "tallies": {
+      "ta": 9,
+      "nil": 1,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/committee/dail/34/select_committee_on_infrastructure_and_national_development_plan_delivery/2026-04-22/vote_4",
+        "title": "Division: Question put: :",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-22-vote_92",
+    "chamber": "dail",
+    "date": "2026-04-22",
+    "subject": "Amendment put:",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 81,
+      "nil": 64,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-22/vote_92",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-22-vote_93",
+    "chamber": "dail",
+    "date": "2026-04-22",
+    "subject": "Question put: “That the motion, as amended, be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 82,
+      "nil": 63,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-22/vote_93",
+        "title": "Division: Question put: “That the motion, as amended, be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-28-vote_94",
+    "chamber": "dail",
+    "date": "2026-04-28",
+    "subject": "Question put: \"That the proposed arrangements for this week's business be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 80,
+      "nil": 65,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-28/vote_94",
+        "title": "Division: Question put: \"That the proposed arrangements for this week's business be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-29-vote_95",
+    "chamber": "dail",
+    "date": "2026-04-29",
+    "subject": "Amendment put:",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 85,
+      "nil": 62,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-29/vote_95",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-04-29-vote_96",
+    "chamber": "dail",
+    "date": "2026-04-29",
+    "subject": "Question put: \"That the motion, as amended, be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 85,
+      "nil": 62,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-04-29/vote_96",
+        "title": "Division: Question put: \"That the motion, as amended, be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-06-vote_97",
+    "chamber": "dail",
+    "date": "2026-05-06",
+    "subject": "Question put: \"That the proposed arrangements for this week's business be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 80,
+      "nil": 58,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-06/vote_97",
+        "title": "Division: Question put: \"That the proposed arrangements for this week's business be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-12-vote_98",
+    "chamber": "dail",
+    "date": "2026-05-12",
+    "subject": "Question put: \"That the proposed arrangements for this week's business be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 80,
+      "nil": 61,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-12/vote_98",
+        "title": "Division: Question put: \"That the proposed arrangements for this week's business be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-13-vote_1",
+    "chamber": "dail",
+    "date": "2026-05-13",
+    "subject": "Amendment put:",
+    "billId": "bill-2026-36",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 2,
+      "nil": 6,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/committee/dail/34/select_committee_on_health/2026-05-13/vote_1",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-13-vote_100",
+    "chamber": "dail",
+    "date": "2026-05-13",
+    "subject": "Amendment put:",
+    "billId": "bill-2025-82",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 63,
+      "nil": 76,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-13/vote_100",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-13-vote_101",
+    "chamber": "dail",
+    "date": "2026-05-13",
+    "subject": "Question put:",
+    "billId": "bill-2026-1",
+    "outcome": "carried",
+    "tallies": {
+      "ta": 81,
+      "nil": 64,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-13/vote_101",
+        "title": "Division: Question put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-13-vote_102",
+    "chamber": "dail",
+    "date": "2026-05-13",
+    "subject": "Question put: \"That Fourth Stage is hereby completed and that the Bill is hereby passed.\"",
+    "billId": "bill-2026-37",
+    "outcome": "carried",
+    "tallies": {
+      "ta": 132,
+      "nil": 15,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-13/vote_102",
+        "title": "Division: Question put: \"That Fourth Stage is hereby completed and that the Bill is hereby passed.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-13-vote_103",
+    "chamber": "dail",
+    "date": "2026-05-13",
+    "subject": "Amendment put:",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 81,
+      "nil": 67,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-13/vote_103",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-13-vote_104",
+    "chamber": "dail",
+    "date": "2026-05-13",
+    "subject": "Question put: \"That the motion, as amended, be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 80,
+      "nil": 67,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-13/vote_104",
+        "title": "Division: Question put: \"That the motion, as amended, be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-13-vote_105",
+    "chamber": "dail",
+    "date": "2026-05-13",
+    "subject": "Amendment put:",
+    "billId": null,
+    "outcome": "lost",
+    "tallies": {
+      "ta": 68,
+      "nil": 81,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-13/vote_105",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-13-vote_106",
+    "chamber": "dail",
+    "date": "2026-05-13",
+    "subject": "Amendment put:",
+    "billId": null,
+    "outcome": "lost",
+    "tallies": {
+      "ta": 68,
+      "nil": 81,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-13/vote_106",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-13-vote_107",
+    "chamber": "dail",
+    "date": "2026-05-13",
+    "subject": "Amendment put:",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 81,
+      "nil": 68,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-13/vote_107",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-13-vote_108",
+    "chamber": "dail",
+    "date": "2026-05-13",
+    "subject": "Question put: \"That the motion, as amended be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 81,
+      "nil": 68,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-13/vote_108",
+        "title": "Division: Question put: \"That the motion, as amended be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-13-vote_109",
+    "chamber": "dail",
+    "date": "2026-05-13",
+    "subject": "Question put: \"That the Bill be now read a Second Time.\"",
+    "billId": "bill-2026-26",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 66,
+      "nil": 83,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-13/vote_109",
+        "title": "Division: Question put: \"That the Bill be now read a Second Time.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-13-vote_110",
+    "chamber": "dail",
+    "date": "2026-05-13",
+    "subject": "Question put: \"That the Bill be now read a Second Time.\"",
+    "billId": "bill-2026-40",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 30,
+      "nil": 85,
+      "staon": 36
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-13/vote_110",
+        "title": "Division: Question put: \"That the Bill be now read a Second Time.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-13-vote_99",
+    "chamber": "dail",
+    "date": "2026-05-13",
+    "subject": "Amendment put:",
+    "billId": "bill-2025-82",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 60,
+      "nil": 74,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-13/vote_99",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-19-vote_111",
+    "chamber": "dail",
+    "date": "2026-05-19",
+    "subject": "Question put: \"That the proposed arrangements for this week's business be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 82,
+      "nil": 65,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-19/vote_111",
+        "title": "Division: Question put: \"That the proposed arrangements for this week's business be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-20-vote_112",
+    "chamber": "dail",
+    "date": "2026-05-20",
+    "subject": "Amendment put:",
+    "billId": "bill-2025-34",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 48,
+      "nil": 76,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-20/vote_112",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-20-vote_113",
+    "chamber": "dail",
+    "date": "2026-05-20",
+    "subject": "Amendment put:",
+    "billId": "bill-2025-34",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 47,
+      "nil": 78,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-20/vote_113",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-20-vote_114",
+    "chamber": "dail",
+    "date": "2026-05-20",
+    "subject": "Question put: : \"That the Bill do now pass.\"",
+    "billId": "bill-2025-34",
+    "outcome": "carried",
+    "tallies": {
+      "ta": 82,
+      "nil": 51,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-20/vote_114",
+        "title": "Division: Question put: : \"That the Bill do now pass.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-20-vote_115",
+    "chamber": "dail",
+    "date": "2026-05-20",
+    "subject": "Question put:",
+    "billId": "bill-2025-73",
+    "outcome": "lost",
+    "tallies": {
+      "ta": 62,
+      "nil": 77,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-20/vote_115",
+        "title": "Division: Question put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-20-vote_116",
+    "chamber": "dail",
+    "date": "2026-05-20",
+    "subject": "Amendment put:",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 77,
+      "nil": 61,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-20/vote_116",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-20-vote_117",
+    "chamber": "dail",
+    "date": "2026-05-20",
+    "subject": "Question put: \"That the motion, as amended, be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 77,
+      "nil": 61,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-20/vote_117",
+        "title": "Division: Question put: \"That the motion, as amended, be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-20-vote_118",
+    "chamber": "dail",
+    "date": "2026-05-20",
+    "subject": "Amendment to amendment put:",
+    "billId": null,
+    "outcome": "lost",
+    "tallies": {
+      "ta": 61,
+      "nil": 76,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-20/vote_118",
+        "title": "Division: Amendment to amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-20-vote_119",
+    "chamber": "dail",
+    "date": "2026-05-20",
+    "subject": "Amendment put:",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 76,
+      "nil": 62,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-20/vote_119",
+        "title": "Division: Amendment put:",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "div-dail-2026-05-20-vote_120",
+    "chamber": "dail",
+    "date": "2026-05-20",
+    "subject": "Question put: \"That the motion, as amended, be agreed to.\"",
+    "billId": null,
+    "outcome": "carried",
+    "tallies": {
+      "ta": 76,
+      "nil": 62,
+      "staon": 0
+    },
+    "sources": [
+      {
+        "url": "https://data.oireachtas.ie/ie/oireachtas/division/house/dail/34/2026-05-20/vote_120",
+        "title": "Division: Question put: \"That the motion, as amended, be agreed to.\"",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  }
+]

@@ -1,0 +1,568 @@
+/**
+ * Accountability data model (Phase 0 foundation).
+ * Layers government duties, officeholders and political commitments on top of
+ * the structural tree in data/irish-public-sector.json. Every fact-bearing
+ * record carries one or more `Source` entries so claims stay auditable.
+ */
+
+/** Tier of government a record belongs to. */
+export type GovLevel = 'national' | 'local-authority' | 'eu' | 'constitutional';
+
+/** A political party. */
+export type Party = {
+  /** Stable slug identifier. */
+  id: string;
+  /** Full registered name. */
+  name: string;
+  /** Common abbreviation, e.g. "FF". */
+  abbreviation: string;
+  /** Brand colour as a hex string, e.g. "#66BB66". */
+  colour: string;
+  /** Officeholder id of the current party leader, if known. */
+  currentLeaderId?: string;
+};
+
+/** A citation backing a fact-bearing record. */
+export type Source = {
+  /** Canonical URL of the source document. */
+  url: string;
+  /** Human-readable title of the source. */
+  title: string;
+  /** Publishing organisation, e.g. "gov.ie". */
+  publisher: string;
+  /** ISO date the source was retrieved (YYYY-MM-DD). */
+  retrievedAt: string;
+  /** How much weight to place on this source. */
+  confidence: 'high' | 'medium' | 'low';
+};
+
+/** A period during which a person held a particular role at a body. */
+export type Term = {
+  /** ISO date the term began (YYYY-MM-DD). */
+  from: string;
+  /** ISO date the term ended, or null if ongoing. */
+  to: string | null;
+  /** Role held, e.g. "Taoiseach" or "Minister for Finance". */
+  role: string;
+  /** References a node id in data/irish-public-sector.json. */
+  bodyId: string;
+};
+
+/**
+ * A source system that issues its own identifiers for people or bodies.
+ * The same entity appears under different ids in each of these systems, so
+ * reconciliation maps them all to one canonical id.
+ */
+export type ExternalIdSource =
+  | 'oireachtas'
+  | 'elections-ireland'
+  | 'gov-ie'
+  | 'european-parliament'
+  | 'local-authority';
+
+/** One identifier for an entity within a single external source system. */
+export type ExternalId = {
+  /** Which source system issued this id. */
+  source: ExternalIdSource;
+  /** The identifier as it appears in that system (verbatim, not slugified). */
+  externalId: string;
+  /** Canonical URL of the record in that source system. */
+  sourceUrl: string;
+};
+
+/**
+ * Maps one canonical entity to every external identity and name spelling it is
+ * known by. Produced and maintained by scripts/reconcile-entities.mjs.
+ *
+ * INVARIANT: `canonicalId` is stable and is NEVER reused. Once assigned to an
+ * entity it belongs to that entity permanently; if an entity is removed its
+ * canonical id is retired, never handed to a different entity. This is what lets
+ * records from independent sources reconcile reliably over time.
+ */
+export type EntityAlias = {
+  /**
+   * Stable canonical id. For officeholders this equals the `Officeholder.id`
+   * slug, which is the project-wide canonical key for a person.
+   */
+  canonicalId: string;
+  /** Every external-system identity for this entity. */
+  externalIds: ExternalId[];
+  /**
+   * Every name spelling seen for this entity across sources (e.g. Irish and
+   * anglicised forms, "Pádraig"/"Patrick"). Used for fuzzy name matching.
+   */
+  knownNames: string[];
+};
+
+/**
+ * An elected or appointed officeholder.
+ *
+ * Design choice for alias linkage: officeholders do NOT embed their external
+ * ids inline. Instead the canonical `Officeholder.id` slug doubles as the
+ * `EntityAlias.canonicalId`, and external ids live in a separate alias table
+ * (data/accountability/aliases.sample.json). This keeps the published
+ * officeholder records stable when only upstream ids change, lets the
+ * reconciliation layer evolve independently, and avoids duplicating identity
+ * data across every fetcher snapshot.
+ */
+export type Officeholder = {
+  /** Stable slug identifier. Also serves as the `EntityAlias.canonicalId`. */
+  id: string;
+  /** Full name. */
+  fullName: string;
+  /** Party id, or null for independents. */
+  partyId: string | null;
+  /** Tier of government this officeholder operates at. */
+  level: GovLevel;
+  /** Electoral constituency or area, if applicable. */
+  constituency?: string;
+  /** Roles held over time. */
+  terms: Term[];
+  /** Citations backing this record. */
+  sources: Source[];
+  /**
+   * Optional inline alias linkage. Normally left undefined: the canonical alias
+   * table is the source of truth. Populated only when a caller wants a record
+   * with its external ids resolved in-place (e.g. an API response).
+   */
+  aliases?: EntityAlias;
+};
+
+/** A statutory or constitutional duty assigned to a body. */
+export type Mandate = {
+  /** Stable slug identifier. */
+  id: string;
+  /** References a node id in data/irish-public-sector.json. */
+  bodyId: string;
+  /** Short title of the duty. */
+  title: string;
+  /** What the body is obliged to do. */
+  description: string;
+  /** Legislation or constitutional articles establishing the mandate. */
+  legislativeReferences?: string[];
+  /** Citations backing this record. */
+  sources: Source[];
+};
+
+/** Delivery state of a commitment. */
+export type CommitmentStatus =
+  | 'promised'
+  | 'in-progress'
+  | 'delivered'
+  | 'partially-delivered'
+  | 'broken'
+  | 'abandoned'
+  | 'stalled';
+
+/** Where a commitment was first made. */
+export type CommitmentOrigin =
+  | 'programme-for-government'
+  | 'manifesto'
+  | 'budget'
+  | 'ministerial-statement';
+
+/**
+ * Controlled policy-area taxonomy for classifying commitments. Kept flat and
+ * department-aligned so commitments can be grouped, filtered and reported on by
+ * theme. The same vocabulary is enforced by scripts/validate-accountability-data.mjs.
+ */
+export type PolicyArea =
+  | 'housing'
+  | 'health'
+  | 'mental-health'
+  | 'disability'
+  | 'children-and-youth'
+  | 'education'
+  | 'higher-education'
+  | 'climate-and-environment'
+  | 'energy'
+  | 'transport'
+  | 'justice-and-policing'
+  | 'migration'
+  | 'enterprise-and-employment'
+  | 'agriculture-and-marine'
+  | 'social-protection'
+  | 'finance-and-taxation'
+  | 'defence'
+  | 'rural-and-community'
+  | 'arts-culture-and-sport'
+  | 'foreign-affairs'
+  | 'public-service-reform';
+
+/** A trackable government or party commitment. */
+export type Commitment = {
+  /** Stable slug identifier. */
+  id: string;
+  /** Short title of the commitment. */
+  title: string;
+  /** What was promised. */
+  description: string;
+  /** Where the commitment originated. */
+  origin: CommitmentOrigin;
+  /** Current delivery state. */
+  status: CommitmentStatus;
+  /** Owning party id, or null if not party-specific. */
+  partyId: string | null;
+  /** Body responsible for delivery (node id), or null. */
+  responsibleBodyId: string | null;
+  /** Officeholder responsible for delivery, or null. */
+  responsibleOfficeholderId: string | null;
+  /** Related mandate id, or null. */
+  mandateId: string | null;
+  /** Citations and evidence backing the status. */
+  evidence: Source[];
+  /** ISO date the commitment was first stated (YYYY-MM-DD). */
+  firstStatedAt: string;
+  /** ISO date the record was last reviewed (YYYY-MM-DD). */
+  lastUpdatedAt: string;
+  /**
+   * Controlled policy-area classification. Optional for backward compatibility
+   * with existing sample data; populated on all production commitments.
+   */
+  policyArea?: PolicyArea;
+  /** ISO date (YYYY-MM-DD) the commitment is expected to be delivered by, or null. */
+  expectedDeliveryBy?: string | null;
+  /** Relative importance, used to weight the commitment in delivery scoring. */
+  significance?: 'flagship' | 'standard' | 'minor';
+  /** Whether the commitment states a measurable numeric target. */
+  hasNumericTarget?: boolean;
+  /** Whether the commitment states a delivery deadline. */
+  hasDeadline?: boolean;
+};
+
+/** Which house of the Oireachtas a division or bill belongs to. */
+export type Chamber = 'dail' | 'seanad';
+
+/**
+ * A bill before the Oireachtas. Sourced from the Oireachtas /legislation API.
+ * Used to give voting divisions a legislative subject where one exists.
+ */
+export type Bill = {
+  /** Stable slug identifier, derived from bill year and number. */
+  id: string;
+  /** Short title of the bill, e.g. "Planning and Development Bill 2023". */
+  title: string;
+  /** Bill number as issued by the Oireachtas, e.g. "2023/49". */
+  billNumber: string;
+  /** Whether the bill is Government- or Private-sponsored. */
+  sponsorType: 'government' | 'private-member' | 'committee' | 'unknown';
+  /** Free-text sponsor description (minister title or member name), if known. */
+  sponsor: string | null;
+  /** Current legislative status, e.g. "Current", "Enacted", "Lapsed". */
+  status: string;
+  /** Citations backing this record. */
+  sources: Source[];
+};
+
+/** How a single division concluded. */
+export type DivisionOutcome = 'carried' | 'lost' | 'tied' | 'unknown';
+
+/** Vote tallies for a division. */
+export type DivisionTallies = {
+  /** Number of members voting Tá (yes). */
+  ta: number;
+  /** Number of members voting Níl (no). */
+  nil: number;
+  /** Number of members voting Staon (abstain). */
+  staon: number;
+};
+
+/**
+ * A recorded vote (division) in the Dáil or Seanad. Sourced from the
+ * Oireachtas /divisions API. Individual member votes live in `MemberVote`.
+ */
+export type Division = {
+  /** Stable slug identifier, derived from chamber, date and vote id. */
+  id: string;
+  /** Which house held the division. */
+  chamber: Chamber;
+  /** ISO date the division took place (YYYY-MM-DD). */
+  date: string;
+  /** Subject put to the vote, e.g. an amendment or motion description. */
+  subject: string;
+  /** Id of the related `Bill`, or null when the division has no bill. */
+  billId: string | null;
+  /** How the division concluded. */
+  outcome: DivisionOutcome;
+  /** Aggregate vote tallies. */
+  tallies: DivisionTallies;
+  /** Citations backing this record. */
+  sources: Source[];
+};
+
+/** How an officeholder voted in a division. */
+export type VoteChoice = 'ta' | 'nil' | 'staon' | 'absent';
+
+/**
+ * One officeholder's vote in one division. The join between `Division` and
+ * `Officeholder`, keyed by the Oireachtas member URI via aliases.json.
+ */
+export type MemberVote = {
+  /** Id of the `Division` this vote belongs to. */
+  divisionId: string;
+  /** Canonical id of the `Officeholder` who cast the vote. */
+  officeholderId: string;
+  /** The vote cast. */
+  vote: VoteChoice;
+};
+
+/** Top-level aggregate of all accountability records. */
+export type AccountabilityDataset = {
+  parties: Party[];
+  officeholders: Officeholder[];
+  mandates: Mandate[];
+  commitments: Commitment[];
+};
+
+/**
+ * A Vote in the Estimates of Public Expenditure — the unit Dáil Éireann votes
+ * money to. Each main department is funded through one or more Votes. Links to
+ * a body node so spending can be tied to duties and commitments.
+ */
+export type BudgetVote = {
+  /** Stable slug identifier, e.g. "vote-38-health". */
+  id: string;
+  /** Official Vote number in the Estimates, e.g. 38. */
+  voteNumber: number;
+  /** Vote title as published in the Estimates. */
+  title: string;
+  /** References a node id in data/irish-public-sector.json. */
+  bodyId: string;
+  /** Fiscal year the allocation applies to, e.g. 2026. */
+  fiscalYear: number;
+  /**
+   * Gross allocation (estimate) for the fiscal year, in euros. This is the
+   * planned figure, distinct from outturn (actual spend).
+   */
+  grossAllocation: number;
+  /**
+   * Actual gross expenditure (outturn) for the fiscal year, in euros, where
+   * published. Omitted when the year is not yet closed.
+   */
+  outturn?: number;
+  /** Citations backing this record. */
+  sources: Source[];
+};
+
+/**
+ * A Programme within a Vote — the policy-level grouping of subheads in the
+ * Estimates (Vote → Programme → Subhead).
+ */
+export type BudgetProgramme = {
+  /** Stable slug identifier. */
+  id: string;
+  /** Id of the owning `BudgetVote`. */
+  voteId: string;
+  /** Programme title as published in the Estimates. */
+  title: string;
+  /** Allocation (estimate) for the programme, in euros. */
+  allocation: number;
+  /** Actual expenditure (outturn) for the programme, in euros, where published. */
+  outturn?: number;
+  /** Citations backing this record. */
+  sources: Source[];
+};
+
+/**
+ * A Subhead within a Programme — the most granular line in the Estimates,
+ * identified by a letter/number code (e.g. "A.3").
+ */
+export type BudgetSubhead = {
+  /** Stable slug identifier. */
+  id: string;
+  /** Id of the owning `BudgetVote`. */
+  voteId: string;
+  /** Id of the owning `BudgetProgramme`. */
+  programmeId: string;
+  /** Subhead title as published in the Estimates. */
+  title: string;
+  /** Allocation (estimate) for the subhead, in euros. */
+  allocation: number;
+  /** Actual expenditure (outturn) for the subhead, in euros, where published. */
+  outturn?: number;
+  /** Citations backing this record. */
+  sources: Source[];
+};
+
+/** Top-level aggregate of the public-expenditure (spending & budget) layer. */
+export type SpendingDataset = {
+  /** Vote-level allocations. */
+  votes: BudgetVote[];
+  /** Programme-level breakdown within votes. */
+  programmes: BudgetProgramme[];
+  /** Subhead-level breakdown within programmes. */
+  subheads: BudgetSubhead[];
+};
+
+/** Scoring dimensions emitted by scripts/compute-scores.mjs. */
+export type ScoreDimension =
+  | 'delivery'
+  | 'diligence'
+  | 'mandate-fulfilment'
+  | 'fiscal-stewardship';
+
+/**
+ * One commitment's contribution to a delivery or mandate-fulfilment score. The
+ * scorer is decomposable: every commitment-based score expands into exactly
+ * these rows, so any number can be traced back to the commitments behind it.
+ */
+export type ScoreContribution = {
+  /** The commitment this row accounts for. */
+  commitmentId: string;
+  /** Commitment status at scoring time. */
+  status: CommitmentStatus;
+  /** Significance weight applied to this commitment. */
+  weight: number;
+  /** Status-derived delivery value in [0,1] (0 for an excluded `promised`). */
+  value: number;
+  /** True if this row counts toward the score; false if excluded (not yet due). */
+  counted: boolean;
+  /** Optional explanation, e.g. why the row was excluded. */
+  note?: string;
+};
+
+/**
+ * One division's contribution to a Diligence score. Every Diligence score
+ * expands into exactly these rows, one per division held during the
+ * officeholder's term.
+ */
+export type DivisionContribution = {
+  /** The division this row accounts for. */
+  divisionId: string;
+  /** How the officeholder voted (`absent` when no member-vote row exists). */
+  vote: VoteChoice;
+  /** 1 when the officeholder participated (`ta`/`nil`/`staon`), else 0. */
+  value: number;
+  /** True if this division counts toward the participation rate. */
+  counted: boolean;
+  /** Optional explanation. */
+  note?: string;
+};
+
+/**
+ * One budget vote's contribution to a Fiscal-stewardship score. Every
+ * Fiscal-stewardship score expands into exactly these rows, one per budget
+ * vote attributed to the body.
+ */
+export type BudgetContribution = {
+  /** The budget vote this row accounts for. */
+  voteId: string;
+  /** Gross allocation (estimate) for the vote, in euros. */
+  allocation: number;
+  /** Actual gross outturn for the vote, in euros, or null when not yet published. */
+  outturn: number | null;
+  /** |allocation - outturn| / allocation, or null when outturn is unknown. */
+  variance: number | null;
+  /** Stewardship value in [0,1] derived from variance, or 0 when uncovered. */
+  value: number;
+  /** True if this row is backed by a published outturn. */
+  counted: boolean;
+  /** Optional explanation, e.g. that outturn is not yet published. */
+  note?: string;
+};
+
+/**
+ * A versioned, deterministic accountability score for one entity, produced by
+ * scripts/compute-scores.mjs from a rules function (never a learned model).
+ *
+ * This is a discriminated union on `dimension`. Every member shares the common
+ * envelope (`entityType`, `entityId`, `coverage`, `methodologyVersion`,
+ * `asOf`); each dimension then carries its own metric fields and its own
+ * decomposition array. The `delivery` member is unchanged from methodology
+ * version `delivery-1.0.0`, so existing Delivery scores and the UI that reads
+ * `deliveryRate`/`onTrackRate`/`commitmentCount`/`breakdown` keep working.
+ */
+export type AccountabilityScore =
+  | DeliveryScore
+  | DiligenceScore
+  | MandateFulfilmentScore
+  | FiscalStewardshipScore;
+
+/** Fields shared by every scoring dimension. */
+type ScoreBase = {
+  /** What kind of entity this score describes. */
+  entityType: 'party' | 'officeholder' | 'body' | 'government';
+  /** Id of the scored entity (party/officeholder/body id, or "government"). */
+  entityId: string;
+  /** Data completeness for this score (in [0,1]). Never omitted. */
+  coverage: number;
+  /** Version of the scoring methodology used. */
+  methodologyVersion: string;
+  /** ISO date (YYYY-MM-DD) the score was computed. */
+  asOf: string;
+};
+
+/**
+ * Delivery dimension: weighted commitment delivery for an entity. Unchanged
+ * shape from `delivery-1.0.0`.
+ */
+export type DeliveryScore = ScoreBase & {
+  dimension: 'delivery';
+  /** Weighted delivery value over commitments that are due (in [0,1]). */
+  deliveryRate: number;
+  /** Share of not-yet-due `promised` commitments still on track (in [0,1]). */
+  onTrackRate: number;
+  /** Total commitments attributed to this entity. */
+  commitmentCount: number;
+  /** Per-commitment decomposition of the score. */
+  breakdown: ScoreContribution[];
+};
+
+/**
+ * Diligence dimension: an officeholder's parliamentary participation rate over
+ * the divisions held during their term.
+ */
+export type DiligenceScore = ScoreBase & {
+  dimension: 'diligence';
+  /** Divisions voted in ÷ divisions held during the term (in [0,1]). */
+  participationRate: number;
+  /** Total divisions held during the officeholder's term. */
+  divisionCount: number;
+  /** Divisions the officeholder cast a vote in (`ta`/`nil`/`staon`). */
+  votedCount: number;
+  /** Per-division decomposition of the score. */
+  breakdown: DivisionContribution[];
+};
+
+/**
+ * Mandate-fulfilment dimension: how well a body's mandate-linked commitments
+ * are being delivered. Reuses the Delivery status→value mapping.
+ */
+export type MandateFulfilmentScore = ScoreBase & {
+  dimension: 'mandate-fulfilment';
+  /** Weighted delivery value over the body's due mandate-linked commitments (in [0,1]). */
+  fulfilmentRate: number;
+  /** Distinct mandates of this body that have at least one linked commitment. */
+  mandateCount: number;
+  /** Total mandate-linked commitments attributed to this body. */
+  commitmentCount: number;
+  /** Per-commitment decomposition of the score. */
+  breakdown: ScoreContribution[];
+};
+
+/**
+ * Fiscal-stewardship dimension: allocation-vs-outturn variance for a body's
+ * budget votes. Where outturn is not yet published the vote is uncovered and
+ * scores zero; coverage flags how much of the budget is verifiable.
+ */
+export type FiscalStewardshipScore = ScoreBase & {
+  dimension: 'fiscal-stewardship';
+  /** Allocation-weighted stewardship value over votes with a published outturn (in [0,1]). */
+  stewardshipRate: number;
+  /** Total budget votes attributed to this body. */
+  voteCount: number;
+  /** Budget votes that have a published outturn. */
+  outturnVoteCount: number;
+  /** Per-budget-vote decomposition of the score. */
+  breakdown: BudgetContribution[];
+};
+
+/** Top-level aggregate of all computed accountability scores. */
+export type ScoresDataset = {
+  /** Version of the scoring methodology used for every score below. */
+  methodologyVersion: string;
+  /** ISO date (YYYY-MM-DD) the scores were generated. */
+  generatedAt: string;
+  /** Every computed score. */
+  scores: AccountabilityScore[];
+};

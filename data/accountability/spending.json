@@ -1,0 +1,422 @@
+{
+  "votes": [
+    {
+      "id": "vote-38-health",
+      "voteNumber": 38,
+      "title": "Health",
+      "bodyId": "dept-health",
+      "fiscalYear": 2025,
+      "grossAllocation": 25770000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 38 (Health)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "vote-37-social-protection",
+      "voteNumber": 37,
+      "title": "Social Protection",
+      "bodyId": "dept-social",
+      "fiscalYear": 2025,
+      "grossAllocation": 26200000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 37 (Social Protection)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "vote-26-education",
+      "voteNumber": 26,
+      "title": "Education",
+      "bodyId": "dept-education",
+      "fiscalYear": 2025,
+      "grossAllocation": 11800000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 26 (Education)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "vote-34-housing",
+      "voteNumber": 34,
+      "title": "Housing, Local Government and Heritage",
+      "bodyId": "dept-housing",
+      "fiscalYear": 2025,
+      "grossAllocation": 7900000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 34 (Housing, Local Government and Heritage)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "vote-31-transport",
+      "voteNumber": 31,
+      "title": "Transport",
+      "bodyId": "dept-transport",
+      "fiscalYear": 2025,
+      "grossAllocation": 3900000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 31 (Transport)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "vote-32-further-higher-education",
+      "voteNumber": 32,
+      "title": "Further and Higher Education, Research, Innovation and Science",
+      "bodyId": "dept-further",
+      "fiscalYear": 2025,
+      "grossAllocation": 4600000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 32 (Further and Higher Education)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "vote-24-justice",
+      "voteNumber": 24,
+      "title": "Justice",
+      "bodyId": "dept-justice",
+      "fiscalYear": 2025,
+      "grossAllocation": 3650000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 24 (Justice)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "vote-20-garda",
+      "voteNumber": 20,
+      "title": "An Garda Síochána",
+      "bodyId": "garda",
+      "fiscalYear": 2025,
+      "grossAllocation": 2480000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 20 (An Garda Síochána)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "vote-40-children",
+      "voteNumber": 40,
+      "title": "Children, Equality, Disability, Integration and Youth",
+      "bodyId": "dept-children",
+      "fiscalYear": 2025,
+      "grossAllocation": 8700000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 40 (Children, Equality, Disability, Integration and Youth)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "vote-30-agriculture",
+      "voteNumber": 30,
+      "title": "Agriculture, Food and the Marine",
+      "bodyId": "dept-agriculture",
+      "fiscalYear": 2025,
+      "grossAllocation": 2050000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 30 (Agriculture, Food and the Marine)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "vote-29-environment",
+      "voteNumber": 29,
+      "title": "Environment, Climate and Communications",
+      "bodyId": "dept-environment",
+      "fiscalYear": 2025,
+      "grossAllocation": 1600000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 29 (Environment, Climate and Communications)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "vote-33-enterprise",
+      "voteNumber": 33,
+      "title": "Enterprise, Trade and Employment",
+      "bodyId": "dept-enterprise",
+      "fiscalYear": 2025,
+      "grossAllocation": 1100000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 33 (Enterprise, Trade and Employment)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "vote-36-defence",
+      "voteNumber": 36,
+      "title": "Defence",
+      "bodyId": "dept-defence",
+      "fiscalYear": 2025,
+      "grossAllocation": 1350000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 36 (Defence)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "vote-42-rural-community",
+      "voteNumber": 42,
+      "title": "Rural and Community Development",
+      "bodyId": "dept-rural",
+      "fiscalYear": 2025,
+      "grossAllocation": 470000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 42 (Rural and Community Development)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "vote-28-foreign-affairs",
+      "voteNumber": 28,
+      "title": "Foreign Affairs",
+      "bodyId": "dept-foreign",
+      "fiscalYear": 2025,
+      "grossAllocation": 1230000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 28 (Foreign Affairs)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "vote-11-expenditure",
+      "voteNumber": 11,
+      "title": "Public Expenditure, NDP Delivery and Reform",
+      "bodyId": "dept-expenditure",
+      "fiscalYear": 2025,
+      "grossAllocation": 270000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 11 (Public Expenditure, NDP Delivery and Reform)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "vote-07-finance",
+      "voteNumber": 7,
+      "title": "Office of the Minister for Finance",
+      "bodyId": "dept-finance",
+      "fiscalYear": 2025,
+      "grossAllocation": 110000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 7 (Office of the Minister for Finance)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "vote-02-taoiseach",
+      "voteNumber": 2,
+      "title": "Department of the Taoiseach",
+      "bodyId": "dept-taoiseach",
+      "fiscalYear": 2025,
+      "grossAllocation": 270000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 2 (Department of the Taoiseach)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "id": "vote-09-revenue",
+      "voteNumber": 9,
+      "title": "Office of the Revenue Commissioners",
+      "bodyId": "revenue",
+      "fiscalYear": 2025,
+      "grossAllocation": 580000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 9 (Office of the Revenue Commissioners)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "high"
+        }
+      ]
+    }
+  ],
+  "programmes": [
+    {
+      "id": "prog-vote-38-health-acute",
+      "voteId": "vote-38-health",
+      "title": "Acute Hospitals Care Programme",
+      "allocation": 9900000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 38, Programme A (Acute Hospitals)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "id": "prog-vote-38-health-primary-community",
+      "voteId": "vote-38-health",
+      "title": "Primary, Community and Social Inclusion Care Programme",
+      "allocation": 6800000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 38, Programme B (Primary and Community Care)",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "id": "prog-vote-37-social-protection-pensions",
+      "voteId": "vote-37-social-protection",
+      "title": "Pensions Programme",
+      "allocation": 10300000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 37, Pensions Programme",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "id": "prog-vote-37-social-protection-working-age",
+      "voteId": "vote-37-social-protection",
+      "title": "Working Age Income Supports Programme",
+      "allocation": 7600000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 37, Working Age Income Supports Programme",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "id": "prog-vote-34-housing-delivery",
+      "voteId": "vote-34-housing",
+      "title": "Housing Programme",
+      "allocation": 6800000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 34, Housing Programme",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "medium"
+        }
+      ]
+    }
+  ],
+  "subheads": [
+    {
+      "id": "subhead-vote-37-social-protection-state-pension-contributory",
+      "voteId": "vote-37-social-protection",
+      "programmeId": "prog-vote-37-social-protection-pensions",
+      "title": "State Pension (Contributory)",
+      "allocation": 8200000000,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/publication/7e6ee-revised-estimates-for-public-services-2025/",
+          "title": "Revised Estimates for Public Services 2025 — Vote 37, State Pension (Contributory) subhead",
+          "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+          "retrievedAt": "2026-05-21",
+          "confidence": "low"
+        }
+      ]
+    }
+  ]
+}

@@ -7,7 +7,14 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "data:graph": "node scripts/generate-irish-public-sector-json.mjs"
+    "data:graph": "node scripts/generate-irish-public-sector-json.mjs",
+    "data:validate": "node scripts/validate-accountability-data.mjs",
+    "data:scores": "node scripts/compute-scores.mjs",
+    "data:reconcile": "node scripts/reconcile-entities.mjs",
+    "data:fetch:members": "node scripts/fetchers/oireachtas-members.mjs",
+    "data:fetch:spending": "node scripts/fetchers/public-expenditure.mjs",
+    "data:fetch:divisions": "node scripts/fetchers/oireachtas-divisions.mjs",
+    "data:build:national": "node scripts/build-national-officeholders.mjs"
   },
   "dependencies": {
     "@visx/event": "^3.12.0",

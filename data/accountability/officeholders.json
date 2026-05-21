@@ -1,0 +1,6200 @@
+[
+  {
+    "id": "aengus-o-snodaigh",
+    "fullName": "Aengus Ó Snodaigh",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Dublin South-Central",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Aengus-Ó-Snodaigh.D.2002-06-06",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "aidan-farrelly",
+    "fullName": "Aidan Farrelly",
+    "partyId": "social-democrats",
+    "level": "national",
+    "constituency": "Kildare North",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Aidan-Farrelly.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "aindrias-moynihan",
+    "fullName": "Aindrias Moynihan",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Cork North-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Aindrias-Moynihan.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "aisling-dempsey",
+    "fullName": "Aisling Dempsey",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Meath West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Aisling-Dempsey.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "alan-dillon",
+    "fullName": "Alan Dillon",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Mayo",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-06-02",
+        "to": null,
+        "role": "Minister of State at the Department of Enterprise, Tourism and Employment and at the Department of Climate, Energy and the Environment",
+        "bodyId": "dept-enterprise"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Alan-Dillon.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "alan-kelly",
+    "fullName": "Alan Kelly",
+    "partyId": "labour",
+    "level": "national",
+    "constituency": "Tipperary North",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Alan-Kelly.S.2007-07-23",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "albert-dolan",
+    "fullName": "Albert Dolan",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Galway East",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Albert-Dolan.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "ann-graves",
+    "fullName": "Ann Graves",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Dublin Fingal East",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Ann-Graves.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "barry-heneghan",
+    "fullName": "Barry Heneghan",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Dublin Bay North",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Barry-Heneghan.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "barry-ward",
+    "fullName": "Barry Ward",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Dún Laoghaire",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Barry-Ward.S.2020-03-30",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "brendan-smith",
+    "fullName": "Brendan Smith",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Cavan-Monaghan",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Brendan-Smith.D.1992-12-14",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "brian-brennan",
+    "fullName": "Brian Brennan",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Wicklow-Wexford",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Brian-Brennan.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "brian-stanley",
+    "fullName": "Brian Stanley",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Laois",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Brian-Stanley.D.2011-03-09",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "carol-nolan",
+    "fullName": "Carol Nolan",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Offaly",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Carol-Nolan.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "cathal-crowe",
+    "fullName": "Cathal Crowe",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Clare",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Cathal-Crowe.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "catherine-ardagh",
+    "fullName": "Catherine Ardagh",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Dublin South-Central",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Catherine-Ardagh.S.2016-04-25",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "catherine-callaghan",
+    "fullName": "Catherine Callaghan",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Carlow-Kilkenny",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Catherine-Callaghan.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "cathy-bennett",
+    "fullName": "Cathy Bennett",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Cavan-Monaghan",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Cathy-Bennett.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "charles-ward",
+    "fullName": "Charles Ward",
+    "partyId": "rdr",
+    "level": "national",
+    "constituency": "Donegal",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Charles-Ward.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "charlie-mcconalogue",
+    "fullName": "Charlie McConalogue",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Donegal",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-06-02",
+        "to": null,
+        "role": "Minister of State at the Department of Culture, Communications and Sport",
+        "bodyId": "dept-environment"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Charlie-McConalogue.D.2011-03-09",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "christopher-osullivan",
+    "fullName": "Christopher O'Sullivan",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Cork South-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Minister of State at the Department of Housing, Local Government and Heritage",
+        "bodyId": "dept-housing"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Christopher-O'Sullivan.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "cian-ocallaghan",
+    "fullName": "Cian O'Callaghan",
+    "partyId": "social-democrats",
+    "level": "national",
+    "constituency": "Dublin Bay North",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Cian-O'Callaghan.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "ciaran-ahern",
+    "fullName": "Ciarán Ahern",
+    "partyId": "labour",
+    "level": "national",
+    "constituency": "Dublin South-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Ciarán-Ahern.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "claire-kerrane",
+    "fullName": "Claire Kerrane",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Roscommon-Galway",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Claire-Kerrane.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "colm-brophy",
+    "fullName": "Colm Brophy",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Dublin South-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-06-05",
+        "to": null,
+        "role": "Minister of State at the Department of Justice, Home Affairs and Migration",
+        "bodyId": "dept-justice"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Colm-Brophy.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "colm-burke",
+    "fullName": "Colm Burke",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Cork North-Central",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Colm-Burke.S.2011-05-25",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "conor-d-mcguinness",
+    "fullName": "Conor D McGuinness",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Waterford",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Conor-D-McGuinness.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "conor-sheehan",
+    "fullName": "Conor Sheehan",
+    "partyId": "labour",
+    "level": "national",
+    "constituency": "Limerick City",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Conor-Sheehan.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "cormac-devlin",
+    "fullName": "Cormac Devlin",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Dún Laoghaire",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Cormac-Devlin.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "danny-healy-rae",
+    "fullName": "Danny Healy-Rae",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Kerry",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Danny-Healy-Rae.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "dara-calleary",
+    "fullName": "Dara Calleary",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Mayo",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-06-02",
+        "to": null,
+        "role": "Minister for Rural and Community Development and the Gaeltacht",
+        "bodyId": "dept-rural"
+      },
+      {
+        "from": "2025-06-02",
+        "to": null,
+        "role": "Minister for Social Protection",
+        "bodyId": "dept-social"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Dara-Calleary.D.2007-06-14",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "darragh-obrien",
+    "fullName": "Darragh O'Brien",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Dublin Fingal East",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-06-02",
+        "to": null,
+        "role": "Minister for Climate, Energy and the Environment",
+        "bodyId": "dept-environment"
+      },
+      {
+        "from": "2025-06-02",
+        "to": null,
+        "role": "Minister for Transport",
+        "bodyId": "dept-transport"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Darragh-O'Brien.D.2007-06-14",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "darren-orourke",
+    "fullName": "Darren O'Rourke",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Meath East",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Darren-O'Rourke.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "david-cullinane",
+    "fullName": "David Cullinane",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Waterford",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/David-Cullinane.S.2011-05-25",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "david-maxwell",
+    "fullName": "David Maxwell",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Cavan-Monaghan",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/David-Maxwell.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "denise-mitchell",
+    "fullName": "Denise Mitchell",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Dublin Bay North",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Denise-Mitchell.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "dessie-ellis",
+    "fullName": "Dessie Ellis",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Dublin North-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Dessie-Ellis.D.2011-03-09",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "donna-mcgettigan",
+    "fullName": "Donna McGettigan",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Clare",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Donna-McGettigan.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "donnchadh-o-laoghaire",
+    "fullName": "Donnchadh Ó Laoghaire",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Cork South-Central",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Donnchadh-Ó-Laoghaire.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "duncan-smith",
+    "fullName": "Duncan Smith",
+    "partyId": "labour",
+    "level": "national",
+    "constituency": "Dublin Fingal East",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Duncan-Smith.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "eamon-scanlon",
+    "fullName": "Eamon Scanlon",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Sligo-Leitrim",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Eamon-Scanlon.S.2002-09-12",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "edward-timmins",
+    "fullName": "Edward Timmins",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Wicklow",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Edward-Timmins.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "emer-currie",
+    "fullName": "Emer Currie",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Dublin West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Emer-Currie.S.2020-06-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "emer-higgins",
+    "fullName": "Emer Higgins",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Dublin Mid-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-11-19",
+        "to": null,
+        "role": "Minister of State at the Department of Children, Disability and Equality",
+        "bodyId": "dept-children"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Emer-Higgins.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "eoghan-kenny",
+    "fullName": "Eoghan Kenny",
+    "partyId": "labour",
+    "level": "national",
+    "constituency": "Cork North-Central",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Eoghan-Kenny.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "eoin-hayes",
+    "fullName": "Eoin Hayes",
+    "partyId": "social-democrats",
+    "level": "national",
+    "constituency": "Dublin Bay South",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Eoin-Hayes.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "eoin-o-broin",
+    "fullName": "Eoin Ó Broin",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Dublin Mid-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Eoin-Ó-Broin.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "erin-mcgreehan",
+    "fullName": "Erin McGreehan",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Louth",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Erin-McGreehan.S.2020-06-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "fionntan-o-suilleabhain",
+    "fullName": "Fionntán Ó Súilleabháin",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Wicklow-Wexford",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Fionntán-Ó-Súilleabháin.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "frankie-feighan",
+    "fullName": "Frankie Feighan",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Sligo-Leitrim",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-11-19",
+        "to": null,
+        "role": "Minister of State at the Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation",
+        "bodyId": "dept-expenditure"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Frank-Feighan.S.2002-09-12",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "gary-gannon",
+    "fullName": "Gary Gannon",
+    "partyId": "social-democrats",
+    "level": "national",
+    "constituency": "Dublin Central",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Gary-Gannon.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "ged-nash",
+    "fullName": "Ged Nash",
+    "partyId": "labour",
+    "level": "national",
+    "constituency": "Louth",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Gerald-Nash.D.2011-03-09",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "george-lawlor",
+    "fullName": "George Lawlor",
+    "partyId": "labour",
+    "level": "national",
+    "constituency": "Wexford",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/George-Lawlor.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "gillian-toole",
+    "fullName": "Gillian Toole",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Meath East",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Gillian-Toole.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "grace-boland",
+    "fullName": "Grace Boland",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Dublin Fingal West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Grace-Boland.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "helen-mcentee",
+    "fullName": "Helen McEntee",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Meath East",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-11-18",
+        "to": null,
+        "role": "Minister for Defence",
+        "bodyId": "dept-defence"
+      },
+      {
+        "from": "2025-11-18",
+        "to": null,
+        "role": "Minister for Foreign Affairs and Trade",
+        "bodyId": "dept-foreign"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Helen-McEntee.D.2013-03-27",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "hildegarde-naughton",
+    "fullName": "Hildegarde Naughton",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Galway West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-11-18",
+        "to": null,
+        "role": "Minister for Education and Youth",
+        "bodyId": "dept-education"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Hildegarde-Naughton.S.2013-07-19",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "holly-cairns",
+    "fullName": "Holly Cairns",
+    "partyId": "social-democrats",
+    "level": "national",
+    "constituency": "Cork South-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Holly-Cairns.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "ivana-bacik",
+    "fullName": "Ivana Bacik",
+    "partyId": "labour",
+    "level": "national",
+    "constituency": "Dublin Bay South",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Ivana-Bacik.S.2007-07-23",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "jack-chambers",
+    "fullName": "Jack Chambers",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Dublin West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-06-05",
+        "to": null,
+        "role": "Minister for Public Expenditure, Infrastructure, Public Service Reform and Digitalisation",
+        "bodyId": "dept-expenditure"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Jack-Chambers.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "james-browne",
+    "fullName": "James Browne",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Wexford",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-01-23",
+        "to": null,
+        "role": "Minister for Housing, Local Government and Heritage",
+        "bodyId": "dept-housing"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/James-Browne.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "james-geoghegan",
+    "fullName": "James Geoghegan",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Dublin Bay South",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/James-Geoghegan.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "james-lawless",
+    "fullName": "James Lawless",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Kildare North",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-01-23",
+        "to": null,
+        "role": "Minister for Further and Higher Education, Research, Innovation and Science",
+        "bodyId": "dept-further"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/James-Lawless.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "james-oconnor",
+    "fullName": "James O'Connor",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Cork East",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/James-O'Connor.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "jen-cummins",
+    "fullName": "Jen Cummins",
+    "partyId": "social-democrats",
+    "level": "national",
+    "constituency": "Dublin South-Central",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Jen-Cummins.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "jennifer-carroll-macneill",
+    "fullName": "Jennifer Carroll MacNeill",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Dún Laoghaire",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-01-23",
+        "to": null,
+        "role": "Minister for Health",
+        "bodyId": "dept-health"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Jennifer-Carroll-MacNeill.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "jennifer-murnane-oconnor",
+    "fullName": "Jennifer Murnane O'Connor",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Carlow-Kilkenny",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Minister of State at the Department of Health",
+        "bodyId": "dept-health"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Jennifer-Murnane-O'Connor.S.2016-04-25",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "jennifer-whitmore",
+    "fullName": "Jennifer Whitmore",
+    "partyId": "social-democrats",
+    "level": "national",
+    "constituency": "Wicklow",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Jennifer-Whitmore.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "jerry-buttimer",
+    "fullName": "Jerry Buttimer",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Cork South-Central",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-06-02",
+        "to": null,
+        "role": "Minister of State at the Department of Rural and Community Development and the Gaeltacht and at the Department of Transport",
+        "bodyId": "dept-rural"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Jerry-Buttimer.S.2007-07-23",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "jim-ocallaghan",
+    "fullName": "Jim O'Callaghan",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Dublin Bay South",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-06-05",
+        "to": null,
+        "role": "Minister for Justice, Home Affairs and Migration",
+        "bodyId": "dept-justice"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Jim-O'Callaghan.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "joanna-byrne",
+    "fullName": "Joanna Byrne",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Louth",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Joanna-Byrne.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "joe-cooney",
+    "fullName": "Joe Cooney",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Clare",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Joe-Cooney.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "joe-neville",
+    "fullName": "Joe Neville",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Kildare North",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Joe-Neville.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "john-brady",
+    "fullName": "John Brady",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Wicklow",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/John-Brady.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "john-clendennen",
+    "fullName": "John Clendennen",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Offaly",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/John-Clendennen.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "john-connolly",
+    "fullName": "John Connolly",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Galway West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/John-Connolly.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "john-cummins",
+    "fullName": "John Cummins",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Waterford",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Minister of State at the Department of Housing, Local Government and Heritage",
+        "bodyId": "dept-housing"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/John-Cummins.S.2020-03-30",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "john-lahart",
+    "fullName": "John Lahart",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Dublin South-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/John-Lahart.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "john-mcguinness",
+    "fullName": "John McGuinness",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Carlow-Kilkenny",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-02-19",
+        "to": null,
+        "role": "Leas-Cheann Comhairle",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/John-McGuinness.D.1997-06-26",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "john-paul-oshea",
+    "fullName": "John Paul O'Shea",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Cork North-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/John-Paul-O'Shea.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "johnny-guirke",
+    "fullName": "Johnny Guirke",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Meath West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Johnny-Guirke.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "johnny-mythen",
+    "fullName": "Johnny Mythen",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Wexford",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Johnny-Mythen.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "keira-keogh",
+    "fullName": "Keira Keogh",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Mayo",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Keira-Keogh.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "ken-oflynn",
+    "fullName": "Ken O'Flynn",
+    "partyId": "independent-ireland",
+    "level": "national",
+    "constituency": "Cork North-Central",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Ken-O'Flynn.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "kevin-boxer-moran",
+    "fullName": "Kevin Boxer Moran",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Longford-Westmeath",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-06-05",
+        "to": null,
+        "role": "Minister of State at the Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation",
+        "bodyId": "dept-expenditure"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Kevin-Boxer-Moran.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "kieran-odonnell",
+    "fullName": "Kieran O'Donnell",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Limerick City",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Minister of State at the Department of Health and at the Department of Housing, Local Government and Heritage",
+        "bodyId": "dept-housing"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Kieran-O'Donnell.D.2007-06-14",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "liam-quaide",
+    "fullName": "Liam Quaide",
+    "partyId": "social-democrats",
+    "level": "national",
+    "constituency": "Cork East",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Liam-Quaide.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "louis-ohara",
+    "fullName": "Louis O'Hara",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Galway East",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Louis-O'Hara.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "louise-oreilly",
+    "fullName": "Louise O'Reilly",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Dublin Fingal West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Louise-O'Reilly.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "maeve-oconnell",
+    "fullName": "Maeve O'Connell",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Dublin Rathdown",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Maeve-O'Connell.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "maire-devine",
+    "fullName": "Máire Devine",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Dublin South-Central",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Máire-Devine.S.2016-04-25",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mairead-farrell",
+    "fullName": "Mairéad Farrell",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Galway West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Mairéad-Farrell.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "malcolm-byrne",
+    "fullName": "Malcolm Byrne",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Wicklow-Wexford",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Malcolm-Byrne.D.2019-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "marian-harkin",
+    "fullName": "Marian Harkin",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Sligo-Leitrim",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-02-25",
+        "to": null,
+        "role": "Minister of State at the Department of Further and Higher Education, Research, Innovation and Science",
+        "bodyId": "dept-further"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Marian-Harkin.D.2002-06-06",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "marie-sherlock",
+    "fullName": "Marie Sherlock",
+    "partyId": "labour",
+    "level": "national",
+    "constituency": "Dublin Central",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Marie-Sherlock.S.2020-03-30",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mark-wall",
+    "fullName": "Mark Wall",
+    "partyId": "labour",
+    "level": "national",
+    "constituency": "Kildare South",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Mark-Wall.S.2020-03-30",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mark-ward",
+    "fullName": "Mark Ward",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Dublin Mid-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Mark-Ward.D.2019-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "martin-daly",
+    "fullName": "Martin Daly",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Roscommon-Galway",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Martin-Daly.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "martin-heydon",
+    "fullName": "Martin Heydon",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Kildare South",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-01-23",
+        "to": null,
+        "role": "Minister for Agriculture, Food and the Marine",
+        "bodyId": "dept-agriculture"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Martin-Heydon.D.2011-03-09",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "martin-kenny",
+    "fullName": "Martin Kenny",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Sligo-Leitrim",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Martin-Kenny.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mary-butler",
+    "fullName": "Mary Butler",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Waterford",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-01-23",
+        "to": null,
+        "role": "Minister of State at the Department of the Taoiseach with special responsibility as Government Chief Whip; and the Department of Health with responsibility for Mental Health",
+        "bodyId": "dept-taoiseach"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Mary-Butler.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mary-lou-mcdonald",
+    "fullName": "Mary Lou McDonald",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Dublin Central",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Mary-Lou-McDonald.D.2011-03-09",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "matt-carthy",
+    "fullName": "Matt Carthy",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Cavan-Monaghan",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Matt-Carthy.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mattie-mcgrath",
+    "fullName": "Mattie McGrath",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Tipperary South",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Mattie-McGrath.D.2007-06-14",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "maurice-quinlivan",
+    "fullName": "Maurice Quinlivan",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Limerick City",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Maurice-Quinlivan.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "michael-cahill",
+    "fullName": "Michael Cahill",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Kerry",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Michael-Cahill.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "michael-collins",
+    "fullName": "Michael Collins",
+    "partyId": "independent-ireland",
+    "level": "national",
+    "constituency": "Cork South-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Michael-Collins.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "michael-fitzmaurice",
+    "fullName": "Michael Fitzmaurice",
+    "partyId": "independent-ireland",
+    "level": "national",
+    "constituency": "Roscommon-Galway",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Michael-Fitzmaurice.D.2014-10-10",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "michael-healy-rae",
+    "fullName": "Michael Healy-Rae",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Kerry",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Michael-Healy-Rae.D.2011-03-09",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "michael-lowry",
+    "fullName": "Michael Lowry",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Tipperary North",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Michael-Lowry.D.1987-03-10",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "michael-moynihan",
+    "fullName": "Michael Moynihan",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Cork North-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-05-02",
+        "to": null,
+        "role": "Minister of State at the Department of Education and Youth",
+        "bodyId": "dept-education"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Michael-Moynihan.D.1997-06-26",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "michael-murphy",
+    "fullName": "Michael Murphy",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Tipperary South",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Michael-Murphy.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "micheal-carrigy",
+    "fullName": "Micheál Carrigy",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Longford-Westmeath",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Micheál-Carrigy.S.2020-03-30",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "micheal-martin",
+    "fullName": "Micheál Martin",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Cork South-Central",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-01-23",
+        "to": null,
+        "role": "Taoiseach",
+        "bodyId": "taoiseach"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Micheál-Martin.D.1989-06-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "naoise-o-cearuil",
+    "fullName": "Naoise Ó Cearúil",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Kildare North",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Naoise-Ó-Cearúil.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "naoise-o-muiri",
+    "fullName": "Naoise Ó Muirí",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Dublin Bay North",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Naoise-Ó-Muirí.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "natasha-newsome-drennan",
+    "fullName": "Natasha Newsome Drennan",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Carlow-Kilkenny",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Natasha-Newsome-Drennan.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "neale-richmond",
+    "fullName": "Neale Richmond",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Dublin Rathdown",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-03-26",
+        "to": null,
+        "role": "Minister of State at the Department of Foreign Affairs and Trade",
+        "bodyId": "dept-foreign"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Neale-Richmond.S.2016-04-25",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "niall-collins",
+    "fullName": "Niall Collins",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Limerick County",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-06-05",
+        "to": null,
+        "role": "Minister of State at the Department of Justice, Home Affairs and Migration",
+        "bodyId": "dept-justice"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Niall-Collins.D.2007-06-14",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "niamh-smyth",
+    "fullName": "Niamh Smyth",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Cavan-Monaghan",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-06-02",
+        "to": null,
+        "role": "Minister of State at the Department of Enterprise, Tourism and Employment",
+        "bodyId": "dept-enterprise"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Niamh-Smyth.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "noel-grealish",
+    "fullName": "Noel Grealish",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Galway West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-01-23",
+        "to": null,
+        "role": "Minister of State at the Department of Agriculture, Food and the Marine",
+        "bodyId": "dept-agriculture"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Noel-Grealish.D.2002-06-06",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "noel-mccarthy",
+    "fullName": "Noel McCarthy",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Cork East",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Noel-McCarthy.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "norma-foley",
+    "fullName": "Norma Foley",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Kerry",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-05-02",
+        "to": null,
+        "role": "Minister for Children, Disability and Equality",
+        "bodyId": "dept-children"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Norma-Foley.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "pa-daly",
+    "fullName": "Pa Daly",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Kerry",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Pa-Daly.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "padraig-mac-lochlainn",
+    "fullName": "Pádraig Mac Lochlainn",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Donegal",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Pádraig-MacLochlainn.D.2011-03-09",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "padraig-osullivan",
+    "fullName": "Pádraig O'Sullivan",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Cork North-Central",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Pádraig-O'Sullivan.D.2019-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "padraig-rice",
+    "fullName": "Pádraig Rice",
+    "partyId": "social-democrats",
+    "level": "national",
+    "constituency": "Cork South-Central",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Pádraig-Rice.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "pat-buckley",
+    "fullName": "Pat Buckley",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Cork East",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Pat-Buckley.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "pat-the-cope-gallagher",
+    "fullName": "Pat the Cope Gallagher",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Donegal",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Pat-the-Cope-Gallagher.D.1981-06-30",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "patrick-odonovan",
+    "fullName": "Patrick O'Donovan",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Limerick County",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-06-02",
+        "to": null,
+        "role": "Minister for Culture, Communications and Sport",
+        "bodyId": "dept-environment"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Patrick-O'Donovan.D.2011-03-09",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "paul-donnelly",
+    "fullName": "Paul Donnelly",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Dublin West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Paul-Donnelly.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "paul-lawless",
+    "fullName": "Paul Lawless",
+    "partyId": "aontu",
+    "level": "national",
+    "constituency": "Mayo",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Paul-Lawless.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "paul-mcauliffe",
+    "fullName": "Paul McAuliffe",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Dublin North-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Paul-McAuliffe.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "paul-murphy",
+    "fullName": "Paul Murphy",
+    "partyId": "people-before-profit-solidarity",
+    "level": "national",
+    "constituency": "Dublin South-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Paul-Murphy.D.2014-10-10",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "paul-nicholas-gogarty",
+    "fullName": "Paul Nicholas Gogarty",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Dublin Mid-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Paul-Nicholas-Gogarty.D.2002-06-06",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "paula-butterly",
+    "fullName": "Paula Butterly",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Louth",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Paula-Butterly.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "peadar-toibin",
+    "fullName": "Peadar Tóibín",
+    "partyId": "aontu",
+    "level": "national",
+    "constituency": "Meath West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Peadar-Tóibín.D.2011-03-09",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "pearse-doherty",
+    "fullName": "Pearse Doherty",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Donegal",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Pearse-Doherty.S.2007-07-23",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "peter-burke",
+    "fullName": "Peter Burke",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Longford-Westmeath",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-06-02",
+        "to": null,
+        "role": "Minister for Enterprise, Tourism and Employment",
+        "bodyId": "dept-enterprise"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Peter-Burke.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "peter-chap-cleere",
+    "fullName": "Peter 'Chap' Cleere",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Carlow-Kilkenny",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Peter-'Chap'-Cleere.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "peter-roche",
+    "fullName": "Peter Roche",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Galway East",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Peter-Roche.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "reada-cronin",
+    "fullName": "Réada Cronin",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Kildare North",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Réada-Cronin.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "richard-boyd-barrett",
+    "fullName": "Richard Boyd Barrett",
+    "partyId": "people-before-profit-solidarity",
+    "level": "national",
+    "constituency": "Dún Laoghaire",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Richard-Boyd-Barrett.D.2011-03-09",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "richard-odonoghue",
+    "fullName": "Richard O'Donoghue",
+    "partyId": "independent-ireland",
+    "level": "national",
+    "constituency": "Limerick County",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Richard-O'Donoghue.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "robert-odonoghue",
+    "fullName": "Robert O'Donoghue",
+    "partyId": "labour",
+    "level": "national",
+    "constituency": "Dublin Fingal West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Robert-O'Donoghue.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "robert-troy",
+    "fullName": "Robert Troy",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Longford-Westmeath",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Minister of State at the Department of Finance",
+        "bodyId": "dept-finance"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Robert-Troy.D.2011-03-09",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "roderic-ogorman",
+    "fullName": "Roderic O'Gorman",
+    "partyId": "green-party",
+    "level": "national",
+    "constituency": "Dublin West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Roderic-O'Gorman.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "rory-hearne",
+    "fullName": "Rory Hearne",
+    "partyId": "social-democrats",
+    "level": "national",
+    "constituency": "Dublin North-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Rory-Hearne.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "rose-conway-walsh",
+    "fullName": "Rose Conway-Walsh",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Mayo",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Rose-Conway-Walsh.S.2016-04-25",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "ruairi-o-murchu",
+    "fullName": "Ruairí Ó Murchú",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Louth",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Ruairí-Ó-Murchú.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "ruth-coppinger",
+    "fullName": "Ruth Coppinger",
+    "partyId": "people-before-profit-solidarity",
+    "level": "national",
+    "constituency": "Dublin West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Ruth-Coppinger.D.2014-05-23",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "ryan-omeara",
+    "fullName": "Ryan O'Meara",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Tipperary North",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Ryan-O'Meara.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "seamus-healy",
+    "fullName": "Seamus Healy",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Tipperary South",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Seamus-Healy.D.2000-06-22",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "seamus-mcgrath",
+    "fullName": "Séamus McGrath",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Cork South-Central",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Séamus-McGrath.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "sean-canney",
+    "fullName": "Seán Canney",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Galway East",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-01-23",
+        "to": null,
+        "role": "Minister of State at the Department of Transport",
+        "bodyId": "dept-transport"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Seán-Canney.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "sean-crowe",
+    "fullName": "Seán Crowe",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Dublin South-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Seán-Crowe.D.2002-06-06",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "sean-fleming",
+    "fullName": "Sean Fleming",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Laois",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Seán-Fleming.D.1997-06-26",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "sean-o-fearghail",
+    "fullName": "Seán Ó Fearghaíl",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Kildare South",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Seán-Ó-Fearghaíl.S.2000-06-09",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "shane-moynihan",
+    "fullName": "Shane Moynihan",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Dublin Mid-West",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Shane-Moynihan.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "shay-brennan",
+    "fullName": "Shay Brennan",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Dublin Rathdown",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Shay-Brennan.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "shonagh-ni-raghallaigh",
+    "fullName": "Shónagh Ní Raghallaigh",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Kildare South",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Shónagh-Ní-Raghallaigh.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "simon-harris",
+    "fullName": "Simon Harris",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Wicklow",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-11-18",
+        "to": null,
+        "role": "Minister for Finance",
+        "bodyId": "dept-finance"
+      },
+      {
+        "from": "2025-01-23",
+        "to": null,
+        "role": "Tánaiste",
+        "bodyId": "tanaiste"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Simon-Harris.D.2011-03-09",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/organisation-information/0e7f5-the-tanaiste/",
+        "title": "The Tánaiste",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "sinead-gibney",
+    "fullName": "Sinéad Gibney",
+    "partyId": "social-democrats",
+    "level": "national",
+    "constituency": "Dublin Rathdown",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Sinéad-Gibney.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "sorca-clarke",
+    "fullName": "Sorca Clarke",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Longford-Westmeath",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Sorca-Clarke.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "thomas-byrne",
+    "fullName": "Thomas Byrne",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Meath East",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-03-26",
+        "to": null,
+        "role": "Minister of State at the Department of the Taoiseach, the Department of Foreign Affairs and Trade and at the Department of Defence",
+        "bodyId": "dept-foreign"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Thomas-Byrne.D.2007-06-14",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "thomas-gould",
+    "fullName": "Thomas Gould",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Cork North-Central",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Thomas-Gould.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "timmy-dooley",
+    "fullName": "Timmy Dooley",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Clare",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2025-06-02",
+        "to": null,
+        "role": "Minister of State at the Department of Agriculture, Food and the Marine and at the Department of Climate, Energy and the Environment",
+        "bodyId": "dept-agriculture"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Timmy-Dooley.S.2002-09-12",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "tom-brabazon",
+    "fullName": "Tom Brabazon",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Dublin Bay North",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Tom-Brabazon.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "tony-mccormack",
+    "fullName": "Tony McCormack",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Offaly",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Tony-McCormack.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "verona-murphy",
+    "fullName": "Verona Murphy",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Wexford",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      },
+      {
+        "from": "2024-12-18",
+        "to": null,
+        "role": "Ceann Comhairle",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Verona-Murphy.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "william-aird",
+    "fullName": "William Aird",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Laois",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/William-Aird.D.2024-11-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "willie-odea",
+    "fullName": "Willie O'Dea",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Limerick City",
+    "terms": [
+      {
+        "from": "2024-11-29",
+        "to": null,
+        "role": "Teachta Dála",
+        "bodyId": "dail"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Willie-O'Dea.D.1982-03-09",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "aidan-davitt",
+    "fullName": "Aidan Davitt",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Industrial and Commercial Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Aidan-Davitt.S.2016-04-25",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "alice-mary-higgins",
+    "fullName": "Alice-Mary Higgins",
+    "partyId": null,
+    "level": "national",
+    "constituency": "National University of Ireland",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Alice-Mary-Higgins.S.2016-04-25",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "alison-comyn",
+    "fullName": "Alison Comyn",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Nominated by the Taoiseach",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Alison-Comyn.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "anne-rabbitte",
+    "fullName": "Anne Rabbitte",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Nominated by the Taoiseach",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Anne-Rabbitte.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "aubrey-mccarthy",
+    "fullName": "Aubrey McCarthy",
+    "partyId": null,
+    "level": "national",
+    "constituency": "University of Dublin",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Aubrey-McCarthy.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "cathal-byrne",
+    "fullName": "Cathal Byrne",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Cultural and Educational Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Cathal-Byrne.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "chris-andrews",
+    "fullName": "Chris Andrews",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Labour Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Chris-Andrews.D.2007-06-14",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "conor-murphy",
+    "fullName": "Conor Murphy",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Industrial and Commercial Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Conor-Murphy.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "dee-ryan",
+    "fullName": "Dee Ryan",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Nominated by the Taoiseach",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Dee-Ryan.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "diarmuid-wilson",
+    "fullName": "Diarmuid Wilson",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Administrative Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Diarmuid-Wilson.S.2002-09-12",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "eileen-flynn",
+    "fullName": "Eileen Flynn",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Administrative Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Eileen-Flynn.S.2020-06-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "eileen-lynch",
+    "fullName": "Eileen Lynch",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Agricultural Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Eileen-Lynch.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "evanne-ni-chuilinn",
+    "fullName": "Evanne Ní Chuilinn",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Nominated by the Taoiseach",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Evanne-Ní-Chuilinn.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "fiona-oloughlin",
+    "fullName": "Fiona O'Loughlin",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Administrative Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Fiona-O'Loughlin.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "frances-black",
+    "fullName": "Frances Black",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Industrial and Commercial Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Frances-Black.S.2016-04-25",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "gareth-scahill",
+    "fullName": "Gareth Scahill",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Nominated by the Taoiseach",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Gareth-Scahill.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "garret-ahearn",
+    "fullName": "Garret Ahearn",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Administrative Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Garret-Ahearn.S.2020-03-30",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "garret-kelleher",
+    "fullName": "Garret Kelleher",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Industrial and Commercial Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Garret-Kelleher.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "gerard-p-craughwell",
+    "fullName": "Gerard P. Craughwell",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Labour Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Gerard-P-Craughwell.S.2014-10-10",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "imelda-goldsboro",
+    "fullName": "Imelda Goldsboro",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Nominated by the Taoiseach",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Imelda-Goldsboro.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "joanne-collins",
+    "fullName": "Joanne Collins",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Agricultural Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Joanne-Collins.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "joe-conway",
+    "fullName": "Joe Conway",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Cultural and Educational Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Joe-Conway.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "joe-flaherty",
+    "fullName": "Joe Flaherty",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Nominated by the Taoiseach",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Joe-Flaherty.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "joe-oreilly",
+    "fullName": "Joe O'Reilly",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Labour Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Joe-O'Reilly.S.1989-10-01",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "laura-harmon",
+    "fullName": "Laura Harmon",
+    "partyId": "labour",
+    "level": "national",
+    "constituency": "Industrial and Commercial Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Laura-Harmon.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "linda-nelson-murray",
+    "fullName": "Linda Nelson Murray",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Industrial and Commercial Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Linda-Nelson-Murray.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "lorraine-clifford-lee",
+    "fullName": "Lorraine Clifford-Lee",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Nominated by the Taoiseach",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Lorraine-Clifford-Lee.S.2016-04-25",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "lynn-ruane",
+    "fullName": "Lynn Ruane",
+    "partyId": null,
+    "level": "national",
+    "constituency": "University of Dublin",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Lynn-Ruane.S.2016-04-25",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "malcolm-noonan",
+    "fullName": "Malcolm Noonan",
+    "partyId": "green-party",
+    "level": "national",
+    "constituency": "Agricultural Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Malcolm-Noonan.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "manus-boyle",
+    "fullName": "Manus Boyle",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Nominated by the Taoiseach",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Manus-Boyle.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "margaret-murphy-omahony",
+    "fullName": "Margaret Murphy O'Mahony",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Labour Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Margaret-Murphy-O'Mahony.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "maria-byrne",
+    "fullName": "Maria Byrne",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Agricultural Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Maria-Byrne.S.2016-04-25",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "maria-mccormack",
+    "fullName": "Maria McCormack",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Labour Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Maria-McCormack.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mark-daly",
+    "fullName": "Mark Daly",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Administrative Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      },
+      {
+        "from": "2025-02-12",
+        "to": null,
+        "role": "Cathaoirleach",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Mark-Daly.S.2007-07-23",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mark-duffy",
+    "fullName": "Mark Duffy",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Labour Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Mark-Duffy.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "martin-conway",
+    "fullName": "Martin Conway",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Administrative Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Martin-Conway.S.2011-05-25",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mary-fitzpatrick",
+    "fullName": "Mary Fitzpatrick",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Industrial and Commercial Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Mary-Fitzpatrick.S.2020-06-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "michael-mcdowell",
+    "fullName": "Michael McDowell",
+    "partyId": null,
+    "level": "national",
+    "constituency": "National University of Ireland",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Michael-McDowell.D.1987-03-10",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "mike-kennelly",
+    "fullName": "Mike Kennelly",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Labour Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Mike-Kennelly.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "nessa-cosgrove",
+    "fullName": "Nessa Cosgrove",
+    "partyId": "labour",
+    "level": "national",
+    "constituency": "Labour Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Nessa-Cosgrove.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "niall-blaney",
+    "fullName": "Niall Blaney",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Agricultural Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Niall-Blaney.D.2002-06-06",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "nicole-ryan",
+    "fullName": "Nicole Ryan",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Administrative Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Nicole-Ryan.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "nikki-bradley",
+    "fullName": "Nikki Bradley",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Nominated by the Taoiseach",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Nikki-Bradley.S.2024-07-10",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "noel-odonovan",
+    "fullName": "Noel O'Donovan",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Nominated by the Taoiseach",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Noel-O'Donovan.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "ollie-crowe",
+    "fullName": "Ollie Crowe",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Industrial and Commercial Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Ollie-Crowe.S.2020-03-30",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "paraic-brady",
+    "fullName": "Paraic Brady",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Agricultural Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Paraic-Brady.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "pat-casey",
+    "fullName": "Pat Casey",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Labour Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Pat-Casey.D.2016-10-03",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "patricia-stephenson",
+    "fullName": "Patricia Stephenson",
+    "partyId": "social-democrats",
+    "level": "national",
+    "constituency": "Labour Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Patricia-Stephenson.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "paul-daly",
+    "fullName": "Paul Daly",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Agricultural Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Paul-Daly.S.2016-04-25",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "pauline-tully",
+    "fullName": "Pauline Tully",
+    "partyId": "sinn-fein",
+    "level": "national",
+    "constituency": "Cultural and Educational Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Pauline-Tully.D.2020-02-08",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "pj-murphy",
+    "fullName": "PJ Murphy",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Agricultural Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/PJ-Murphy.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "robbie-gallagher",
+    "fullName": "Robbie Gallagher",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Labour Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Robbie-Gallagher.S.2016-04-25",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "ronan-mullen",
+    "fullName": "Rónán Mullen",
+    "partyId": null,
+    "level": "national",
+    "constituency": "National University of Ireland",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Rónán-Mullen.S.2007-07-23",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "sarah-oreilly",
+    "fullName": "Sarah O'Reilly",
+    "partyId": "aontu",
+    "level": "national",
+    "constituency": "Agricultural Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Sarah-O'Reilly.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "sean-kyne",
+    "fullName": "Seán Kyne",
+    "partyId": "fine-gael",
+    "level": "national",
+    "constituency": "Cultural and Educational Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Seán-Kyne.D.2011-03-09",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "shane-curley",
+    "fullName": "Shane Curley",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Cultural and Educational Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Shane-Curley.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "sharon-keogan",
+    "fullName": "Sharon Keogan",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Industrial and Commercial Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Sharon-Keogan.S.2020-03-30",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "teresa-costello",
+    "fullName": "Teresa Costello",
+    "partyId": "fianna-fail",
+    "level": "national",
+    "constituency": "Agricultural Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Teresa-Costello.S.2025-01-29",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "tom-clonan",
+    "fullName": "Tom Clonan",
+    "partyId": null,
+    "level": "national",
+    "constituency": "University of Dublin",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Tom-Clonan.S.2022-04-04",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "victor-boyhan",
+    "fullName": "Victor Boyhan",
+    "partyId": null,
+    "level": "national",
+    "constituency": "Agricultural Panel",
+    "terms": [
+      {
+        "from": "2025-01-29",
+        "to": null,
+        "role": "Senator",
+        "bodyId": "seanad"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/members/member/Victor-Boyhan.S.2016-04-25",
+        "title": "Members of the Oireachtas",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "barry-andrews",
+    "fullName": "Barry Andrews",
+    "partyId": "fianna-fail",
+    "level": "eu",
+    "constituency": "Dublin",
+    "terms": [
+      {
+        "from": "2024-07-16",
+        "to": null,
+        "role": "Member of the European Parliament",
+        "bodyId": "ie-root"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.europarl.europa.eu/meps/en/197654",
+        "title": "Barry Andrews — Member of the European Parliament",
+        "publisher": "European Parliament",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "regina-doherty",
+    "fullName": "Regina Doherty",
+    "partyId": "fine-gael",
+    "level": "eu",
+    "constituency": "Dublin",
+    "terms": [
+      {
+        "from": "2024-07-16",
+        "to": null,
+        "role": "Member of the European Parliament",
+        "bodyId": "ie-root"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.europarl.europa.eu/meps/en/256897",
+        "title": "Regina Doherty — Member of the European Parliament",
+        "publisher": "European Parliament",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "lynn-boylan",
+    "fullName": "Lynn Boylan",
+    "partyId": "sinn-fein",
+    "level": "eu",
+    "constituency": "Dublin",
+    "terms": [
+      {
+        "from": "2024-07-16",
+        "to": null,
+        "role": "Member of the European Parliament",
+        "bodyId": "ie-root"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.europarl.europa.eu/meps/en/124985",
+        "title": "Lynn Boylan — Member of the European Parliament",
+        "publisher": "European Parliament",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "aodhan-o-riordain",
+    "fullName": "Aodhán Ó Ríordáin",
+    "partyId": "labour",
+    "level": "eu",
+    "constituency": "Dublin",
+    "terms": [
+      {
+        "from": "2024-07-16",
+        "to": null,
+        "role": "Member of the European Parliament",
+        "bodyId": "ie-root"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.europarl.europa.eu/meps/en/256896",
+        "title": "Aodhán Ó Ríordáin — Member of the European Parliament",
+        "publisher": "European Parliament",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "luke-ming-flanagan",
+    "fullName": "Luke Ming Flanagan",
+    "partyId": null,
+    "level": "eu",
+    "constituency": "Midlands–North-West",
+    "terms": [
+      {
+        "from": "2024-07-16",
+        "to": null,
+        "role": "Member of the European Parliament",
+        "bodyId": "ie-root"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.europarl.europa.eu/meps/en/124981",
+        "title": "Luke Ming Flanagan — Member of the European Parliament",
+        "publisher": "European Parliament",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "barry-cowen",
+    "fullName": "Barry Cowen",
+    "partyId": "fianna-fail",
+    "level": "eu",
+    "constituency": "Midlands–North-West",
+    "terms": [
+      {
+        "from": "2024-07-16",
+        "to": null,
+        "role": "Member of the European Parliament",
+        "bodyId": "ie-root"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.europarl.europa.eu/meps/en/256895",
+        "title": "Barry Cowen — Member of the European Parliament",
+        "publisher": "European Parliament",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "nina-carberry",
+    "fullName": "Nina Carberry",
+    "partyId": "fine-gael",
+    "level": "eu",
+    "constituency": "Midlands–North-West",
+    "terms": [
+      {
+        "from": "2024-07-16",
+        "to": null,
+        "role": "Member of the European Parliament",
+        "bodyId": "ie-root"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.europarl.europa.eu/meps/en/256892",
+        "title": "Nina Carberry — Member of the European Parliament",
+        "publisher": "European Parliament",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "maria-walsh",
+    "fullName": "Maria Walsh",
+    "partyId": "fine-gael",
+    "level": "eu",
+    "constituency": "Midlands–North-West",
+    "terms": [
+      {
+        "from": "2024-07-16",
+        "to": null,
+        "role": "Member of the European Parliament",
+        "bodyId": "ie-root"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.europarl.europa.eu/meps/en/197870",
+        "title": "Maria Walsh — Member of the European Parliament",
+        "publisher": "European Parliament",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "ciaran-mullooly",
+    "fullName": "Ciaran Mullooly",
+    "partyId": "independent-ireland",
+    "level": "eu",
+    "constituency": "Midlands–North-West",
+    "terms": [
+      {
+        "from": "2024-07-16",
+        "to": null,
+        "role": "Member of the European Parliament",
+        "bodyId": "ie-root"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.europarl.europa.eu/meps/en/256894",
+        "title": "Ciaran Mullooly — Member of the European Parliament",
+        "publisher": "European Parliament",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "sean-kelly",
+    "fullName": "Seán Kelly",
+    "partyId": "fine-gael",
+    "level": "eu",
+    "constituency": "South",
+    "terms": [
+      {
+        "from": "2024-07-16",
+        "to": null,
+        "role": "Member of the European Parliament",
+        "bodyId": "ie-root"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.europarl.europa.eu/meps/en/96668",
+        "title": "Seán Kelly — Member of the European Parliament",
+        "publisher": "European Parliament",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "billy-kelleher",
+    "fullName": "Billy Kelleher",
+    "partyId": "fianna-fail",
+    "level": "eu",
+    "constituency": "South",
+    "terms": [
+      {
+        "from": "2024-07-16",
+        "to": null,
+        "role": "Member of the European Parliament",
+        "bodyId": "ie-root"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.europarl.europa.eu/meps/en/197663",
+        "title": "Billy Kelleher — Member of the European Parliament",
+        "publisher": "European Parliament",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "michael-mcnamara",
+    "fullName": "Michael McNamara",
+    "partyId": null,
+    "level": "eu",
+    "constituency": "South",
+    "terms": [
+      {
+        "from": "2024-07-16",
+        "to": null,
+        "role": "Member of the European Parliament",
+        "bodyId": "ie-root"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.europarl.europa.eu/meps/en/256893",
+        "title": "Michael McNamara — Member of the European Parliament",
+        "publisher": "European Parliament",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "cynthia-ni-mhurchu",
+    "fullName": "Cynthia Ní Mhurchú",
+    "partyId": "fianna-fail",
+    "level": "eu",
+    "constituency": "South",
+    "terms": [
+      {
+        "from": "2024-07-16",
+        "to": null,
+        "role": "Member of the European Parliament",
+        "bodyId": "ie-root"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.europarl.europa.eu/meps/en/256891",
+        "title": "Cynthia Ní Mhurchú — Member of the European Parliament",
+        "publisher": "European Parliament",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "kathleen-funchion",
+    "fullName": "Kathleen Funchion",
+    "partyId": "sinn-fein",
+    "level": "eu",
+    "constituency": "South",
+    "terms": [
+      {
+        "from": "2024-07-16",
+        "to": null,
+        "role": "Member of the European Parliament",
+        "bodyId": "ie-root"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.europarl.europa.eu/meps/en/256890",
+        "title": "Kathleen Funchion — Member of the European Parliament",
+        "publisher": "European Parliament",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "catherine-connolly",
+    "fullName": "Catherine Connolly",
+    "partyId": null,
+    "level": "constitutional",
+    "terms": [
+      {
+        "from": "2025-11-11",
+        "to": null,
+        "role": "President of Ireland",
+        "bodyId": "ie-root"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://president.ie/en/the-president",
+        "title": "The President of Ireland",
+        "publisher": "president.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ]
+  }
+]

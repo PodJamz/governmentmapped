@@ -1,0 +1,884 @@
+/**
+ * Validates the accountability sample data against the data model.
+ * Run: node scripts/validate-accountability-data.mjs
+ */
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const rootDir = path.join(__dirname, "..");
+const dataDir = path.join(rootDir, "data", "accountability");
+
+const errors = [];
+const fail = (msg) => errors.push(msg);
+
+function readJson(file) {
+  const full = path.join(dataDir, file);
+  try {
+    return JSON.parse(fs.readFileSync(full, "utf8"));
+  } catch (err) {
+    fail(`Cannot read/parse ${file}: ${err.message}`);
+    return null;
+  }
+}
+
+/** Reads an optional file: returns null without failing if it does not exist. */
+function readOptionalJson(file) {
+  const full = path.join(dataDir, file);
+  if (!fs.existsSync(full)) return null;
+  return readJson(file);
+}
+
+/** Collects every node id from the structural tree. */
+function collectBodyIds(node, set) {
+  set.add(node.id);
+  for (const child of node.children ?? []) collectBodyIds(child, set);
+}
+
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+function isIsoDate(v) {
+  return typeof v === "string" && ISO_DATE.test(v) && !Number.isNaN(Date.parse(v));
+}
+
+function checkSources(sources, where) {
+  if (!Array.isArray(sources) || sources.length === 0) {
+    fail(`${where}: must have at least one source`);
+    return;
+  }
+  sources.forEach((s, i) => {
+    const at = `${where}.sources[${i}]`;
+    if (!s || typeof s.url !== "string" || s.url.trim() === "") fail(`${at}: missing/empty url`);
+    if (!s || typeof s.title !== "string" || s.title.trim() === "") fail(`${at}: missing title`);
+    if (!s || typeof s.publisher !== "string" || s.publisher.trim() === "") fail(`${at}: missing publisher`);
+    if (!s || !isIsoDate(s.retrievedAt)) fail(`${at}: retrievedAt is not an ISO date`);
+    if (!s || !["high", "medium", "low"].includes(s.confidence)) fail(`${at}: invalid confidence`);
+  });
+}
+
+function requireString(obj, field, where) {
+  if (typeof obj[field] !== "string" || obj[field].trim() === "") {
+    fail(`${where}: missing required field "${field}"`);
+  }
+}
+
+// --- Load structural tree -------------------------------------------------
+const bodyIds = new Set();
+try {
+  const tree = JSON.parse(fs.readFileSync(path.join(rootDir, "data", "irish-public-sector.json"), "utf8"));
+  collectBodyIds(tree, bodyIds);
+} catch (err) {
+  fail(`Cannot read irish-public-sector.json: ${err.message}`);
+}
+
+const VALID_LEVELS = ["national", "local-authority", "eu", "constitutional"];
+const VALID_STATUS = [
+  "promised",
+  "in-progress",
+  "delivered",
+  "partially-delivered",
+  "broken",
+  "abandoned",
+  "stalled",
+];
+const VALID_ORIGIN = ["programme-for-government", "manifesto", "budget", "ministerial-statement"];
+// Controlled policy-area taxonomy; mirrors the PolicyArea type in
+// src/types/accountability.ts. See data/accountability/README.md for definitions.
+const VALID_POLICY_AREAS = [
+  "housing",
+  "health",
+  "mental-health",
+  "disability",
+  "children-and-youth",
+  "education",
+  "higher-education",
+  "climate-and-environment",
+  "energy",
+  "transport",
+  "justice-and-policing",
+  "migration",
+  "enterprise-and-employment",
+  "agriculture-and-marine",
+  "social-protection",
+  "finance-and-taxation",
+  "defence",
+  "rural-and-community",
+  "arts-culture-and-sport",
+  "foreign-affairs",
+  "public-service-reform",
+];
+const VALID_ID_SOURCES = [
+  "oireachtas",
+  "elections-ireland",
+  "gov-ie",
+  "european-parliament",
+  "local-authority",
+];
+
+/**
+ * Validates one set of party/officeholder/alias files (sample or production)
+ * with identical integrity rules. `label` prefixes every error message and
+ * `optional` skips silently when no file in the set exists.
+ */
+function validateOfficeholderSet(label, files, { optional = false } = {}) {
+  const parties = (optional ? readOptionalJson(files.parties) : readJson(files.parties)) ?? null;
+  const officeholders =
+    (optional ? readOptionalJson(files.officeholders) : readJson(files.officeholders)) ?? null;
+  if (optional && parties === null && officeholders === null) return null;
+
+  const partyList = Array.isArray(parties) ? parties : [];
+  const officeholderList = Array.isArray(officeholders) ? officeholders : [];
+  const partyIds = new Set(partyList.map((p) => p?.id));
+  const officeholderIds = new Set(officeholderList.map((o) => o?.id));
+
+  // --- Parties ---
+  const seenPartyIds = new Set();
+  partyList.forEach((p, i) => {
+    const where = `${label}.parties[${i}]`;
+    requireString(p, "id", where);
+    requireString(p, "name", where);
+    requireString(p, "abbreviation", where);
+    if (typeof p.colour !== "string" || !/^#[0-9A-Fa-f]{6}$/.test(p.colour)) {
+      fail(`${where}: colour must be a 6-digit hex string`);
+    }
+    if (p && typeof p.id === "string") {
+      if (seenPartyIds.has(p.id)) fail(`${where}: duplicate party id "${p.id}"`);
+      seenPartyIds.add(p.id);
+    }
+    if (p.currentLeaderId != null && !officeholderIds.has(p.currentLeaderId)) {
+      fail(`${where}: currentLeaderId "${p.currentLeaderId}" does not resolve to an officeholder`);
+    }
+  });
+
+  // --- Officeholders ---
+  const seenOfficeholderIds = new Set();
+  officeholderList.forEach((o, i) => {
+    const where = `${label}.officeholders[${i}] (${o?.id ?? "?"})`;
+    requireString(o, "id", where);
+    requireString(o, "fullName", where);
+    if (o && typeof o.id === "string") {
+      if (seenOfficeholderIds.has(o.id)) fail(`${where}: duplicate officeholder id "${o.id}"`);
+      seenOfficeholderIds.add(o.id);
+    }
+    if (o.partyId !== null && !partyIds.has(o.partyId)) {
+      fail(`${where}: partyId "${o.partyId}" does not resolve to a party`);
+    }
+    if (!VALID_LEVELS.includes(o.level)) fail(`${where}: invalid level "${o.level}"`);
+    if (!Array.isArray(o.terms) || o.terms.length === 0) {
+      fail(`${where}: must have at least one term`);
+    } else {
+      o.terms.forEach((t, ti) => {
+        const tw = `${where}.terms[${ti}]`;
+        if (!isIsoDate(t.from)) fail(`${tw}: "from" is not an ISO date`);
+        if (t.to !== null && !isIsoDate(t.to)) fail(`${tw}: "to" must be null or an ISO date`);
+        requireString(t, "role", tw);
+        if (!bodyIds.has(t.bodyId)) fail(`${tw}: bodyId "${t.bodyId}" not found in structural tree`);
+      });
+    }
+    checkSources(o.sources, where);
+  });
+
+  // --- Aliases (optional within a set) ---
+  const aliases = files.aliases ? readOptionalJson(files.aliases) : null;
+  if (aliases !== null) {
+    if (!Array.isArray(aliases)) {
+      fail(`${files.aliases}: must be a JSON array`);
+    } else {
+      const seenCanonical = new Set();
+      const seenExternal = new Set();
+      aliases.forEach((a, i) => {
+        const where = `${label}.aliases[${i}] (${a?.canonicalId ?? "?"})`;
+        requireString(a, "canonicalId", where);
+        if (a && typeof a.canonicalId === "string") {
+          if (!officeholderIds.has(a.canonicalId)) {
+            fail(`${where}: canonicalId does not resolve to an officeholder`);
+          }
+          if (seenCanonical.has(a.canonicalId)) {
+            fail(`${where}: duplicate canonicalId "${a.canonicalId}"`);
+          }
+          seenCanonical.add(a.canonicalId);
+        }
+        if (!Array.isArray(a?.externalIds) || a.externalIds.length === 0) {
+          fail(`${where}: must have at least one externalId`);
+        } else {
+          a.externalIds.forEach((e, ei) => {
+            const ew = `${where}.externalIds[${ei}]`;
+            if (!VALID_ID_SOURCES.includes(e?.source)) fail(`${ew}: invalid source "${e?.source}"`);
+            if (typeof e?.externalId !== "string" || e.externalId.trim() === "") {
+              fail(`${ew}: missing/empty externalId`);
+            }
+            if (typeof e?.sourceUrl !== "string" || e.sourceUrl.trim() === "") {
+              fail(`${ew}: missing/empty sourceUrl`);
+            }
+            const key = `${e?.source}|${e?.externalId}`;
+            if (seenExternal.has(key)) {
+              fail(`${ew}: duplicate external id "${key}" used by more than one entity`);
+            }
+            seenExternal.add(key);
+          });
+        }
+        if (!Array.isArray(a?.knownNames) || a.knownNames.length === 0) {
+          fail(`${where}: must have at least one knownName`);
+        } else if (a.knownNames.some((n) => typeof n !== "string" || n.trim() === "")) {
+          fail(`${where}: knownNames must be non-empty strings`);
+        }
+      });
+    }
+  }
+
+  return {
+    parties: partyList.length,
+    officeholders: officeholderList.length,
+    aliases: aliases === null ? null : aliases.length,
+  };
+}
+
+// --- Sample dataset (parties + officeholders + aliases) -------------------
+const sampleCounts = validateOfficeholderSet("sample", {
+  parties: "parties.sample.json",
+  officeholders: "officeholders.sample.json",
+  aliases: "aliases.sample.json",
+});
+
+// --- Production dataset (optional until published) ------------------------
+const prodCounts = validateOfficeholderSet(
+  "production",
+  { parties: "parties.json", officeholders: "officeholders.json", aliases: "aliases.json" },
+  { optional: true },
+);
+
+// --- Local-authority officeholders (optional) -----------------------------
+// `la-<id>-members` nodes are injected at runtime by src/data/elected-layers.ts
+// (buildLocalAuthoritiesSubtree) and are not in the static tree, so the 31
+// local-authority member-node ids are accepted explicitly here.
+const LOCAL_AUTHORITY_IDS = [
+  "carlow", "cavan", "clare", "cork-city", "cork-county", "donegal", "dublin-city",
+  "dun-laoghaire", "fingal", "south-dublin", "galway-city", "galway-county", "kerry",
+  "kildare", "kilkenny", "laois", "leitrim", "limerick", "longford", "louth", "mayo",
+  "meath", "monaghan", "offaly", "roscommon", "sligo", "tipperary", "waterford",
+  "westmeath", "wexford", "wicklow",
+];
+const localBodyIds = new Set(LOCAL_AUTHORITY_IDS.map((id) => `la-${id}-members`));
+
+function validateLocalOfficeholders() {
+  const raw = readOptionalJson("officeholders-local.json");
+  if (raw === null) return null;
+  const list = Array.isArray(raw)
+    ? raw
+    : Array.isArray(raw.officeholders)
+      ? raw.officeholders
+      : null;
+  if (list === null) {
+    fail("officeholders-local.json: expected an array or { officeholders: [...] }");
+    return null;
+  }
+  const prodParties = readOptionalJson("parties.json");
+  const validPartyIds = new Set((Array.isArray(prodParties) ? prodParties : []).map((p) => p?.id));
+  const seen = new Set();
+  list.forEach((o, i) => {
+    const where = `local.officeholders[${i}] (${o?.id ?? "?"})`;
+    requireString(o, "id", where);
+    requireString(o, "fullName", where);
+    if (o && typeof o.id === "string") {
+      if (seen.has(o.id)) fail(`${where}: duplicate officeholder id "${o.id}"`);
+      seen.add(o.id);
+    }
+    if (o.partyId !== null && !validPartyIds.has(o.partyId)) {
+      fail(`${where}: partyId "${o.partyId}" does not resolve to a party`);
+    }
+    if (o.level !== "local-authority") fail(`${where}: level must be "local-authority"`);
+    if (!Array.isArray(o.terms) || o.terms.length === 0) {
+      fail(`${where}: must have at least one term`);
+    } else {
+      o.terms.forEach((t, ti) => {
+        const tw = `${where}.terms[${ti}]`;
+        if (!isIsoDate(t.from)) fail(`${tw}: "from" is not an ISO date`);
+        if (t.to !== null && !isIsoDate(t.to)) fail(`${tw}: "to" must be null or an ISO date`);
+        requireString(t, "role", tw);
+        if (!bodyIds.has(t.bodyId) && !localBodyIds.has(t.bodyId)) {
+          fail(`${tw}: bodyId "${t.bodyId}" not found in structural tree or local-authority set`);
+        }
+      });
+    }
+    checkSources(o.sources, where);
+  });
+  return list.length;
+}
+
+const localCount = validateLocalOfficeholders();
+
+// --- Mandates & commitments (sample only) ---------------------------------
+const mandates = readJson("mandates.sample.json") ?? [];
+const commitments = readJson("commitments.sample.json") ?? [];
+const sampleParties = readJson("parties.sample.json") ?? [];
+const sampleOfficeholders = readJson("officeholders.sample.json") ?? [];
+const partyIds = new Set(sampleParties.map((p) => p?.id));
+const officeholderIds = new Set(sampleOfficeholders.map((o) => o?.id));
+const mandateIds = new Set(mandates.map((m) => m?.id));
+
+/**
+ * Validates one set of mandates with identical integrity rules. `label`
+ * prefixes every error message. Returns the mandate ids and the count.
+ */
+function validateMandates(label, list) {
+  const ids = new Set();
+  const seenIds = new Set();
+  list.forEach((m, i) => {
+    const where = `${label}[${i}] (${m?.id ?? "?"})`;
+    requireString(m, "id", where);
+    requireString(m, "title", where);
+    requireString(m, "description", where);
+    if (m && typeof m.id === "string") {
+      if (seenIds.has(m.id)) fail(`${where}: duplicate mandate id "${m.id}"`);
+      seenIds.add(m.id);
+      ids.add(m.id);
+    }
+    if (!bodyIds.has(m.bodyId)) fail(`${where}: bodyId "${m.bodyId}" not found in structural tree`);
+    if (m.legislativeReferences !== undefined) {
+      if (!Array.isArray(m.legislativeReferences)) {
+        fail(`${where}: legislativeReferences must be an array`);
+      } else if (m.legislativeReferences.some((r) => typeof r !== "string" || r.trim() === "")) {
+        fail(`${where}: legislativeReferences must be non-empty strings`);
+      }
+    }
+    checkSources(m.sources, where);
+  });
+  return ids;
+}
+
+validateMandates("mandates", mandates);
+
+// --- Mandates: production (optional until published) ----------------------
+const prodMandatesRaw = readOptionalJson("mandates.json");
+let prodMandateCount = null;
+if (prodMandatesRaw !== null) {
+  if (!Array.isArray(prodMandatesRaw)) {
+    fail("mandates.json: must be a JSON array");
+  } else {
+    validateMandates("production.mandates", prodMandatesRaw);
+    prodMandateCount = prodMandatesRaw.length;
+  }
+}
+
+/**
+ * Validates one set of commitments with identical integrity rules. `label`
+ * prefixes every error message; the resolver sets carry the valid party,
+ * officeholder and mandate ids for that set. `policyAreaRequired` enforces a
+ * controlled `policyArea` on every commitment (production sets) while still
+ * validating it when present on optional sets (sample).
+ */
+function validateCommitments(label, list, refs, { policyAreaRequired = false } = {}) {
+  const seenIds = new Set();
+  list.forEach((c, i) => {
+    const where = `${label}[${i}] (${c?.id ?? "?"})`;
+    requireString(c, "id", where);
+    requireString(c, "title", where);
+    requireString(c, "description", where);
+    if (c && typeof c.id === "string") {
+      if (seenIds.has(c.id)) fail(`${where}: duplicate commitment id "${c.id}"`);
+      seenIds.add(c.id);
+    }
+    if (!VALID_ORIGIN.includes(c.origin)) fail(`${where}: invalid origin "${c.origin}"`);
+    if (!VALID_STATUS.includes(c.status)) fail(`${where}: invalid status "${c.status}"`);
+    if (c.partyId !== null && !refs.partyIds.has(c.partyId)) {
+      fail(`${where}: partyId "${c.partyId}" does not resolve to a party`);
+    }
+    if (c.responsibleBodyId !== null && !bodyIds.has(c.responsibleBodyId)) {
+      fail(`${where}: responsibleBodyId "${c.responsibleBodyId}" not found in structural tree`);
+    }
+    if (c.responsibleOfficeholderId !== null && !refs.officeholderIds.has(c.responsibleOfficeholderId)) {
+      fail(`${where}: responsibleOfficeholderId "${c.responsibleOfficeholderId}" does not resolve`);
+    }
+    if (c.mandateId !== null && !refs.mandateIds.has(c.mandateId)) {
+      fail(`${where}: mandateId "${c.mandateId}" does not resolve to a mandate`);
+    }
+    if (policyAreaRequired || c.policyArea !== undefined) {
+      if (!VALID_POLICY_AREAS.includes(c.policyArea)) {
+        fail(`${where}: invalid or missing policyArea "${c.policyArea}"`);
+      }
+    }
+    if (!isIsoDate(c.firstStatedAt)) fail(`${where}: firstStatedAt is not an ISO date`);
+    if (!isIsoDate(c.lastUpdatedAt)) fail(`${where}: lastUpdatedAt is not an ISO date`);
+    checkSources(c.evidence, `${where}.evidence`);
+  });
+  return list.length;
+}
+
+// --- Commitments: sample --------------------------------------------------
+validateCommitments("commitments", commitments, {
+  partyIds,
+  officeholderIds,
+  mandateIds,
+});
+
+// --- Commitments: production (optional until published) -------------------
+const prodCommitments = readOptionalJson("commitments.json");
+let prodCommitmentCount = null;
+if (prodCommitments !== null) {
+  if (!Array.isArray(prodCommitments)) {
+    fail("commitments.json: must be a JSON array");
+  } else {
+    const prodParties = readOptionalJson("parties.json");
+    const prodOfficeholders = readOptionalJson("officeholders.json");
+    const prodMandates = readOptionalJson("mandates.json");
+    prodCommitmentCount = validateCommitments(
+      "production.commitments",
+      prodCommitments,
+      {
+        partyIds: new Set((Array.isArray(prodParties) ? prodParties : []).map((p) => p?.id)),
+        officeholderIds: new Set(
+          (Array.isArray(prodOfficeholders) ? prodOfficeholders : []).map((o) => o?.id),
+        ),
+        mandateIds: new Set((Array.isArray(prodMandates) ? prodMandates : []).map((m) => m?.id)),
+      },
+      { policyAreaRequired: true },
+    );
+  }
+}
+
+// --- Commitments: manifesto (optional until published) --------------------
+const manifestoCommitments = readOptionalJson("commitments-manifesto.json");
+let manifestoCommitmentCount = null;
+if (manifestoCommitments !== null) {
+  if (!Array.isArray(manifestoCommitments)) {
+    fail("commitments-manifesto.json: must be a JSON array");
+  } else {
+    const prodParties = readOptionalJson("parties.json");
+    const prodOfficeholders = readOptionalJson("officeholders.json");
+    const prodMandates = readOptionalJson("mandates.json");
+    manifestoCommitmentCount = validateCommitments(
+      "manifesto.commitments",
+      manifestoCommitments,
+      {
+        partyIds: new Set((Array.isArray(prodParties) ? prodParties : []).map((p) => p?.id)),
+        officeholderIds: new Set(
+          (Array.isArray(prodOfficeholders) ? prodOfficeholders : []).map((o) => o?.id),
+        ),
+        mandateIds: new Set((Array.isArray(prodMandates) ? prodMandates : []).map((m) => m?.id)),
+      },
+      { policyAreaRequired: true },
+    );
+  }
+}
+
+// --- Scores (optional until generated) ------------------------------------
+const VALID_ENTITY_TYPES = ["party", "officeholder", "body", "government"];
+const VALID_DIMENSIONS = ["delivery", "diligence", "mandate-fulfilment", "fiscal-stewardship"];
+
+function validateScores() {
+  const dataset = readOptionalJson("scores.json");
+  if (dataset === null) return null;
+  if (typeof dataset !== "object" || Array.isArray(dataset)) {
+    fail("scores.json: must be a JSON object { methodologyVersion, generatedAt, scores }");
+    return null;
+  }
+  requireString(dataset, "methodologyVersion", "scores");
+  if (!isIsoDate(dataset.generatedAt)) fail("scores: generatedAt is not an ISO date");
+  if (!Array.isArray(dataset.scores)) {
+    fail("scores.json: scores must be an array");
+    return null;
+  }
+
+  // Resolve commitment and entity ids across every published commitment set.
+  const allCommitments = [
+    ...(Array.isArray(prodCommitments) ? prodCommitments : []),
+    ...(Array.isArray(manifestoCommitments) ? manifestoCommitments : []),
+  ];
+  const commitmentIds = new Set(allCommitments.map((c) => c?.id));
+  const prodParties = readOptionalJson("parties.json");
+  const prodOfficeholders = readOptionalJson("officeholders.json");
+  const scorerPartyIds = new Set((Array.isArray(prodParties) ? prodParties : []).map((p) => p?.id));
+  const scorerOfficeholderIds = new Set(
+    (Array.isArray(prodOfficeholders) ? prodOfficeholders : []).map((o) => o?.id),
+  );
+
+  // Resolve division and budget-vote ids for the diligence / fiscal scorers.
+  const divisions = readOptionalJson("divisions.json");
+  const divisionIds = new Set((Array.isArray(divisions) ? divisions : []).map((d) => d?.id));
+  const spending = readOptionalJson("spending.json");
+  const budgetVotes =
+    spending && !Array.isArray(spending) && Array.isArray(spending.votes) ? spending.votes : [];
+  const budgetVoteIds = new Set(budgetVotes.map((v) => v?.id));
+
+  const inRange = (v) => typeof v === "number" && Number.isFinite(v) && v >= 0 && v <= 1;
+  const isCount = (v) => typeof v === "number" && Number.isInteger(v) && v >= 0;
+  const voteChoices = new Set(["ta", "nil", "staon", "absent"]);
+
+  // entityId must resolve to a real entity of the declared type.
+  function checkEntity(s, where) {
+    if (s?.entityType === "party" && !scorerPartyIds.has(s.entityId)) {
+      fail(`${where}: entityId does not resolve to a party`);
+    }
+    if (s?.entityType === "officeholder" && !scorerOfficeholderIds.has(s.entityId)) {
+      fail(`${where}: entityId does not resolve to an officeholder`);
+    }
+    if (s?.entityType === "body" && !bodyIds.has(s.entityId)) {
+      fail(`${where}: entityId does not resolve to a body in the structural tree`);
+    }
+    if (s?.entityType === "government" && s.entityId !== "government") {
+      fail(`${where}: government score must have entityId "government"`);
+    }
+  }
+
+  // --- Delivery / mandate-fulfilment: commitment-based breakdown ---
+  function checkCommitmentBreakdown(s, where, expectedRate) {
+    if (!inRange(s?.[expectedRate])) fail(`${where}: ${expectedRate} must be in [0,1]`);
+    if (!isCount(s?.commitmentCount)) fail(`${where}: commitmentCount must be a non-negative integer`);
+    if (!Array.isArray(s?.breakdown)) {
+      fail(`${where}: breakdown must be an array`);
+      return;
+    }
+    if (s.breakdown.length !== s.commitmentCount) {
+      fail(`${where}: breakdown length ${s.breakdown.length} != commitmentCount ${s.commitmentCount}`);
+    }
+    s.breakdown.forEach((b, bi) => {
+      const bw = `${where}.breakdown[${bi}]`;
+      if (!commitmentIds.has(b?.commitmentId)) {
+        fail(`${bw}: commitmentId "${b?.commitmentId}" does not resolve to a commitment`);
+      }
+      if (!VALID_STATUS.includes(b?.status)) fail(`${bw}: invalid status "${b?.status}"`);
+      if (typeof b?.weight !== "number" || b.weight <= 0) fail(`${bw}: weight must be positive`);
+      if (typeof b?.value !== "number" || b.value < 0 || b.value > 1) {
+        fail(`${bw}: value must be in [0,1]`);
+      }
+      if (typeof b?.counted !== "boolean") fail(`${bw}: counted must be a boolean`);
+    });
+  }
+
+  dataset.scores.forEach((s, i) => {
+    const where = `scores[${i}] (${s?.dimension ?? "?"}:${s?.entityType ?? "?"}:${s?.entityId ?? "?"})`;
+    if (!VALID_ENTITY_TYPES.includes(s?.entityType)) {
+      fail(`${where}: invalid entityType "${s?.entityType}"`);
+    }
+    requireString(s, "entityId", where);
+    if (!VALID_DIMENSIONS.includes(s?.dimension)) {
+      fail(`${where}: invalid dimension "${s?.dimension}"`);
+    }
+    requireString(s, "methodologyVersion", where);
+    if (!isIsoDate(s?.asOf)) fail(`${where}: asOf is not an ISO date`);
+    if (!inRange(s?.coverage)) fail(`${where}: coverage must be in [0,1]`);
+    checkEntity(s, where);
+
+    if (s?.dimension === "delivery") {
+      if (!inRange(s?.onTrackRate)) fail(`${where}: onTrackRate must be in [0,1]`);
+      checkCommitmentBreakdown(s, where, "deliveryRate");
+    } else if (s?.dimension === "mandate-fulfilment") {
+      if (s?.entityType !== "body") fail(`${where}: mandate-fulfilment must be a body score`);
+      if (!isCount(s?.mandateCount)) fail(`${where}: mandateCount must be a non-negative integer`);
+      checkCommitmentBreakdown(s, where, "fulfilmentRate");
+    } else if (s?.dimension === "diligence") {
+      if (s?.entityType !== "officeholder") fail(`${where}: diligence must be an officeholder score`);
+      if (!inRange(s?.participationRate)) fail(`${where}: participationRate must be in [0,1]`);
+      if (!isCount(s?.divisionCount)) fail(`${where}: divisionCount must be a non-negative integer`);
+      if (!isCount(s?.votedCount)) fail(`${where}: votedCount must be a non-negative integer`);
+      if (s?.votedCount > s?.divisionCount) fail(`${where}: votedCount exceeds divisionCount`);
+      if (!Array.isArray(s?.breakdown)) {
+        fail(`${where}: breakdown must be an array`);
+      } else {
+        if (s.breakdown.length !== s.divisionCount) {
+          fail(`${where}: breakdown length ${s.breakdown.length} != divisionCount ${s.divisionCount}`);
+        }
+        s.breakdown.forEach((b, bi) => {
+          const bw = `${where}.breakdown[${bi}]`;
+          if (!divisionIds.has(b?.divisionId)) {
+            fail(`${bw}: divisionId "${b?.divisionId}" does not resolve to a division`);
+          }
+          if (!voteChoices.has(b?.vote)) fail(`${bw}: invalid vote "${b?.vote}"`);
+          if (b?.value !== 0 && b?.value !== 1) fail(`${bw}: value must be 0 or 1`);
+          if (typeof b?.counted !== "boolean") fail(`${bw}: counted must be a boolean`);
+        });
+      }
+    } else if (s?.dimension === "fiscal-stewardship") {
+      if (s?.entityType !== "body") fail(`${where}: fiscal-stewardship must be a body score`);
+      if (!inRange(s?.stewardshipRate)) fail(`${where}: stewardshipRate must be in [0,1]`);
+      if (!isCount(s?.voteCount)) fail(`${where}: voteCount must be a non-negative integer`);
+      if (!isCount(s?.outturnVoteCount)) {
+        fail(`${where}: outturnVoteCount must be a non-negative integer`);
+      }
+      if (s?.outturnVoteCount > s?.voteCount) fail(`${where}: outturnVoteCount exceeds voteCount`);
+      if (!Array.isArray(s?.breakdown)) {
+        fail(`${where}: breakdown must be an array`);
+      } else {
+        if (s.breakdown.length !== s.voteCount) {
+          fail(`${where}: breakdown length ${s.breakdown.length} != voteCount ${s.voteCount}`);
+        }
+        s.breakdown.forEach((b, bi) => {
+          const bw = `${where}.breakdown[${bi}]`;
+          if (!budgetVoteIds.has(b?.voteId)) {
+            fail(`${bw}: voteId "${b?.voteId}" does not resolve to a budget vote`);
+          }
+          if (!isNonNegNumber(b?.allocation)) fail(`${bw}: allocation must be a non-negative number`);
+          if (b?.outturn !== null && !isNonNegNumber(b?.outturn)) {
+            fail(`${bw}: outturn must be null or a non-negative number`);
+          }
+          if (b?.variance !== null && !(typeof b?.variance === "number" && b.variance >= 0)) {
+            fail(`${bw}: variance must be null or a non-negative number`);
+          }
+          if (!inRange(b?.value)) fail(`${bw}: value must be in [0,1]`);
+          if (typeof b?.counted !== "boolean") fail(`${bw}: counted must be a boolean`);
+          if (b?.counted && b?.outturn === null) {
+            fail(`${bw}: counted row must have a published outturn`);
+          }
+        });
+      }
+    }
+  });
+  return dataset.scores.length;
+}
+
+const scoresCount = validateScores();
+
+// --- Spending & budget layer (optional until published) -------------------
+
+/** True if v is a finite, non-negative number. */
+function isNonNegNumber(v) {
+  return typeof v === "number" && Number.isFinite(v) && v >= 0;
+}
+
+/** True if v is a plausible 4-digit fiscal year. */
+function isFiscalYear(v) {
+  return Number.isInteger(v) && v >= 1900 && v <= 2999;
+}
+
+function validateSpending() {
+  const dataset = readOptionalJson("spending.json");
+  if (dataset === null) return null;
+  if (typeof dataset !== "object" || Array.isArray(dataset)) {
+    fail("spending.json: must be a JSON object { votes, programmes, subheads }");
+    return null;
+  }
+
+  const votes = Array.isArray(dataset.votes) ? dataset.votes : null;
+  const programmes = Array.isArray(dataset.programmes) ? dataset.programmes : [];
+  const subheads = Array.isArray(dataset.subheads) ? dataset.subheads : [];
+  if (votes === null) {
+    fail("spending.json: votes must be an array");
+    return null;
+  }
+
+  const seenVoteIds = new Set();
+  votes.forEach((v, i) => {
+    const where = `spending.votes[${i}] (${v?.id ?? "?"})`;
+    requireString(v, "id", where);
+    requireString(v, "title", where);
+    if (v && typeof v.id === "string") {
+      if (seenVoteIds.has(v.id)) fail(`${where}: duplicate vote id "${v.id}"`);
+      seenVoteIds.add(v.id);
+    }
+    if (typeof v?.voteNumber !== "number" || !Number.isInteger(v.voteNumber) || v.voteNumber < 0) {
+      fail(`${where}: voteNumber must be a non-negative integer`);
+    }
+    if (!bodyIds.has(v?.bodyId)) {
+      fail(`${where}: bodyId "${v?.bodyId}" not found in structural tree`);
+    }
+    if (!isFiscalYear(v?.fiscalYear)) fail(`${where}: fiscalYear must be a 4-digit year`);
+    if (!isNonNegNumber(v?.grossAllocation)) {
+      fail(`${where}: grossAllocation must be a non-negative number`);
+    }
+    if (v?.outturn !== undefined && !isNonNegNumber(v.outturn)) {
+      fail(`${where}: outturn must be a non-negative number when present`);
+    }
+    checkSources(v?.sources, where);
+  });
+
+  const seenProgrammeIds = new Set();
+  programmes.forEach((p, i) => {
+    const where = `spending.programmes[${i}] (${p?.id ?? "?"})`;
+    requireString(p, "id", where);
+    requireString(p, "title", where);
+    if (p && typeof p.id === "string") {
+      if (seenProgrammeIds.has(p.id)) fail(`${where}: duplicate programme id "${p.id}"`);
+      seenProgrammeIds.add(p.id);
+    }
+    if (!seenVoteIds.has(p?.voteId)) {
+      fail(`${where}: voteId "${p?.voteId}" does not resolve to a vote`);
+    }
+    if (!isNonNegNumber(p?.allocation)) fail(`${where}: allocation must be a non-negative number`);
+    if (p?.outturn !== undefined && !isNonNegNumber(p.outturn)) {
+      fail(`${where}: outturn must be a non-negative number when present`);
+    }
+    checkSources(p?.sources, where);
+  });
+
+  const seenSubheadIds = new Set();
+  subheads.forEach((s, i) => {
+    const where = `spending.subheads[${i}] (${s?.id ?? "?"})`;
+    requireString(s, "id", where);
+    requireString(s, "title", where);
+    if (s && typeof s.id === "string") {
+      if (seenSubheadIds.has(s.id)) fail(`${where}: duplicate subhead id "${s.id}"`);
+      seenSubheadIds.add(s.id);
+    }
+    if (!seenVoteIds.has(s?.voteId)) {
+      fail(`${where}: voteId "${s?.voteId}" does not resolve to a vote`);
+    }
+    if (!seenProgrammeIds.has(s?.programmeId)) {
+      fail(`${where}: programmeId "${s?.programmeId}" does not resolve to a programme`);
+    }
+    if (!isNonNegNumber(s?.allocation)) fail(`${where}: allocation must be a non-negative number`);
+    if (s?.outturn !== undefined && !isNonNegNumber(s.outturn)) {
+      fail(`${where}: outturn must be a non-negative number when present`);
+    }
+    checkSources(s?.sources, where);
+  });
+
+  return { votes: votes.length, programmes: programmes.length, subheads: subheads.length };
+}
+
+const spendingCounts = validateSpending();
+
+// --- Voting & legislation (optional until published) ----------------------
+const VALID_CHAMBERS = ["dail", "seanad"];
+const VALID_DIVISION_OUTCOMES = ["carried", "lost", "tied", "unknown"];
+const VALID_SPONSOR_TYPES = ["government", "private-member", "committee", "unknown"];
+const VALID_VOTE_CHOICES = ["ta", "nil", "staon", "absent"];
+
+/**
+ * Validates the voting & legislation trio (bills, divisions, member-votes).
+ * Each file is optional until published. Returns per-file counts (or null).
+ */
+function validateVotingLegislation() {
+  const bills = readOptionalJson("bills.json");
+  const divisions = readOptionalJson("divisions.json");
+  const memberVotes = readOptionalJson("member-votes.json");
+  if (bills === null && divisions === null && memberVotes === null) return null;
+
+  // --- Bills ---
+  const billIds = new Set();
+  const billList = Array.isArray(bills) ? bills : [];
+  if (bills !== null && !Array.isArray(bills)) fail("bills.json: must be a JSON array");
+  const seenBillIds = new Set();
+  billList.forEach((b, i) => {
+    const where = `bills[${i}] (${b?.id ?? "?"})`;
+    requireString(b, "id", where);
+    requireString(b, "title", where);
+    requireString(b, "billNumber", where);
+    requireString(b, "status", where);
+    if (b && typeof b.id === "string") {
+      if (seenBillIds.has(b.id)) fail(`${where}: duplicate bill id "${b.id}"`);
+      seenBillIds.add(b.id);
+      billIds.add(b.id);
+    }
+    if (!VALID_SPONSOR_TYPES.includes(b?.sponsorType)) {
+      fail(`${where}: invalid sponsorType "${b?.sponsorType}"`);
+    }
+    if (b?.sponsor !== null && (typeof b?.sponsor !== "string" || b.sponsor.trim() === "")) {
+      fail(`${where}: sponsor must be a non-empty string or null`);
+    }
+    checkSources(b?.sources, where);
+  });
+
+  // --- Divisions ---
+  const divisionIds = new Set();
+  const divisionList = Array.isArray(divisions) ? divisions : [];
+  if (divisions !== null && !Array.isArray(divisions)) fail("divisions.json: must be a JSON array");
+  const seenDivisionIds = new Set();
+  divisionList.forEach((d, i) => {
+    const where = `divisions[${i}] (${d?.id ?? "?"})`;
+    requireString(d, "id", where);
+    requireString(d, "subject", where);
+    if (d && typeof d.id === "string") {
+      if (seenDivisionIds.has(d.id)) fail(`${where}: duplicate division id "${d.id}"`);
+      seenDivisionIds.add(d.id);
+      divisionIds.add(d.id);
+    }
+    if (!VALID_CHAMBERS.includes(d?.chamber)) fail(`${where}: invalid chamber "${d?.chamber}"`);
+    if (!isIsoDate(d?.date)) fail(`${where}: date is not an ISO date`);
+    if (!VALID_DIVISION_OUTCOMES.includes(d?.outcome)) {
+      fail(`${where}: invalid outcome "${d?.outcome}"`);
+    }
+    if (d?.billId !== null && !billIds.has(d?.billId)) {
+      fail(`${where}: billId "${d?.billId}" does not resolve to a bill`);
+    }
+    const t = d?.tallies;
+    if (!t || typeof t !== "object") {
+      fail(`${where}: tallies must be an object`);
+    } else {
+      for (const k of ["ta", "nil", "staon"]) {
+        if (typeof t[k] !== "number" || !Number.isInteger(t[k]) || t[k] < 0) {
+          fail(`${where}: tallies.${k} must be a non-negative integer`);
+        }
+      }
+    }
+    checkSources(d?.sources, where);
+  });
+
+  // --- Member votes ---
+  const voteList = Array.isArray(memberVotes) ? memberVotes : [];
+  if (memberVotes !== null && !Array.isArray(memberVotes)) {
+    fail("member-votes.json: must be a JSON array");
+  }
+  // Resolve officeholder ids across every published officeholder set.
+  const prodOfficeholders = readOptionalJson("officeholders.json");
+  const localOfficeholders = readOptionalJson("officeholders-local.json");
+  const localList = Array.isArray(localOfficeholders)
+    ? localOfficeholders
+    : Array.isArray(localOfficeholders?.officeholders)
+      ? localOfficeholders.officeholders
+      : [];
+  const voterOfficeholderIds = new Set([
+    ...(Array.isArray(prodOfficeholders) ? prodOfficeholders : []).map((o) => o?.id),
+    ...localList.map((o) => o?.id),
+    ...sampleOfficeholders.map((o) => o?.id),
+  ]);
+  voteList.forEach((v, i) => {
+    const where = `member-votes[${i}]`;
+    if (!divisionIds.has(v?.divisionId)) {
+      fail(`${where}: divisionId "${v?.divisionId}" does not resolve to a division`);
+    }
+    if (!voterOfficeholderIds.has(v?.officeholderId)) {
+      fail(`${where}: officeholderId "${v?.officeholderId}" does not resolve to an officeholder`);
+    }
+    if (!VALID_VOTE_CHOICES.includes(v?.vote)) fail(`${where}: invalid vote "${v?.vote}"`);
+  });
+
+  return { bills: billList.length, divisions: divisionList.length, memberVotes: voteList.length };
+}
+
+const votingCounts = validateVotingLegislation();
+
+// --- Report ---------------------------------------------------------------
+if (errors.length > 0) {
+  console.error(`Accountability data validation FAILED with ${errors.length} error(s):`);
+  for (const e of errors) console.error(`  - ${e}`);
+  process.exit(1);
+}
+
+console.log("Accountability data validation passed.");
+const fmt = (c) =>
+  `parties: ${c.parties}, officeholders: ${c.officeholders}` +
+  (c.aliases !== null ? `, aliases: ${c.aliases}` : "");
+console.log(
+  `  sample: ${fmt(sampleCounts)}, mandates: ${mandates.length}, commitments: ${commitments.length}`,
+);
+if (prodCounts !== null) {
+  console.log(`  production: ${fmt(prodCounts)}`);
+}
+if (prodMandateCount !== null) {
+  console.log(`  production: mandates: ${prodMandateCount}`);
+}
+if (prodCommitmentCount !== null) {
+  console.log(`  production: commitments: ${prodCommitmentCount}`);
+}
+if (manifestoCommitmentCount !== null) {
+  console.log(`  manifesto: commitments: ${manifestoCommitmentCount}`);
+}
+if (localCount !== null) {
+  console.log(`  local: officeholders: ${localCount}`);
+}
+if (scoresCount !== null) {
+  console.log(`  scores: ${scoresCount}`);
+}
+if (spendingCounts !== null) {
+  console.log(
+    `  spending: votes: ${spendingCounts.votes}, ` +
+      `programmes: ${spendingCounts.programmes}, subheads: ${spendingCounts.subheads}`,
+  );
+}
+if (votingCounts !== null) {
+  console.log(
+    `  voting: bills: ${votingCounts.bills}, divisions: ${votingCounts.divisions}, ` +
+      `member-votes: ${votingCounts.memberVotes}`,
+  );
+}
+process.exit(0);
