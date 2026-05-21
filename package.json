@@ -10,7 +10,8 @@
     "data:graph": "node scripts/generate-irish-public-sector-json.mjs",
     "data:validate": "node scripts/validate-accountability-data.mjs",
     "data:reconcile": "node scripts/reconcile-entities.mjs",
-    "data:fetch:members": "node scripts/fetchers/oireachtas-members.mjs"
+    "data:fetch:members": "node scripts/fetchers/oireachtas-members.mjs",
+    "data:build:national": "node scripts/build-national-officeholders.mjs"
   },
   "dependencies": {
     "@visx/event": "^3.12.0",

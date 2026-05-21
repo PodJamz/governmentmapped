@@ -71,16 +71,6 @@ try {
   fail(`Cannot read irish-public-sector.json: ${err.message}`);
 }
 
-// --- Load datasets --------------------------------------------------------
-const parties = readJson("parties.sample.json") ?? [];
-const officeholders = readJson("officeholders.sample.json") ?? [];
-const mandates = readJson("mandates.sample.json") ?? [];
-const commitments = readJson("commitments.sample.json") ?? [];
-
-const partyIds = new Set(parties.map((p) => p?.id));
-const officeholderIds = new Set(officeholders.map((o) => o?.id));
-const mandateIds = new Set(mandates.map((m) => m?.id));
-
 const VALID_LEVELS = ["national", "local-authority", "eu", "constitutional"];
 const VALID_STATUS = [
   "promised",
@@ -92,45 +82,155 @@ const VALID_STATUS = [
   "stalled",
 ];
 const VALID_ORIGIN = ["programme-for-government", "manifesto", "budget", "ministerial-statement"];
+const VALID_ID_SOURCES = [
+  "oireachtas",
+  "elections-ireland",
+  "gov-ie",
+  "european-parliament",
+  "local-authority",
+];
 
-// --- Parties --------------------------------------------------------------
-parties.forEach((p, i) => {
-  const where = `parties[${i}]`;
-  requireString(p, "id", where);
-  requireString(p, "name", where);
-  requireString(p, "abbreviation", where);
-  if (typeof p.colour !== "string" || !/^#[0-9A-Fa-f]{6}$/.test(p.colour)) {
-    fail(`${where}: colour must be a 6-digit hex string`);
+/**
+ * Validates one set of party/officeholder/alias files (sample or production)
+ * with identical integrity rules. `label` prefixes every error message and
+ * `optional` skips silently when no file in the set exists.
+ */
+function validateOfficeholderSet(label, files, { optional = false } = {}) {
+  const parties = (optional ? readOptionalJson(files.parties) : readJson(files.parties)) ?? null;
+  const officeholders =
+    (optional ? readOptionalJson(files.officeholders) : readJson(files.officeholders)) ?? null;
+  if (optional && parties === null && officeholders === null) return null;
+
+  const partyList = Array.isArray(parties) ? parties : [];
+  const officeholderList = Array.isArray(officeholders) ? officeholders : [];
+  const partyIds = new Set(partyList.map((p) => p?.id));
+  const officeholderIds = new Set(officeholderList.map((o) => o?.id));
+
+  // --- Parties ---
+  const seenPartyIds = new Set();
+  partyList.forEach((p, i) => {
+    const where = `${label}.parties[${i}]`;
+    requireString(p, "id", where);
+    requireString(p, "name", where);
+    requireString(p, "abbreviation", where);
+    if (typeof p.colour !== "string" || !/^#[0-9A-Fa-f]{6}$/.test(p.colour)) {
+      fail(`${where}: colour must be a 6-digit hex string`);
+    }
+    if (p && typeof p.id === "string") {
+      if (seenPartyIds.has(p.id)) fail(`${where}: duplicate party id "${p.id}"`);
+      seenPartyIds.add(p.id);
+    }
+    if (p.currentLeaderId != null && !officeholderIds.has(p.currentLeaderId)) {
+      fail(`${where}: currentLeaderId "${p.currentLeaderId}" does not resolve to an officeholder`);
+    }
+  });
+
+  // --- Officeholders ---
+  const seenOfficeholderIds = new Set();
+  officeholderList.forEach((o, i) => {
+    const where = `${label}.officeholders[${i}] (${o?.id ?? "?"})`;
+    requireString(o, "id", where);
+    requireString(o, "fullName", where);
+    if (o && typeof o.id === "string") {
+      if (seenOfficeholderIds.has(o.id)) fail(`${where}: duplicate officeholder id "${o.id}"`);
+      seenOfficeholderIds.add(o.id);
+    }
+    if (o.partyId !== null && !partyIds.has(o.partyId)) {
+      fail(`${where}: partyId "${o.partyId}" does not resolve to a party`);
+    }
+    if (!VALID_LEVELS.includes(o.level)) fail(`${where}: invalid level "${o.level}"`);
+    if (!Array.isArray(o.terms) || o.terms.length === 0) {
+      fail(`${where}: must have at least one term`);
+    } else {
+      o.terms.forEach((t, ti) => {
+        const tw = `${where}.terms[${ti}]`;
+        if (!isIsoDate(t.from)) fail(`${tw}: "from" is not an ISO date`);
+        if (t.to !== null && !isIsoDate(t.to)) fail(`${tw}: "to" must be null or an ISO date`);
+        requireString(t, "role", tw);
+        if (!bodyIds.has(t.bodyId)) fail(`${tw}: bodyId "${t.bodyId}" not found in structural tree`);
+      });
+    }
+    checkSources(o.sources, where);
+  });
+
+  // --- Aliases (optional within a set) ---
+  const aliases = files.aliases ? readOptionalJson(files.aliases) : null;
+  if (aliases !== null) {
+    if (!Array.isArray(aliases)) {
+      fail(`${files.aliases}: must be a JSON array`);
+    } else {
+      const seenCanonical = new Set();
+      const seenExternal = new Set();
+      aliases.forEach((a, i) => {
+        const where = `${label}.aliases[${i}] (${a?.canonicalId ?? "?"})`;
+        requireString(a, "canonicalId", where);
+        if (a && typeof a.canonicalId === "string") {
+          if (!officeholderIds.has(a.canonicalId)) {
+            fail(`${where}: canonicalId does not resolve to an officeholder`);
+          }
+          if (seenCanonical.has(a.canonicalId)) {
+            fail(`${where}: duplicate canonicalId "${a.canonicalId}"`);
+          }
+          seenCanonical.add(a.canonicalId);
+        }
+        if (!Array.isArray(a?.externalIds) || a.externalIds.length === 0) {
+          fail(`${where}: must have at least one externalId`);
+        } else {
+          a.externalIds.forEach((e, ei) => {
+            const ew = `${where}.externalIds[${ei}]`;
+            if (!VALID_ID_SOURCES.includes(e?.source)) fail(`${ew}: invalid source "${e?.source}"`);
+            if (typeof e?.externalId !== "string" || e.externalId.trim() === "") {
+              fail(`${ew}: missing/empty externalId`);
+            }
+            if (typeof e?.sourceUrl !== "string" || e.sourceUrl.trim() === "") {
+              fail(`${ew}: missing/empty sourceUrl`);
+            }
+            const key = `${e?.source}|${e?.externalId}`;
+            if (seenExternal.has(key)) {
+              fail(`${ew}: duplicate external id "${key}" used by more than one entity`);
+            }
+            seenExternal.add(key);
+          });
+        }
+        if (!Array.isArray(a?.knownNames) || a.knownNames.length === 0) {
+          fail(`${where}: must have at least one knownName`);
+        } else if (a.knownNames.some((n) => typeof n !== "string" || n.trim() === "")) {
+          fail(`${where}: knownNames must be non-empty strings`);
+        }
+      });
+    }
   }
-  if (p.currentLeaderId != null && !officeholderIds.has(p.currentLeaderId)) {
-    fail(`${where}: currentLeaderId "${p.currentLeaderId}" does not resolve to an officeholder`);
-  }
+
+  return {
+    parties: partyList.length,
+    officeholders: officeholderList.length,
+    aliases: aliases === null ? null : aliases.length,
+  };
+}
+
+// --- Sample dataset (parties + officeholders + aliases) -------------------
+const sampleCounts = validateOfficeholderSet("sample", {
+  parties: "parties.sample.json",
+  officeholders: "officeholders.sample.json",
+  aliases: "aliases.sample.json",
 });
 
-// --- Officeholders --------------------------------------------------------
-officeholders.forEach((o, i) => {
-  const where = `officeholders[${i}] (${o?.id ?? "?"})`;
-  requireString(o, "id", where);
-  requireString(o, "fullName", where);
-  if (o.partyId !== null && !partyIds.has(o.partyId)) {
-    fail(`${where}: partyId "${o.partyId}" does not resolve to a party`);
-  }
-  if (!VALID_LEVELS.includes(o.level)) fail(`${where}: invalid level "${o.level}"`);
-  if (!Array.isArray(o.terms) || o.terms.length === 0) {
-    fail(`${where}: must have at least one term`);
-  } else {
-    o.terms.forEach((t, ti) => {
-      const tw = `${where}.terms[${ti}]`;
-      if (!isIsoDate(t.from)) fail(`${tw}: "from" is not an ISO date`);
-      if (t.to !== null && !isIsoDate(t.to)) fail(`${tw}: "to" must be null or an ISO date`);
-      requireString(t, "role", tw);
-      if (!bodyIds.has(t.bodyId)) fail(`${tw}: bodyId "${t.bodyId}" not found in structural tree`);
-    });
-  }
-  checkSources(o.sources, where);
-});
+// --- Production dataset (optional until published) ------------------------
+const prodCounts = validateOfficeholderSet(
+  "production",
+  { parties: "parties.json", officeholders: "officeholders.json", aliases: "aliases.json" },
+  { optional: true },
+);
 
-// --- Mandates -------------------------------------------------------------
+// --- Mandates & commitments (sample only) ---------------------------------
+const mandates = readJson("mandates.sample.json") ?? [];
+const commitments = readJson("commitments.sample.json") ?? [];
+const sampleParties = readJson("parties.sample.json") ?? [];
+const sampleOfficeholders = readJson("officeholders.sample.json") ?? [];
+const partyIds = new Set(sampleParties.map((p) => p?.id));
+const officeholderIds = new Set(sampleOfficeholders.map((o) => o?.id));
+const mandateIds = new Set(mandates.map((m) => m?.id));
+
 mandates.forEach((m, i) => {
   const where = `mandates[${i}] (${m?.id ?? "?"})`;
   requireString(m, "id", where);
@@ -165,61 +265,6 @@ commitments.forEach((c, i) => {
   checkSources(c.evidence, `${where}.evidence`);
 });
 
-// --- Aliases (optional) ---------------------------------------------------
-const VALID_ID_SOURCES = [
-  "oireachtas",
-  "elections-ireland",
-  "gov-ie",
-  "european-parliament",
-  "local-authority",
-];
-const aliases = readOptionalJson("aliases.sample.json");
-if (aliases !== null) {
-  if (!Array.isArray(aliases)) {
-    fail("aliases.sample.json: must be a JSON array");
-  } else {
-    const seenCanonical = new Set();
-    const seenExternal = new Set();
-    aliases.forEach((a, i) => {
-      const where = `aliases[${i}] (${a?.canonicalId ?? "?"})`;
-      requireString(a, "canonicalId", where);
-      if (a && typeof a.canonicalId === "string") {
-        if (!officeholderIds.has(a.canonicalId)) {
-          fail(`${where}: canonicalId does not resolve to an officeholder`);
-        }
-        if (seenCanonical.has(a.canonicalId)) {
-          fail(`${where}: duplicate canonicalId "${a.canonicalId}"`);
-        }
-        seenCanonical.add(a.canonicalId);
-      }
-      if (!Array.isArray(a?.externalIds) || a.externalIds.length === 0) {
-        fail(`${where}: must have at least one externalId`);
-      } else {
-        a.externalIds.forEach((e, ei) => {
-          const ew = `${where}.externalIds[${ei}]`;
-          if (!VALID_ID_SOURCES.includes(e?.source)) fail(`${ew}: invalid source "${e?.source}"`);
-          if (typeof e?.externalId !== "string" || e.externalId.trim() === "") {
-            fail(`${ew}: missing/empty externalId`);
-          }
-          if (typeof e?.sourceUrl !== "string" || e.sourceUrl.trim() === "") {
-            fail(`${ew}: missing/empty sourceUrl`);
-          }
-          const key = `${e?.source}|${e?.externalId}`;
-          if (seenExternal.has(key)) {
-            fail(`${ew}: duplicate external id "${key}" used by more than one entity`);
-          }
-          seenExternal.add(key);
-        });
-      }
-      if (!Array.isArray(a?.knownNames) || a.knownNames.length === 0) {
-        fail(`${where}: must have at least one knownName`);
-      } else if (a.knownNames.some((n) => typeof n !== "string" || n.trim() === "")) {
-        fail(`${where}: knownNames must be non-empty strings`);
-      }
-    });
-  }
-}
-
 // --- Report ---------------------------------------------------------------
 if (errors.length > 0) {
   console.error(`Accountability data validation FAILED with ${errors.length} error(s):`);
@@ -228,9 +273,13 @@ if (errors.length > 0) {
 }
 
 console.log("Accountability data validation passed.");
+const fmt = (c) =>
+  `parties: ${c.parties}, officeholders: ${c.officeholders}` +
+  (c.aliases !== null ? `, aliases: ${c.aliases}` : "");
 console.log(
-  `  parties: ${parties.length}, officeholders: ${officeholders.length}, ` +
-    `mandates: ${mandates.length}, commitments: ${commitments.length}` +
-    (aliases !== null ? `, aliases: ${aliases.length}` : ""),
+  `  sample: ${fmt(sampleCounts)}, mandates: ${mandates.length}, commitments: ${commitments.length}`,
 );
+if (prodCounts !== null) {
+  console.log(`  production: ${fmt(prodCounts)}`);
+}
 process.exit(0);

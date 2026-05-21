@@ -1,0 +1,65 @@
+[
+  {
+    "id": "fianna-fail",
+    "name": "Fianna Fáil",
+    "abbreviation": "FF",
+    "colour": "#66BB66",
+    "currentLeaderId": "micheal-martin"
+  },
+  {
+    "id": "fine-gael",
+    "name": "Fine Gael",
+    "abbreviation": "FG",
+    "colour": "#6699FF",
+    "currentLeaderId": "simon-harris"
+  },
+  {
+    "id": "sinn-fein",
+    "name": "Sinn Féin",
+    "abbreviation": "SF",
+    "colour": "#326760",
+    "currentLeaderId": "mary-lou-mcdonald"
+  },
+  {
+    "id": "labour",
+    "name": "The Labour Party",
+    "abbreviation": "LAB",
+    "colour": "#CC0000"
+  },
+  {
+    "id": "social-democrats",
+    "name": "Social Democrats",
+    "abbreviation": "SD",
+    "colour": "#752F8B"
+  },
+  {
+    "id": "people-before-profit-solidarity",
+    "name": "People Before Profit–Solidarity",
+    "abbreviation": "PBP-S",
+    "colour": "#8E0000"
+  },
+  {
+    "id": "aontu",
+    "name": "Aontú",
+    "abbreviation": "AON",
+    "colour": "#44532A"
+  },
+  {
+    "id": "green-party",
+    "name": "Green Party",
+    "abbreviation": "GP",
+    "colour": "#22BB22"
+  },
+  {
+    "id": "independent-ireland",
+    "name": "Independent Ireland",
+    "abbreviation": "II",
+    "colour": "#FF8C00"
+  },
+  {
+    "id": "rdr",
+    "name": "100% Redress Party",
+    "abbreviation": "RDR",
+    "colour": "#1E3A8A"
+  }
+]
