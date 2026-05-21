@@ -230,6 +230,82 @@ export type Commitment = {
   hasDeadline?: boolean;
 };
 
+/** Which house of the Oireachtas a division or bill belongs to. */
+export type Chamber = 'dail' | 'seanad';
+
+/**
+ * A bill before the Oireachtas. Sourced from the Oireachtas /legislation API.
+ * Used to give voting divisions a legislative subject where one exists.
+ */
+export type Bill = {
+  /** Stable slug identifier, derived from bill year and number. */
+  id: string;
+  /** Short title of the bill, e.g. "Planning and Development Bill 2023". */
+  title: string;
+  /** Bill number as issued by the Oireachtas, e.g. "2023/49". */
+  billNumber: string;
+  /** Whether the bill is Government- or Private-sponsored. */
+  sponsorType: 'government' | 'private-member' | 'committee' | 'unknown';
+  /** Free-text sponsor description (minister title or member name), if known. */
+  sponsor: string | null;
+  /** Current legislative status, e.g. "Current", "Enacted", "Lapsed". */
+  status: string;
+  /** Citations backing this record. */
+  sources: Source[];
+};
+
+/** How a single division concluded. */
+export type DivisionOutcome = 'carried' | 'lost' | 'tied' | 'unknown';
+
+/** Vote tallies for a division. */
+export type DivisionTallies = {
+  /** Number of members voting Tá (yes). */
+  ta: number;
+  /** Number of members voting Níl (no). */
+  nil: number;
+  /** Number of members voting Staon (abstain). */
+  staon: number;
+};
+
+/**
+ * A recorded vote (division) in the Dáil or Seanad. Sourced from the
+ * Oireachtas /divisions API. Individual member votes live in `MemberVote`.
+ */
+export type Division = {
+  /** Stable slug identifier, derived from chamber, date and vote id. */
+  id: string;
+  /** Which house held the division. */
+  chamber: Chamber;
+  /** ISO date the division took place (YYYY-MM-DD). */
+  date: string;
+  /** Subject put to the vote, e.g. an amendment or motion description. */
+  subject: string;
+  /** Id of the related `Bill`, or null when the division has no bill. */
+  billId: string | null;
+  /** How the division concluded. */
+  outcome: DivisionOutcome;
+  /** Aggregate vote tallies. */
+  tallies: DivisionTallies;
+  /** Citations backing this record. */
+  sources: Source[];
+};
+
+/** How an officeholder voted in a division. */
+export type VoteChoice = 'ta' | 'nil' | 'staon' | 'absent';
+
+/**
+ * One officeholder's vote in one division. The join between `Division` and
+ * `Officeholder`, keyed by the Oireachtas member URI via aliases.json.
+ */
+export type MemberVote = {
+  /** Id of the `Division` this vote belongs to. */
+  divisionId: string;
+  /** Canonical id of the `Officeholder` who cast the vote. */
+  officeholderId: string;
+  /** The vote cast. */
+  vote: VoteChoice;
+};
+
 /** Top-level aggregate of all accountability records. */
 export type AccountabilityDataset = {
   parties: Party[];
