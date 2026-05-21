@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint .",
     "data:graph": "node scripts/generate-irish-public-sector-json.mjs",
-    "data:validate": "node scripts/validate-accountability-data.mjs"
+    "data:validate": "node scripts/validate-accountability-data.mjs",
+    "data:fetch:members": "node scripts/fetchers/oireachtas-members.mjs"
   },
   "dependencies": {
     "@visx/event": "^3.12.0",
