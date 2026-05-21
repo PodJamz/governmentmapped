@@ -8,7 +8,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-housing",
     "responsibleOfficeholderId": "james-browne",
-    "mandateId": null,
+    "mandateId": "mandate-dept-housing-housing-policy",
     "policyArea": "housing",
     "evidence": [
       {
@@ -31,7 +31,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-housing",
     "responsibleOfficeholderId": "james-browne",
-    "mandateId": null,
+    "mandateId": "mandate-dept-housing-housing-policy",
     "policyArea": "housing",
     "evidence": [
       {
@@ -54,7 +54,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-housing",
     "responsibleOfficeholderId": "james-browne",
-    "mandateId": null,
+    "mandateId": "mandate-dept-housing-social-housing",
     "policyArea": "housing",
     "evidence": [
       {
@@ -77,7 +77,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-housing",
     "responsibleOfficeholderId": "james-browne",
-    "mandateId": null,
+    "mandateId": "mandate-dept-housing-social-housing",
     "policyArea": "housing",
     "evidence": [
       {
@@ -123,7 +123,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-housing",
     "responsibleOfficeholderId": "james-browne",
-    "mandateId": null,
+    "mandateId": "mandate-dept-housing-housing-policy",
     "policyArea": "housing",
     "evidence": [
       {
@@ -146,7 +146,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-housing",
     "responsibleOfficeholderId": "james-browne",
-    "mandateId": null,
+    "mandateId": "mandate-dept-housing-housing-policy",
     "policyArea": "housing",
     "evidence": [
       {
@@ -169,7 +169,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-health",
     "responsibleOfficeholderId": "jennifer-carroll-macneill",
-    "mandateId": null,
+    "mandateId": "mandate-dept-health-health-policy",
     "policyArea": "health",
     "evidence": [
       {
@@ -192,7 +192,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-health",
     "responsibleOfficeholderId": "jennifer-carroll-macneill",
-    "mandateId": null,
+    "mandateId": "mandate-dept-health-health-policy",
     "policyArea": "health",
     "evidence": [
       {
@@ -215,7 +215,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-health",
     "responsibleOfficeholderId": "jennifer-carroll-macneill",
-    "mandateId": null,
+    "mandateId": "mandate-dept-health-health-policy",
     "policyArea": "health",
     "evidence": [
       {
@@ -238,7 +238,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-health",
     "responsibleOfficeholderId": "jennifer-carroll-macneill",
-    "mandateId": null,
+    "mandateId": "mandate-dept-health-health-policy",
     "policyArea": "health",
     "evidence": [
       {
@@ -261,7 +261,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-health",
     "responsibleOfficeholderId": "jennifer-carroll-macneill",
-    "mandateId": null,
+    "mandateId": "mandate-dept-health-health-policy",
     "policyArea": "health",
     "evidence": [
       {
@@ -399,7 +399,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-children",
     "responsibleOfficeholderId": "norma-foley",
-    "mandateId": null,
+    "mandateId": "mandate-dept-children-early-years-regulation",
     "policyArea": "children-and-youth",
     "evidence": [
       {
@@ -422,7 +422,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-children",
     "responsibleOfficeholderId": "norma-foley",
-    "mandateId": null,
+    "mandateId": "mandate-dept-children-early-years-regulation",
     "policyArea": "children-and-youth",
     "evidence": [
       {
@@ -468,7 +468,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-children",
     "responsibleOfficeholderId": "norma-foley",
-    "mandateId": null,
+    "mandateId": "mandate-dept-children-early-years-regulation",
     "policyArea": "children-and-youth",
     "evidence": [
       {
@@ -514,7 +514,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-education",
     "responsibleOfficeholderId": "hildegarde-naughton",
-    "mandateId": null,
+    "mandateId": "mandate-dept-education-special-education",
     "policyArea": "education",
     "evidence": [
       {
@@ -629,7 +629,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-environment",
     "responsibleOfficeholderId": "darragh-obrien",
-    "mandateId": null,
+    "mandateId": "mandate-dept-environment-climate-policy",
     "policyArea": "climate-and-environment",
     "evidence": [
       {
@@ -652,7 +652,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-environment",
     "responsibleOfficeholderId": "darragh-obrien",
-    "mandateId": null,
+    "mandateId": "mandate-dept-environment-climate-policy",
     "policyArea": "climate-and-environment",
     "evidence": [
       {
@@ -675,7 +675,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-environment",
     "responsibleOfficeholderId": "darragh-obrien",
-    "mandateId": null,
+    "mandateId": "mandate-dept-environment-climate-policy",
     "policyArea": "climate-and-environment",
     "evidence": [
       {
@@ -698,7 +698,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-environment",
     "responsibleOfficeholderId": "darragh-obrien",
-    "mandateId": null,
+    "mandateId": "mandate-dept-environment-energy-communications",
     "policyArea": "energy",
     "evidence": [
       {
@@ -721,7 +721,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-environment",
     "responsibleOfficeholderId": "darragh-obrien",
-    "mandateId": null,
+    "mandateId": "mandate-dept-environment-energy-communications",
     "policyArea": "energy",
     "evidence": [
       {
@@ -744,7 +744,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-environment",
     "responsibleOfficeholderId": "darragh-obrien",
-    "mandateId": null,
+    "mandateId": "mandate-dept-environment-energy-communications",
     "policyArea": "energy",
     "evidence": [
       {
@@ -813,7 +813,7 @@
     "partyId": null,
     "responsibleBodyId": "nta",
     "responsibleOfficeholderId": "darragh-obrien",
-    "mandateId": null,
+    "mandateId": "mandate-nta-public-transport",
     "policyArea": "transport",
     "evidence": [
       {
@@ -836,7 +836,7 @@
     "partyId": null,
     "responsibleBodyId": "nta",
     "responsibleOfficeholderId": "darragh-obrien",
-    "mandateId": null,
+    "mandateId": "mandate-nta-public-transport",
     "policyArea": "transport",
     "evidence": [
       {
@@ -882,7 +882,7 @@
     "partyId": null,
     "responsibleBodyId": "garda",
     "responsibleOfficeholderId": "jim-ocallaghan",
-    "mandateId": null,
+    "mandateId": "mandate-garda-policing",
     "policyArea": "justice-and-policing",
     "evidence": [
       {
@@ -905,7 +905,7 @@
     "partyId": null,
     "responsibleBodyId": "garda",
     "responsibleOfficeholderId": "jim-ocallaghan",
-    "mandateId": null,
+    "mandateId": "mandate-garda-policing",
     "policyArea": "justice-and-policing",
     "evidence": [
       {
@@ -928,7 +928,7 @@
     "partyId": null,
     "responsibleBodyId": "ips",
     "responsibleOfficeholderId": "jim-ocallaghan",
-    "mandateId": null,
+    "mandateId": "mandate-ips-custody-prisoners",
     "policyArea": "justice-and-policing",
     "evidence": [
       {
@@ -951,7 +951,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-justice",
     "responsibleOfficeholderId": "jim-ocallaghan",
-    "mandateId": null,
+    "mandateId": "mandate-dept-justice-justice-policy",
     "policyArea": "justice-and-policing",
     "evidence": [
       {
@@ -974,7 +974,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-justice",
     "responsibleOfficeholderId": "jim-ocallaghan",
-    "mandateId": null,
+    "mandateId": "mandate-dept-justice-immigration",
     "policyArea": "migration",
     "evidence": [
       {
@@ -997,7 +997,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-justice",
     "responsibleOfficeholderId": "jim-ocallaghan",
-    "mandateId": null,
+    "mandateId": "mandate-dept-justice-immigration",
     "policyArea": "migration",
     "evidence": [
       {
@@ -1020,7 +1020,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-enterprise",
     "responsibleOfficeholderId": "peter-burke",
-    "mandateId": null,
+    "mandateId": "mandate-dept-enterprise-enterprise-policy",
     "policyArea": "enterprise-and-employment",
     "evidence": [
       {
@@ -1043,7 +1043,7 @@
     "partyId": null,
     "responsibleBodyId": "ida",
     "responsibleOfficeholderId": "peter-burke",
-    "mandateId": null,
+    "mandateId": "mandate-ida-foreign-investment",
     "policyArea": "enterprise-and-employment",
     "evidence": [
       {
@@ -1066,7 +1066,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-enterprise",
     "responsibleOfficeholderId": "peter-burke",
-    "mandateId": null,
+    "mandateId": "mandate-dept-enterprise-enterprise-policy",
     "policyArea": "enterprise-and-employment",
     "evidence": [
       {
@@ -1089,7 +1089,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-finance",
     "responsibleOfficeholderId": "simon-harris",
-    "mandateId": null,
+    "mandateId": "mandate-dept-finance-economic-fiscal-policy",
     "policyArea": "finance-and-taxation",
     "evidence": [
       {
@@ -1119,7 +1119,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-finance",
     "responsibleOfficeholderId": "simon-harris",
-    "mandateId": null,
+    "mandateId": "mandate-dept-finance-economic-fiscal-policy",
     "policyArea": "finance-and-taxation",
     "evidence": [
       {
@@ -1142,7 +1142,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-finance",
     "responsibleOfficeholderId": "simon-harris",
-    "mandateId": null,
+    "mandateId": "mandate-dept-finance-economic-fiscal-policy",
     "policyArea": "finance-and-taxation",
     "evidence": [
       {
@@ -1234,7 +1234,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-social",
     "responsibleOfficeholderId": "dara-calleary",
-    "mandateId": null,
+    "mandateId": "mandate-dept-social-income-supports",
     "policyArea": "social-protection",
     "evidence": [
       {
@@ -1257,7 +1257,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-social",
     "responsibleOfficeholderId": "dara-calleary",
-    "mandateId": null,
+    "mandateId": "mandate-dept-social-income-supports",
     "policyArea": "social-protection",
     "evidence": [
       {
@@ -1280,7 +1280,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-social",
     "responsibleOfficeholderId": "dara-calleary",
-    "mandateId": null,
+    "mandateId": "mandate-dept-social-income-supports",
     "policyArea": "social-protection",
     "evidence": [
       {
@@ -1303,7 +1303,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-defence",
     "responsibleOfficeholderId": "helen-mcentee",
-    "mandateId": null,
+    "mandateId": "mandate-dept-defence-defence-policy",
     "policyArea": "defence",
     "evidence": [
       {
@@ -1326,7 +1326,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-defence",
     "responsibleOfficeholderId": "helen-mcentee",
-    "mandateId": null,
+    "mandateId": "mandate-dept-defence-defence-policy",
     "policyArea": "defence",
     "evidence": [
       {
@@ -1464,7 +1464,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-foreign",
     "responsibleOfficeholderId": "helen-mcentee",
-    "mandateId": null,
+    "mandateId": "mandate-dept-foreign-overseas-development",
     "policyArea": "foreign-affairs",
     "evidence": [
       {
@@ -1510,7 +1510,7 @@
     "partyId": null,
     "responsibleBodyId": "dept-housing",
     "responsibleOfficeholderId": "james-browne",
-    "mandateId": null,
+    "mandateId": "mandate-dept-housing-housing-policy",
     "policyArea": "public-service-reform",
     "evidence": [
       {

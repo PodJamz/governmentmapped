@@ -316,14 +316,49 @@ const partyIds = new Set(sampleParties.map((p) => p?.id));
 const officeholderIds = new Set(sampleOfficeholders.map((o) => o?.id));
 const mandateIds = new Set(mandates.map((m) => m?.id));
 
-mandates.forEach((m, i) => {
-  const where = `mandates[${i}] (${m?.id ?? "?"})`;
-  requireString(m, "id", where);
-  requireString(m, "title", where);
-  requireString(m, "description", where);
-  if (!bodyIds.has(m.bodyId)) fail(`${where}: bodyId "${m.bodyId}" not found in structural tree`);
-  checkSources(m.sources, where);
-});
+/**
+ * Validates one set of mandates with identical integrity rules. `label`
+ * prefixes every error message. Returns the mandate ids and the count.
+ */
+function validateMandates(label, list) {
+  const ids = new Set();
+  const seenIds = new Set();
+  list.forEach((m, i) => {
+    const where = `${label}[${i}] (${m?.id ?? "?"})`;
+    requireString(m, "id", where);
+    requireString(m, "title", where);
+    requireString(m, "description", where);
+    if (m && typeof m.id === "string") {
+      if (seenIds.has(m.id)) fail(`${where}: duplicate mandate id "${m.id}"`);
+      seenIds.add(m.id);
+      ids.add(m.id);
+    }
+    if (!bodyIds.has(m.bodyId)) fail(`${where}: bodyId "${m.bodyId}" not found in structural tree`);
+    if (m.legislativeReferences !== undefined) {
+      if (!Array.isArray(m.legislativeReferences)) {
+        fail(`${where}: legislativeReferences must be an array`);
+      } else if (m.legislativeReferences.some((r) => typeof r !== "string" || r.trim() === "")) {
+        fail(`${where}: legislativeReferences must be non-empty strings`);
+      }
+    }
+    checkSources(m.sources, where);
+  });
+  return ids;
+}
+
+validateMandates("mandates", mandates);
+
+// --- Mandates: production (optional until published) ----------------------
+const prodMandatesRaw = readOptionalJson("mandates.json");
+let prodMandateCount = null;
+if (prodMandatesRaw !== null) {
+  if (!Array.isArray(prodMandatesRaw)) {
+    fail("mandates.json: must be a JSON array");
+  } else {
+    validateMandates("production.mandates", prodMandatesRaw);
+    prodMandateCount = prodMandatesRaw.length;
+  }
+}
 
 /**
  * Validates one set of commitments with identical integrity rules. `label`
@@ -442,6 +477,9 @@ console.log(
 );
 if (prodCounts !== null) {
   console.log(`  production: ${fmt(prodCounts)}`);
+}
+if (prodMandateCount !== null) {
+  console.log(`  production: mandates: ${prodMandateCount}`);
 }
 if (prodCommitmentCount !== null) {
   console.log(`  production: commitments: ${prodCommitmentCount}`);
