@@ -23,6 +23,13 @@ function readJson(file) {
   }
 }
 
+/** Reads an optional file: returns null without failing if it does not exist. */
+function readOptionalJson(file) {
+  const full = path.join(dataDir, file);
+  if (!fs.existsSync(full)) return null;
+  return readJson(file);
+}
+
 /** Collects every node id from the structural tree. */
 function collectBodyIds(node, set) {
   set.add(node.id);
@@ -158,6 +165,61 @@ commitments.forEach((c, i) => {
   checkSources(c.evidence, `${where}.evidence`);
 });
 
+// --- Aliases (optional) ---------------------------------------------------
+const VALID_ID_SOURCES = [
+  "oireachtas",
+  "elections-ireland",
+  "gov-ie",
+  "european-parliament",
+  "local-authority",
+];
+const aliases = readOptionalJson("aliases.sample.json");
+if (aliases !== null) {
+  if (!Array.isArray(aliases)) {
+    fail("aliases.sample.json: must be a JSON array");
+  } else {
+    const seenCanonical = new Set();
+    const seenExternal = new Set();
+    aliases.forEach((a, i) => {
+      const where = `aliases[${i}] (${a?.canonicalId ?? "?"})`;
+      requireString(a, "canonicalId", where);
+      if (a && typeof a.canonicalId === "string") {
+        if (!officeholderIds.has(a.canonicalId)) {
+          fail(`${where}: canonicalId does not resolve to an officeholder`);
+        }
+        if (seenCanonical.has(a.canonicalId)) {
+          fail(`${where}: duplicate canonicalId "${a.canonicalId}"`);
+        }
+        seenCanonical.add(a.canonicalId);
+      }
+      if (!Array.isArray(a?.externalIds) || a.externalIds.length === 0) {
+        fail(`${where}: must have at least one externalId`);
+      } else {
+        a.externalIds.forEach((e, ei) => {
+          const ew = `${where}.externalIds[${ei}]`;
+          if (!VALID_ID_SOURCES.includes(e?.source)) fail(`${ew}: invalid source "${e?.source}"`);
+          if (typeof e?.externalId !== "string" || e.externalId.trim() === "") {
+            fail(`${ew}: missing/empty externalId`);
+          }
+          if (typeof e?.sourceUrl !== "string" || e.sourceUrl.trim() === "") {
+            fail(`${ew}: missing/empty sourceUrl`);
+          }
+          const key = `${e?.source}|${e?.externalId}`;
+          if (seenExternal.has(key)) {
+            fail(`${ew}: duplicate external id "${key}" used by more than one entity`);
+          }
+          seenExternal.add(key);
+        });
+      }
+      if (!Array.isArray(a?.knownNames) || a.knownNames.length === 0) {
+        fail(`${where}: must have at least one knownName`);
+      } else if (a.knownNames.some((n) => typeof n !== "string" || n.trim() === "")) {
+        fail(`${where}: knownNames must be non-empty strings`);
+      }
+    });
+  }
+}
+
 // --- Report ---------------------------------------------------------------
 if (errors.length > 0) {
   console.error(`Accountability data validation FAILED with ${errors.length} error(s):`);
@@ -168,6 +230,7 @@ if (errors.length > 0) {
 console.log("Accountability data validation passed.");
 console.log(
   `  parties: ${parties.length}, officeholders: ${officeholders.length}, ` +
-    `mandates: ${mandates.length}, commitments: ${commitments.length}`,
+    `mandates: ${mandates.length}, commitments: ${commitments.length}` +
+    (aliases !== null ? `, aliases: ${aliases.length}` : ""),
 );
 process.exit(0);

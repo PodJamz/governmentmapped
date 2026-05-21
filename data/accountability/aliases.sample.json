@@ -1,0 +1,97 @@
+[
+  {
+    "canonicalId": "micheal-martin",
+    "externalIds": [
+      {
+        "source": "oireachtas",
+        "externalId": "Micheál-Martin.D.1989-06-29",
+        "sourceUrl": "https://www.oireachtas.ie/en/members/member/Miche%C3%A1l-Martin.D.1989-06-29/"
+      },
+      {
+        "source": "elections-ireland",
+        "externalId": "832",
+        "sourceUrl": "https://electionsireland.org/candidate.cfm?ID=832"
+      },
+      {
+        "source": "gov-ie",
+        "externalId": "9919b-the-taoiseach",
+        "sourceUrl": "https://www.gov.ie/en/organisation-information/9919b-the-taoiseach/"
+      }
+    ],
+    "knownNames": ["Micheál Martin", "Micheal Martin"]
+  },
+  {
+    "canonicalId": "simon-harris",
+    "externalIds": [
+      {
+        "source": "oireachtas",
+        "externalId": "Simon-Harris.D.2011-03-09",
+        "sourceUrl": "https://www.oireachtas.ie/en/members/member/Simon-Harris.D.2011-03-09/"
+      },
+      {
+        "source": "elections-ireland",
+        "externalId": "5573",
+        "sourceUrl": "https://electionsireland.org/candidate.cfm?ID=5573"
+      },
+      {
+        "source": "gov-ie",
+        "externalId": "0e7f5-the-tanaiste",
+        "sourceUrl": "https://www.gov.ie/en/organisation-information/0e7f5-the-tanaiste/"
+      }
+    ],
+    "knownNames": ["Simon Harris"]
+  },
+  {
+    "canonicalId": "paschal-donohoe",
+    "externalIds": [
+      {
+        "source": "oireachtas",
+        "externalId": "Paschal-Donohoe.D.2011-03-09",
+        "sourceUrl": "https://www.oireachtas.ie/en/members/member/Paschal-Donohoe.D.2011-03-09/"
+      },
+      {
+        "source": "elections-ireland",
+        "externalId": "5560",
+        "sourceUrl": "https://electionsireland.org/candidate.cfm?ID=5560"
+      }
+    ],
+    "knownNames": ["Paschal Donohoe"]
+  },
+  {
+    "canonicalId": "mary-lou-mcdonald",
+    "externalIds": [
+      {
+        "source": "oireachtas",
+        "externalId": "Mary-Lou-McDonald.D.2011-03-09",
+        "sourceUrl": "https://www.oireachtas.ie/en/members/member/Mary-Lou-McDonald.D.2011-03-09/"
+      },
+      {
+        "source": "elections-ireland",
+        "externalId": "4863",
+        "sourceUrl": "https://electionsireland.org/candidate.cfm?ID=4863"
+      },
+      {
+        "source": "european-parliament",
+        "externalId": "96668",
+        "sourceUrl": "https://www.europarl.europa.eu/meps/en/96668"
+      }
+    ],
+    "knownNames": ["Mary Lou McDonald", "Mary Louise McDonald"]
+  },
+  {
+    "canonicalId": "jim-ocallaghan",
+    "externalIds": [
+      {
+        "source": "oireachtas",
+        "externalId": "Jim-O'Callaghan.D.2016-04-21",
+        "sourceUrl": "https://www.oireachtas.ie/en/members/member/Jim-O%27Callaghan.D.2016-04-21/"
+      },
+      {
+        "source": "elections-ireland",
+        "externalId": "7186",
+        "sourceUrl": "https://electionsireland.org/candidate.cfm?ID=7186"
+      }
+    ],
+    "knownNames": ["Jim O'Callaghan", "James O'Callaghan"]
+  }
+]

@@ -48,9 +48,65 @@ export type Term = {
   bodyId: string;
 };
 
-/** An elected or appointed officeholder. */
+/**
+ * A source system that issues its own identifiers for people or bodies.
+ * The same entity appears under different ids in each of these systems, so
+ * reconciliation maps them all to one canonical id.
+ */
+export type ExternalIdSource =
+  | 'oireachtas'
+  | 'elections-ireland'
+  | 'gov-ie'
+  | 'european-parliament'
+  | 'local-authority';
+
+/** One identifier for an entity within a single external source system. */
+export type ExternalId = {
+  /** Which source system issued this id. */
+  source: ExternalIdSource;
+  /** The identifier as it appears in that system (verbatim, not slugified). */
+  externalId: string;
+  /** Canonical URL of the record in that source system. */
+  sourceUrl: string;
+};
+
+/**
+ * Maps one canonical entity to every external identity and name spelling it is
+ * known by. Produced and maintained by scripts/reconcile-entities.mjs.
+ *
+ * INVARIANT: `canonicalId` is stable and is NEVER reused. Once assigned to an
+ * entity it belongs to that entity permanently; if an entity is removed its
+ * canonical id is retired, never handed to a different entity. This is what lets
+ * records from independent sources reconcile reliably over time.
+ */
+export type EntityAlias = {
+  /**
+   * Stable canonical id. For officeholders this equals the `Officeholder.id`
+   * slug, which is the project-wide canonical key for a person.
+   */
+  canonicalId: string;
+  /** Every external-system identity for this entity. */
+  externalIds: ExternalId[];
+  /**
+   * Every name spelling seen for this entity across sources (e.g. Irish and
+   * anglicised forms, "Pádraig"/"Patrick"). Used for fuzzy name matching.
+   */
+  knownNames: string[];
+};
+
+/**
+ * An elected or appointed officeholder.
+ *
+ * Design choice for alias linkage: officeholders do NOT embed their external
+ * ids inline. Instead the canonical `Officeholder.id` slug doubles as the
+ * `EntityAlias.canonicalId`, and external ids live in a separate alias table
+ * (data/accountability/aliases.sample.json). This keeps the published
+ * officeholder records stable when only upstream ids change, lets the
+ * reconciliation layer evolve independently, and avoids duplicating identity
+ * data across every fetcher snapshot.
+ */
 export type Officeholder = {
-  /** Stable slug identifier. */
+  /** Stable slug identifier. Also serves as the `EntityAlias.canonicalId`. */
   id: string;
   /** Full name. */
   fullName: string;
@@ -64,6 +120,12 @@ export type Officeholder = {
   terms: Term[];
   /** Citations backing this record. */
   sources: Source[];
+  /**
+   * Optional inline alias linkage. Normally left undefined: the canonical alias
+   * table is the source of truth. Populated only when a caller wants a record
+   * with its external ids resolved in-place (e.g. an API response).
+   */
+  aliases?: EntityAlias;
 };
 
 /** A statutory or constitutional duty assigned to a body. */
