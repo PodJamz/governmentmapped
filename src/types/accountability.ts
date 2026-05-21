@@ -239,6 +239,86 @@ export type AccountabilityDataset = {
 };
 
 /**
+ * A Vote in the Estimates of Public Expenditure — the unit Dáil Éireann votes
+ * money to. Each main department is funded through one or more Votes. Links to
+ * a body node so spending can be tied to duties and commitments.
+ */
+export type BudgetVote = {
+  /** Stable slug identifier, e.g. "vote-38-health". */
+  id: string;
+  /** Official Vote number in the Estimates, e.g. 38. */
+  voteNumber: number;
+  /** Vote title as published in the Estimates. */
+  title: string;
+  /** References a node id in data/irish-public-sector.json. */
+  bodyId: string;
+  /** Fiscal year the allocation applies to, e.g. 2026. */
+  fiscalYear: number;
+  /**
+   * Gross allocation (estimate) for the fiscal year, in euros. This is the
+   * planned figure, distinct from outturn (actual spend).
+   */
+  grossAllocation: number;
+  /**
+   * Actual gross expenditure (outturn) for the fiscal year, in euros, where
+   * published. Omitted when the year is not yet closed.
+   */
+  outturn?: number;
+  /** Citations backing this record. */
+  sources: Source[];
+};
+
+/**
+ * A Programme within a Vote — the policy-level grouping of subheads in the
+ * Estimates (Vote → Programme → Subhead).
+ */
+export type BudgetProgramme = {
+  /** Stable slug identifier. */
+  id: string;
+  /** Id of the owning `BudgetVote`. */
+  voteId: string;
+  /** Programme title as published in the Estimates. */
+  title: string;
+  /** Allocation (estimate) for the programme, in euros. */
+  allocation: number;
+  /** Actual expenditure (outturn) for the programme, in euros, where published. */
+  outturn?: number;
+  /** Citations backing this record. */
+  sources: Source[];
+};
+
+/**
+ * A Subhead within a Programme — the most granular line in the Estimates,
+ * identified by a letter/number code (e.g. "A.3").
+ */
+export type BudgetSubhead = {
+  /** Stable slug identifier. */
+  id: string;
+  /** Id of the owning `BudgetVote`. */
+  voteId: string;
+  /** Id of the owning `BudgetProgramme`. */
+  programmeId: string;
+  /** Subhead title as published in the Estimates. */
+  title: string;
+  /** Allocation (estimate) for the subhead, in euros. */
+  allocation: number;
+  /** Actual expenditure (outturn) for the subhead, in euros, where published. */
+  outturn?: number;
+  /** Citations backing this record. */
+  sources: Source[];
+};
+
+/** Top-level aggregate of the public-expenditure (spending & budget) layer. */
+export type SpendingDataset = {
+  /** Vote-level allocations. */
+  votes: BudgetVote[];
+  /** Programme-level breakdown within votes. */
+  programmes: BudgetProgramme[];
+  /** Subhead-level breakdown within programmes. */
+  subheads: BudgetSubhead[];
+};
+
+/**
  * One commitment's contribution to an aggregate delivery score. The scorer is
  * decomposable: every `AccountabilityScore` expands into exactly these rows, so
  * any number can be traced back to the commitments that produced it.

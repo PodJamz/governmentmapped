@@ -548,6 +548,105 @@ function validateScores() {
 
 const scoresCount = validateScores();
 
+// --- Spending & budget layer (optional until published) -------------------
+
+/** True if v is a finite, non-negative number. */
+function isNonNegNumber(v) {
+  return typeof v === "number" && Number.isFinite(v) && v >= 0;
+}
+
+/** True if v is a plausible 4-digit fiscal year. */
+function isFiscalYear(v) {
+  return Number.isInteger(v) && v >= 1900 && v <= 2999;
+}
+
+function validateSpending() {
+  const dataset = readOptionalJson("spending.json");
+  if (dataset === null) return null;
+  if (typeof dataset !== "object" || Array.isArray(dataset)) {
+    fail("spending.json: must be a JSON object { votes, programmes, subheads }");
+    return null;
+  }
+
+  const votes = Array.isArray(dataset.votes) ? dataset.votes : null;
+  const programmes = Array.isArray(dataset.programmes) ? dataset.programmes : [];
+  const subheads = Array.isArray(dataset.subheads) ? dataset.subheads : [];
+  if (votes === null) {
+    fail("spending.json: votes must be an array");
+    return null;
+  }
+
+  const seenVoteIds = new Set();
+  votes.forEach((v, i) => {
+    const where = `spending.votes[${i}] (${v?.id ?? "?"})`;
+    requireString(v, "id", where);
+    requireString(v, "title", where);
+    if (v && typeof v.id === "string") {
+      if (seenVoteIds.has(v.id)) fail(`${where}: duplicate vote id "${v.id}"`);
+      seenVoteIds.add(v.id);
+    }
+    if (typeof v?.voteNumber !== "number" || !Number.isInteger(v.voteNumber) || v.voteNumber < 0) {
+      fail(`${where}: voteNumber must be a non-negative integer`);
+    }
+    if (!bodyIds.has(v?.bodyId)) {
+      fail(`${where}: bodyId "${v?.bodyId}" not found in structural tree`);
+    }
+    if (!isFiscalYear(v?.fiscalYear)) fail(`${where}: fiscalYear must be a 4-digit year`);
+    if (!isNonNegNumber(v?.grossAllocation)) {
+      fail(`${where}: grossAllocation must be a non-negative number`);
+    }
+    if (v?.outturn !== undefined && !isNonNegNumber(v.outturn)) {
+      fail(`${where}: outturn must be a non-negative number when present`);
+    }
+    checkSources(v?.sources, where);
+  });
+
+  const seenProgrammeIds = new Set();
+  programmes.forEach((p, i) => {
+    const where = `spending.programmes[${i}] (${p?.id ?? "?"})`;
+    requireString(p, "id", where);
+    requireString(p, "title", where);
+    if (p && typeof p.id === "string") {
+      if (seenProgrammeIds.has(p.id)) fail(`${where}: duplicate programme id "${p.id}"`);
+      seenProgrammeIds.add(p.id);
+    }
+    if (!seenVoteIds.has(p?.voteId)) {
+      fail(`${where}: voteId "${p?.voteId}" does not resolve to a vote`);
+    }
+    if (!isNonNegNumber(p?.allocation)) fail(`${where}: allocation must be a non-negative number`);
+    if (p?.outturn !== undefined && !isNonNegNumber(p.outturn)) {
+      fail(`${where}: outturn must be a non-negative number when present`);
+    }
+    checkSources(p?.sources, where);
+  });
+
+  const seenSubheadIds = new Set();
+  subheads.forEach((s, i) => {
+    const where = `spending.subheads[${i}] (${s?.id ?? "?"})`;
+    requireString(s, "id", where);
+    requireString(s, "title", where);
+    if (s && typeof s.id === "string") {
+      if (seenSubheadIds.has(s.id)) fail(`${where}: duplicate subhead id "${s.id}"`);
+      seenSubheadIds.add(s.id);
+    }
+    if (!seenVoteIds.has(s?.voteId)) {
+      fail(`${where}: voteId "${s?.voteId}" does not resolve to a vote`);
+    }
+    if (!seenProgrammeIds.has(s?.programmeId)) {
+      fail(`${where}: programmeId "${s?.programmeId}" does not resolve to a programme`);
+    }
+    if (!isNonNegNumber(s?.allocation)) fail(`${where}: allocation must be a non-negative number`);
+    if (s?.outturn !== undefined && !isNonNegNumber(s.outturn)) {
+      fail(`${where}: outturn must be a non-negative number when present`);
+    }
+    checkSources(s?.sources, where);
+  });
+
+  return { votes: votes.length, programmes: programmes.length, subheads: subheads.length };
+}
+
+const spendingCounts = validateSpending();
+
 // --- Report ---------------------------------------------------------------
 if (errors.length > 0) {
   console.error(`Accountability data validation FAILED with ${errors.length} error(s):`);
@@ -579,5 +678,11 @@ if (localCount !== null) {
 }
 if (scoresCount !== null) {
   console.log(`  scores: ${scoresCount}`);
+}
+if (spendingCounts !== null) {
+  console.log(
+    `  spending: votes: ${spendingCounts.votes}, ` +
+      `programmes: ${spendingCounts.programmes}, subheads: ${spendingCounts.subheads}`,
+  );
 }
 process.exit(0);
