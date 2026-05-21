@@ -1,0 +1,1527 @@
+[
+  {
+    "id": "pfg-2025-housing-300k",
+    "title": "Deliver 300,000 new homes by the end of 2030",
+    "description": "Commitment to deliver 300,000 new homes by the end of 2030, with output increasing each year through a revised national housing plan replacing Housing for All.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-housing",
+    "responsibleOfficeholderId": "james-browne",
+    "mandateId": null,
+    "policyArea": "housing",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-housing-starter-homes",
+    "title": "Support an average of 15,000 starter homes per year",
+    "description": "Commitment to support and deliver an average of 15,000 starter homes per year, driven by an expanded First Home Scheme and the Help to Buy support.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-housing",
+    "responsibleOfficeholderId": "james-browne",
+    "mandateId": null,
+    "policyArea": "housing",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-housing-social-homes",
+    "title": "Deliver 12,000 new social homes per year",
+    "description": "Commitment to deliver an average of 12,000 new-build social homes per year through local authorities and approved housing bodies.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-housing",
+    "responsibleOfficeholderId": "james-browne",
+    "mandateId": null,
+    "policyArea": "housing",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-housing-housing-first",
+    "title": "Create 2,000 Housing First tenancies",
+    "description": "Commitment to create 2,000 Housing First tenancies to help eliminate long-term homelessness by providing permanent housing with wraparound supports.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-housing",
+    "responsibleOfficeholderId": "james-browne",
+    "mandateId": null,
+    "policyArea": "housing",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-housing-water-investment",
+    "title": "Invest in Uisce Éireann to unlock housing supply",
+    "description": "Commitment to fund Uisce Éireann to deliver the water and wastewater capacity needed to enable the delivery of additional homes by 2030, including large-scale infrastructure projects.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-housing",
+    "responsibleOfficeholderId": "james-browne",
+    "mandateId": null,
+    "policyArea": "housing",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-housing-cpo-powers",
+    "title": "Strengthen compulsory purchase powers for under-utilised land",
+    "description": "Commitment to introduce legislation giving statutory bodies streamlined and strengthened compulsory purchase powers to activate vacant and under-utilised land for housing.",
+    "origin": "programme-for-government",
+    "status": "promised",
+    "partyId": null,
+    "responsibleBodyId": "dept-housing",
+    "responsibleOfficeholderId": "james-browne",
+    "mandateId": null,
+    "policyArea": "housing",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-housing-vacancy-grants",
+    "title": "Extend vacant and derelict property grants to 2030",
+    "description": "Commitment to extend the Vacant Property Refurbishment Grant and related dereliction supports to 2030 to bring empty homes back into use.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-housing",
+    "responsibleOfficeholderId": "james-browne",
+    "mandateId": null,
+    "policyArea": "housing",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-health-childrens-hospital",
+    "title": "Open the new National Children's Hospital",
+    "description": "Commitment to open the new National Children's Hospital at the St James's campus in Dublin and bring its paediatric services into operation.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-health",
+    "responsibleOfficeholderId": "jennifer-carroll-macneill",
+    "mandateId": null,
+    "policyArea": "health",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-health-inpatient-beds",
+    "title": "Add 4,000-4,500 inpatient hospital beds",
+    "description": "Commitment to deliver between 4,000 and 4,500 new and refurbished inpatient hospital beds to increase capacity across the acute system.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-health",
+    "responsibleOfficeholderId": "jennifer-carroll-macneill",
+    "mandateId": null,
+    "policyArea": "health",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-health-icu-beds",
+    "title": "Open at least 100 additional ICU beds",
+    "description": "Commitment to open at least 100 additional intensive care unit beds to strengthen critical care capacity in the public hospital system.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-health",
+    "responsibleOfficeholderId": "jennifer-carroll-macneill",
+    "mandateId": null,
+    "policyArea": "health",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-health-elective-hospitals",
+    "title": "Deliver four new elective hospitals",
+    "description": "Commitment to progress the development of four new elective hospitals in Cork, Galway and Dublin to provide dedicated capacity for planned procedures.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-health",
+    "responsibleOfficeholderId": "jennifer-carroll-macneill",
+    "mandateId": null,
+    "policyArea": "health",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-health-waiting-times",
+    "title": "Meet Sláintecare waiting-time targets",
+    "description": "Commitment to work towards the Sláintecare maximum waiting times so that patients are seen within 10 to 12 weeks for scheduled care.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-health",
+    "responsibleOfficeholderId": "jennifer-carroll-macneill",
+    "mandateId": null,
+    "policyArea": "health",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-mental-health-mbu",
+    "title": "Deliver the first inpatient mother and baby mental health unit",
+    "description": "Commitment to deliver Ireland's first inpatient mother and baby mental health unit to support women experiencing severe perinatal mental illness.",
+    "origin": "programme-for-government",
+    "status": "promised",
+    "partyId": null,
+    "responsibleBodyId": "dept-health",
+    "responsibleOfficeholderId": "mary-butler",
+    "mandateId": null,
+    "policyArea": "mental-health",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-mental-health-youth-autism",
+    "title": "Establish targeted mental health supports for autistic children",
+    "description": "Commitment to establish targeted supports for children with autism who are experiencing mental health challenges.",
+    "origin": "programme-for-government",
+    "status": "promised",
+    "partyId": null,
+    "responsibleBodyId": "dept-health",
+    "responsibleOfficeholderId": "mary-butler",
+    "mandateId": null,
+    "policyArea": "mental-health",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-disability-personal-assistance",
+    "title": "Increase personal assistance and home support hours for disabled people",
+    "description": "Commitment to increase personal assistance hours and enhanced home support hours to enable disabled people to live independently in their communities.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-children",
+    "responsibleOfficeholderId": "norma-foley",
+    "mandateId": null,
+    "policyArea": "disability",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-disability-autism-hubs",
+    "title": "Expand the network of autism one-stop shops",
+    "description": "Commitment to expand the network of autism one-stop shops so families can access assessment, advice and support services in one place.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-children",
+    "responsibleOfficeholderId": "norma-foley",
+    "mandateId": null,
+    "policyArea": "disability",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-disability-capital-investment",
+    "title": "Double capital investment in specialist disability infrastructure",
+    "description": "Commitment to significantly increase capital investment in specialist disability services, including residential, respite and day-service infrastructure.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-children",
+    "responsibleOfficeholderId": "norma-foley",
+    "mandateId": null,
+    "policyArea": "disability",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-children-childcare-fees",
+    "title": "Reduce childcare fees to a maximum of €200 per month",
+    "description": "Commitment to progressively reduce parental childcare fees to a maximum of €200 per month per child over the lifetime of the Government.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-children",
+    "responsibleOfficeholderId": "norma-foley",
+    "mandateId": null,
+    "policyArea": "children-and-youth",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-children-state-childcare",
+    "title": "Build a State-led childcare provision strand",
+    "description": "Commitment to develop State-led early learning and childcare services to expand affordable, high-quality places, particularly in areas of undersupply.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-children",
+    "responsibleOfficeholderId": "norma-foley",
+    "mandateId": null,
+    "policyArea": "children-and-youth",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-children-child-poverty",
+    "title": "Reduce child poverty through the dedicated programme office",
+    "description": "Commitment to retain and resource the Child Poverty and Wellbeing Programme Office in the Department of the Taoiseach and act on its priorities.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-taoiseach",
+    "responsibleOfficeholderId": "micheal-martin",
+    "mandateId": null,
+    "policyArea": "children-and-youth",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-children-eece-hour",
+    "title": "Explore an additional ECCE hour in the second preschool year",
+    "description": "Commitment to explore the provision of an additional Early Childhood Care and Education hour each day during the second preschool year.",
+    "origin": "programme-for-government",
+    "status": "promised",
+    "partyId": null,
+    "responsibleBodyId": "dept-children",
+    "responsibleOfficeholderId": "norma-foley",
+    "mandateId": null,
+    "policyArea": "children-and-youth",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-education-ptr",
+    "title": "Reduce the primary pupil-teacher ratio to 19:1",
+    "description": "Commitment to reduce the primary school pupil-teacher ratio to 19:1 over the five-year lifetime of the Government.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-education",
+    "responsibleOfficeholderId": "hildegarde-naughton",
+    "mandateId": null,
+    "policyArea": "education",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-education-special-classes",
+    "title": "Expand special classes and special school places",
+    "description": "Commitment to fund additional special classes and special school places across primary and post-primary education between 2026 and 2030.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-education",
+    "responsibleOfficeholderId": "hildegarde-naughton",
+    "mandateId": null,
+    "policyArea": "education",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-education-hot-meals",
+    "title": "Extend hot school meals to all primary schools",
+    "description": "Commitment to continue the rollout of the Hot School Meals programme so that all primary school children can access a hot meal each school day.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-social",
+    "responsibleOfficeholderId": "dara-calleary",
+    "mandateId": null,
+    "policyArea": "education",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-highered-student-fees",
+    "title": "Reduce the student contribution fee over the term of Government",
+    "description": "Commitment to reduce the third-level student contribution fee over the lifetime of the Government to ease the cost of higher education.",
+    "origin": "programme-for-government",
+    "status": "promised",
+    "partyId": null,
+    "responsibleBodyId": "dept-further",
+    "responsibleOfficeholderId": "james-lawless",
+    "mandateId": null,
+    "policyArea": "higher-education",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-highered-therapy-places",
+    "title": "Double college places for therapy and health professionals",
+    "description": "Commitment to double the number of third-level places for speech and language therapists and other key health and social care professionals.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-further",
+    "responsibleOfficeholderId": "james-lawless",
+    "mandateId": null,
+    "policyArea": "higher-education",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-highered-apprenticeships",
+    "title": "Expand apprenticeship and craft training places",
+    "description": "Commitment to expand the number of apprenticeship registrations and craft training places to address skills shortages, particularly in construction.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-further",
+    "responsibleOfficeholderId": "james-lawless",
+    "mandateId": null,
+    "policyArea": "higher-education",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-climate-emissions-2030",
+    "title": "Reduce greenhouse gas emissions by 51% by 2030",
+    "description": "Commitment to reduce greenhouse gas emissions by 51% by 2030 relative to 2018 levels, in line with the Climate Action and Low Carbon Development Act.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-environment",
+    "responsibleOfficeholderId": "darragh-obrien",
+    "mandateId": null,
+    "policyArea": "climate-and-environment",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-climate-net-zero-2050",
+    "title": "Achieve net-zero emissions no later than 2050",
+    "description": "Commitment to achieve climate neutrality with net-zero greenhouse gas emissions no later than 2050.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-environment",
+    "responsibleOfficeholderId": "darragh-obrien",
+    "mandateId": null,
+    "policyArea": "climate-and-environment",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-climate-annual-plan",
+    "title": "Publish an annual climate action plan",
+    "description": "Commitment to publish a climate action plan each year setting out the measures needed to meet sectoral emissions ceilings and carbon budgets.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-environment",
+    "responsibleOfficeholderId": "darragh-obrien",
+    "mandateId": null,
+    "policyArea": "climate-and-environment",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-energy-offshore-wind",
+    "title": "Fast-track offshore wind development",
+    "description": "Commitment to accelerate offshore wind development by prioritising the publication of Designated Maritime Area Plans and progressing offshore renewable auctions.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-environment",
+    "responsibleOfficeholderId": "darragh-obrien",
+    "mandateId": null,
+    "policyArea": "energy",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-energy-district-heating",
+    "title": "Enact legislation to accelerate district heating",
+    "description": "Commitment to enact legislation to support and accelerate the rollout of district heating systems as a low-carbon heat source.",
+    "origin": "programme-for-government",
+    "status": "promised",
+    "partyId": null,
+    "responsibleBodyId": "dept-environment",
+    "responsibleOfficeholderId": "darragh-obrien",
+    "mandateId": null,
+    "policyArea": "energy",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-energy-retrofit",
+    "title": "Continue the national residential retrofit programme",
+    "description": "Commitment to continue and expand the national retrofit programme to improve the energy efficiency of homes and reduce household energy costs.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-environment",
+    "responsibleOfficeholderId": "darragh-obrien",
+    "mandateId": null,
+    "policyArea": "energy",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-transport-metrolink",
+    "title": "Commence construction of MetroLink",
+    "description": "Commitment to provide the funding needed to commence construction of the MetroLink rail line between Swords, Dublin Airport and the city centre.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-transport",
+    "responsibleOfficeholderId": "darragh-obrien",
+    "mandateId": null,
+    "policyArea": "transport",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-transport-rail-review",
+    "title": "Act on the All-Island Strategic Rail Review",
+    "description": "Commitment to act on the recommendations of the All-Island Strategic Rail Review to improve rail connectivity across the island of Ireland.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-transport",
+    "responsibleOfficeholderId": "darragh-obrien",
+    "mandateId": null,
+    "policyArea": "transport",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-transport-contactless-fares",
+    "title": "Roll out contactless payment across public transport",
+    "description": "Commitment to roll out contactless fare payment across all public transport services to make travel easier and more integrated.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "nta",
+    "responsibleOfficeholderId": "darragh-obrien",
+    "mandateId": null,
+    "policyArea": "transport",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-transport-security-force",
+    "title": "Establish a public transport security force",
+    "description": "Commitment to establish a dedicated transport security force under the National Transport Authority to improve safety on public transport.",
+    "origin": "programme-for-government",
+    "status": "promised",
+    "partyId": null,
+    "responsibleBodyId": "nta",
+    "responsibleOfficeholderId": "darragh-obrien",
+    "mandateId": null,
+    "policyArea": "transport",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-transport-bus-fleet",
+    "title": "Continue upgrading the public bus fleet",
+    "description": "Commitment to continue upgrading and decarbonising the public bus fleet and to expand bus services nationwide.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-transport",
+    "responsibleOfficeholderId": "darragh-obrien",
+    "mandateId": null,
+    "policyArea": "transport",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-justice-garda-5000",
+    "title": "Recruit at least 5,000 new Garda members",
+    "description": "Commitment to recruit at least 5,000 new members of An Garda Síochána over the five-year term of the Government.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "garda",
+    "responsibleOfficeholderId": "jim-ocallaghan",
+    "mandateId": null,
+    "policyArea": "justice-and-policing",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-justice-training-college",
+    "title": "Expand the Garda training college and assess a second college",
+    "description": "Commitment to expand capacity at the Garda College in Templemore and assess the case for a second Garda training college.",
+    "origin": "programme-for-government",
+    "status": "promised",
+    "partyId": null,
+    "responsibleBodyId": "garda",
+    "responsibleOfficeholderId": "jim-ocallaghan",
+    "mandateId": null,
+    "policyArea": "justice-and-policing",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-justice-thornton-hall",
+    "title": "Develop a new prison at Thornton Hall",
+    "description": "Commitment to develop a new prison at Thornton Hall in north County Dublin to address prison capacity pressures.",
+    "origin": "programme-for-government",
+    "status": "promised",
+    "partyId": null,
+    "responsibleBodyId": "ips",
+    "responsibleOfficeholderId": "jim-ocallaghan",
+    "mandateId": null,
+    "policyArea": "justice-and-policing",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-justice-domestic-violence",
+    "title": "Increase refuge spaces for domestic violence victims",
+    "description": "Commitment to increase the number of domestic, sexual and gender-based violence refuge spaces and resource Cuan, the dedicated agency.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-justice",
+    "responsibleOfficeholderId": "jim-ocallaghan",
+    "mandateId": null,
+    "policyArea": "justice-and-policing",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-migration-asylum-reform",
+    "title": "Reform the international protection process",
+    "description": "Commitment to reform and speed up the international protection process, including faster first-instance decisions and a new migration framework.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-justice",
+    "responsibleOfficeholderId": "jim-ocallaghan",
+    "mandateId": null,
+    "policyArea": "migration",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-migration-eu-pact",
+    "title": "Implement the EU Migration and Asylum Pact",
+    "description": "Commitment to implement the EU Pact on Migration and Asylum and align Ireland's protection system with the new common European rules.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-justice",
+    "responsibleOfficeholderId": "jim-ocallaghan",
+    "mandateId": null,
+    "policyArea": "migration",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-enterprise-jobs-2030",
+    "title": "Support 300,000 additional jobs by 2030",
+    "description": "Commitment to support the creation of 300,000 additional jobs in the economy by 2030 through enterprise, investment and skills policy.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-enterprise",
+    "responsibleOfficeholderId": "peter-burke",
+    "mandateId": null,
+    "policyArea": "enterprise-and-employment",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-enterprise-ida-regional",
+    "title": "Locate at least half of IDA investments outside Dublin",
+    "description": "Commitment to ensure at least half of all IDA Ireland-supported foreign direct investments are located outside the Dublin region.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "ida",
+    "responsibleOfficeholderId": "peter-burke",
+    "mandateId": null,
+    "policyArea": "enterprise-and-employment",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-enterprise-sme-costs",
+    "title": "Reduce the cost of doing business for SMEs",
+    "description": "Commitment to ease cost pressures on small and medium enterprises, including a review of PRSI and VAT measures and targeted supports.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-enterprise",
+    "responsibleOfficeholderId": "peter-burke",
+    "mandateId": null,
+    "policyArea": "enterprise-and-employment",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-finance-hospitality-vat",
+    "title": "Reduce the VAT rate to 9% for food-based hospitality",
+    "description": "Commitment to reduce the VAT rate to 9% for food-based hospitality and related services to support the sector.",
+    "origin": "programme-for-government",
+    "status": "delivered",
+    "partyId": null,
+    "responsibleBodyId": "dept-finance",
+    "responsibleOfficeholderId": "simon-harris",
+    "mandateId": null,
+    "policyArea": "finance-and-taxation",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/department-of-finance/publications/budget-2026/",
+        "title": "Budget 2026 - reduction of hospitality VAT to 9%",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-finance-tax-indexation",
+    "title": "Index income tax credits and bands to earnings",
+    "description": "Commitment to index personal income tax credits and standard rate bands over the term of the Government so workers are not pushed into higher tax through wage growth.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-finance",
+    "responsibleOfficeholderId": "simon-harris",
+    "mandateId": null,
+    "policyArea": "finance-and-taxation",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-finance-savings-funds",
+    "title": "Build up the Future Ireland and Infrastructure funds",
+    "description": "Commitment to continue building the Future Ireland Fund and the Infrastructure, Climate and Nature Fund to provide for long-term and one-off investment needs.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-finance",
+    "responsibleOfficeholderId": "simon-harris",
+    "mandateId": null,
+    "policyArea": "finance-and-taxation",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-agriculture-nitrates-derogation",
+    "title": "Retain the nitrates derogation for farmers",
+    "description": "Commitment to pursue retention of Ireland's nitrates derogation through a renewal plan and improved water quality measures.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-agriculture",
+    "responsibleOfficeholderId": "martin-heydon",
+    "mandateId": null,
+    "policyArea": "agriculture-and-marine",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-agriculture-income-supports",
+    "title": "Review and protect farm income support schemes",
+    "description": "Commitment to review payment rates on farm income support schemes and protect the incomes of family farms.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-agriculture",
+    "responsibleOfficeholderId": "martin-heydon",
+    "mandateId": null,
+    "policyArea": "agriculture-and-marine",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-agriculture-forestry",
+    "title": "Increase afforestation and support the forestry sector",
+    "description": "Commitment to increase the annual rate of afforestation and support the forestry sector under the Forestry Programme to meet climate and land-use goals.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-agriculture",
+    "responsibleOfficeholderId": "martin-heydon",
+    "mandateId": null,
+    "policyArea": "agriculture-and-marine",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-social-pension-age",
+    "title": "Maintain the State pension age at 66",
+    "description": "Commitment to maintain the State pension age at 66 and provide flexibility for people who wish to work for longer.",
+    "origin": "programme-for-government",
+    "status": "delivered",
+    "partyId": null,
+    "responsibleBodyId": "dept-social",
+    "responsibleOfficeholderId": "dara-calleary",
+    "mandateId": null,
+    "policyArea": "social-protection",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-social-carers-means-test",
+    "title": "Significantly increase the Carer's Allowance income disregard",
+    "description": "Commitment to significantly increase the income disregards for the Carer's Allowance as a step towards phasing out the means test.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-social",
+    "responsibleOfficeholderId": "dara-calleary",
+    "mandateId": null,
+    "policyArea": "social-protection",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-social-pay-related-benefit",
+    "title": "Introduce pay-related jobseeker's benefit",
+    "description": "Commitment to operate and review the pay-related jobseeker's benefit so that supports better reflect prior earnings.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-social",
+    "responsibleOfficeholderId": "dara-calleary",
+    "mandateId": null,
+    "policyArea": "social-protection",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-defence-loa2",
+    "title": "Achieve Level of Ambition 2 for the Defence Forces",
+    "description": "Commitment to provide the funding and support necessary to achieve Level of Ambition 2 for the Defence Forces, expanding capability across land, air, maritime and cyber domains.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-defence",
+    "responsibleOfficeholderId": "helen-mcentee",
+    "mandateId": null,
+    "policyArea": "defence",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-defence-radar",
+    "title": "Deliver a primary radar capability for Irish airspace",
+    "description": "Commitment to deliver a military radar programme giving the State the capacity to monitor and control its own airspace.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-defence",
+    "responsibleOfficeholderId": "helen-mcentee",
+    "mandateId": null,
+    "policyArea": "defence",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-rural-local-link",
+    "title": "Expand Local Link rural transport services",
+    "description": "Commitment to expand Local Link bus services to improve connectivity and reduce isolation in rural communities.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-rural",
+    "responsibleOfficeholderId": "dara-calleary",
+    "mandateId": null,
+    "policyArea": "rural-and-community",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-rural-regional-balance",
+    "title": "Target balanced regional population growth",
+    "description": "Commitment to target balanced regional development so that population and investment growth is more evenly shared between Dublin and the rest of the country.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-rural",
+    "responsibleOfficeholderId": "dara-calleary",
+    "mandateId": null,
+    "policyArea": "rural-and-community",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-arts-basic-income",
+    "title": "Evaluate and act on the Basic Income for the Arts pilot",
+    "description": "Commitment to assess the Basic Income for the Arts pilot scheme and decide on its future based on the evaluation findings.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-environment",
+    "responsibleOfficeholderId": "patrick-odonovan",
+    "mandateId": null,
+    "policyArea": "arts-culture-and-sport",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-sport-physical-activity",
+    "title": "Promote 60 minutes of daily physical activity for children",
+    "description": "Commitment to promote at least 60 minutes of physical activity each day for children and young people through schools and sport policy.",
+    "origin": "programme-for-government",
+    "status": "promised",
+    "partyId": null,
+    "responsibleBodyId": "dept-environment",
+    "responsibleOfficeholderId": "patrick-odonovan",
+    "mandateId": null,
+    "policyArea": "arts-culture-and-sport",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-foreign-shared-island",
+    "title": "Continue investment through the Shared Island Fund",
+    "description": "Commitment to continue investing in the Shared Island Fund to support cross-border projects and deeper all-island cooperation.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-taoiseach",
+    "responsibleOfficeholderId": "micheal-martin",
+    "mandateId": null,
+    "policyArea": "foreign-affairs",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-foreign-overseas-aid",
+    "title": "Make progress towards 0.7% of GNI on overseas aid",
+    "description": "Commitment to make incremental progress towards the United Nations target of spending 0.7% of gross national income on official development assistance.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-foreign",
+    "responsibleOfficeholderId": "helen-mcentee",
+    "mandateId": null,
+    "policyArea": "foreign-affairs",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-psr-infrastructure-division",
+    "title": "Establish an infrastructure delivery and reform function",
+    "description": "Commitment to strengthen central oversight of major infrastructure delivery through the Department of Public Expenditure to remove barriers and accelerate projects.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-expenditure",
+    "responsibleOfficeholderId": "jack-chambers",
+    "mandateId": null,
+    "policyArea": "public-service-reform",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "high"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  },
+  {
+    "id": "pfg-2025-psr-planning-reform",
+    "title": "Implement the Planning and Development Act 2024",
+    "description": "Commitment to commence and implement the Planning and Development Act 2024 to give greater certainty and speed to the planning system.",
+    "origin": "programme-for-government",
+    "status": "in-progress",
+    "partyId": null,
+    "responsibleBodyId": "dept-housing",
+    "responsibleOfficeholderId": "james-browne",
+    "mandateId": null,
+    "policyArea": "public-service-reform",
+    "evidence": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/programme-for-government-2025-securing-irelands-future/",
+        "title": "Programme for Government 2025 - Securing Ireland's Future",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-21",
+        "confidence": "medium"
+      }
+    ],
+    "firstStatedAt": "2025-01-23",
+    "lastUpdatedAt": "2026-05-21"
+  }
+]

@@ -161,6 +161,34 @@ export type CommitmentOrigin =
   | 'budget'
   | 'ministerial-statement';
 
+/**
+ * Controlled policy-area taxonomy for classifying commitments. Kept flat and
+ * department-aligned so commitments can be grouped, filtered and reported on by
+ * theme. The same vocabulary is enforced by scripts/validate-accountability-data.mjs.
+ */
+export type PolicyArea =
+  | 'housing'
+  | 'health'
+  | 'mental-health'
+  | 'disability'
+  | 'children-and-youth'
+  | 'education'
+  | 'higher-education'
+  | 'climate-and-environment'
+  | 'energy'
+  | 'transport'
+  | 'justice-and-policing'
+  | 'migration'
+  | 'enterprise-and-employment'
+  | 'agriculture-and-marine'
+  | 'social-protection'
+  | 'finance-and-taxation'
+  | 'defence'
+  | 'rural-and-community'
+  | 'arts-culture-and-sport'
+  | 'foreign-affairs'
+  | 'public-service-reform';
+
 /** A trackable government or party commitment. */
 export type Commitment = {
   /** Stable slug identifier. */
@@ -187,6 +215,11 @@ export type Commitment = {
   firstStatedAt: string;
   /** ISO date the record was last reviewed (YYYY-MM-DD). */
   lastUpdatedAt: string;
+  /**
+   * Controlled policy-area classification. Optional for backward compatibility
+   * with existing sample data; populated on all production commitments.
+   */
+  policyArea?: PolicyArea;
 };
 
 /** Top-level aggregate of all accountability records. */

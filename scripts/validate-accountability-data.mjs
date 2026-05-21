@@ -82,6 +82,31 @@ const VALID_STATUS = [
   "stalled",
 ];
 const VALID_ORIGIN = ["programme-for-government", "manifesto", "budget", "ministerial-statement"];
+// Controlled policy-area taxonomy; mirrors the PolicyArea type in
+// src/types/accountability.ts. See data/accountability/README.md for definitions.
+const VALID_POLICY_AREAS = [
+  "housing",
+  "health",
+  "mental-health",
+  "disability",
+  "children-and-youth",
+  "education",
+  "higher-education",
+  "climate-and-environment",
+  "energy",
+  "transport",
+  "justice-and-policing",
+  "migration",
+  "enterprise-and-employment",
+  "agriculture-and-marine",
+  "social-protection",
+  "finance-and-taxation",
+  "defence",
+  "rural-and-community",
+  "arts-culture-and-sport",
+  "foreign-affairs",
+  "public-service-reform",
+];
 const VALID_ID_SOURCES = [
   "oireachtas",
   "elections-ireland",
@@ -300,30 +325,81 @@ mandates.forEach((m, i) => {
   checkSources(m.sources, where);
 });
 
-// --- Commitments ----------------------------------------------------------
-commitments.forEach((c, i) => {
-  const where = `commitments[${i}] (${c?.id ?? "?"})`;
-  requireString(c, "id", where);
-  requireString(c, "title", where);
-  requireString(c, "description", where);
-  if (!VALID_ORIGIN.includes(c.origin)) fail(`${where}: invalid origin "${c.origin}"`);
-  if (!VALID_STATUS.includes(c.status)) fail(`${where}: invalid status "${c.status}"`);
-  if (c.partyId !== null && !partyIds.has(c.partyId)) {
-    fail(`${where}: partyId "${c.partyId}" does not resolve to a party`);
-  }
-  if (c.responsibleBodyId !== null && !bodyIds.has(c.responsibleBodyId)) {
-    fail(`${where}: responsibleBodyId "${c.responsibleBodyId}" not found in structural tree`);
-  }
-  if (c.responsibleOfficeholderId !== null && !officeholderIds.has(c.responsibleOfficeholderId)) {
-    fail(`${where}: responsibleOfficeholderId "${c.responsibleOfficeholderId}" does not resolve`);
-  }
-  if (c.mandateId !== null && !mandateIds.has(c.mandateId)) {
-    fail(`${where}: mandateId "${c.mandateId}" does not resolve to a mandate`);
-  }
-  if (!isIsoDate(c.firstStatedAt)) fail(`${where}: firstStatedAt is not an ISO date`);
-  if (!isIsoDate(c.lastUpdatedAt)) fail(`${where}: lastUpdatedAt is not an ISO date`);
-  checkSources(c.evidence, `${where}.evidence`);
+/**
+ * Validates one set of commitments with identical integrity rules. `label`
+ * prefixes every error message; the resolver sets carry the valid party,
+ * officeholder and mandate ids for that set. `policyAreaRequired` enforces a
+ * controlled `policyArea` on every commitment (production sets) while still
+ * validating it when present on optional sets (sample).
+ */
+function validateCommitments(label, list, refs, { policyAreaRequired = false } = {}) {
+  const seenIds = new Set();
+  list.forEach((c, i) => {
+    const where = `${label}[${i}] (${c?.id ?? "?"})`;
+    requireString(c, "id", where);
+    requireString(c, "title", where);
+    requireString(c, "description", where);
+    if (c && typeof c.id === "string") {
+      if (seenIds.has(c.id)) fail(`${where}: duplicate commitment id "${c.id}"`);
+      seenIds.add(c.id);
+    }
+    if (!VALID_ORIGIN.includes(c.origin)) fail(`${where}: invalid origin "${c.origin}"`);
+    if (!VALID_STATUS.includes(c.status)) fail(`${where}: invalid status "${c.status}"`);
+    if (c.partyId !== null && !refs.partyIds.has(c.partyId)) {
+      fail(`${where}: partyId "${c.partyId}" does not resolve to a party`);
+    }
+    if (c.responsibleBodyId !== null && !bodyIds.has(c.responsibleBodyId)) {
+      fail(`${where}: responsibleBodyId "${c.responsibleBodyId}" not found in structural tree`);
+    }
+    if (c.responsibleOfficeholderId !== null && !refs.officeholderIds.has(c.responsibleOfficeholderId)) {
+      fail(`${where}: responsibleOfficeholderId "${c.responsibleOfficeholderId}" does not resolve`);
+    }
+    if (c.mandateId !== null && !refs.mandateIds.has(c.mandateId)) {
+      fail(`${where}: mandateId "${c.mandateId}" does not resolve to a mandate`);
+    }
+    if (policyAreaRequired || c.policyArea !== undefined) {
+      if (!VALID_POLICY_AREAS.includes(c.policyArea)) {
+        fail(`${where}: invalid or missing policyArea "${c.policyArea}"`);
+      }
+    }
+    if (!isIsoDate(c.firstStatedAt)) fail(`${where}: firstStatedAt is not an ISO date`);
+    if (!isIsoDate(c.lastUpdatedAt)) fail(`${where}: lastUpdatedAt is not an ISO date`);
+    checkSources(c.evidence, `${where}.evidence`);
+  });
+  return list.length;
+}
+
+// --- Commitments: sample --------------------------------------------------
+validateCommitments("commitments", commitments, {
+  partyIds,
+  officeholderIds,
+  mandateIds,
 });
+
+// --- Commitments: production (optional until published) -------------------
+const prodCommitments = readOptionalJson("commitments.json");
+let prodCommitmentCount = null;
+if (prodCommitments !== null) {
+  if (!Array.isArray(prodCommitments)) {
+    fail("commitments.json: must be a JSON array");
+  } else {
+    const prodParties = readOptionalJson("parties.json");
+    const prodOfficeholders = readOptionalJson("officeholders.json");
+    const prodMandates = readOptionalJson("mandates.json");
+    prodCommitmentCount = validateCommitments(
+      "production.commitments",
+      prodCommitments,
+      {
+        partyIds: new Set((Array.isArray(prodParties) ? prodParties : []).map((p) => p?.id)),
+        officeholderIds: new Set(
+          (Array.isArray(prodOfficeholders) ? prodOfficeholders : []).map((o) => o?.id),
+        ),
+        mandateIds: new Set((Array.isArray(prodMandates) ? prodMandates : []).map((m) => m?.id)),
+      },
+      { policyAreaRequired: true },
+    );
+  }
+}
 
 // --- Report ---------------------------------------------------------------
 if (errors.length > 0) {
@@ -341,6 +417,9 @@ console.log(
 );
 if (prodCounts !== null) {
   console.log(`  production: ${fmt(prodCounts)}`);
+}
+if (prodCommitmentCount !== null) {
+  console.log(`  production: commitments: ${prodCommitmentCount}`);
 }
 if (localCount !== null) {
   console.log(`  local: officeholders: ${localCount}`);
