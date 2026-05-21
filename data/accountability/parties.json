@@ -61,5 +61,65 @@
     "name": "100% Redress Party",
     "abbreviation": "RDR",
     "colour": "#1E3A8A"
+  },
+  {
+    "id": "people-before-profit",
+    "name": "People Before Profit",
+    "abbreviation": "PBP",
+    "colour": "#E5161E"
+  },
+  {
+    "id": "solidarity",
+    "name": "Solidarity",
+    "abbreviation": "SOL",
+    "colour": "#E51620"
+  },
+  {
+    "id": "wexford-independent-alliance",
+    "name": "Wexford Independent Alliance",
+    "abbreviation": "WIA",
+    "colour": "#888888"
+  },
+  {
+    "id": "kerry-independent-alliance",
+    "name": "Kerry Independent Alliance",
+    "abbreviation": "KIA",
+    "colour": "#777777"
+  },
+  {
+    "id": "workers-and-unemployed-action",
+    "name": "Workers and Unemployed Action",
+    "abbreviation": "WUAG",
+    "colour": "#CC0000"
+  },
+  {
+    "id": "republican-sinn-fein",
+    "name": "Republican Sinn Féin",
+    "abbreviation": "RSF",
+    "colour": "#1B5E20"
+  },
+  {
+    "id": "right-to-change",
+    "name": "Right to Change",
+    "abbreviation": "R2C",
+    "colour": "#D32F2F"
+  },
+  {
+    "id": "national-party",
+    "name": "The National Party",
+    "abbreviation": "NP",
+    "colour": "#0B3D2E"
+  },
+  {
+    "id": "independents-4-change",
+    "name": "Independents 4 Change",
+    "abbreviation": "I4C",
+    "colour": "#B30000"
+  },
+  {
+    "id": "irish-freedom-party",
+    "name": "Irish Freedom Party",
+    "abbreviation": "IFP",
+    "colour": "#1B3A6B"
   }
 ]

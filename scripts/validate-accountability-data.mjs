@@ -222,6 +222,66 @@ const prodCounts = validateOfficeholderSet(
   { optional: true },
 );
 
+// --- Local-authority officeholders (optional) -----------------------------
+// `la-<id>-members` nodes are injected at runtime by src/data/elected-layers.ts
+// (buildLocalAuthoritiesSubtree) and are not in the static tree, so the 31
+// local-authority member-node ids are accepted explicitly here.
+const LOCAL_AUTHORITY_IDS = [
+  "carlow", "cavan", "clare", "cork-city", "cork-county", "donegal", "dublin-city",
+  "dun-laoghaire", "fingal", "south-dublin", "galway-city", "galway-county", "kerry",
+  "kildare", "kilkenny", "laois", "leitrim", "limerick", "longford", "louth", "mayo",
+  "meath", "monaghan", "offaly", "roscommon", "sligo", "tipperary", "waterford",
+  "westmeath", "wexford", "wicklow",
+];
+const localBodyIds = new Set(LOCAL_AUTHORITY_IDS.map((id) => `la-${id}-members`));
+
+function validateLocalOfficeholders() {
+  const raw = readOptionalJson("officeholders-local.json");
+  if (raw === null) return null;
+  const list = Array.isArray(raw)
+    ? raw
+    : Array.isArray(raw.officeholders)
+      ? raw.officeholders
+      : null;
+  if (list === null) {
+    fail("officeholders-local.json: expected an array or { officeholders: [...] }");
+    return null;
+  }
+  const prodParties = readOptionalJson("parties.json");
+  const validPartyIds = new Set((Array.isArray(prodParties) ? prodParties : []).map((p) => p?.id));
+  const seen = new Set();
+  list.forEach((o, i) => {
+    const where = `local.officeholders[${i}] (${o?.id ?? "?"})`;
+    requireString(o, "id", where);
+    requireString(o, "fullName", where);
+    if (o && typeof o.id === "string") {
+      if (seen.has(o.id)) fail(`${where}: duplicate officeholder id "${o.id}"`);
+      seen.add(o.id);
+    }
+    if (o.partyId !== null && !validPartyIds.has(o.partyId)) {
+      fail(`${where}: partyId "${o.partyId}" does not resolve to a party`);
+    }
+    if (o.level !== "local-authority") fail(`${where}: level must be "local-authority"`);
+    if (!Array.isArray(o.terms) || o.terms.length === 0) {
+      fail(`${where}: must have at least one term`);
+    } else {
+      o.terms.forEach((t, ti) => {
+        const tw = `${where}.terms[${ti}]`;
+        if (!isIsoDate(t.from)) fail(`${tw}: "from" is not an ISO date`);
+        if (t.to !== null && !isIsoDate(t.to)) fail(`${tw}: "to" must be null or an ISO date`);
+        requireString(t, "role", tw);
+        if (!bodyIds.has(t.bodyId) && !localBodyIds.has(t.bodyId)) {
+          fail(`${tw}: bodyId "${t.bodyId}" not found in structural tree or local-authority set`);
+        }
+      });
+    }
+    checkSources(o.sources, where);
+  });
+  return list.length;
+}
+
+const localCount = validateLocalOfficeholders();
+
 // --- Mandates & commitments (sample only) ---------------------------------
 const mandates = readJson("mandates.sample.json") ?? [];
 const commitments = readJson("commitments.sample.json") ?? [];
@@ -281,5 +341,8 @@ console.log(
 );
 if (prodCounts !== null) {
   console.log(`  production: ${fmt(prodCounts)}`);
+}
+if (localCount !== null) {
+  console.log(`  local: officeholders: ${localCount}`);
 }
 process.exit(0);
