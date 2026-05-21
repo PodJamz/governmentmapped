@@ -2,6 +2,7 @@
 
 import * as d3 from "d3";
 import dynamic from "next/dynamic";
+import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { NodeDetailModal } from "@/components/NodeDetailModal";
 import { findNodeById } from "@/lib/graph-node-utils";
@@ -519,6 +520,13 @@ export function MachineryGraph({ data }: Props) {
           >
             {theme === "dark" ? "☾ Ink" : "☀ Vellum"}
           </button>
+          <Link
+            href="/accountability"
+            className={toolBtn + " w-full justify-start gap-2 no-underline"}
+            title="Accountability ledger: commitments, officeholders and delivery scores"
+          >
+            <span className="opacity-70">§</span> Ledger
+          </Link>
         </div>
       </div>
 
