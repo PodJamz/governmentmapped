@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Cinzel, Cormorant_Garamond, EB_Garamond, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import { AccessibilityPanel } from "@/components/AccessibilityPanel";
 
 const ebGaramond = EB_Garamond({
   variable: "--font-eb-garamond",
@@ -40,10 +41,17 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        {/* Widget styles served from public/a11y/; a static <link> is the only
+            mechanism that keeps it in the exported document <head>. */}
+        {/* eslint-disable-next-line @next/next/no-css-tags */}
+        <link rel="stylesheet" href="/a11y/a11y-menu.css" />
+      </head>
       <body
         className={`${ebGaramond.variable} ${cormorant.variable} ${cinzel.variable} ${jetbrainsMono.variable} antialiased`}
       >
         {children}
+        <AccessibilityPanel />
       </body>
     </html>
   );

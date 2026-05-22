@@ -1,0 +1,61 @@
+/* ============================================================================
+   ACCESS widget - fallback design tokens
+   ----------------------------------------------------------------------------
+   a11y-menu.css references host-site design tokens. On the 8GI sites these are
+   defined by the surrounding theme. When dropping the widget into a site that
+   does NOT define them, include this file BEFORE a11y-menu.css so the panel
+   has a complete, self-contained look.
+
+   If your site already defines any of these variables, load your own stylesheet
+   AFTER this one and yours will win.
+
+   The --a11y-* variables are NOT here on purpose - they are set at runtime by
+   a11y-menu.js and must not be given static defaults.
+   ============================================================================ */
+
+:root {
+  /* brand accent (amber - hues 270-350 are banned by 8GI brand) */
+  --8gi-amber: #d4890c;
+  --8gi-amber-light: #f0a93a;
+
+  /* surfaces */
+  --bg: #faf8f4;
+  --card: #ffffff;
+  --border: #e4ddd0;
+
+  /* text */
+  --text: #1c1a16;
+  --text-soft: #4a463e;
+  --muted: #837c6e;
+
+  /* type */
+  --font-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, monospace;
+
+  /* motion */
+  --dur-base: 0.2s;
+}
+
+/* dark tokens. The widget sets [data-theme] on <html>:
+   - "dark"/"light" => attribute present, honoured explicitly
+   - "auto"         => attribute removed, fall back to prefers-color-scheme */
+:root[data-theme="dark"] {
+  --bg: #16140f;
+  --card: #211e17;
+  --border: #38332a;
+  --text: #f4f1e8;
+  --text-soft: #c7c1b2;
+  --muted: #8f897a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="dark"]) {
+    --bg: #16140f;
+    --card: #211e17;
+    --border: #38332a;
+    --text: #f4f1e8;
+    --text-soft: #c7c1b2;
+    --muted: #8f897a;
+  }
+}

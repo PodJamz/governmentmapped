@@ -29,6 +29,14 @@ const DIMENSION_ACCENT: Record<AccountabilityScore["dimension"], string> = {
   "fiscal-stewardship": "#b07a2c",
 };
 
+/** Brighter variant for small label text on the dark ink cards (AA at small size). */
+const DIMENSION_ACCENT_TEXT: Record<AccountabilityScore["dimension"], string> = {
+  delivery: "#7fc08e",
+  diligence: "#7fb0d8",
+  "mandate-fulfilment": "#c79bd6",
+  "fiscal-stewardship": "#d9ab63",
+};
+
 function pct(v: number): string {
   return `${Math.round(v * 100)}%`;
 }
@@ -156,10 +164,10 @@ function DiligenceBreakdown({ rows }: { rows: DivisionContribution[] }) {
             badge={
               <span
                 className={
-                  "rounded-sm border px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide " +
+                  "rounded-sm border px-1.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide " +
                   (row.value === 1
-                    ? "border-emerald-600/40 bg-emerald-500/15 text-emerald-700"
-                    : "border-red-700/40 bg-red-600/15 text-red-700")
+                    ? "border-emerald-500/50 bg-emerald-500/20 text-emerald-200"
+                    : "border-red-500/50 bg-red-600/25 text-red-200")
                 }
               >
                 {row.vote === "absent" ? "absent" : `voted ${row.vote}`}
@@ -232,11 +240,11 @@ function MetricChips({ score }: { score: AccountabilityScore }) {
         <span key={c}>{c}</span>
       ))}
       {score.coverage === 0 ? (
-        <span className="rounded-sm border border-amber-600/40 bg-amber-500/15 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-amber-700">
+        <span className="rounded-sm border border-amber-500/50 bg-amber-500/20 px-1.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-amber-200">
           Coverage 0% — not yet verifiable
         </span>
       ) : (
-        <span className="rounded-sm border border-[var(--codex-border)] px-1.5 py-0.5 text-[11px]">
+        <span className="rounded-sm border border-[var(--codex-border)] px-1.5 py-0.5 text-[11px] text-[var(--codex-ink)]">
           Coverage {pct(score.coverage)}
         </span>
       )}
@@ -262,7 +270,7 @@ export function ScoreBlock({ score }: { score: AccountabilityScore }) {
           <h3 className="font-[family-name:var(--font-cormorant)] text-lg font-semibold text-[var(--codex-ink)]">
             {DIMENSION_LABELS[score.dimension]}
           </h3>
-          <p className="codex-label" style={{ color: accent }}>
+          <p className="codex-label" style={{ color: DIMENSION_ACCENT_TEXT[score.dimension] }}>
             {humanise(score.entityType)} score · method {score.methodologyVersion} · as of {score.asOf}
           </p>
           <MetricChips score={score} />
