@@ -4,11 +4,10 @@ import { useState } from "react";
 import Link from "next/link";
 import { CommitmentList } from "./CommitmentList";
 import { OfficeholderList } from "./OfficeholderList";
-import { OfficeholderProfile } from "./OfficeholderProfile";
 import { BodyList } from "./BodyList";
-import { BodyProfile } from "./BodyProfile";
 import { ScorePanel } from "./ScorePanel";
 import { AccountabilityFilters, EMPTY_FILTERS, FilterControls } from "./FilterControls";
+import { methodologyHref } from "@/lib/accountability-routes";
 
 type Tab = "scores" | "commitments" | "officeholders" | "bodies";
 
@@ -43,32 +42,18 @@ function pruneFilters(filters: AccountabilityFilters, tab: Tab): AccountabilityF
 }
 
 /**
- * The integrated accountability surface: four-dimension scores, commitment
- * views, officeholder profiles and body drill-downs, all driven by composable
- * party / level / constituency / policy-area / status filters.
+ * The accountability dashboard / index: four-dimension scores, commitment,
+ * officeholder and body browse views, all driven by composable filters. Every
+ * entity links out to its own stable, shareable route — this is the index of a
+ * fully navigable web of accountability data.
  */
 export function AccountabilitySurface() {
   const [tab, setTab] = useState<Tab>("scores");
   const [filters, setFilters] = useState<AccountabilityFilters>(EMPTY_FILTERS);
-  const [profileId, setProfileId] = useState<string | null>(null);
-  const [bodyId, setBodyId] = useState<string | null>(null);
-
-  // The scores tab uses only the party filter (it narrows party/officeholder
-  // scores); a profile/drill-down view hides the filter rail entirely.
-  const showFilters = !profileId && !bodyId;
 
   const switchTab = (next: Tab) => {
     setFilters((f) => pruneFilters(f, next));
     setTab(next);
-    setProfileId(null);
-    setBodyId(null);
-  };
-
-  const openOfficeholder = (id: string) => {
-    setFilters((f) => pruneFilters(f, "officeholders"));
-    setBodyId(null);
-    setProfileId(id);
-    setTab("officeholders");
   };
 
   return (
@@ -88,9 +73,14 @@ export function AccountabilitySurface() {
                 Commitments, officeholders, bodies and four-dimension accountability scores
               </p>
             </div>
-            <Link href="/" className="codex-btn px-3 py-1.5">
-              ← Government map
-            </Link>
+            <div className="flex flex-wrap gap-2">
+              <Link href={methodologyHref} className="codex-btn px-3 py-1.5">
+                Scoring methodology
+              </Link>
+              <Link href="/" className="codex-btn px-3 py-1.5">
+                ← Government map
+              </Link>
+            </div>
           </div>
         </header>
 
@@ -115,45 +105,17 @@ export function AccountabilitySurface() {
           ))}
         </nav>
 
-        <div className={showFilters ? "grid gap-6 lg:grid-cols-[16rem_1fr]" : ""}>
-          {showFilters && (
-            <aside className="codex-frame h-fit rounded-none p-3">
-              <p className="codex-label mb-3">Filters</p>
-              <FilterControls
-                filters={filters}
-                onChange={setFilters}
-                show={FILTER_VISIBILITY[tab]}
-              />
-            </aside>
-          )}
+        <div className="grid gap-6 lg:grid-cols-[16rem_1fr]">
+          <aside className="codex-frame h-fit rounded-none p-3">
+            <p className="codex-label mb-3">Filters</p>
+            <FilterControls filters={filters} onChange={setFilters} show={FILTER_VISIBILITY[tab]} />
+          </aside>
 
           <main className="min-w-0">
             {tab === "scores" && <ScorePanel filters={filters} />}
-
-            {tab === "commitments" && (
-              <CommitmentList filters={filters} onOpenOfficeholder={openOfficeholder} />
-            )}
-
-            {tab === "officeholders" &&
-              (profileId ? (
-                <OfficeholderProfile
-                  officeholderId={profileId}
-                  onClose={() => setProfileId(null)}
-                />
-              ) : (
-                <OfficeholderList filters={filters} onOpenOfficeholder={setProfileId} />
-              ))}
-
-            {tab === "bodies" &&
-              (bodyId ? (
-                <BodyProfile
-                  bodyId={bodyId}
-                  onClose={() => setBodyId(null)}
-                  onOpenOfficeholder={openOfficeholder}
-                />
-              ) : (
-                <BodyList filters={filters} onOpenBody={setBodyId} />
-              ))}
+            {tab === "commitments" && <CommitmentList filters={filters} />}
+            {tab === "officeholders" && <OfficeholderList filters={filters} />}
+            {tab === "bodies" && <BodyList filters={filters} />}
           </main>
         </div>
       </div>

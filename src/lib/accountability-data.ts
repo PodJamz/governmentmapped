@@ -13,10 +13,12 @@ import type {
   DeliveryScore,
   DiligenceScore,
   Division,
+  EntityAlias,
   FiscalStewardshipScore,
   GovLevel,
   MandateFulfilmentScore,
   Mandate,
+  MemberVote,
   Officeholder,
   Party,
   PolicyArea,
@@ -33,6 +35,8 @@ import scoresJson from "../../data/accountability/scores.json";
 import divisionsJson from "../../data/accountability/divisions.json";
 import billsJson from "../../data/accountability/bills.json";
 import spendingJson from "../../data/accountability/spending.json";
+import memberVotesJson from "../../data/accountability/member-votes.json";
+import aliasesJson from "../../data/accountability/aliases.json";
 import graphJson from "../../data/irish-public-sector.json";
 
 /** Parties as imported. Independents are represented by a null partyId, not a record. */
@@ -61,6 +65,12 @@ export const bills: Bill[] = billsJson as Bill[];
 
 /** Vote-level budget allocations from the Estimates of Public Expenditure. */
 export const budgetVotes: BudgetVote[] = (spendingJson as { votes: BudgetVote[] }).votes;
+
+/** Every recorded member vote (one officeholder's vote in one division). */
+export const memberVotes: MemberVote[] = memberVotesJson as MemberVote[];
+
+/** Canonical entity alias table (external ids and known name spellings). */
+export const aliases: EntityAlias[] = aliasesJson as EntityAlias[];
 
 /** The computed delivery scores dataset. */
 export const scoresDataset: ScoresDataset = scoresJson as ScoresDataset;
@@ -128,6 +138,13 @@ export function getBill(id: string | null | undefined): Bill | undefined {
 /** Resolve a budget vote by id. */
 export function getBudgetVote(id: string | null | undefined): BudgetVote | undefined {
   return id ? budgetVoteById.get(id) : undefined;
+}
+
+const aliasById = new Map(aliases.map((a) => [a.canonicalId, a]));
+
+/** Resolve the external-id alias record for a canonical id, if one exists. */
+export function getAlias(id: string | null | undefined): EntityAlias | undefined {
+  return id ? aliasById.get(id) : undefined;
 }
 
 // --- joins -----------------------------------------------------------------
@@ -231,6 +248,21 @@ export const SCORED_BODY_IDS: string[] = Array.from(
   ]),
 ).sort((a, b) => (getBodyName(a) ?? a).localeCompare(getBodyName(b) ?? b));
 
+/**
+ * Every body (node) id that any accountability entity page links to: scored
+ * bodies, bodies responsible for a commitment, mandate-owning bodies, budget-vote
+ * bodies and bodies named in an officeholder term. These all need a body route.
+ */
+export const LINKED_BODY_IDS: string[] = Array.from(
+  new Set([
+    ...SCORED_BODY_IDS,
+    ...commitments.map((c) => c.responsibleBodyId).filter((b): b is string => !!b),
+    ...mandates.map((m) => m.bodyId),
+    ...budgetVotes.map((v) => v.bodyId),
+    ...officeholders.flatMap((o) => o.terms.map((t) => t.bodyId)),
+  ]),
+).sort((a, b) => (getBodyName(a) ?? a).localeCompare(getBodyName(b) ?? b));
+
 /** Human-readable label for a score dimension. */
 export const DIMENSION_LABELS: Record<AccountabilityScore["dimension"], string> = {
   delivery: "Delivery",
@@ -315,6 +347,80 @@ export function humanise(value: string): string {
     .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
     .join(" ");
 }
+
+/** The Delivery score for a given party id, if one exists. */
+export function deliveryScoreForParty(id: string): DeliveryScore | undefined {
+  return deliveryScores.find((s) => s.entityType === "party" && s.entityId === id);
+}
+
+// --- division / vote / bill / mandate joins --------------------------------
+
+/** All member votes cast in a given division. */
+export function votesForDivision(divisionId: string): MemberVote[] {
+  return memberVotes.filter((v) => v.divisionId === divisionId);
+}
+
+/** All member votes cast by a given officeholder. */
+export function votesForOfficeholder(officeholderId: string): MemberVote[] {
+  return memberVotes.filter((v) => v.officeholderId === officeholderId);
+}
+
+/** All divisions concerning a given bill. */
+export function divisionsForBill(billId: string): Division[] {
+  return divisions.filter((d) => d.billId === billId);
+}
+
+/** All commitments linked to a given mandate id. */
+export function commitmentsForMandate(mandateId: string): Commitment[] {
+  return commitments.filter((c) => c.mandateId === mandateId);
+}
+
+/** All officeholders belonging to a given party id. */
+export function officeholdersForParty(partyId: string): Officeholder[] {
+  return officeholders.filter((o) => o.partyId === partyId);
+}
+
+/** All mandates owned by a given body (node id). */
+export function mandatesForBody(bodyId: string): Mandate[] {
+  return mandates.filter((m) => m.bodyId === bodyId);
+}
+
+/** All budget votes attributed to a given body (node id). */
+export function budgetVotesForBody(bodyId: string): BudgetVote[] {
+  return budgetVotes.filter((v) => v.bodyId === bodyId);
+}
+
+/** Divisions an officeholder participated in or was scored against, with their vote. */
+export function divisionVotesForOfficeholder(
+  officeholderId: string,
+): { division: Division; vote: MemberVote["vote"] }[] {
+  const voteByDivision = new Map(
+    votesForOfficeholder(officeholderId).map((v) => [v.divisionId, v.vote]),
+  );
+  return divisions
+    .filter((d) => voteByDivision.has(d.id))
+    .map((d) => ({ division: d, vote: voteByDivision.get(d.id)! }));
+}
+
+// --- score → human-readable formula values ---------------------------------
+
+/** Status → delivery value mapping used by the Delivery / Mandate scorers. */
+export const STATUS_VALUE: Record<CommitmentStatus, number | "excluded"> = {
+  delivered: 1.0,
+  "partially-delivered": 0.5,
+  "in-progress": 0.3,
+  stalled: 0.1,
+  broken: 0.0,
+  abandoned: 0.0,
+  promised: "excluded",
+};
+
+/** Significance → weight mapping used by the Delivery / Mandate scorers. */
+export const SIGNIFICANCE_WEIGHT: Record<NonNullable<Commitment["significance"]>, number> = {
+  flagship: 3,
+  standard: 1,
+  minor: 0.5,
+};
 
 /** Tailwind class fragment colour-coding a commitment status badge. */
 export const STATUS_BADGE: Record<CommitmentStatus, string> = {

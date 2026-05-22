@@ -1,18 +1,29 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import type { Commitment } from "@/types/accountability";
 import {
   commitments as allCommitments,
   getBodyName,
+  getMandate,
   getOfficeholder,
   getParty,
   humanise,
 } from "@/lib/accountability-data";
+import {
+  bodyHref,
+  commitmentHref,
+  mandateHref,
+  officeholderHref,
+} from "@/lib/accountability-routes";
 import { SourceCitations } from "@/components/SourceCitations";
 import type { AccountabilityFilters } from "./FilterControls";
 import { PartyBadge } from "./PartyBadge";
 import { StatusLifecycle } from "./StatusBadge";
+
+const cardLink =
+  "text-[var(--codex-crimson)] underline decoration-[var(--codex-border)] underline-offset-2 hover:decoration-[var(--codex-gold)]";
 
 /** Apply the composable filter set to a commitment list. */
 export function filterCommitments(
@@ -34,34 +45,39 @@ export function filterCommitments(
 
 type CardProps = {
   commitment: Commitment;
-  onOpenOfficeholder?: (id: string) => void;
 };
 
-/** A single expandable commitment card. */
-export function CommitmentCard({ commitment: c, onOpenOfficeholder }: CardProps) {
+/** A single expandable commitment card; title and references all link out. */
+export function CommitmentCard({ commitment: c }: CardProps) {
   const [open, setOpen] = useState(false);
   const party = getParty(c.partyId);
   const officeholder = getOfficeholder(c.responsibleOfficeholderId);
   const bodyName = getBodyName(c.responsibleBodyId);
+  const mandate = getMandate(c.mandateId);
 
   return (
     <article className="codex-frame rounded-none p-3">
-      <button
-        type="button"
-        onClick={() => setOpen((v) => !v)}
-        className="flex w-full items-start justify-between gap-3 text-left"
-        aria-expanded={open}
-      >
+      <div className="flex w-full items-start justify-between gap-3">
         <div className="min-w-0">
-          <h3 className="font-[family-name:var(--font-cormorant)] text-base font-semibold leading-snug text-[var(--codex-ink)]">
-            {c.title}
+          <h3 className="font-[family-name:var(--font-cormorant)] text-base font-semibold leading-snug">
+            <Link href={commitmentHref(c.id)} className={cardLink}>
+              {c.title}
+            </Link>
           </h3>
           <div className="mt-1.5 flex flex-wrap items-center gap-2">
             <StatusLifecycle status={c.status} />
           </div>
         </div>
-        <span className="codex-label shrink-0 pt-1">{open ? "−" : "+"}</span>
-      </button>
+        <button
+          type="button"
+          onClick={() => setOpen((v) => !v)}
+          aria-expanded={open}
+          aria-label={open ? "Hide details" : "Show details"}
+          className="codex-label shrink-0 rounded-sm border border-[var(--codex-border)] px-2 py-1 hover:border-[var(--codex-gold)]"
+        >
+          {open ? "−" : "+"}
+        </button>
+      </div>
 
       <div className="mt-2 flex flex-wrap items-center gap-2 text-[11px] text-[var(--codex-ink-muted)]">
         <PartyBadge party={party} small />
@@ -84,27 +100,33 @@ export function CommitmentCard({ commitment: c, onOpenOfficeholder }: CardProps)
         <div className="mt-3 space-y-2 border-t border-[var(--codex-border)] pt-3 text-sm">
           <p className="leading-relaxed text-[var(--codex-ink)]">{c.description}</p>
           <dl className="grid gap-1 text-[13px]">
-            {bodyName && (
+            {bodyName && c.responsibleBodyId && (
               <div className="flex flex-wrap gap-x-2">
                 <dt className="codex-label">Responsible body</dt>
-                <dd>{bodyName}</dd>
+                <dd>
+                  <Link href={bodyHref(c.responsibleBodyId)} className={cardLink}>
+                    {bodyName}
+                  </Link>
+                </dd>
               </div>
             )}
             {officeholder && (
               <div className="flex flex-wrap items-center gap-x-2">
                 <dt className="codex-label">Responsible minister</dt>
                 <dd>
-                  {onOpenOfficeholder ? (
-                    <button
-                      type="button"
-                      onClick={() => onOpenOfficeholder(officeholder.id)}
-                      className="text-[var(--codex-crimson)] underline decoration-[var(--codex-border)] underline-offset-2 hover:decoration-[var(--codex-gold)]"
-                    >
-                      {officeholder.fullName}
-                    </button>
-                  ) : (
-                    officeholder.fullName
-                  )}
+                  <Link href={officeholderHref(officeholder.id)} className={cardLink}>
+                    {officeholder.fullName}
+                  </Link>
+                </dd>
+              </div>
+            )}
+            {mandate && (
+              <div className="flex flex-wrap gap-x-2">
+                <dt className="codex-label">Linked mandate</dt>
+                <dd>
+                  <Link href={mandateHref(mandate.id)} className={cardLink}>
+                    {mandate.title}
+                  </Link>
                 </dd>
               </div>
             )}
@@ -128,14 +150,13 @@ export function CommitmentCard({ commitment: c, onOpenOfficeholder }: CardProps)
 
 type Props = {
   filters: AccountabilityFilters;
-  onOpenOfficeholder?: (id: string) => void;
 };
 
 /**
  * Browsable, filterable list of all commitments (Programme for Government +
  * GE2024 manifesto). Covers issue #14.
  */
-export function CommitmentList({ filters, onOpenOfficeholder }: Props) {
+export function CommitmentList({ filters }: Props) {
   const filtered = useMemo(() => filterCommitments(allCommitments, filters), [filters]);
 
   return (
@@ -150,7 +171,7 @@ export function CommitmentList({ filters, onOpenOfficeholder }: Props) {
       ) : (
         <div className="grid gap-3 lg:grid-cols-2">
           {filtered.map((c) => (
-            <CommitmentCard key={c.id} commitment={c} onOpenOfficeholder={onOpenOfficeholder} />
+            <CommitmentCard key={c.id} commitment={c} />
           ))}
         </div>
       )}

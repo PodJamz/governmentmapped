@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import {
   SCORED_BODY_IDS,
   commitmentsForBody,
@@ -9,19 +10,19 @@ import {
   getBodyName,
   mandateFulfilmentScoreForBody,
 } from "@/lib/accountability-data";
+import { bodyHref } from "@/lib/accountability-routes";
 import type { AccountabilityFilters } from "./FilterControls";
 
 type Props = {
   filters: AccountabilityFilters;
-  onOpenBody: (id: string) => void;
 };
 
 /**
  * Roll of public bodies that carry at least one accountability score. Each
- * entry opens a body drill-down. The policy-area filter narrows the list to
- * bodies responsible for commitments in those areas.
+ * entry links to that body's own page. The policy-area filter narrows the list
+ * to bodies responsible for commitments in those areas.
  */
-export function BodyList({ filters, onOpenBody }: Props) {
+export function BodyList({ filters }: Props) {
   const [query, setQuery] = useState("");
 
   const matched = useMemo(() => {
@@ -64,18 +65,17 @@ export function BodyList({ filters, onOpenBody }: Props) {
             if (fiscalStewardshipScoreForBody(id)) dims.push("Fiscal");
             return (
               <li key={id}>
-                <button
-                  type="button"
-                  onClick={() => onOpenBody(id)}
+                <Link
+                  href={bodyHref(id)}
                   className="flex w-full flex-col gap-0.5 rounded-sm border border-[var(--codex-border)] bg-[var(--codex-parchment-mid)] px-2.5 py-2 text-left transition-colors hover:border-[var(--codex-gold)]"
                 >
-                  <span className="truncate font-[family-name:var(--font-cormorant)] text-sm font-semibold text-[var(--codex-ink)]">
+                  <span className="truncate font-[family-name:var(--font-cormorant)] text-sm font-semibold text-[var(--codex-crimson)]">
                     {getBodyName(id) ?? id}
                   </span>
                   <span className="text-[11px] text-[var(--codex-ink-muted)]">
                     {dims.join(" · ")} score{dims.length === 1 ? "" : "s"}
                   </span>
-                </button>
+                </Link>
               </li>
             );
           })}
