@@ -1,8 +1,10 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import type { Officeholder } from "@/types/accountability";
 import { getParty, levelLabel, officeholders } from "@/lib/accountability-data";
+import { officeholderHref } from "@/lib/accountability-routes";
 import type { AccountabilityFilters } from "./FilterControls";
 import { PartyBadge } from "./PartyBadge";
 
@@ -26,15 +28,14 @@ const PAGE = 60;
 
 type Props = {
   filters: AccountabilityFilters;
-  onOpenOfficeholder: (id: string) => void;
 };
 
 /**
- * Searchable, filterable roll of officeholders. Each entry opens a politician
- * profile (issue #13). Composes with the party / level / constituency filters
- * (issues #12, #16).
+ * Searchable, filterable roll of officeholders. Each entry links to that
+ * officeholder's own page. Composes with the party / level / constituency
+ * filters.
  */
-export function OfficeholderList({ filters, onOpenOfficeholder }: Props) {
+export function OfficeholderList({ filters }: Props) {
   const [query, setQuery] = useState("");
   const [limit, setLimit] = useState(PAGE);
 
@@ -76,14 +77,13 @@ export function OfficeholderList({ filters, onOpenOfficeholder }: Props) {
             const party = getParty(o.partyId);
             return (
               <li key={o.id}>
-                <button
-                  type="button"
-                  onClick={() => onOpenOfficeholder(o.id)}
+                <Link
+                  href={officeholderHref(o.id)}
                   className="flex w-full items-center gap-2 rounded-sm border border-[var(--codex-border)] bg-[var(--codex-parchment-mid)] px-2.5 py-2 text-left transition-colors hover:border-[var(--codex-gold)]"
                 >
                   <PartyBadge party={party} small />
                   <span className="min-w-0 flex-1">
-                    <span className="block truncate font-[family-name:var(--font-cormorant)] text-sm font-semibold text-[var(--codex-ink)]">
+                    <span className="block truncate font-[family-name:var(--font-cormorant)] text-sm font-semibold text-[var(--codex-crimson)]">
                       {o.fullName}
                     </span>
                     <span className="block truncate text-[11px] text-[var(--codex-ink-muted)]">
@@ -91,7 +91,7 @@ export function OfficeholderList({ filters, onOpenOfficeholder }: Props) {
                       {o.constituency ? ` · ${o.constituency}` : ""}
                     </span>
                   </span>
-                </button>
+                </Link>
               </li>
             );
           })}
