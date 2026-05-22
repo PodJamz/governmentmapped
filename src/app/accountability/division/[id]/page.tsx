@@ -32,10 +32,10 @@ const link =
   "text-[var(--codex-crimson)] underline decoration-[var(--codex-border)] underline-offset-2 hover:decoration-[var(--codex-gold)]";
 
 const VOTE_BADGE: Record<string, string> = {
-  ta: "border-emerald-600/40 bg-emerald-500/15 text-emerald-700",
-  nil: "border-red-700/40 bg-red-600/15 text-red-700",
-  staon: "border-amber-600/40 bg-amber-500/15 text-amber-700",
-  absent: "border-zinc-500/40 bg-zinc-500/15 text-zinc-600",
+  ta: "border-emerald-500/50 bg-emerald-500/20 text-emerald-200",
+  nil: "border-red-500/50 bg-red-600/25 text-red-200",
+  staon: "border-amber-500/50 bg-amber-500/20 text-amber-200",
+  absent: "border-zinc-400/45 bg-zinc-500/20 text-zinc-200",
 };
 
 export default async function DivisionPage({ params }: { params: Params }) {
@@ -106,7 +106,7 @@ export default async function DivisionPage({ params }: { params: Params }) {
                       </span>
                       <span
                         className={
-                          "rounded-sm border px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide " +
+                          "rounded-sm border px-1.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide " +
                           (VOTE_BADGE[v.vote] ?? VOTE_BADGE.absent)
                         }
                       >

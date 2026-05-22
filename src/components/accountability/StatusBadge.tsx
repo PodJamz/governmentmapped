@@ -6,7 +6,7 @@ export function StatusBadge({ status }: { status: CommitmentStatus }) {
   return (
     <span
       className={
-        "inline-block rounded-sm border px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide " +
+        "inline-block rounded-sm border px-1.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide " +
         STATUS_BADGE[status]
       }
     >

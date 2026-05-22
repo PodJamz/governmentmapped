@@ -4,9 +4,9 @@ const muted = "text-[var(--codex-ink-muted)]";
 
 /** Per-confidence badge palette: high = green, medium = amber, low = grey. */
 const CONFIDENCE_BADGE: Record<Source["confidence"], string> = {
-  high: "border-emerald-600/40 bg-emerald-500/15 text-emerald-700",
-  medium: "border-amber-600/40 bg-amber-500/15 text-amber-700",
-  low: "border-zinc-500/40 bg-zinc-500/15 text-zinc-600",
+  high: "border-emerald-500/50 bg-emerald-500/20 text-emerald-200",
+  medium: "border-amber-500/50 bg-amber-500/20 text-amber-200",
+  low: "border-zinc-400/45 bg-zinc-500/20 text-zinc-200",
 };
 
 export type SourceCitationsProps = {

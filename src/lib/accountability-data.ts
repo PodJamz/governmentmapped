@@ -422,13 +422,15 @@ export const SIGNIFICANCE_WEIGHT: Record<NonNullable<Commitment["significance"]>
   minor: 0.5,
 };
 
-/** Tailwind class fragment colour-coding a commitment status badge. */
+/** Tailwind class fragment colour-coding a commitment status badge.
+   Text shades are 300-level so they stay legible on the dark ink card
+   backgrounds the accountability surface always renders against. */
 export const STATUS_BADGE: Record<CommitmentStatus, string> = {
-  promised: "border-zinc-500/40 bg-zinc-500/15 text-zinc-700",
-  "in-progress": "border-amber-600/40 bg-amber-500/15 text-amber-700",
-  delivered: "border-emerald-600/40 bg-emerald-500/15 text-emerald-700",
-  "partially-delivered": "border-lime-600/40 bg-lime-500/15 text-lime-700",
-  stalled: "border-orange-600/40 bg-orange-500/15 text-orange-700",
-  broken: "border-red-700/40 bg-red-600/15 text-red-700",
-  abandoned: "border-rose-800/40 bg-rose-700/15 text-rose-800",
+  promised: "border-zinc-400/45 bg-zinc-500/20 text-zinc-200",
+  "in-progress": "border-amber-500/50 bg-amber-500/20 text-amber-200",
+  delivered: "border-emerald-500/50 bg-emerald-500/20 text-emerald-200",
+  "partially-delivered": "border-lime-500/50 bg-lime-500/20 text-lime-200",
+  stalled: "border-orange-500/50 bg-orange-500/20 text-orange-200",
+  broken: "border-red-500/50 bg-red-600/25 text-red-200",
+  abandoned: "border-rose-500/50 bg-rose-600/25 text-rose-200",
 };

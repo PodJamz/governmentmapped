@@ -63,12 +63,22 @@ function euro(v: number): string {
   return `€${v.toLocaleString()}`;
 }
 
-/** Per-dimension accent colour so dimensions are always visually distinct. */
+/** Per-dimension accent colour so dimensions are always visually distinct.
+   Used for borders / gauge tints (3:1 large-element contrast is enough). */
 const DIMENSION_ACCENT: Record<ScoreDimension, string> = {
   delivery: "#3f7d4f",
   diligence: "#3a6ea5",
   "mandate-fulfilment": "#8a5a9e",
   "fiscal-stewardship": "#b07a2c",
+};
+
+/** Brighter per-dimension colour for small label text on the dark ink cards
+   (the base accents fail AA at small sizes against near-black). */
+const DIMENSION_ACCENT_TEXT: Record<ScoreDimension, string> = {
+  delivery: "#7fc08e",
+  diligence: "#7fb0d8",
+  "mandate-fulfilment": "#c79bd6",
+  "fiscal-stewardship": "#d9ab63",
 };
 
 /** A circular rate gauge tinted from red (0) to green (1). */
@@ -129,13 +139,13 @@ function Gauge({
 function CoverageNote({ score }: { score: AccountabilityScore }) {
   if (score.coverage === 0) {
     return (
-      <span className="rounded-sm border border-amber-600/40 bg-amber-500/15 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-amber-700">
+      <span className="rounded-sm border border-amber-500/50 bg-amber-500/20 px-1.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-amber-200">
         Coverage 0% — not yet verifiable
       </span>
     );
   }
   return (
-    <span className="rounded-sm border border-[var(--codex-border)] px-1.5 py-0.5 text-[11px]">
+    <span className="rounded-sm border border-[var(--codex-border)] px-1.5 py-0.5 text-[11px] text-[var(--codex-ink)]">
       Coverage {pct(score.coverage)}
     </span>
   );
@@ -195,10 +205,10 @@ function DiligenceBreakdown({ score }: { score: DiligenceScore }) {
               </span>
               <span
                 className={
-                  "rounded-sm border px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide " +
+                  "rounded-sm border px-1.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide " +
                   (row.value === 1
-                    ? "border-emerald-600/40 bg-emerald-500/15 text-emerald-700"
-                    : "border-red-700/40 bg-red-600/15 text-red-700")
+                    ? "border-emerald-500/50 bg-emerald-500/20 text-emerald-200"
+                    : "border-red-500/50 bg-red-600/25 text-red-200")
                 }
               >
                 {row.vote === "absent" ? "absent" : `voted ${row.vote}`}
@@ -328,7 +338,7 @@ export function ScoreCard({ score, prominent }: ScoreCardProps) {
               <span className="text-[var(--codex-ink)]">{scoreEntityLabel(score)}</span>
             )}
           </h3>
-          <p className="codex-label mt-0.5" style={{ color: accent }}>
+          <p className="codex-label mt-0.5" style={{ color: DIMENSION_ACCENT_TEXT[score.dimension] }}>
             {humanise(score.entityType)} · {DIMENSION_LABELS[score.dimension]}
           </p>
           <MetricChips score={score} />
