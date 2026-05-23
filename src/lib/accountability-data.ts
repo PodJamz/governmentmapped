@@ -8,6 +8,8 @@
 import type {
   AccountabilityScore,
   Bill,
+  Claim,
+  ClaimsDataset,
   Commitment,
   CommitmentStatus,
   DeliveryScore,
@@ -38,6 +40,7 @@ import edgesJson from "../../data/accountability/edges.json";
 import spendingJson from "../../data/accountability/spending.json";
 import memberVotesJson from "../../data/accountability/member-votes.json";
 import aliasesJson from "../../data/accountability/aliases.json";
+import claimsJson from "../../data/accountability/claims.json";
 import graphJson from "../../data/irish-public-sector.json";
 
 /** Parties as imported. Independents are represented by a null partyId, not a record. */
@@ -73,6 +76,12 @@ export const memberVotes: MemberVote[] = memberVotesJson as MemberVote[];
 /** Canonical entity alias table (external ids and known name spellings). */
 export const aliases: EntityAlias[] = aliasesJson as EntityAlias[];
 
+/** Fiscal claims dataset (manifesto + PfG quantified figures). */
+export const claimsDataset: ClaimsDataset = claimsJson as ClaimsDataset;
+
+/** Every fiscal claim. */
+export const claims: Claim[] = claimsDataset.claims;
+
 /** The computed delivery scores dataset. */
 export const scoresDataset: ScoresDataset = scoresJson as ScoresDataset;
 
@@ -105,6 +114,7 @@ const mandateById = new Map(mandates.map((m) => [m.id, m]));
 const divisionById = new Map(divisions.map((d) => [d.id, d]));
 const billById = new Map(bills.map((b) => [b.id, b]));
 const budgetVoteById = new Map(budgetVotes.map((v) => [v.id, v]));
+const claimById = new Map(claims.map((c) => [c.id, c]));
 
 /** Resolve a party by id; returns undefined for unknown ids or independents. */
 export function getParty(id: string | null | undefined): Party | undefined {
@@ -139,6 +149,40 @@ export function getBill(id: string | null | undefined): Bill | undefined {
 /** Resolve a budget vote by id. */
 export function getBudgetVote(id: string | null | undefined): BudgetVote | undefined {
   return id ? budgetVoteById.get(id) : undefined;
+}
+
+/** Resolve a fiscal claim by id. */
+export function getClaim(id: string | null | undefined): Claim | undefined {
+  return id ? claimById.get(id) : undefined;
+}
+
+/** All fiscal claims owned by a given party id; `null` returns PfG-level claims. */
+export function claimsForParty(partyId: string | null): Claim[] {
+  return claims.filter((c) => c.partyId === partyId);
+}
+
+/** All fiscal claims that underwrite the given commitment id. */
+export function claimsForCommitment(commitmentId: string): Claim[] {
+  return claims.filter((c) => c.commitmentId === commitmentId);
+}
+
+/** Net annual exchequer impact (€) of a claim: positive = costs the state, negative = raises revenue. */
+export function claimAnnualNetEuros(c: Claim): number {
+  const v = c.amountEurosPerYear ?? 0;
+  switch (c.nature) {
+    case "spend-annual":
+    case "transfer":
+      return v;
+    case "revenue-cut":
+      return v; // revenue forgone → costs the state
+    case "revenue-raise":
+      return -v; // raises revenue → reduces net cost
+    case "spend-once":
+    case "spend-cumulative":
+      return 0; // not an annual line; handled separately by the model
+    case "unit-target":
+      return 0;
+  }
 }
 
 const aliasById = new Map(aliases.map((a) => [a.canonicalId, a]));

@@ -20,3 +20,7 @@ export const divisionHref = (id: string) => `/accountability/division/${id}/`;
 export const billHref = (id: string) => `/accountability/bill/${id}/`;
 /** Route to the scoring methodology page. */
 export const methodologyHref = "/accountability/methodology/";
+/** Route to a fiscal claim detail page. */
+export const claimHref = (id: string) => `/accountability/claim/${id}/`;
+/** Route to the fiscal-model interactive page. */
+export const fiscalModelHref = "/accountability/fiscal-model/";

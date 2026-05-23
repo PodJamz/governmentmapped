@@ -1011,3 +1011,135 @@ export type SummariesDataset = {
   /** Every plain-language summary keyed by `entityRef.kind` + `entityRef.id`. */
   summaries: EntitySummary[];
 };
+
+/**
+ * Fiscal claims layer: every quantified figure a party (or the Programme for
+ * Government) puts forward — recurring spend, one-off capital, tax cuts,
+ * revenue raisers, or unit targets (homes, nurses, beds). Claims attach to an
+ * existing `Commitment` via `commitmentId` whenever the figure underwrites a
+ * promise that already lives in `commitments.json` / `commitments-manifesto.json`;
+ * a `null` `commitmentId` is allowed for orphan figures (a costed programme
+ * that is not itself a discrete delivery promise).
+ *
+ * Confidence is reported per claim because most manifesto figures are NOT
+ * explicitly costed — they're a unit target (e.g. "60,000 homes a year") that
+ * we have to translate to euros via a stated unit-cost assumption. The
+ * fiscal-model page never blends `stated` and `estimated-from-unit` claims
+ * without showing which is which.
+ */
+
+/** Nature of the fiscal flow a claim asserts. */
+export type ClaimNature =
+  /** Recurring annual spending uplift (a new line on the day-to-day budget). */
+  | 'spend-annual'
+  /** One-time spend, e.g. a single capital outlay. */
+  | 'spend-once'
+  /** Multi-year programme total, spread over startYear→endYear. */
+  | 'spend-cumulative'
+  /** Tax cut or charge abolition — reduces revenue. */
+  | 'revenue-cut'
+  /** New or increased tax — raises revenue. */
+  | 'revenue-raise'
+  /** Welfare or social-transfer change — modelled as recurring spend. */
+  | 'transfer'
+  /** Headcount/unit target with no explicit fiscal cost (homes, nurses, beds). */
+  | 'unit-target';
+
+/** How the claim's fiscal figure was sourced. */
+export type ClaimConfidence =
+  /** Explicit figure published in the manifesto or PfG. */
+  | 'stated'
+  /** Derived from a unit count × stated unit-cost assumption — see `derivedUnitCostEuros`. */
+  | 'estimated-from-unit'
+  /** Promise made but no figure given. amountEuros is left unset; the claim still appears as zero in the model but is flagged in coverage. */
+  | 'unstated';
+
+/** A quantified fiscal claim attached to a party manifesto or the PfG. */
+export type Claim = {
+  /** Stable slug identifier. Prefix `claim-`. */
+  id: string;
+  /** Short title of the claim, often the headline as it appears in the source. */
+  title: string;
+  /** What is being claimed. */
+  description: string;
+  /** Owning party id, or `null` when the claim sits in the Programme for Government. */
+  partyId: string | null;
+  /**
+   * Optional pointer to the `Commitment` this claim underwrites. Null when the
+   * claim is an orphan fiscal figure not bound to a discrete commitment.
+   */
+  commitmentId: string | null;
+  /** Policy area, drawn from the same controlled vocabulary as commitments. */
+  policyArea?: PolicyArea;
+  /** What kind of fiscal flow the claim asserts. */
+  nature: ClaimNature;
+  /**
+   * Total fiscal impact in euros (positive numbers; sign is implied by `nature`).
+   * For `spend-annual` and `transfer` this is the recurring annual figure when
+   * `amountEurosPerYear` is not set separately; for `spend-cumulative` it's the
+   * total across startYear→endYear.
+   */
+  amountEuros?: number;
+  /**
+   * Per-year fiscal impact in euros, when the claim is recurring annual.
+   * Used by the fiscal-model page to project across multiple years.
+   */
+  amountEurosPerYear?: number;
+  /** First fiscal year the claim is meant to take effect, e.g. 2025. */
+  startYear?: number;
+  /**
+   * Last fiscal year the claim remains in effect. For `spend-cumulative` this
+   * is the final year of the programme; for a `spend-once` capital outlay it
+   * equals `startYear`. Open-ended recurring claims may leave this unset.
+   */
+  endYear?: number;
+  /** Unit label when the claim is a unit target, e.g. "homes", "nurses". */
+  unit?: string;
+  /** Unit count, e.g. 60000 homes. */
+  unitCount?: number;
+  /**
+   * Stated unit-cost assumption used to derive `amountEuros` from `unitCount`
+   * when `confidence` is `estimated-from-unit`. Documenting the assumption
+   * keeps every estimated figure honest and reproducible.
+   */
+  derivedUnitCostEuros?: number;
+  /** How the claim's fiscal figure was sourced. */
+  confidence: ClaimConfidence;
+  /** Origin document that stated the claim. */
+  origin: 'manifesto' | 'programme-for-government' | 'budget' | 'public-statement';
+  /** Citations backing the claim figure. */
+  sources: Source[];
+  /** ISO date the claim was first publicly stated (YYYY-MM-DD). */
+  firstStatedAt: string;
+  /** ISO date the record was last reviewed (YYYY-MM-DD). */
+  lastUpdatedAt: string;
+  /** Optional free-text note explaining derivation or caveats. */
+  note?: string;
+};
+
+/** Top-level aggregate of the fiscal-claims layer. */
+export type ClaimsDataset = {
+  /** Methodology version stamp. */
+  version: string;
+  /** Currency assumed throughout. */
+  currency: 'EUR';
+  /** ISO date the dataset was last refreshed. */
+  asOf: string;
+  /**
+   * Stated revenue/spending baselines used by the fiscal-model page so the
+   * arithmetic against party claims is reproducible. Sourced from Budget 2025
+   * and the 2025 Revised Estimates Volume.
+   */
+  baselines: {
+    /** Total gross voted current + capital expenditure for the baseline fiscal year (€). */
+    totalGrossExpenditure: number;
+    /** Total Exchequer tax revenue for the baseline fiscal year (€). */
+    totalTaxRevenue: number;
+    /** Baseline fiscal year, e.g. 2025. */
+    fiscalYear: number;
+    /** Source citation for the baseline figures. */
+    sources: Source[];
+  };
+  /** All claims. */
+  claims: Claim[];
+};
