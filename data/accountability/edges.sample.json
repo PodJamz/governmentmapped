@@ -1,0 +1,36 @@
+[
+  {
+    "id": "edge-sample-appoints",
+    "type": "appoints",
+    "from": { "kind": "body", "id": "taoiseach" },
+    "to": { "kind": "body", "id": "cabinet-collective" },
+    "description": "Schema example: an `appoints` edge between two bodies.",
+    "meadowsLevel": 5,
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/cons/en/html#article13",
+        "title": "Constitution of Ireland - Article 13",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "edge-sample-set-by",
+    "type": "set-by",
+    "from": { "kind": "body", "id": "dept-expenditure" },
+    "to": { "kind": "body", "id": "dept-health" },
+    "setBy": "ministerial-guidance",
+    "description": "Schema example: a `set-by` edge with the ministerial-guidance flag (high-leverage because it does not require primary legislation to change).",
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2011/act/10/enacted/en/html",
+        "title": "Ministers and Secretaries (Amendment) Act 2011",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      }
+    ]
+  }
+]

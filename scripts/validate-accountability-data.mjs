@@ -837,6 +837,139 @@ function validateVotingLegislation() {
 
 const votingCounts = validateVotingLegislation();
 
+// --- Edges: typed-relationship layer (optional until published) -----------
+const VALID_EDGE_TYPES = [
+  "regulates",
+  "funds",
+  "accountable-to",
+  "appoints",
+  "requires-input-from",
+  "set-by",
+  "vetoes",
+  "must-be-consulted",
+  "informal-blocker",
+  "gatekeeps-access-to",
+];
+const VALID_EDGE_SOURCES = [
+  "statute",
+  "statutory-instrument",
+  "ministerial-guidance",
+  "circular",
+  "administrative-practice",
+];
+const VALID_NODE_KINDS = ["body", "officeholder", "party", "mandate"];
+const VALID_MEADOWS_LEVELS = new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]);
+
+/**
+ * Validates one set of edges. `label` prefixes every error message; `refs`
+ * carries the node-id sets each `kind` resolves against. Returns the count.
+ */
+function validateEdges(label, list, refs) {
+  const seenIds = new Set();
+  function checkRef(ref, where) {
+    if (!ref || typeof ref !== "object") {
+      fail(`${where}: must be an object { kind, id }`);
+      return;
+    }
+    if (!VALID_NODE_KINDS.includes(ref.kind)) {
+      fail(`${where}: invalid kind "${ref.kind}"`);
+      return;
+    }
+    if (typeof ref.id !== "string" || ref.id.trim() === "") {
+      fail(`${where}: missing/empty id`);
+      return;
+    }
+    const pool = refs[ref.kind];
+    if (pool && !pool.has(ref.id)) {
+      fail(`${where}: ${ref.kind} id "${ref.id}" does not resolve in the ${ref.kind} dataset`);
+    }
+  }
+  list.forEach((e, i) => {
+    const where = `${label}[${i}] (${e?.id ?? "?"})`;
+    requireString(e, "id", where);
+    if (e && typeof e.id === "string") {
+      if (seenIds.has(e.id)) fail(`${where}: duplicate edge id "${e.id}"`);
+      seenIds.add(e.id);
+    }
+    if (!VALID_EDGE_TYPES.includes(e?.type)) {
+      fail(`${where}: invalid type "${e?.type}"`);
+    }
+    checkRef(e?.from, `${where}.from`);
+    checkRef(e?.to, `${where}.to`);
+    if (e?.type === "set-by") {
+      if (!VALID_EDGE_SOURCES.includes(e?.setBy)) {
+        fail(`${where}: setBy is required for type "set-by" and must be one of ${VALID_EDGE_SOURCES.join("|")}`);
+      }
+    } else if (e?.setBy !== undefined) {
+      fail(`${where}: setBy must be absent unless type is "set-by"`);
+    }
+    if (e?.meadowsLevel !== undefined && !VALID_MEADOWS_LEVELS.has(e.meadowsLevel)) {
+      fail(`${where}: meadowsLevel must be an integer 1..12`);
+    }
+    if (e?.description !== undefined && (typeof e.description !== "string" || e.description.trim() === "")) {
+      fail(`${where}: description must be a non-empty string when present`);
+    }
+    if (e?.notes !== undefined && (typeof e.notes !== "string" || e.notes.trim() === "")) {
+      fail(`${where}: notes must be a non-empty string when present`);
+    }
+    checkSources(e?.sources, where);
+  });
+  return list.length;
+}
+
+function validateEdgeLayer() {
+  const sample = readOptionalJson("edges.sample.json");
+  const prod = readOptionalJson("edges.json");
+  if (sample === null && prod === null) return null;
+
+  // Resolution pools, combining sample + production datasets for each kind.
+  const prodParties = readOptionalJson("parties.json");
+  const prodOfficeholders = readOptionalJson("officeholders.json");
+  const localOfficeholders = readOptionalJson("officeholders-local.json");
+  const localList = Array.isArray(localOfficeholders)
+    ? localOfficeholders
+    : Array.isArray(localOfficeholders?.officeholders)
+      ? localOfficeholders.officeholders
+      : [];
+  const prodMandatesForEdges = readOptionalJson("mandates.json");
+  const refs = {
+    body: bodyIds,
+    officeholder: new Set([
+      ...(Array.isArray(prodOfficeholders) ? prodOfficeholders : []).map((o) => o?.id),
+      ...localList.map((o) => o?.id),
+      ...sampleOfficeholders.map((o) => o?.id),
+    ]),
+    party: new Set([
+      ...(Array.isArray(prodParties) ? prodParties : []).map((p) => p?.id),
+      ...sampleParties.map((p) => p?.id),
+    ]),
+    mandate: new Set([
+      ...(Array.isArray(prodMandatesForEdges) ? prodMandatesForEdges : []).map((m) => m?.id),
+      ...mandates.map((m) => m?.id),
+    ]),
+  };
+
+  let sampleCount = null;
+  let prodCount = null;
+  if (sample !== null) {
+    if (!Array.isArray(sample)) {
+      fail("edges.sample.json: must be a JSON array");
+    } else {
+      sampleCount = validateEdges("edges.sample", sample, refs);
+    }
+  }
+  if (prod !== null) {
+    if (!Array.isArray(prod)) {
+      fail("edges.json: must be a JSON array");
+    } else {
+      prodCount = validateEdges("edges", prod, refs);
+    }
+  }
+  return { sample: sampleCount, production: prodCount };
+}
+
+const edgeCounts = validateEdgeLayer();
+
 // --- Report ---------------------------------------------------------------
 if (errors.length > 0) {
   console.error(`Accountability data validation FAILED with ${errors.length} error(s):`);
@@ -880,5 +1013,11 @@ if (votingCounts !== null) {
     `  voting: bills: ${votingCounts.bills}, divisions: ${votingCounts.divisions}, ` +
       `member-votes: ${votingCounts.memberVotes}`,
   );
+}
+if (edgeCounts !== null) {
+  const parts = [];
+  if (edgeCounts.sample !== null) parts.push(`sample: ${edgeCounts.sample}`);
+  if (edgeCounts.production !== null) parts.push(`production: ${edgeCounts.production}`);
+  console.log(`  edges: ${parts.join(", ")}`);
 }
 process.exit(0);

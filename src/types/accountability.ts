@@ -566,3 +566,99 @@ export type ScoresDataset = {
   /** Every computed score. */
   scores: AccountabilityScore[];
 };
+
+/**
+ * Typed relationship between two nodes (foundation of the systems layer; see
+ * docs/systems-layer.md). The node graph already names every actor; the edge
+ * layer names the relationships between them. Every edge cites sources like
+ * every other fact in the dataset.
+ *
+ * Type vocabulary (start narrow, extend additively):
+ * - `regulates`         A sets rules B must follow.
+ * - `funds`             A provides budget allocation to B.
+ * - `accountable-to`    A reports to or is answerable to B.
+ * - `appoints`          A appoints the head or members of B.
+ * - `requires-input-from` Process edge: A needs B's input to act.
+ * - `set-by`            A rule, value or limit applying to B is set by A;
+ *                       the `setBy` flag records whether that is statute,
+ *                       a statutory instrument, ministerial guidance, a
+ *                       circular, or unwritten administrative practice.
+ *                       Guidance-only rules are high-leverage: they can be
+ *                       changed without primary legislation.
+ * - `vetoes`            A can stop a B-led change.
+ * - `must-be-consulted` A must be in the room for a B decision.
+ * - `informal-blocker`  A has no formal authority over B but has practical
+ *                       power to slow or kill. Cite honestly; usually
+ *                       `medium`/`low` confidence.
+ * - `gatekeeps-access-to` A controls who gets to talk to B.
+ */
+export type EdgeType =
+  | 'regulates'
+  | 'funds'
+  | 'accountable-to'
+  | 'appoints'
+  | 'requires-input-from'
+  | 'set-by'
+  | 'vetoes'
+  | 'must-be-consulted'
+  | 'informal-blocker'
+  | 'gatekeeps-access-to';
+
+/**
+ * Source of the rule for a `set-by` edge. Distinguishes primary legislation
+ * (hard to change) from circular or administrative practice (changeable
+ * without an Act), which is the high-leverage signal in Meadows' framing.
+ */
+export type EdgeSource =
+  | 'statute'
+  | 'statutory-instrument'
+  | 'ministerial-guidance'
+  | 'circular'
+  | 'administrative-practice';
+
+/**
+ * Reference to one node on either side of an edge. Discriminated by `kind`
+ * so the validator can resolve each id against the right dataset:
+ * `body` → `data/irish-public-sector.json`,
+ * `officeholder` → `officeholders.json` / `officeholders-local.json`,
+ * `party` → `parties.json`,
+ * `mandate` → `mandates.json`.
+ */
+export type EdgeNodeRef =
+  | { kind: 'body'; id: string }
+  | { kind: 'officeholder'; id: string }
+  | { kind: 'party'; id: string }
+  | { kind: 'mandate'; id: string };
+
+/**
+ * One typed relationship between two nodes.
+ *
+ * `setBy` is required iff `type === 'set-by'`, otherwise it must be absent.
+ * `meadowsLevel` optionally tags the edge with one of Donella Meadows' twelve
+ * leverage points (1 = highest leverage, 12 = lowest); see docs/systems-layer.md.
+ */
+export type Edge = {
+  /** Stable slug identifier. */
+  id: string;
+  /** Relationship type. */
+  type: EdgeType;
+  /** Source node of the relationship. */
+  from: EdgeNodeRef;
+  /** Target node of the relationship. */
+  to: EdgeNodeRef;
+  /** For `set-by` edges, where the rule lives. Absent for all other types. */
+  setBy?: EdgeSource;
+  /** Citations backing this edge. At least one is required. */
+  sources: Source[];
+  /** Optional one-line description of the relationship. */
+  description?: string;
+  /** Optional Meadows leverage level (1 = highest, 12 = lowest). */
+  meadowsLevel?: 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12;
+  /** Optional free-text notes (e.g. caveats, scope, evidence pointers). */
+  notes?: string;
+};
+
+/** Top-level aggregate of the typed-edge layer. */
+export type EdgeDataset = {
+  edges: Edge[];
+};
