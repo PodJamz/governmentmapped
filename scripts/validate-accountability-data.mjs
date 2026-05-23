@@ -1279,6 +1279,224 @@ function validateSystemLayer() {
 
 const systemCounts = validateSystemLayer();
 
+// --- Summaries: plain-language bullets + impact analysis ------------------
+// See data/accountability/summaries.README.md. Each EntitySummary cites only
+// URLs already present on the underlying records; this validator is the
+// anti-invention gate that enforces that rule.
+function validateSummaryLayer() {
+  const summariesDoc = readOptionalJson("summaries.json");
+  if (summariesDoc === null) return null;
+  if (typeof summariesDoc !== "object" || Array.isArray(summariesDoc)) {
+    fail("summaries.json: must be a JSON object { methodologyVersion, generatedAt, summaries }");
+    return null;
+  }
+  if (typeof summariesDoc.methodologyVersion !== "string" || summariesDoc.methodologyVersion.trim() === "") {
+    fail("summaries.json: missing methodologyVersion");
+  }
+  if (!isIsoDate(summariesDoc.generatedAt)) {
+    fail("summaries.json: generatedAt must be an ISO date");
+  }
+  if (!Array.isArray(summariesDoc.summaries)) {
+    fail("summaries.json: missing `summaries` array");
+    return null;
+  }
+
+  // Build per-kind id pools and per-entity allowed URL sets in one pass.
+  const prodParties = readOptionalJson("parties.json") ?? [];
+  const prodOfficeholders = readOptionalJson("officeholders.json") ?? [];
+  const localOfficeholdersDoc = readOptionalJson("officeholders-local.json");
+  const localOfficeholders = Array.isArray(localOfficeholdersDoc?.officeholders)
+    ? localOfficeholdersDoc.officeholders
+    : [];
+  const prodMandatesForSummaries = readOptionalJson("mandates.json") ?? [];
+  const prodCommitments = readOptionalJson("commitments.json") ?? [];
+  const manifestoCommitments = readOptionalJson("commitments-manifesto.json") ?? [];
+  const allCommitments = [...prodCommitments, ...manifestoCommitments];
+  const billsForSummaries = readOptionalJson("bills.json") ?? [];
+  const divisionsForSummaries = readOptionalJson("divisions.json") ?? [];
+  const edgesForSummaries = readOptionalJson("edges.json") ?? [];
+
+  const idPools = {
+    bill: new Set(billsForSummaries.map((b) => b.id)),
+    body: bodyIds,
+    commitment: new Set(allCommitments.map((c) => c.id)),
+    division: new Set(divisionsForSummaries.map((d) => d.id)),
+    mandate: new Set(prodMandatesForSummaries.map((m) => m.id)),
+    officeholder: new Set([
+      ...prodOfficeholders.map((o) => o.id),
+      ...localOfficeholders.map((o) => o.id),
+    ]),
+    party: new Set(prodParties.map((p) => p.id)),
+  };
+
+  const allOfficeholders = [...prodOfficeholders, ...localOfficeholders];
+  const officeholderById = new Map(allOfficeholders.map((o) => [o.id, o]));
+  const mandateById = new Map(prodMandatesForSummaries.map((m) => [m.id, m]));
+  const commitmentById = new Map(allCommitments.map((c) => [c.id, c]));
+  const divisionById = new Map(divisionsForSummaries.map((d) => [d.id, d]));
+  const billById = new Map(billsForSummaries.map((b) => [b.id, b]));
+
+  // Per-entity allowed URL set: any url that appears on the record itself or
+  // on a record that directly references it (mandates a body owns,
+  // commitments a body is responsible for, commitments referencing a party).
+  function allowedUrlsFor(kind, id) {
+    const urls = new Set();
+    const add = (s) => { if (s?.url) urls.add(s.url); };
+    switch (kind) {
+      case "bill": (billById.get(id)?.sources ?? []).forEach(add); break;
+      case "division": (divisionById.get(id)?.sources ?? []).forEach(add); break;
+      case "mandate": (mandateById.get(id)?.sources ?? []).forEach(add); break;
+      case "officeholder": (officeholderById.get(id)?.sources ?? []).forEach(add); break;
+      case "commitment": (commitmentById.get(id)?.evidence ?? []).forEach(add); break;
+      case "party": {
+        for (const c of allCommitments) if (c.partyId === id) (c.evidence ?? []).forEach(add);
+        for (const o of allOfficeholders) if (o.partyId === id) (o.sources ?? []).forEach(add);
+        break;
+      }
+      case "body": {
+        for (const m of prodMandatesForSummaries) if (m.bodyId === id) (m.sources ?? []).forEach(add);
+        for (const c of allCommitments) if (c.responsibleBodyId === id) (c.evidence ?? []).forEach(add);
+        for (const e of edgesForSummaries) {
+          if ((e.from?.kind === "body" && e.from.id === id) ||
+              (e.to?.kind === "body" && e.to.id === id)) {
+            (e.sources ?? []).forEach(add);
+          }
+        }
+        for (const o of allOfficeholders) {
+          if ((o.terms ?? []).some((t) => t.bodyId === id)) (o.sources ?? []).forEach(add);
+        }
+        break;
+      }
+    }
+    return urls;
+  }
+
+  // Build a system + step id pool from the production systems dataset.
+  const productionSystems = readOptionalJson("systems.json");
+  const systemSteps = new Map(); // systemId -> Set<stepId>
+  if (productionSystems?.systems) {
+    for (const sys of productionSystems.systems) {
+      if (!sys?.id) continue;
+      systemSteps.set(sys.id, new Set((sys.steps ?? []).map((s) => s.id)));
+    }
+  }
+
+  const VALID_KINDS = new Set(["bill", "body", "commitment", "division", "mandate", "officeholder", "party"]);
+  const VALID_SUMMARY_SOURCE = new Set(["llm", "template"]);
+
+  let bySource = { llm: 0, template: 0 };
+
+  summariesDoc.summaries.forEach((s, i) => {
+    const where = `summaries.json.summaries[${i}]`;
+    if (!s || typeof s !== "object") {
+      fail(`${where}: must be an object`);
+      return;
+    }
+    if (!s.entityRef || !VALID_KINDS.has(s.entityRef.kind) || typeof s.entityRef.id !== "string") {
+      fail(`${where}.entityRef: invalid kind or id`);
+      return;
+    }
+    const { kind, id } = s.entityRef;
+    if (!idPools[kind].has(id)) {
+      fail(`${where}.entityRef: ${kind}:${id} does not resolve against its dataset`);
+    }
+    if (!VALID_SUMMARY_SOURCE.has(s.source)) {
+      fail(`${where}.source: must be "llm" or "template"`);
+    } else {
+      bySource[s.source] = (bySource[s.source] ?? 0) + 1;
+    }
+    if (typeof s.methodologyVersion !== "string" || s.methodologyVersion.trim() === "") {
+      fail(`${where}.methodologyVersion: missing`);
+    }
+    if (!isIsoDate(s.generatedAt)) {
+      fail(`${where}.generatedAt: must be an ISO date`);
+    }
+
+    if (!Array.isArray(s.summaryBullets) || s.summaryBullets.length < 3 || s.summaryBullets.length > 7) {
+      fail(`${where}.summaryBullets: must be an array of 3..7 items`);
+    } else {
+      const allowedUrls = allowedUrlsFor(kind, id);
+      s.summaryBullets.forEach((b, j) => {
+        const bwhere = `${where}.summaryBullets[${j}]`;
+        if (typeof b?.text !== "string" || b.text.trim() === "") fail(`${bwhere}.text: empty`);
+        if (typeof b?.text === "string" && (b.text.includes("—") || b.text.includes("–"))) {
+          fail(`${bwhere}.text: contains em or en dash`);
+        }
+        if (!Array.isArray(b?.sources) || b.sources.length < 1) {
+          fail(`${bwhere}.sources: must cite at least one source`);
+        } else {
+          b.sources.forEach((src, k) => {
+            const swhere = `${bwhere}.sources[${k}]`;
+            if (!src || typeof src.url !== "string") fail(`${swhere}.url: missing`);
+            else if (!allowedUrls.has(src.url)) {
+              fail(`${swhere}.url: not present on any source record for ${kind}:${id}: ${src.url}`);
+            }
+          });
+        }
+      });
+    }
+
+    if (!Array.isArray(s.directImpact)) {
+      fail(`${where}.directImpact: must be an array`);
+    } else {
+      s.directImpact.forEach((im, j) => {
+        const iw = `${where}.directImpact[${j}]`;
+        if (im?.kind !== "direct") fail(`${iw}.kind: must be "direct"`);
+        if (!im?.target || !VALID_KINDS.has(im.target.kind) || typeof im.target.id !== "string") {
+          fail(`${iw}.target: invalid kind/id`);
+        } else if (!idPools[im.target.kind].has(im.target.id)) {
+          fail(`${iw}.target: ${im.target.kind}:${im.target.id} does not resolve`);
+        }
+        if (typeof im?.relation !== "string" || im.relation.trim() === "") fail(`${iw}.relation: missing`);
+      });
+    }
+
+    if (!Array.isArray(s.indirectImpact)) {
+      fail(`${where}.indirectImpact: must be an array`);
+    } else {
+      s.indirectImpact.forEach((im, j) => {
+        const iw = `${where}.indirectImpact[${j}]`;
+        if (im?.kind !== "indirect") fail(`${iw}.kind: must be "indirect"`);
+        if (im.via !== undefined && typeof im.via !== "string") fail(`${iw}.via: must be a string`);
+        if (!im?.target || !VALID_KINDS.has(im.target.kind) || typeof im.target.id !== "string") {
+          fail(`${iw}.target: invalid kind/id`);
+        } else if (!idPools[im.target.kind].has(im.target.id)) {
+          fail(`${iw}.target: ${im.target.kind}:${im.target.id} does not resolve`);
+        }
+        if (typeof im?.relation !== "string" || im.relation.trim() === "") fail(`${iw}.relation: missing`);
+      });
+    }
+
+    if (!Array.isArray(s.leveragePoints)) {
+      fail(`${where}.leveragePoints: must be an array`);
+    } else {
+      s.leveragePoints.forEach((lp, j) => {
+        const lpw = `${where}.leveragePoints[${j}]`;
+        if (typeof lp?.systemId !== "string" || !systemSteps.has(lp.systemId)) {
+          fail(`${lpw}.systemId: does not resolve in systems.json`);
+        }
+        if (typeof lp?.stepId !== "string" ||
+            !(systemSteps.get(lp.systemId) ?? new Set()).has(lp.stepId)) {
+          fail(`${lpw}.stepId: not a step in system ${lp.systemId}`);
+        }
+        if (!Number.isInteger(lp?.meadowsLevel) || lp.meadowsLevel < 1 || lp.meadowsLevel > 12) {
+          fail(`${lpw}.meadowsLevel: must be 1..12`);
+        }
+        if (typeof lp?.rationale !== "string" || lp.rationale.trim() === "") {
+          fail(`${lpw}.rationale: missing`);
+        }
+      });
+    }
+  });
+
+  return {
+    total: summariesDoc.summaries.length,
+    llm: bySource.llm ?? 0,
+    template: bySource.template ?? 0,
+  };
+}
+const summaryCounts = validateSummaryLayer();
+
 // --- Report ---------------------------------------------------------------
 if (errors.length > 0) {
   console.error(`Accountability data validation FAILED with ${errors.length} error(s):`);
@@ -1335,5 +1553,10 @@ if (systemCounts !== null) {
   if (systemCounts.sample !== null) parts.push(`sample: ${systemCounts.sample}`);
   if (systemCounts.production !== null) parts.push(`systems: ${systemCounts.production}`);
   console.log(`  systems: ${parts.join(", ")}`);
+}
+if (summaryCounts !== null) {
+  console.log(
+    `  summaries: ${summaryCounts.total} entities (llm: ${summaryCounts.llm}, template: ${summaryCounts.template})`,
+  );
 }
 process.exit(0);

@@ -10,6 +10,7 @@
     "data:graph": "node scripts/generate-irish-public-sector-json.mjs",
     "data:validate": "node scripts/validate-accountability-data.mjs",
     "data:scores": "node scripts/compute-scores.mjs",
+    "data:summaries": "node scripts/generate-summaries.mjs",
     "data:reconcile": "node scripts/reconcile-entities.mjs",
     "data:fetch:members": "node scripts/fetchers/oireachtas-members.mjs",
     "data:fetch:spending": "node scripts/fetchers/public-expenditure.mjs",

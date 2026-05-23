@@ -15,6 +15,9 @@ import { SourceCitations } from "@/components/SourceCitations";
 import { EntityPage, FactRow, Section } from "@/components/accountability/entity/EntityPage";
 import { JsonLd } from "@/components/accountability/entity/JsonLd";
 import { PartyBadge } from "@/components/accountability/PartyBadge";
+import { SummaryPanel } from "@/components/accountability/SummaryPanel";
+import { EgoGraph } from "@/components/accountability/EgoGraph";
+import { getEntitySummary } from "@/lib/summaries-data";
 
 type Params = Promise<{ id: string }>;
 
@@ -45,6 +48,7 @@ export default async function DivisionPage({ params }: { params: Params }) {
 
   const bill = getBill(d.billId);
   const votes = votesForDivision(d.id);
+  const summary = getEntitySummary("division", d.id);
 
   return (
     <EntityPage
@@ -67,6 +71,11 @@ export default async function DivisionPage({ params }: { params: Params }) {
       />
 
       <div className="space-y-4">
+        <SummaryPanel summary={summary} />
+        {summary && summary.directImpact.length > 0 && (
+          <EgoGraph center={{ kind: "division", id: d.id }} directImpact={summary.directImpact} />
+        )}
+
         <Section label="Outcome" framed>
           <dl className="grid gap-1.5">
             <FactRow label="Chamber">{humanise(d.chamber)}</FactRow>
