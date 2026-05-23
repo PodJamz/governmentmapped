@@ -25,6 +25,9 @@ import { JsonLd } from "@/components/accountability/entity/JsonLd";
 import { PartyBadge } from "@/components/accountability/PartyBadge";
 import { EdgesPanel } from "@/components/accountability/EdgesPanel";
 import { FeaturedInSystems } from "@/components/accountability/FeaturedInSystems";
+import { SummaryPanel } from "@/components/accountability/SummaryPanel";
+import { EgoGraph } from "@/components/accountability/EgoGraph";
+import { getEntitySummary } from "@/lib/summaries-data";
 
 type Params = Promise<{ id: string }>;
 
@@ -53,6 +56,7 @@ export default async function OfficeholderPage({ params }: { params: Params }) {
   const divisionVotes = divisionVotesForOfficeholder(o.id);
   const alias = getAlias(o.id);
   const currentTerm = o.terms.find((t) => t.to === null);
+  const summary = getEntitySummary("officeholder", o.id);
 
   return (
     <EntityPage
@@ -79,6 +83,11 @@ export default async function OfficeholderPage({ params }: { params: Params }) {
       />
 
       <div className="space-y-4">
+        <SummaryPanel summary={summary} />
+        {summary && summary.directImpact.length > 0 && (
+          <EgoGraph center={{ kind: "officeholder", id: o.id }} directImpact={summary.directImpact} />
+        )}
+
         <Section label="Profile" framed>
           <div className="flex flex-wrap items-center gap-2">
             <PartyBadge party={party} />

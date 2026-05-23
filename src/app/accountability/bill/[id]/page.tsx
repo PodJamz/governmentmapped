@@ -5,6 +5,9 @@ import { SourceCitations } from "@/components/SourceCitations";
 import { EntityPage, FactRow, Section } from "@/components/accountability/entity/EntityPage";
 import { DivisionCards } from "@/components/accountability/entity/LinkCards";
 import { JsonLd } from "@/components/accountability/entity/JsonLd";
+import { SummaryPanel } from "@/components/accountability/SummaryPanel";
+import { EgoGraph } from "@/components/accountability/EgoGraph";
+import { getEntitySummary } from "@/lib/summaries-data";
 
 type Params = Promise<{ id: string }>;
 
@@ -24,6 +27,7 @@ export default async function BillPage({ params }: { params: Params }) {
   if (!b) notFound();
 
   const divisions = divisionsForBill(b.id);
+  const summary = getEntitySummary("bill", b.id);
 
   return (
     <EntityPage
@@ -48,6 +52,11 @@ export default async function BillPage({ params }: { params: Params }) {
       />
 
       <div className="space-y-4">
+        <SummaryPanel summary={summary} />
+        {summary && summary.directImpact.length > 0 && (
+          <EgoGraph center={{ kind: "bill", id: b.id }} directImpact={summary.directImpact} />
+        )}
+
         <Section label="Details" framed>
           <dl className="grid gap-1.5">
             <FactRow label="Bill number">{b.billNumber}</FactRow>

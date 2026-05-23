@@ -16,6 +16,9 @@ import { ScoreBlock } from "@/components/accountability/entity/ScoreBlock";
 import { JsonLd } from "@/components/accountability/entity/JsonLd";
 import { EdgesPanel } from "@/components/accountability/EdgesPanel";
 import { FeaturedInSystems } from "@/components/accountability/FeaturedInSystems";
+import { SummaryPanel } from "@/components/accountability/SummaryPanel";
+import { EgoGraph } from "@/components/accountability/EgoGraph";
+import { getEntitySummary } from "@/lib/summaries-data";
 
 type Params = Promise<{ id: string }>;
 
@@ -45,6 +48,7 @@ export default async function BodyPage({ params }: { params: Params }) {
   const bodyMandates = mandatesForBody(id);
   const commitments = commitmentsForBody(id);
   const votes = budgetVotesForBody(id);
+  const summary = getEntitySummary("body", id);
 
   return (
     <EntityPage
@@ -66,6 +70,11 @@ export default async function BodyPage({ params }: { params: Params }) {
       />
 
       <div className="space-y-4">
+        <SummaryPanel summary={summary} />
+        {summary && summary.directImpact.length > 0 && (
+          <EgoGraph center={{ kind: "body", id }} directImpact={summary.directImpact} />
+        )}
+
         <section className="space-y-3">
           <p className="codex-label">Accountability scores</p>
           {delivery && <ScoreBlock score={delivery} />}
