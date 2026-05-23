@@ -1059,6 +1059,226 @@ function validateEdgeLayer() {
 
 const edgeCounts = validateEdgeLayer();
 
+// --- Systems: ordered process maps with Meadows leverage tagging ----------
+// See docs/systems-layer.md. Each `System` is a coherent slice of public life
+// modelled as steps, actors, outcomes and leverage-point candidates. v0 = 1
+// production system (residential planning permission); a separate sample
+// fixture documents the schema for contributors.
+
+/**
+ * Validates one `System`. `label` prefixes every error; `refs` resolves
+ * `actorRefs` exactly like edges do. `edgeIds` resolves `edgesUsed`.
+ */
+function validateSystem(label, system, refs, edgeIds) {
+  if (!system || typeof system !== "object") {
+    fail(`${label}: must be an object`);
+    return;
+  }
+  const where = `${label} (${system.id ?? "?"})`;
+  requireString(system, "id", where);
+  requireString(system, "title", where);
+  requireString(system, "description", where);
+  requireString(system, "firstStepId", where);
+  requireString(system, "version", where);
+
+  if (!Array.isArray(system.steps) || system.steps.length === 0) {
+    fail(`${where}: steps must be a non-empty array`);
+  }
+  const steps = Array.isArray(system.steps) ? system.steps : [];
+  const stepIds = new Set();
+  const orders = new Set();
+  steps.forEach((s, si) => {
+    const sw = `${where}.steps[${si}] (${s?.id ?? "?"})`;
+    requireString(s, "id", sw);
+    requireString(s, "title", sw);
+    requireString(s, "description", sw);
+    if (s && typeof s.id === "string") {
+      if (stepIds.has(s.id)) fail(`${sw}: duplicate step id "${s.id}"`);
+      stepIds.add(s.id);
+    }
+    if (!Number.isInteger(s?.order) || s.order < 1) {
+      fail(`${sw}: order must be a positive integer`);
+    } else {
+      if (orders.has(s.order)) fail(`${sw}: duplicate order ${s.order}`);
+      orders.add(s.order);
+    }
+    if (!Array.isArray(s?.actorRefs) || s.actorRefs.length === 0) {
+      fail(`${sw}: actorRefs must be a non-empty array`);
+    } else {
+      s.actorRefs.forEach((ref, ri) => {
+        const rw = `${sw}.actorRefs[${ri}]`;
+        if (!ref || typeof ref !== "object") {
+          fail(`${rw}: must be an object { kind, id }`);
+          return;
+        }
+        if (!VALID_NODE_KINDS.includes(ref.kind)) {
+          fail(`${rw}: invalid kind "${ref.kind}"`);
+          return;
+        }
+        if (typeof ref.id !== "string" || ref.id.trim() === "") {
+          fail(`${rw}: missing/empty id`);
+          return;
+        }
+        const pool = refs[ref.kind];
+        if (pool && !pool.has(ref.id)) {
+          fail(`${rw}: ${ref.kind} id "${ref.id}" does not resolve in the ${ref.kind} dataset`);
+        }
+      });
+    }
+    if (s?.timeframe !== undefined && (typeof s.timeframe !== "string" || s.timeframe.trim() === "")) {
+      fail(`${sw}: timeframe must be a non-empty string when present`);
+    }
+    if (s?.meadowsLevel !== undefined && !VALID_MEADOWS_LEVELS.has(s.meadowsLevel)) {
+      fail(`${sw}: meadowsLevel must be an integer 1..12`);
+    }
+    if (s?.meadowsNote !== undefined && (typeof s.meadowsNote !== "string" || s.meadowsNote.trim() === "")) {
+      fail(`${sw}: meadowsNote must be a non-empty string when present`);
+    }
+    if (s?.notes !== undefined && (typeof s.notes !== "string" || s.notes.trim() === "")) {
+      fail(`${sw}: notes must be a non-empty string when present`);
+    }
+    if (!Array.isArray(s?.outcomes) || s.outcomes.length === 0) {
+      fail(`${sw}: outcomes must be a non-empty array`);
+    } else {
+      const outcomeIds = new Set();
+      s.outcomes.forEach((o, oi) => {
+        const ow = `${sw}.outcomes[${oi}] (${o?.id ?? "?"})`;
+        requireString(o, "id", ow);
+        requireString(o, "outcome", ow);
+        if (o && typeof o.id === "string") {
+          if (outcomeIds.has(o.id)) fail(`${ow}: duplicate outcome id "${o.id}"`);
+          outcomeIds.add(o.id);
+        }
+        // nextStepId validation deferred to second pass once every step id is known.
+      });
+    }
+    checkSources(s?.sources, sw);
+  });
+
+  // Second pass: resolve `firstStepId` and every outcome's `nextStepId`
+  // against the full set of step ids in this system.
+  if (typeof system.firstStepId === "string" && !stepIds.has(system.firstStepId)) {
+    fail(`${where}: firstStepId "${system.firstStepId}" does not resolve to a step in this system`);
+  }
+  steps.forEach((s, si) => {
+    const sw = `${where}.steps[${si}] (${s?.id ?? "?"})`;
+    const outs = Array.isArray(s?.outcomes) ? s.outcomes : [];
+    outs.forEach((o, oi) => {
+      if (o?.nextStepId !== undefined) {
+        if (typeof o.nextStepId !== "string" || o.nextStepId.trim() === "") {
+          fail(`${sw}.outcomes[${oi}]: nextStepId must be a non-empty string when present`);
+        } else if (!stepIds.has(o.nextStepId)) {
+          fail(`${sw}.outcomes[${oi}]: nextStepId "${o.nextStepId}" does not resolve to a step in this system`);
+        }
+      }
+    });
+  });
+
+  if (!Array.isArray(system.edgesUsed)) {
+    fail(`${where}: edgesUsed must be an array`);
+  } else {
+    system.edgesUsed.forEach((id, ei) => {
+      if (typeof id !== "string" || id.trim() === "") {
+        fail(`${where}.edgesUsed[${ei}]: must be a non-empty string`);
+      } else if (edgeIds && !edgeIds.has(id)) {
+        fail(`${where}.edgesUsed[${ei}]: edge id "${id}" does not resolve in edges.json`);
+      }
+    });
+  }
+
+  if (!Array.isArray(system.meadowsLeveragePoints)) {
+    fail(`${where}: meadowsLeveragePoints must be an array`);
+  } else {
+    system.meadowsLeveragePoints.forEach((lp, li) => {
+      const lw = `${where}.meadowsLeveragePoints[${li}]`;
+      if (!lp || typeof lp !== "object") {
+        fail(`${lw}: must be an object`);
+        return;
+      }
+      if (typeof lp.stepId !== "string" || lp.stepId.trim() === "") {
+        fail(`${lw}: stepId must be a non-empty string`);
+      } else if (!stepIds.has(lp.stepId)) {
+        fail(`${lw}: stepId "${lp.stepId}" does not resolve to a step in this system`);
+      }
+      if (!VALID_MEADOWS_LEVELS.has(lp.level)) {
+        fail(`${lw}: level must be an integer 1..12`);
+      }
+      if (typeof lp.rationale !== "string" || lp.rationale.trim() === "") {
+        fail(`${lw}: rationale must be a non-empty string`);
+      }
+    });
+  }
+
+  checkSources(system.sources, where);
+}
+
+function validateSystemLayer() {
+  const sample = readOptionalJson("systems.sample.json");
+  const prod = readOptionalJson("systems.json");
+  if (sample === null && prod === null) return null;
+
+  // Resolution pools mirror the edge layer: same node-kind universe.
+  const prodParties = readOptionalJson("parties.json");
+  const prodOfficeholders = readOptionalJson("officeholders.json");
+  const localOfficeholders = readOptionalJson("officeholders-local.json");
+  const localList = Array.isArray(localOfficeholders)
+    ? localOfficeholders
+    : Array.isArray(localOfficeholders?.officeholders)
+      ? localOfficeholders.officeholders
+      : [];
+  const prodMandatesForSystems = readOptionalJson("mandates.json");
+  const refs = {
+    body: bodyIds,
+    officeholder: new Set([
+      ...(Array.isArray(prodOfficeholders) ? prodOfficeholders : []).map((o) => o?.id),
+      ...localList.map((o) => o?.id),
+      ...sampleOfficeholders.map((o) => o?.id),
+    ]),
+    party: new Set([
+      ...(Array.isArray(prodParties) ? prodParties : []).map((p) => p?.id),
+      ...sampleParties.map((p) => p?.id),
+    ]),
+    mandate: new Set([
+      ...(Array.isArray(prodMandatesForSystems) ? prodMandatesForSystems : []).map((m) => m?.id),
+      ...mandates.map((m) => m?.id),
+    ]),
+  };
+  // Edge id resolution pool: combine production edges (real) and sample edges
+  // (fixture). A system in the sample fixture may legitimately reference a
+  // sample edge id, and the production system references production edge ids.
+  const prodEdges = readOptionalJson("edges.json");
+  const sampleEdges = readOptionalJson("edges.sample.json");
+  const edgeIds = new Set([
+    ...(Array.isArray(prodEdges) ? prodEdges : []).map((e) => e?.id),
+    ...(Array.isArray(sampleEdges) ? sampleEdges : []).map((e) => e?.id),
+  ]);
+
+  function validateDataset(label, dataset) {
+    if (dataset === null) return null;
+    if (typeof dataset !== "object" || Array.isArray(dataset) || !Array.isArray(dataset.systems)) {
+      fail(`${label}: must be a JSON object { systems: [...] }`);
+      return null;
+    }
+    const seen = new Set();
+    dataset.systems.forEach((s, i) => {
+      const id = s?.id;
+      if (typeof id === "string") {
+        if (seen.has(id)) fail(`${label}.systems[${i}]: duplicate system id "${id}"`);
+        seen.add(id);
+      }
+      validateSystem(`${label}.systems[${i}]`, s, refs, edgeIds);
+    });
+    return dataset.systems.length;
+  }
+
+  return {
+    sample: validateDataset("systems.sample", sample),
+    production: validateDataset("systems", prod),
+  };
+}
+
+const systemCounts = validateSystemLayer();
+
 // --- Report ---------------------------------------------------------------
 if (errors.length > 0) {
   console.error(`Accountability data validation FAILED with ${errors.length} error(s):`);
@@ -1109,5 +1329,11 @@ if (edgeCounts !== null) {
   if (edgeCounts.sample !== null) parts.push(`sample: ${edgeCounts.sample}`);
   if (edgeCounts.production !== null) parts.push(`production: ${edgeCounts.production}`);
   console.log(`  edges: ${parts.join(", ")}`);
+}
+if (systemCounts !== null) {
+  const parts = [];
+  if (systemCounts.sample !== null) parts.push(`sample: ${systemCounts.sample}`);
+  if (systemCounts.production !== null) parts.push(`systems: ${systemCounts.production}`);
+  console.log(`  systems: ${parts.join(", ")}`);
 }
 process.exit(0);

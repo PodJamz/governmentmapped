@@ -758,3 +758,137 @@ export type Edge = {
 export type EdgeDataset = {
   edges: Edge[];
 };
+
+/**
+ * Donella Meadows' twelve leverage points (1 = highest leverage, 12 = lowest).
+ * Lifted to a named alias so the systems layer (`SystemStep`, `System`) can
+ * reuse the exact integer literal union already used by `Edge.meadowsLevel`.
+ * See `docs/systems-layer.md`.
+ */
+export type MeadowsLevel = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12;
+
+/**
+ * Named identifier for each of Meadows' twelve leverage points. The numeric
+ * `MeadowsLevel` is the ordering (1 = highest leverage), this is the name of
+ * the lever at that level. Mapping table is in `docs/systems-layer.md`; the
+ * runtime constant living alongside this type is exported from
+ * `src/lib/meadows.ts` so non-TS code can resolve the name as well.
+ */
+export type MeadowsLeverName =
+  | 'constants-parameters'
+  | 'buffer-sizes'
+  | 'stock-flow-structure'
+  | 'delay-lengths'
+  | 'negative-feedback'
+  | 'positive-feedback'
+  | 'information-flows'
+  | 'rules-of-system'
+  | 'self-organisation'
+  | 'goals'
+  | 'paradigm'
+  | 'transcend-paradigm';
+
+/**
+ * One possible outcome of a `SystemStep`. A step can branch into several
+ * outcomes (granted, refused, deferred, appealed); an outcome optionally
+ * points at the next step in the chain via `nextStepId`. See
+ * `docs/systems-layer.md` ("System / process maps").
+ */
+export type OutcomeStep = {
+  /** Stable slug identifier (unique within its `SystemStep`). */
+  id: string;
+  /** One-line description, e.g. "permission granted" or "decision deferred". */
+  outcome: string;
+  /**
+   * Optional id of the next `SystemStep` reached when this outcome fires.
+   * Omitted when the outcome terminates the chain (final-state outcomes).
+   */
+  nextStepId?: string;
+};
+
+/**
+ * One step in a modelled `System`. Carries the actors involved (referencing
+ * existing nodes via `EdgeNodeRef`), an optional Meadows leverage tag, the
+ * possible outcomes after the step, and at least one `Source`. The point of
+ * the systems layer is decomposability: every step must be traceable to a
+ * citation. See `docs/systems-layer.md`.
+ */
+export type SystemStep = {
+  /** Stable slug identifier (unique within its `System`). */
+  id: string;
+  /** Ascending integer ordering within the `System`. */
+  order: number;
+  /** Short human-readable title. */
+  title: string;
+  /** One-paragraph description of what happens at this step. */
+  description: string;
+  /**
+   * Actors involved at this step. Resolves against the same datasets as an
+   * `Edge` endpoint: `body`, `officeholder`, `party`, `mandate`.
+   */
+  actorRefs: EdgeNodeRef[];
+  /** Free-text typical duration (e.g. "8 weeks", "no statutory limit"). */
+  timeframe?: string;
+  /** Optional Meadows leverage level (1 = highest, 12 = lowest). */
+  meadowsLevel?: MeadowsLevel;
+  /**
+   * One-line rationale for the Meadows tag, e.g.
+   * "rules-of-system: 8-week clock set by statute, not guidance".
+   */
+  meadowsNote?: string;
+  /** Possible outcomes after this step. At least one is recommended. */
+  outcomes: OutcomeStep[];
+  /** Citations backing this step. At least one is required. */
+  sources: Source[];
+  /** Optional free-text notes. */
+  notes?: string;
+};
+
+/**
+ * A coherent slice of public life modelled as an ordered set of steps with
+ * typed actors, outcomes, leverage tags, and a cross-reference into the
+ * existing edge layer. v0 is one system, hand-curated, deep before broad.
+ *
+ * The `meadowsLeveragePoints` array is the analysis output per
+ * `docs/systems-layer.md`: "a decomposable, sourced list of candidates for a
+ * human to interrogate" - not a policy recommendation.
+ */
+export type System = {
+  /** Stable slug identifier, e.g. "planning-permission-residential". */
+  id: string;
+  /** Human-readable title. */
+  title: string;
+  /** One-paragraph description of the slice of public life being modelled. */
+  description: string;
+  /** Id of the entry-point step (resolves into `steps`). */
+  firstStepId: string;
+  /** The ordered process steps. Order is given by `SystemStep.order`. */
+  steps: SystemStep[];
+  /**
+   * Ids of existing `Edge`s from `edges.json` that this system relies on.
+   * Cross-reference only - edges live in the edge layer, never duplicated here.
+   */
+  edgesUsed: string[];
+  /**
+   * Decomposable list of the most leverage-rich steps in this system, as
+   * candidates for a human to interrogate. Each entry points at a step in
+   * `steps` and explains why that lever matters.
+   */
+  meadowsLeveragePoints: {
+    /** Id of the `SystemStep` this leverage point references. */
+    stepId: string;
+    /** Meadows leverage level for the lever this step sits on. */
+    level: MeadowsLevel;
+    /** One-line rationale for why this step is high-leverage. */
+    rationale: string;
+  }[];
+  /** Citations backing the system as a whole. At least one is required. */
+  sources: Source[];
+  /** Schema version for forward-compatibility (v0 = "1.0.0"). */
+  version: string;
+};
+
+/** Top-level aggregate of the systems layer. */
+export type SystemDataset = {
+  systems: System[];
+};

@@ -1,0 +1,115 @@
+{
+  "systems": [
+    {
+      "id": "sample-mini-system",
+      "title": "Sample mini system (schema fixture, not real)",
+      "description": "Three-step illustrative fixture so contributors can see the shape of a `System` without reading the production planning system. NOT a model of any real public-sector process. The actors are real nodes but the steps are invented for schema demonstration.",
+      "firstStepId": "step-sample-start",
+      "version": "1.0.0",
+      "edgesUsed": [
+        "edge-sample-appoints"
+      ],
+      "steps": [
+        {
+          "id": "step-sample-start",
+          "order": 1,
+          "title": "Sample start step",
+          "description": "Schema example: the entry-point step of an illustrative system. Demonstrates required fields and one branching outcome.",
+          "actorRefs": [
+            { "kind": "body", "id": "taoiseach" }
+          ],
+          "timeframe": "Illustrative only.",
+          "meadowsLevel": 12,
+          "meadowsNote": "constants-parameters: an example of the lowest-leverage lever.",
+          "outcomes": [
+            {
+              "id": "outcome-sample-proceed",
+              "outcome": "Proceed to next step",
+              "nextStepId": "step-sample-middle"
+            },
+            {
+              "id": "outcome-sample-stop",
+              "outcome": "Terminate without proceeding"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.irishstatutebook.ie/eli/cons/en/html#article28",
+              "title": "Constitution of Ireland - Article 28 (sample citation)",
+              "publisher": "Irish Statute Book",
+              "retrievedAt": "2026-05-23",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "id": "step-sample-middle",
+          "order": 2,
+          "title": "Sample middle step",
+          "description": "Schema example: a middle step that points at the final step via its outcome.",
+          "actorRefs": [
+            { "kind": "body", "id": "cabinet-collective" }
+          ],
+          "meadowsLevel": 5,
+          "meadowsNote": "rules-of-system: an example of a higher-leverage lever tag.",
+          "outcomes": [
+            {
+              "id": "outcome-sample-finalise",
+              "outcome": "Move to final step",
+              "nextStepId": "step-sample-end"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.irishstatutebook.ie/eli/cons/en/html#article28",
+              "title": "Constitution of Ireland - Article 28 (sample citation)",
+              "publisher": "Irish Statute Book",
+              "retrievedAt": "2026-05-23",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "id": "step-sample-end",
+          "order": 3,
+          "title": "Sample final step",
+          "description": "Schema example: a terminating step. Its outcome has no `nextStepId`.",
+          "actorRefs": [
+            { "kind": "body", "id": "cabinet-collective" }
+          ],
+          "outcomes": [
+            {
+              "id": "outcome-sample-done",
+              "outcome": "Process complete"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.irishstatutebook.ie/eli/cons/en/html#article28",
+              "title": "Constitution of Ireland - Article 28 (sample citation)",
+              "publisher": "Irish Statute Book",
+              "retrievedAt": "2026-05-23",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "meadowsLeveragePoints": [
+        {
+          "stepId": "step-sample-middle",
+          "level": 5,
+          "rationale": "Illustrative: a rules-of-system lever, tagged so contributors can see the shape of the analysis output."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.irishstatutebook.ie/eli/cons/en/html#article28",
+          "title": "Constitution of Ireland - Article 28 (sample citation)",
+          "publisher": "Irish Statute Book",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ]
+    }
+  ]
+}
