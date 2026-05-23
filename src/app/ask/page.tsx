@@ -54,9 +54,10 @@ function Header({ isSignedIn }: { isSignedIn: boolean }) {
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h1 className="font-[family-name:var(--font-cormorant)] text-2xl font-semibold leading-tight text-[var(--codex-ink)] md:text-3xl">
-            <span className="codex-initial" aria-hidden="true">A</span>sk
+            <span className="codex-initial" aria-hidden="true">A</span>
+            <span className="text-[var(--codex-ink)]">sk</span>
           </h1>
-          <p className="codex-label mt-2">
+          <p className="mt-2 text-[0.95rem] leading-relaxed text-[var(--codex-ink)]">
             Question the accountability data. Answers carry sources.
           </p>
         </div>
