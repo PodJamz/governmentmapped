@@ -154,6 +154,34 @@ export type CommitmentStatus =
   | 'abandoned'
   | 'stalled';
 
+/**
+ * Whether the substantive outcome a commitment was meant to move actually
+ * moved, independent of whether the commitment was delivered on paper. This
+ * is the "absorbed reform" signal from `docs/power-and-blockers.md` (section
+ * "Absorbed reform - outcome status separate from delivery status"): a
+ * commitment can be `delivered` while the measurable outcome it targeted
+ * stays flat ("innovation theatre"). `outcomeStatus` lets that be surfaced
+ * separately from `CommitmentStatus`.
+ *
+ * Values:
+ * - `not-applicable` — too early to tell, or the commitment is purely
+ *   administrative with no measurable outcome.
+ * - `outcome-unchanged` — delivered on paper; the measurable outcome did
+ *   not move. Only set when the underlying commitment is `delivered` or
+ *   `partially-delivered`.
+ * - `outcome-improved` — delivered and the outcome moved in the intended
+ *   direction. Requires `outcomeEvidence` with a sourced outcome metric.
+ * - `outcome-worsened` — delivered but the outcome moved against intent.
+ *   Requires `outcomeEvidence` with a sourced outcome metric.
+ * - `contested` — disputed, or the evidence is mixed.
+ */
+export type OutcomeStatus =
+  | 'not-applicable'
+  | 'outcome-unchanged'
+  | 'outcome-improved'
+  | 'outcome-worsened'
+  | 'contested';
+
 /** Where a commitment was first made. */
 export type CommitmentOrigin =
   | 'programme-for-government'
@@ -228,6 +256,23 @@ export type Commitment = {
   hasNumericTarget?: boolean;
   /** Whether the commitment states a delivery deadline. */
   hasDeadline?: boolean;
+  /**
+   * Outcome signal separate from delivery `status`. Surfaces absorbed reform
+   * ("delivered + outcome-unchanged" — innovation theatre) without changing
+   * the delivery score. The scorer ignores this field for now; the
+   * methodology bump that wires it in is a later, separate PR. See
+   * `docs/power-and-blockers.md` section on absorbed reform.
+   */
+  outcomeStatus?: OutcomeStatus;
+  /**
+   * Citations carrying the sourced outcome metric behind `outcomeStatus`.
+   * REQUIRED with at least one source when `outcomeStatus` is
+   * `'outcome-improved'` or `'outcome-worsened'` — claiming the outcome
+   * moved demands a citation showing the movement. Optional for
+   * `'not-applicable'`, `'outcome-unchanged'` and `'contested'`, where
+   * absence of movement or contested evidence may be the point.
+   */
+  outcomeEvidence?: Source[];
 };
 
 /** Which house of the Oireachtas a division or bill belongs to. */
