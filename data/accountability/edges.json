@@ -75,6 +75,54 @@
     ]
   },
   {
+    "id": "edge-dept-housing-regulates-bord-pleanala",
+    "type": "regulates",
+    "from": { "kind": "body", "id": "dept-housing" },
+    "to": { "kind": "body", "id": "bord-pleanala" },
+    "description": "An Bord Pleanála is the independent planning appeals board established under the Local Government (Planning and Development) Act 1976 and reconstituted under the Planning and Development Act 2000; it operates under the aegis of the Department of Housing, Local Government and Heritage, which sponsors its legislation and appoints its board members.",
+    "meadowsLevel": 5,
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2000/act/30/enacted/en/html",
+        "title": "Planning and Development Act 2000",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/organisation/an-bord-pleanala/",
+        "title": "An Bord Pleanála - gov.ie organisation page",
+        "publisher": "Government of Ireland",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "edge-dept-justice-regulates-data-protection-commission",
+    "type": "regulates",
+    "from": { "kind": "body", "id": "dept-justice" },
+    "to": { "kind": "body", "id": "data-protection-commission" },
+    "description": "The Data Protection Commission is the independent national supervisory authority established under the Data Protection Act 2018, transposing the EU General Data Protection Regulation; it sits under the aegis of the Department of Justice, which sponsors its legislation and budget vote.",
+    "meadowsLevel": 5,
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2018/act/7/enacted/en/html",
+        "title": "Data Protection Act 2018",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/organisation/data-protection-commission/",
+        "title": "Data Protection Commission - gov.ie organisation page",
+        "publisher": "Government of Ireland",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
     "id": "edge-dpenddr-set-by-delegated-sanction-dept-health",
     "type": "set-by",
     "from": { "kind": "body", "id": "dept-expenditure" },
