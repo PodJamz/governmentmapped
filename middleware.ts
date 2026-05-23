@@ -1,12 +1,14 @@
-import { clerkMiddleware, createRouteMatcher } from "@clerk/nextjs/server";
+import { clerkMiddleware } from "@clerk/nextjs/server";
 
-const isProtected = createRouteMatcher(["/ask(.*)", "/api/ask(.*)"]);
-
-export default clerkMiddleware(async (auth, req) => {
-  if (isProtected(req)) {
-    await auth.protect();
-  }
-});
+// Middleware mounts Clerk so auth() is callable in pages and route handlers.
+// We do NOT call auth.protect() here because:
+//   /ask           - the page self-renders <SignInCard /> for signed-out users
+//                    via useAuth(); redirecting would short-circuit that UI.
+//   /api/ask       - the route handler enforces auth() at the top and returns
+//                    401 JSON. Calling auth.protect() in middleware would
+//                    redirect API POSTs to /sign-in (which does not exist),
+//                    yielding 404 instead of the intended 401.
+export default clerkMiddleware();
 
 export const config = {
   matcher: [
