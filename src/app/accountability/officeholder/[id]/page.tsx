@@ -23,6 +23,8 @@ import {
 import { ScoreBlock } from "@/components/accountability/entity/ScoreBlock";
 import { JsonLd } from "@/components/accountability/entity/JsonLd";
 import { PartyBadge } from "@/components/accountability/PartyBadge";
+import { EdgesPanel } from "@/components/accountability/EdgesPanel";
+import { FeaturedInSystems } from "@/components/accountability/FeaturedInSystems";
 
 type Params = Promise<{ id: string }>;
 
@@ -172,6 +174,9 @@ export default async function OfficeholderPage({ params }: { params: Params }) {
             empty="No recorded member votes for this officeholder."
           />
         </Section>
+
+        <EdgesPanel nodeRef={{ kind: "officeholder", id: o.id }} />
+        <FeaturedInSystems nodeRef={{ kind: "officeholder", id: o.id }} />
       </div>
     </EntityPage>
   );

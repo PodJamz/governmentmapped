@@ -10,6 +10,7 @@ import { SourceCitations } from "@/components/SourceCitations";
 import { EntityPage, FactRow, Section } from "@/components/accountability/entity/EntityPage";
 import { BodyLink, CommitmentCards } from "@/components/accountability/entity/LinkCards";
 import { JsonLd } from "@/components/accountability/entity/JsonLd";
+import { EdgesPanel } from "@/components/accountability/EdgesPanel";
 
 type Params = Promise<{ id: string }>;
 
@@ -82,6 +83,8 @@ export default async function MandatePage({ params }: { params: Params }) {
             <p className="text-sm text-[var(--codex-ink-muted)]">No sources recorded.</p>
           )}
         </Section>
+
+        <EdgesPanel nodeRef={{ kind: "mandate", id: m.id }} />
       </div>
     </EntityPage>
   );

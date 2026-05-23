@@ -14,6 +14,8 @@ import { EntityPage, Section } from "@/components/accountability/entity/EntityPa
 import { CommitmentCards, MandateCards } from "@/components/accountability/entity/LinkCards";
 import { ScoreBlock } from "@/components/accountability/entity/ScoreBlock";
 import { JsonLd } from "@/components/accountability/entity/JsonLd";
+import { EdgesPanel } from "@/components/accountability/EdgesPanel";
+import { FeaturedInSystems } from "@/components/accountability/FeaturedInSystems";
 
 type Params = Promise<{ id: string }>;
 
@@ -83,6 +85,9 @@ export default async function BodyPage({ params }: { params: Params }) {
         <Section label={`Responsible for ${commitments.length} commitment${commitments.length === 1 ? "" : "s"}`} framed={false}>
           <CommitmentCards commitments={commitments} empty="No commitments attributed to this body." />
         </Section>
+
+        <EdgesPanel nodeRef={{ kind: "body", id }} />
+        <FeaturedInSystems nodeRef={{ kind: "body", id }} />
 
         {votes.length > 0 && (
           <Section label={`Budget votes (${votes.length})`} framed>

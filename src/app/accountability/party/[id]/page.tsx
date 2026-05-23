@@ -14,6 +14,7 @@ import { EntityPage, FactRow, Section } from "@/components/accountability/entity
 import { CommitmentCards, OfficeholderCards } from "@/components/accountability/entity/LinkCards";
 import { ScoreBlock } from "@/components/accountability/entity/ScoreBlock";
 import { JsonLd } from "@/components/accountability/entity/JsonLd";
+import { EdgesPanel } from "@/components/accountability/EdgesPanel";
 
 type Params = Promise<{ id: string }>;
 
@@ -106,6 +107,8 @@ export default async function PartyPage({ params }: { params: Params }) {
         <Section label={`Members (${members.length})`} framed={false}>
           <OfficeholderCards officeholders={members} empty="No officeholders recorded for this party." />
         </Section>
+
+        <EdgesPanel nodeRef={{ kind: "party", id: p.id }} />
       </div>
     </EntityPage>
   );
