@@ -1,0 +1,102 @@
+[
+  {
+    "id": "edge-taoiseach-appoints-cabinet",
+    "type": "appoints",
+    "from": { "kind": "body", "id": "taoiseach" },
+    "to": { "kind": "body", "id": "cabinet-collective" },
+    "description": "The Taoiseach nominates members of the Government for appointment by the President with the prior approval of Dail Eireann.",
+    "meadowsLevel": 5,
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/cons/en/html#article13",
+        "title": "Constitution of Ireland - Article 13 (The President)",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "edge-cabinet-accountable-to-dail",
+    "type": "accountable-to",
+    "from": { "kind": "body", "id": "cabinet-collective" },
+    "to": { "kind": "body", "id": "dail" },
+    "description": "The Government is responsible to Dail Eireann under Article 28.4.1 of the Constitution.",
+    "meadowsLevel": 5,
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/cons/en/html#article28",
+        "title": "Constitution of Ireland - Article 28 (The Government)",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "edge-dept-housing-regulates-lgma",
+    "type": "regulates",
+    "from": { "kind": "body", "id": "dept-housing" },
+    "to": { "kind": "body", "id": "lgma" },
+    "description": "LGMA was established by ministerial order under the Local Government Acts and operates as an agency of the Department of Housing, Local Government and Heritage; the Minister appoints a minority of its board members.",
+    "meadowsLevel": 5,
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2012/si/290/made/en/print",
+        "title": "S.I. No. 290/2012 - Local Government Management Agency (Establishment) Order 2012",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.lgma.ie/en/about-us/",
+        "title": "About the Local Government Management Agency",
+        "publisher": "Local Government Management Agency",
+        "retrievedAt": "2026-05-23",
+        "confidence": "medium"
+      }
+    ]
+  },
+  {
+    "id": "edge-dept-housing-regulates-housing-agency",
+    "type": "regulates",
+    "from": { "kind": "body", "id": "dept-housing" },
+    "to": { "kind": "body", "id": "housing-agency" },
+    "description": "The Housing Agency operates under the aegis of the Department of Housing, Local Government and Heritage; its statutory functions sit under the Housing Acts.",
+    "meadowsLevel": 5,
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1992/act/18/enacted/en/html",
+        "title": "Housing (Miscellaneous Provisions) Act 1992",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "edge-dpenddr-set-by-delegated-sanction-dept-health",
+    "type": "set-by",
+    "from": { "kind": "body", "id": "dept-expenditure" },
+    "to": { "kind": "body", "id": "dept-health" },
+    "setBy": "ministerial-guidance",
+    "description": "Delegated sanction limits for administrative and staffing matters at Dept of Health are set by Dept of Public Expenditure under DPER circulars rather than primary legislation; changeable without an Act, hence high leverage.",
+    "meadowsLevel": 5,
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/circulars/dper-circular-01-2023/",
+        "title": "DPER Circular 01/2023",
+        "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+        "retrievedAt": "2026-05-23",
+        "confidence": "medium"
+      },
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2011/act/10/enacted/en/html",
+        "title": "Ministers and Secretaries (Amendment) Act 2011",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      }
+    ]
+  }
+]
