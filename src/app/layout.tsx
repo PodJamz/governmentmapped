@@ -3,6 +3,7 @@ import { Cinzel, Cormorant_Garamond, EB_Garamond, JetBrains_Mono } from "next/fo
 import { ClerkProvider } from "@clerk/nextjs";
 import "./globals.css";
 import { AccessibilityPanel } from "@/components/AccessibilityPanel";
+import { CodexNavbar } from "@/components/CodexNavbar";
 
 // Codex parchment palette, mirrored from src/app/globals.css (--codex-* tokens).
 // Hex values are inlined because Clerk's appearance.elements does not resolve CSS
@@ -163,7 +164,8 @@ export default function RootLayout({
         <body
           className={`${ebGaramond.variable} ${cormorant.variable} ${cinzel.variable} ${jetbrainsMono.variable} antialiased`}
         >
-          {children}
+          <CodexNavbar />
+          <div id="main-content">{children}</div>
           <AccessibilityPanel />
         </body>
       </html>
