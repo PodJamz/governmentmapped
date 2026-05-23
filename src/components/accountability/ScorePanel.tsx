@@ -77,7 +77,7 @@ const DIMENSION_ACCENT: Record<ScoreDimension, string> = {
 const DIMENSION_ACCENT_TEXT: Record<ScoreDimension, string> = {
   delivery: "#7fc08e",
   diligence: "#7fb0d8",
-  "mandate-fulfilment": "#c79bd6",
+  "mandate-fulfilment": "#d4b87a",
   "fiscal-stewardship": "#d9ab63",
 };
 
