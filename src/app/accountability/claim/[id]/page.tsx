@@ -148,6 +148,18 @@ export default async function ClaimPage({ params }: { params: Params }) {
           </dl>
         </Section>
 
+        {c.verificationNotes && (
+          <Section label="Verification" framed>
+            <p className="codex-footnote mb-2">
+              Cross-checked against the source document. Quote captured verbatim where the
+              figure is directly stated; gaps and mismatches are noted honestly.
+            </p>
+            <blockquote className="border-l-2 border-[var(--codex-border)] pl-3 text-sm italic text-[var(--codex-ink)]">
+              {c.verificationNotes}
+            </blockquote>
+          </Section>
+        )}
+
         <Section label="Evidence & sources" framed>
           <p className="codex-footnote mb-1">
             Every euro figure above ultimately traces back to the source document below.
