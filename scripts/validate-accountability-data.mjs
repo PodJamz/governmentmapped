@@ -620,6 +620,12 @@ function validateScores() {
         fail(`${bw}: value must be in [0,1]`);
       }
       if (typeof b?.counted !== "boolean") fail(`${bw}: counted must be a boolean`);
+      // delivery-2.0.0: optional outcomeStatusApplied must be a valid value.
+      if (b?.outcomeStatusApplied !== undefined) {
+        if (!VALID_OUTCOME_STATUS.includes(b.outcomeStatusApplied)) {
+          fail(`${bw}: outcomeStatusApplied "${b.outcomeStatusApplied}" is not a valid OutcomeStatus`);
+        }
+      }
     });
   }
 
@@ -639,6 +645,11 @@ function validateScores() {
 
     if (s?.dimension === "delivery") {
       if (!inRange(s?.onTrackRate)) fail(`${where}: onTrackRate must be in [0,1]`);
+      // delivery-2.0.0: both deliveryRate (pure) and outcomeAdjustedRate
+      // (outcome-aware) must be present and in [0,1].
+      if (!inRange(s?.outcomeAdjustedRate)) {
+        fail(`${where}: outcomeAdjustedRate must be in [0,1] (delivery-2.0.0)`);
+      }
       checkCommitmentBreakdown(s, where, "deliveryRate");
     } else if (s?.dimension === "mandate-fulfilment") {
       if (s?.entityType !== "body") fail(`${where}: mandate-fulfilment must be a body score`);

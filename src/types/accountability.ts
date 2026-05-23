@@ -271,10 +271,16 @@ export type Commitment = {
   hasDeadline?: boolean;
   /**
    * Outcome signal separate from delivery `status`. Surfaces absorbed reform
-   * ("delivered + outcome-unchanged" — innovation theatre) without changing
-   * the delivery score. The scorer ignores this field for now; the
-   * methodology bump that wires it in is a later, separate PR. See
-   * `docs/power-and-blockers.md` section on absorbed reform.
+   * ("delivered + outcome-unchanged" - innovation theatre).
+   *
+   * From methodology version `delivery-2.0.0` onwards this field feeds the
+   * Delivery scorer's new `outcomeAdjustedRate` alongside the unchanged
+   * `deliveryRate`. The pure `deliveryRate` is preserved; only the new
+   * `outcomeAdjustedRate` reflects the adjustment. Absence of this field is
+   * treated as "no adjustment", not as `outcome-unchanged` - missing data is
+   * surfaced through coverage, not by penalising the score. See
+   * `data/accountability/scoring-methodology.md` section
+   * "Delivery 2.0.0 - outcome-aware adjustment".
    */
   outcomeStatus?: OutcomeStatus;
   /**
@@ -477,6 +483,14 @@ export type ScoreContribution = {
   counted: boolean;
   /** Optional explanation, e.g. why the row was excluded. */
   note?: string;
+  /**
+   * The `outcomeStatus` the row was scored against, when the delivery-2.0.0
+   * outcome-aware adjustment fired (or was considered). Additive and optional:
+   * absent on rows produced under `delivery-1.0.0` or where the commitment
+   * has no `outcomeStatus`. When present, `note` explains any value change.
+   * See `data/accountability/scoring-methodology.md` section "Delivery 2.0.0".
+   */
+  outcomeStatusApplied?: OutcomeStatus;
 };
 
 /**
@@ -551,13 +565,37 @@ type ScoreBase = {
 };
 
 /**
- * Delivery dimension: weighted commitment delivery for an entity. Unchanged
- * shape from `delivery-1.0.0`.
+ * Delivery dimension: weighted commitment delivery for an entity.
+ *
+ * Two rates are surfaced side by side, additively:
+ * - `deliveryRate` is the pure delivery rate as defined by methodology version
+ *   `delivery-1.0.0`: weight-weighted mean of status-derived values, with no
+ *   outcome adjustment. Kept stable so existing readers do not break and so the
+ *   "delivered on paper" headline remains directly comparable across time.
+ * - `outcomeAdjustedRate` (new in `delivery-2.0.0`) applies the outcome-aware
+ *   adjustment from `docs/power-and-blockers.md`: a `delivered` commitment whose
+ *   `outcomeStatus === 'outcome-unchanged'` is halved (the absorbed-reform
+ *   haircut); `outcome-worsened` zeros it; `outcome-improved` keeps full value;
+ *   `undefined` and `not-applicable` are untouched.
+ *
+ * The GAP between the two rates is the absorbed-reform signal: how much of
+ * delivery is "delivered and worked" vs "delivered on paper". When no
+ * commitments carry `outcomeStatus`, the two rates are identical.
+ *
+ * Every Delivery score produced under this methodology is stamped
+ * `methodologyVersion: 'delivery-2.0.0'`. Older scores keep their original
+ * stamp; we never silently backfill historical scores under a new methodology.
  */
 export type DeliveryScore = ScoreBase & {
   dimension: 'delivery';
-  /** Weighted delivery value over commitments that are due (in [0,1]). */
+  /** Pure (delivery-1.0.0 style) weighted delivery value over due commitments (in [0,1]). */
   deliveryRate: number;
+  /**
+   * Outcome-aware (delivery-2.0.0) weighted delivery value over due commitments
+   * (in [0,1]). Equals `deliveryRate` when no commitment in scope carries an
+   * `outcomeStatus` other than `not-applicable`/undefined.
+   */
+  outcomeAdjustedRate: number;
   /** Share of not-yet-due `promised` commitments still on track (in [0,1]). */
   onTrackRate: number;
   /** Total commitments attributed to this entity. */
