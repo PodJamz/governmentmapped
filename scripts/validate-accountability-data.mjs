@@ -82,6 +82,18 @@ const VALID_STATUS = [
   "stalled",
 ];
 const VALID_ORIGIN = ["programme-for-government", "manifesto", "budget", "ministerial-statement"];
+// Outcome-status taxonomy; mirrors the OutcomeStatus type in
+// src/types/accountability.ts. See docs/power-and-blockers.md section
+// "Absorbed reform - outcome status separate from delivery status".
+const VALID_OUTCOME_STATUS = [
+  "not-applicable",
+  "outcome-unchanged",
+  "outcome-improved",
+  "outcome-worsened",
+  "contested",
+];
+const OUTCOME_REQUIRES_EVIDENCE = new Set(["outcome-improved", "outcome-worsened"]);
+const OUTCOME_UNCHANGED_ALLOWED_STATUS = new Set(["delivered", "partially-delivered"]);
 // Controlled policy-area taxonomy; mirrors the PolicyArea type in
 // src/types/accountability.ts. See data/accountability/README.md for definitions.
 const VALID_POLICY_AREAS = [
@@ -400,6 +412,36 @@ function validateCommitments(label, list, refs, { policyAreaRequired = false } =
     if (!isIsoDate(c.firstStatedAt)) fail(`${where}: firstStatedAt is not an ISO date`);
     if (!isIsoDate(c.lastUpdatedAt)) fail(`${where}: lastUpdatedAt is not an ISO date`);
     checkSources(c.evidence, `${where}.evidence`);
+    // Outcome status: optional, additive to delivery `status`. Surfaces
+    // absorbed reform per docs/power-and-blockers.md. Scorer ignores it.
+    if (c.outcomeStatus !== undefined) {
+      if (!VALID_OUTCOME_STATUS.includes(c.outcomeStatus)) {
+        fail(`${where}: invalid outcomeStatus "${c.outcomeStatus}"`);
+      } else if (OUTCOME_REQUIRES_EVIDENCE.has(c.outcomeStatus)) {
+        if (!Array.isArray(c.outcomeEvidence) || c.outcomeEvidence.length < 1) {
+          fail(
+            `commitment "${c.id}": outcomeStatus "${c.outcomeStatus}" requires outcomeEvidence with at least one source`,
+          );
+        } else {
+          checkSources(c.outcomeEvidence, `${where}.outcomeEvidence`);
+        }
+      } else if (
+        c.outcomeStatus === "outcome-unchanged" &&
+        !OUTCOME_UNCHANGED_ALLOWED_STATUS.has(c.status)
+      ) {
+        fail(
+          `commitment "${c.id}": outcomeStatus "outcome-unchanged" only valid when status is "delivered" or "partially-delivered" (got "${c.status}")`,
+        );
+      } else if (c.outcomeEvidence !== undefined) {
+        if (!Array.isArray(c.outcomeEvidence) || c.outcomeEvidence.length < 1) {
+          fail(`${where}: outcomeEvidence must be a non-empty array of sources when set`);
+        } else {
+          checkSources(c.outcomeEvidence, `${where}.outcomeEvidence`);
+        }
+      }
+    } else if (c.outcomeEvidence !== undefined) {
+      fail(`${where}: outcomeEvidence set without outcomeStatus`);
+    }
   });
   return list.length;
 }

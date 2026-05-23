@@ -50,6 +50,36 @@ vocabulary (also defined as the `PolicyArea` type and enforced by
 | `foreign-affairs` | Foreign policy, overseas aid, Shared Island |
 | `public-service-reform` | Public service reform, infrastructure delivery, planning system reform |
 
+## Outcome status (additive, scorer ignores for now)
+
+Every commitment may optionally carry an `outcomeStatus` (and where applicable
+an `outcomeEvidence` array) separate from delivery `status`. This is the
+absorbed-reform signal from `docs/power-and-blockers.md`: a commitment can be
+`delivered` on paper while the measurable outcome it targeted does not move.
+Surfacing that as its own field stops the delivery rate from rewarding
+innovation theatre.
+
+`outcomeStatus` values mirror the `OutcomeStatus` type and are enforced by
+`scripts/validate-accountability-data.mjs`:
+
+| Value | Meaning |
+| --- | --- |
+| `not-applicable` | Too early to tell, or the commitment is purely administrative. |
+| `outcome-unchanged` | Delivered on paper; the measurable outcome did not move. Only valid when `status` is `delivered` or `partially-delivered`. |
+| `outcome-improved` | Outcome moved in the intended direction. Requires `outcomeEvidence` with at least one source. |
+| `outcome-worsened` | Outcome moved against intent. Requires `outcomeEvidence` with at least one source. |
+| `contested` | Disputed, or the evidence is mixed. |
+
+`outcomeEvidence` items follow the existing `Source` schema (`url`, `title`,
+`publisher`, `retrievedAt`, `confidence`) and are validated the same way as
+`evidence`.
+
+The scorer (`scripts/compute-scores.mjs`) ignores `outcomeStatus` for now —
+`delivered + outcome-unchanged` still scores as `delivered`. Wiring outcome
+status into the Delivery dimension is a separate methodology bump (a later
+PR) so that adding the field today does not silently change any published
+score.
+
 ## Known structural gaps
 
 The structural tree in `data/irish-public-sector.json` does not yet have a
