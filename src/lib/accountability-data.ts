@@ -432,5 +432,5 @@ export const STATUS_BADGE: Record<CommitmentStatus, string> = {
   "partially-delivered": "border-lime-500/50 bg-lime-500/20 text-lime-200",
   stalled: "border-orange-500/50 bg-orange-500/20 text-orange-200",
   broken: "border-red-500/50 bg-red-600/25 text-red-200",
-  abandoned: "border-rose-500/50 bg-rose-600/25 text-rose-200",
+  abandoned: "border-stone-500/50 bg-stone-600/25 text-stone-300",
 };
