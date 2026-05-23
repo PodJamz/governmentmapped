@@ -74,6 +74,9 @@ export function AccountabilitySurface() {
               </p>
             </div>
             <div className="flex flex-wrap gap-2">
+              <Link href="/ask/" className="codex-btn px-3 py-1.5">
+                Ask
+              </Link>
               <Link href={methodologyHref} className="codex-btn px-3 py-1.5">
                 Scoring methodology
               </Link>

@@ -57,7 +57,7 @@ These are repeatedly forgotten and matter every time:
 3. **Dimensions are never blended.** Delivery, Diligence, Mandate-fulfilment and Fiscal-stewardship are separate scores with separate metric fields. A single composite "accountability number" is a future stretch with published weights — never invented on the fly.
 4. **Every score ships with a `coverage` figure.** No point estimate without its error bar. Fiscal-stewardship at coverage 0 is rendered honestly as "not yet verifiable", not as 0%.
 5. **Time-aware.** A `promised` commitment that is not yet due is excluded from the Delivery rate (counted toward `onTrackRate`). Do not score a not-yet-due promise as a failure.
-6. **Static export must succeed.** All entity routes use `generateStaticParams`. No server-only features. `pnpm run build` produces `out/` with every prerendered page.
+6. **Static export must succeed.** All entity routes use `generateStaticParams`. No server-only features. `pnpm run build` produces `out/` with every prerendered page. Static prerender of every content route is mandatory. Dynamic API routes for read-only LLM queries are allowed but must not gate content rendering.
 7. **Use pnpm, not npm.**
 8. **Default branch for development is `claude/add-accountability-data-C56zI`.** Final changes go to `main` via PR.
 

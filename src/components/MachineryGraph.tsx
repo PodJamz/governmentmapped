@@ -527,6 +527,13 @@ export function MachineryGraph({ data }: Props) {
           >
             <span className="opacity-70">§</span> Ledger
           </Link>
+          <Link
+            href="/ask"
+            className={toolBtn + " w-full justify-start gap-2 no-underline"}
+            title="Ask: question the accountability data"
+          >
+            <span className="opacity-70">?</span> Ask
+          </Link>
         </div>
       </div>
 
