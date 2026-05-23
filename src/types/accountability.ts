@@ -8,6 +8,17 @@
 /** Tier of government a record belongs to. */
 export type GovLevel = 'national' | 'local-authority' | 'eu' | 'constitutional';
 
+/**
+ * Senior civil-service grade for officeholders who form the permanent
+ * government. Ministers turn over; this layer does not. See
+ * docs/power-and-blockers.md for the rationale.
+ */
+export type CivilServiceGrade =
+  | 'secretary-general'
+  | 'assistant-secretary'
+  | 'principal-officer'
+  | 'advisor';
+
 /** A political party. */
 export type Party = {
   /** Stable slug identifier. */
@@ -116,6 +127,8 @@ export type Officeholder = {
   level: GovLevel;
   /** Electoral constituency or area, if applicable. */
   constituency?: string;
+  /** Senior civil-service grade, when the officeholder is a permanent official rather than an elected/appointed political figure. */
+  civilServiceGrade?: CivilServiceGrade;
   /** Roles held over time. */
   terms: Term[];
   /** Citations backing this record. */
