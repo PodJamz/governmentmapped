@@ -34,6 +34,7 @@ import mandatesJson from "../../data/accountability/mandates.json";
 import scoresJson from "../../data/accountability/scores.json";
 import divisionsJson from "../../data/accountability/divisions.json";
 import billsJson from "../../data/accountability/bills.json";
+import edgesJson from "../../data/accountability/edges.json";
 import spendingJson from "../../data/accountability/spending.json";
 import memberVotesJson from "../../data/accountability/member-votes.json";
 import aliasesJson from "../../data/accountability/aliases.json";
@@ -260,6 +261,17 @@ export const LINKED_BODY_IDS: string[] = Array.from(
     ...mandates.map((m) => m.bodyId),
     ...budgetVotes.map((v) => v.bodyId),
     ...officeholders.flatMap((o) => o.terms.map((t) => t.bodyId)),
+    // Also include any body that participates in a typed edge (Wave 1 + 1.5).
+    ...(edgesJson as Array<{ from: { kind: string; id: string }; to: { kind: string; id: string } }>)
+      .flatMap((e) => [e.from, e.to])
+      .filter((n) => n.kind === "body")
+      .map((n) => n.id),
+    // And include every body in the structural tree, so freshly-added bodies
+    // (regulators like Charities Regulator, ComReg) get a detail route even
+    // before they accumulate scores, commitments, mandates or edges.
+    // Each route is honest about empty sections: the page renders the body's
+    // place in the tree plus whatever data does exist.
+    ...bodyNameById.keys(),
   ]),
 ).sort((a, b) => (getBodyName(a) ?? a).localeCompare(getBodyName(b) ?? b));
 
