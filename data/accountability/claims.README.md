@@ -88,3 +88,25 @@ Every claim cites at least one source — the manifesto PDF or PfG document
 that stated the promise. Estimated-from-unit claims additionally cite the
 authoritative reference for the unit cost where it was an external figure
 (e.g. Revenue Ready Reckoner for tax measures).
+
+## Updates 2026-05-23
+
+Cross-checked every `confidence: "estimated-from-unit"` claim against the
+original GE2024 manifesto PDFs (or the Programme for Government 2025 PDF for
+null-party claims). Where a verbatim figure or commitment was located, the
+claim was upgraded to `confidence: "stated"` and the source set was extended
+with a page-anchored citation. Where related text was found but did not
+match the recorded figure verbatim, the claim remained as
+`estimated-from-unit` and a `verificationNotes` field was added to capture
+the gap. The numeric values (`amountEurosPerYear`, `derivedUnitCostEuros`,
+`unitCount`) were not modified by this run.
+
+Counts for this run:
+
+- Estimated-from-unit claims processed: 74
+- Upgraded to `stated`: 64
+- Kept as `estimated-from-unit` with `verificationNotes`: 9
+- Fully unverifiable in the source PDF: 1
+
+A full per-claim breakdown is in
+[`manifesto-verification-report.md`](./manifesto-verification-report.md).

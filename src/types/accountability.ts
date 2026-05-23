@@ -1115,6 +1115,13 @@ export type Claim = {
   lastUpdatedAt: string;
   /** Optional free-text note explaining derivation or caveats. */
   note?: string;
+  /**
+   * Optional verification notes describing what was found when cross-checking
+   * the claim against the underlying manifesto or programme document. Records
+   * the verbatim quote located in the source PDF, plus any caveats where the
+   * stated figure differs from the value recorded in this dataset.
+   */
+  verificationNotes?: string;
 };
 
 /** Top-level aggregate of the fiscal-claims layer. */
