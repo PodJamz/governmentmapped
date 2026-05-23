@@ -93,8 +93,9 @@ Rules:
 The scoring layer produces a **Delivery** score for parties, officeholders,
 bodies and the government as a whole. The authoritative specification is
 [`data/accountability/scoring-methodology.md`](../data/accountability/scoring-methodology.md)
-(methodology version `delivery-1.0.0`). This section summarises it; where the two
-documents differ, the scoring-methodology file governs.
+(Delivery dimension at methodology version `delivery-2.0.0`). This section
+summarises it; where the two documents differ, the scoring-methodology file
+governs.
 
 In brief:
 
@@ -120,6 +121,19 @@ In brief:
 - **Versioning.** `methodologyVersion` is stamped on the dataset and on every
   score. It is bumped whenever the status→value mapping, weights, time-awareness
   rule or coverage definition changes, so historical scores stay interpretable.
+- **Outcome-aware adjustment (`delivery-2.0.0`).** Each Delivery score now
+  surfaces a second rate, `outcomeAdjustedRate`, alongside the unchanged
+  `deliveryRate`. `outcomeAdjustedRate` halves the value of `delivered` /
+  `partially-delivered` commitments whose `outcomeStatus` is `outcome-unchanged`
+  or `contested`, zeros the value when `outcomeStatus` is `outcome-worsened`,
+  and leaves everything else unchanged. The gap between the two rates is the
+  absorbed-reform signal: how much of delivery is "delivered on paper" vs
+  "delivered and worked". `undefined` outcomeStatus is treated as
+  "no adjustment", not as `outcome-unchanged` — missing outcome data is
+  surfaced through `coverage`, never by penalising the score. Full rule and
+  value table:
+  [`data/accountability/scoring-methodology.md`](../data/accountability/scoring-methodology.md)
+  section "Delivery 2.0.0 — outcome-aware adjustment".
 
 The Delivery dimension is scored **on its own** and is never blended with other
 dimensions into a single composite number.

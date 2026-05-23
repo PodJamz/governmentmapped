@@ -21,6 +21,18 @@ const dataDir = path.join(rootDir, "data", "accountability");
 
 /** Bump when any dimension's mapping, weights or coverage rule changes. */
 const METHODOLOGY_VERSION = "accountability-2.0.0";
+/**
+ * Per-dimension methodology version stamps. Each score carries its own
+ * `methodologyVersion`, so individual dimensions can be bumped without
+ * forcing a rebuild stamp across every other dimension.
+ *
+ * Delivery is at `delivery-2.0.0`: same status->value mapping and same
+ * weighting as `delivery-1.0.0`, plus the additive outcome-aware adjustment
+ * that produces `outcomeAdjustedRate` alongside the unchanged `deliveryRate`.
+ * See `data/accountability/scoring-methodology.md` section
+ * "Delivery 2.0.0 - outcome-aware adjustment".
+ */
+const DELIVERY_METHODOLOGY_VERSION = "delivery-2.0.0";
 const AS_OF = new Date().toISOString().slice(0, 10);
 const round = (n) => Math.round(n * 10000) / 10000;
 
@@ -33,6 +45,56 @@ const STATUS_DELIVERY_VALUE = {
   broken: 0.0,
   abandoned: 0.0,
 };
+
+/**
+ * delivery-2.0.0 outcome-aware adjustment table.
+ *
+ * Returns the multiplier (or absolute value) applied to a row's pure
+ * `delivery-1.0.0` value when the commitment is `delivered` or
+ * `partially-delivered` AND carries an `outcomeStatus`. The shape encodes the
+ * rule transparently so the breakdown row's `note` can describe exactly what
+ * fired and why.
+ *
+ * - `outcome-improved`: full value (multiplier 1.0).
+ * - `outcome-unchanged`: half value (multiplier 0.5) - the absorbed-reform
+ *   haircut. Delivered on paper, outcome did not move.
+ * - `outcome-worsened`: zero. Delivered but outcome moved against intent.
+ * - `contested`: half value with a contested note. Evidence is mixed.
+ * - `not-applicable` / undefined: no adjustment. Absence of outcome data is
+ *   surfaced via coverage, not by penalising the score.
+ */
+function outcomeAdjustment(outcomeStatus) {
+  switch (outcomeStatus) {
+    case "outcome-improved":
+      return { multiplier: 1.0, note: null };
+    case "outcome-unchanged":
+      return {
+        multiplier: 0.5,
+        note: "outcome-unchanged: value halved per delivery-2.0.0 (absorbed-reform haircut)",
+      };
+    case "outcome-worsened":
+      return {
+        multiplier: 0,
+        note: "outcome-worsened: value zeroed per delivery-2.0.0 (delivered but outcome moved against intent)",
+      };
+    case "contested":
+      return {
+        multiplier: 0.5,
+        note: "contested: value halved per delivery-2.0.0 (outcome evidence is disputed or mixed)",
+      };
+    case "not-applicable":
+    case undefined:
+    case null:
+      return { multiplier: 1.0, note: null };
+    default:
+      // Unknown outcomeStatus: defensive no-op so a typo never silently
+      // penalises an entity's score.
+      return { multiplier: 1.0, note: null };
+  }
+}
+
+/** Statuses against which the outcome adjustment is allowed to fire. */
+const OUTCOME_ADJUSTABLE_STATUSES = new Set(["delivered", "partially-delivered"]);
 
 /** Significance -> weight applied to a commitment. Absent significance => standard. */
 const SIGNIFICANCE_WEIGHT = {
@@ -87,11 +149,23 @@ function isCovered(c) {
 }
 
 /**
- * Builds one commitment's score contribution. A `promised` commitment is
- * time-aware: excluded from the delivery rate (counted: false) and instead
- * contributes to the entity's onTrackRate elsewhere.
+ * Builds one commitment's score contribution.
+ *
+ * A `promised` commitment is time-aware: excluded from the delivery rate
+ * (`counted: false`) and counted instead toward `onTrackRate` elsewhere.
+ *
+ * For dimensions that wire in the delivery-2.0.0 outcome-aware adjustment
+ * (the Delivery dimension), pass `{ applyOutcomeAdjustment: true }`. The row's
+ * `value` is then the outcome-adjusted value, `outcomeStatusApplied` records
+ * the `outcomeStatus` read (when the rule was considered), and `note` carries
+ * a description whenever the adjustment changed the value. Decomposability:
+ * the row tells you exactly which rule fired on which input.
+ *
+ * For dimensions that do NOT apply the adjustment (Mandate-fulfilment today,
+ * which still runs under `delivery-1.0.0` for its status->value mapping), leave
+ * `applyOutcomeAdjustment` false / undefined and the legacy behaviour is preserved.
  */
-function contributionFor(c) {
+function contributionFor(c, { applyOutcomeAdjustment = false } = {}) {
   const weight = weightFor(c);
   if (c.status === "promised") {
     return {
@@ -103,13 +177,31 @@ function contributionFor(c) {
       note: "promised and not yet due: excluded from delivery rate, counted toward onTrackRate",
     };
   }
-  return {
+  const baseValue = STATUS_DELIVERY_VALUE[c.status] ?? 0;
+  const row = {
     commitmentId: c.id,
     status: c.status,
     weight,
-    value: STATUS_DELIVERY_VALUE[c.status] ?? 0,
+    value: baseValue,
     counted: true,
   };
+  if (!applyOutcomeAdjustment) return row;
+
+  // delivery-2.0.0: outcome-aware adjustment only fires on delivered /
+  // partially-delivered rows. For every other status the adjustment is a
+  // no-op, but we still record `outcomeStatusApplied` (when present) so the
+  // breakdown row honestly shows what the scorer read.
+  const outcomeStatus = c.outcomeStatus;
+  if (outcomeStatus !== undefined && outcomeStatus !== null) {
+    row.outcomeStatusApplied = outcomeStatus;
+  }
+  if (!OUTCOME_ADJUSTABLE_STATUSES.has(c.status)) return row;
+
+  const { multiplier, note } = outcomeAdjustment(outcomeStatus);
+  if (multiplier === 1.0 && note === null) return row;
+  row.value = round(baseValue * multiplier);
+  if (note) row.note = note;
+  return row;
 }
 
 /** A `promised` commitment is on track unless its deadline has already passed. */
@@ -120,19 +212,52 @@ function isOnTrack(c) {
   return true;
 }
 
-/** Computes an AccountabilityScore for one entity from its commitments. */
+/**
+ * Computes a Delivery AccountabilityScore for one entity from its commitments.
+ *
+ * Emits BOTH:
+ * - `deliveryRate` — pure delivery-1.0.0 value (no outcome adjustment).
+ *   Preserves the headline reading consumers already index on, and stays
+ *   directly comparable across methodology versions.
+ * - `outcomeAdjustedRate` — delivery-2.0.0 value with the outcome-aware
+ *   adjustment applied. Equals `deliveryRate` whenever no commitment in scope
+ *   carries an actionable `outcomeStatus`.
+ *
+ * The `breakdown[]` rows reflect the delivery-2.0.0 (outcome-adjusted) values
+ * and carry `outcomeStatusApplied` + a `note` whenever the adjustment fired,
+ * so `outcomeAdjustedRate` decomposes back to the exact records and rules.
+ * The pure `deliveryRate` is computed from the same source data in a parallel
+ * pass and does not depend on the breakdown rows; the gap between the two
+ * rates is the absorbed-reform signal.
+ */
 function scoreEntity(entityType, entityId, commitments) {
   const sorted = [...commitments].sort((a, b) => a.id.localeCompare(b.id));
-  const breakdown = sorted.map(contributionFor);
 
-  let weightedValue = 0;
-  let weightedTotal = 0;
+  // delivery-2.0.0 breakdown (outcome-adjusted; this is what the new headline
+  // `outcomeAdjustedRate` decomposes into).
+  const breakdown = sorted.map((c) => contributionFor(c, { applyOutcomeAdjustment: true }));
+
+  let adjWeightedValue = 0;
+  let adjWeightedTotal = 0;
   for (const row of breakdown) {
     if (!row.counted) continue;
-    weightedValue += row.value * row.weight;
-    weightedTotal += row.weight;
+    adjWeightedValue += row.value * row.weight;
+    adjWeightedTotal += row.weight;
   }
-  const deliveryRate = weightedTotal > 0 ? weightedValue / weightedTotal : 0;
+  const outcomeAdjustedRate = adjWeightedTotal > 0 ? adjWeightedValue / adjWeightedTotal : 0;
+
+  // Pure delivery-1.0.0 rate: same inputs, no outcome adjustment. Computed
+  // straight off the status mapping so the field stays stable even as the
+  // outcome-aware rule evolves.
+  let pureWeightedValue = 0;
+  let pureWeightedTotal = 0;
+  for (const c of sorted) {
+    if (c.status === "promised") continue;
+    const w = weightFor(c);
+    pureWeightedValue += (STATUS_DELIVERY_VALUE[c.status] ?? 0) * w;
+    pureWeightedTotal += w;
+  }
+  const deliveryRate = pureWeightedTotal > 0 ? pureWeightedValue / pureWeightedTotal : 0;
 
   const promised = sorted.filter((c) => c.status === "promised");
   const onTrackCount = promised.filter(isOnTrack).length;
@@ -146,10 +271,11 @@ function scoreEntity(entityType, entityId, commitments) {
     entityId,
     dimension: "delivery",
     deliveryRate: round(deliveryRate),
+    outcomeAdjustedRate: round(outcomeAdjustedRate),
     onTrackRate: round(onTrackRate),
     coverage: round(coverage),
     commitmentCount: sorted.length,
-    methodologyVersion: METHODOLOGY_VERSION,
+    methodologyVersion: DELIVERY_METHODOLOGY_VERSION,
     asOf: AS_OF,
     breakdown,
   };
