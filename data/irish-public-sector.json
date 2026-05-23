@@ -208,6 +208,11 @@
                   "id": "lpi",
                   "name": "Legal Aid Board",
                   "category": "executive_ndpb"
+                },
+                {
+                  "id": "data-protection-commission",
+                  "name": "Data Protection Commission",
+                  "category": "executive_ndpb"
                 }
               ]
             },
@@ -298,6 +303,11 @@
                   "id": "housing-agency",
                   "name": "The Housing Agency",
                   "category": "executive_ndpb"
+                },
+                {
+                  "id": "bord-pleanala",
+                  "name": "An Bord Pleanála",
+                  "category": "executive_ndpb"
                 }
               ]
             },
@@ -314,6 +324,11 @@
                 {
                   "id": "seai",
                   "name": "SEAI",
+                  "category": "executive_ndpb"
+                },
+                {
+                  "id": "comreg",
+                  "name": "Commission for Communications Regulation",
                   "category": "executive_ndpb"
                 }
               ]
@@ -379,6 +394,11 @@
                 {
                   "id": "pobal",
                   "name": "Pobal",
+                  "category": "executive_ndpb"
+                },
+                {
+                  "id": "charities-regulator",
+                  "name": "Charities Regulatory Authority",
                   "category": "executive_ndpb"
                 }
               ]

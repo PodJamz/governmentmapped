@@ -105,6 +105,7 @@ const graph = {
               },
               ndpb("ips", "Irish Prison Service"),
               ndpb("lpi", "Legal Aid Board"),
+              ndpb("data-protection-commission", "Data Protection Commission"),
             ]),
             dept("dept-education", "Department of Education", [
               ndpb("sec-exams", "State Examinations Commission"),
@@ -126,10 +127,12 @@ const graph = {
             dept("dept-housing", "Department of Housing, Local Government and Heritage", [
               ndpb("lgma", "Local Government Management Agency"),
               ndpb("housing-agency", "The Housing Agency"),
+              ndpb("bord-pleanala", "An Bord Pleanála"),
             ]),
             dept("dept-environment", "Department of the Environment, Climate and Communications", [
               ndpb("epa", "Environmental Protection Agency"),
               ndpb("seai", "SEAI"),
+              ndpb("comreg", "Commission for Communications Regulation"),
             ]),
             dept("dept-agriculture", "Department of Agriculture, Food and the Marine", [
               ndpb("teagasc", "Teagasc"),
@@ -140,7 +143,10 @@ const graph = {
               ndpb("tusla", "Tusla"),
             ]),
             dept("dept-defence", "Department of Defence", [ndpb("df", "Defence Forces")]),
-            dept("dept-rural", "Department of Rural and Community Development", [ndpb("pobal", "Pobal")]),
+            dept("dept-rural", "Department of Rural and Community Development", [
+              ndpb("pobal", "Pobal"),
+              ndpb("charities-regulator", "Charities Regulatory Authority"),
+            ]),
           ],
         },
       ],
