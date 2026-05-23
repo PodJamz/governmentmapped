@@ -1,7 +1,9 @@
-import { streamText } from "ai";
+import { generateText } from "ai";
 import { createOpenRouter } from "@openrouter/ai-sdk-provider";
 import { auth } from "@clerk/nextjs/server";
 import { z } from "zod";
+import { runIntentMatchers } from "@/lib/ask/intents";
+import type { Report } from "@/lib/ask/report";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -185,9 +187,31 @@ export async function POST(req: Request): Promise<Response> {
     );
   }
 
+  // --- Rule-based intent matchers ----------------------------------------
+  // The latest user message is the question to interpret. Matchers run in
+  // priority order; the first non-null Report wins and is returned as JSON.
+  // Honest tradeoff: when no matcher recognises the question we fall back to
+  // the LLM, but the fallback collects the full text first (no token
+  // streaming) so the client always receives the same Report envelope. This
+  // is acceptable for v0 because matchers should cover the vast majority of
+  // questions and the LLM fallback latency is bounded by free-tier limits.
+  const latestUser = messages.findLast((m) => m.role === "user")?.content ?? "";
+  if (latestUser.trim().length > 0) {
+    const matched = runIntentMatchers(latestUser);
+    if (matched) {
+      return new Response(JSON.stringify(matched.report), {
+        status: 200,
+        headers: {
+          "content-type": "application/json",
+          "x-ask-intent": matched.report.intent ?? matched.name,
+        },
+      });
+    }
+  }
+
   const openrouter = createOpenRouter({ apiKey });
 
-  const result = streamText({
+  const result = await generateText({
     model: openrouter.chat(modelId),
     system: SYSTEM_PROMPT,
     messages: messages
@@ -195,7 +219,21 @@ export async function POST(req: Request): Promise<Response> {
       .map((m) => ({ role: m.role as "user" | "assistant", content: m.content })),
   });
 
-  return result.toTextStreamResponse();
+  const fallbackReport: Report = {
+    summary: result.text,
+    sections: [],
+    sources: [],
+    intent: "llmFallback",
+    fallback: true,
+  };
+
+  return new Response(JSON.stringify(fallbackReport), {
+    status: 200,
+    headers: {
+      "content-type": "application/json",
+      "x-ask-intent": "llmFallback",
+    },
+  });
 }
 
 export function GET(): Response {
