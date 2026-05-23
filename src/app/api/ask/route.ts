@@ -1,5 +1,6 @@
 import { streamText } from "ai";
 import { createOpenRouter } from "@openrouter/ai-sdk-provider";
+import { auth } from "@clerk/nextjs/server";
 import { z } from "zod";
 
 export const runtime = "nodejs";
@@ -29,22 +30,23 @@ const ALLOWED_MODELS = new Set<string>(Object.values(FREE_MODELS));
 /** Per-message total content cap. Rejects oversize bodies before hitting the model. */
 const MAX_CONTENT_CHARS = 8000;
 
-/** v0 rate limit: 20 messages per IP per hour. */
+/** v0 rate limit: 20 messages per signed-in user per hour. */
 const RATE_LIMIT_WINDOW_MS = 60 * 60 * 1000;
 const RATE_LIMIT_MAX = 20;
 
 /**
- * In-memory rate limiter. v0 only - resets on every cold start, does not
- * coordinate across Fluid Compute instances, and is best-effort. Production
- * v1 needs Vercel KV or Upstash Redis for a durable, shared counter.
+ * In-memory rate limiter, keyed by Clerk userId. v0 only - resets on every
+ * cold start, does not coordinate across Fluid Compute instances, and is
+ * best-effort. Production v1 needs Vercel KV or Upstash Redis for a durable,
+ * shared counter keyed by the same userId.
  */
 const rateBucket = new Map<string, { count: number; resetAt: number }>();
 
-function rateLimit(ip: string): { ok: true } | { ok: false; resetAt: number } {
+function rateLimit(userId: string): { ok: true } | { ok: false; resetAt: number } {
   const now = Date.now();
-  const entry = rateBucket.get(ip);
+  const entry = rateBucket.get(userId);
   if (!entry || entry.resetAt < now) {
-    rateBucket.set(ip, { count: 1, resetAt: now + RATE_LIMIT_WINDOW_MS });
+    rateBucket.set(userId, { count: 1, resetAt: now + RATE_LIMIT_WINDOW_MS });
     return { ok: true };
   }
   if (entry.count >= RATE_LIMIT_MAX) {
@@ -98,15 +100,15 @@ Non-negotiables you must obey in every answer:
 - If asked to write code, modify data, or take an action, refuse politely: you are read-only.
 - Keep answers short and dense. Markdown tables are welcome for comparisons.`;
 
-function getClientIp(req: Request): string {
-  const xff = req.headers.get("x-forwarded-for");
-  if (xff) return xff.split(",")[0]!.trim();
-  const real = req.headers.get("x-real-ip");
-  if (real) return real.trim();
-  return "unknown";
-}
-
 export async function POST(req: Request): Promise<Response> {
+  const { userId } = await auth();
+  if (!userId) {
+    return new Response(JSON.stringify({ error: "Sign in required." }), {
+      status: 401,
+      headers: { "content-type": "application/json" },
+    });
+  }
+
   const apiKey = process.env.OPENROUTER_API_KEY;
   if (!apiKey) {
     return new Response(
@@ -137,9 +139,8 @@ export async function POST(req: Request): Promise<Response> {
     }
   }
 
-  // Rate limit by IP (best-effort, in-memory, v0 only).
-  const ip = getClientIp(req);
-  const gate = rateLimit(ip);
+  // Rate limit by Clerk userId (best-effort, in-memory, v0 only).
+  const gate = rateLimit(userId);
   if (!gate.ok) {
     const retryAfterSeconds = Math.max(1, Math.ceil((gate.resetAt - Date.now()) / 1000));
     return new Response(

@@ -2,6 +2,12 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import {
+  SignInButton,
+  SignUpButton,
+  UserButton,
+  useAuth,
+} from "@clerk/nextjs";
 import { CodexShell } from "@/components/CodexShell";
 import { MiniMarkdown } from "@/lib/mini-markdown";
 
@@ -15,18 +21,25 @@ const SEED_QUESTIONS: string[] = [
 ];
 
 export default function AskPage() {
+  const { isLoaded, isSignedIn } = useAuth();
   return (
     <CodexShell>
       <div className="codex-page codex-page--ink min-h-dvh flex-1">
         <div className="mx-auto flex max-w-3xl flex-col gap-6 px-4 py-6 md:px-8 md:py-10">
-          <Header />
+          <Header isSignedIn={!!isSignedIn} />
           <noscript>
             <p className="codex-footnote">
-              This page needs JavaScript to send a question. The underlying data
-              is available at <Link href="/accountability/">/accountability</Link>.
+              Signing in needs JavaScript. The underlying data is available at{" "}
+              <Link href="/accountability/">/accountability</Link>.
             </p>
           </noscript>
-          <Chat />
+          {!isLoaded ? (
+            <p className="codex-footnote">Loading...</p>
+          ) : isSignedIn ? (
+            <Chat />
+          ) : (
+            <SignInCard />
+          )}
           <Footer />
         </div>
       </div>
@@ -34,7 +47,7 @@ export default function AskPage() {
   );
 }
 
-function Header() {
+function Header({ isSignedIn }: { isSignedIn: boolean }) {
   return (
     <header>
       <div className="codex-knot-rule mb-3 max-w-md" aria-hidden="true" />
@@ -47,16 +60,45 @@ function Header() {
             Question the accountability data. Answers carry sources.
           </p>
         </div>
-        <nav className="flex flex-wrap gap-2">
+        <nav className="flex flex-wrap items-center gap-2">
           <Link href="/accountability/" className="codex-btn px-3 py-1.5">
             Accountability ledger
           </Link>
           <Link href="/" className="codex-btn px-3 py-1.5">
             Map
           </Link>
+          {isSignedIn ? (
+            <div className="ml-1 flex items-center">
+              <UserButton />
+            </div>
+          ) : null}
         </nav>
       </div>
     </header>
+  );
+}
+
+function SignInCard() {
+  return (
+    <div className="codex-frame rounded-none p-4 md:p-6">
+      <p className="codex-label mb-3">Sign in to ask</p>
+      <p className="mb-4 text-[0.95rem] leading-relaxed text-[var(--codex-ink)]">
+        Questions are answered against the live accountability data. Signing in
+        keeps usage fair.
+      </p>
+      <div className="flex flex-wrap gap-2">
+        <SignInButton mode="modal">
+          <button type="button" className="codex-btn px-4 py-2">
+            Sign in to ask
+          </button>
+        </SignInButton>
+        <SignUpButton mode="modal">
+          <button type="button" className="codex-btn px-4 py-2">
+            Create an account
+          </button>
+        </SignUpButton>
+      </div>
+    </div>
   );
 }
 
