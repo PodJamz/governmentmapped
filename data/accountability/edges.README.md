@@ -50,3 +50,14 @@ The `from` and `to` of every edge are discriminated by `kind`:
 - `mandate` resolves against `mandates.json`.
 
 The validator rejects any edge whose endpoints do not resolve.
+
+## UI surface
+
+Edges are surfaced in the UI on every body, officeholder, party and mandate
+detail page, under a "Relationships" section. Click any endpoint to traverse
+to that entity's page. Each card shows the edge type as a human-readable
+label, the other endpoint as a link, the Meadows leverage tag (when set),
+the `setBy` source flag for `set-by` edges (rendered prominently because
+guidance-backed rules are the high-leverage signal), source links, and any
+free-text description. Empty state: "No relationships recorded for this
+entity yet."
