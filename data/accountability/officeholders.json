@@ -6196,5 +6196,173 @@
         "confidence": "high"
       }
     ]
+  },
+  {
+    "id": "sg-dept-finance-john-hogan",
+    "fullName": "John Hogan",
+    "partyId": null,
+    "level": "national",
+    "civilServiceGrade": "secretary-general",
+    "terms": [
+      {
+        "from": "2021-06-08",
+        "to": null,
+        "role": "Secretary General, Department of Finance",
+        "bodyId": "dept-finance"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-finance/press-releases/minister-donohoe-announces-appointment-of-mr-john-hogan-as-secretary-general-of-the-department-of-finance/",
+        "title": "Minister Donohoe announces appointment of Mr. John Hogan as Secretary General of the Department of Finance",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "sg-dept-expenditure-david-moloney",
+    "fullName": "David Moloney",
+    "partyId": null,
+    "level": "national",
+    "civilServiceGrade": "secretary-general",
+    "terms": [
+      {
+        "from": "2021-08-24",
+        "to": null,
+        "role": "Secretary General, Department of Public Expenditure, NDP Delivery and Reform",
+        "bodyId": "dept-expenditure"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/press-release/f3173-minister-mcgrath-announces-the-appointment-of-mr-david-moloney-as-the-secretary-general-for-dper/",
+        "title": "Minister McGrath announces the appointment of Mr. David Moloney as the Secretary General for DPER",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "sg-dept-justice-doncha-osullivan",
+    "fullName": "Doncha O'Sullivan",
+    "partyId": null,
+    "level": "national",
+    "civilServiceGrade": "secretary-general",
+    "terms": [
+      {
+        "from": "2026-04-20",
+        "to": null,
+        "role": "Secretary General, Department of Justice, Home Affairs and Migration",
+        "bodyId": "dept-justice"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-justice-home-affairs-and-migration/press-releases/doncha-osullivan-appointed-secretary-general-of-the-department-of-justice-home-affairs-and-migration/",
+        "title": "Doncha O'Sullivan appointed Secretary General of the Department of Justice, Home Affairs and Migration",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "sg-dept-taoiseach-john-callinan",
+    "fullName": "John Callinan",
+    "partyId": null,
+    "level": "national",
+    "civilServiceGrade": "secretary-general",
+    "terms": [
+      {
+        "from": "2022-05-03",
+        "to": null,
+        "role": "Secretary General to the Government and Secretary General of the Department of the Taoiseach",
+        "bodyId": "dept-taoiseach"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/press-releases/appointment-of-secretary-general-to-the-government-and-secretary-general-of-the-department-of-the-taoiseach/",
+        "title": "Appointment of Secretary General to the Government and Secretary General of the Department of the Taoiseach",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "sg-dept-education-bernie-mcnally",
+    "fullName": "Bernie McNally",
+    "partyId": null,
+    "level": "national",
+    "civilServiceGrade": "secretary-general",
+    "terms": [
+      {
+        "from": "2022-02-15",
+        "to": null,
+        "role": "Secretary General, Department of Education",
+        "bodyId": "dept-education"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-education/press-releases/minister-foley-welcomes-the-appointment-of-bernie-mcnally-as-the-new-secretary-general-of-the-department-of-education/",
+        "title": "Minister Foley welcomes the appointment of Bernie McNally as the new Secretary General of the Department of Education",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "sg-dept-children-kevin-mccarthy",
+    "fullName": "Kevin McCarthy",
+    "partyId": null,
+    "level": "national",
+    "civilServiceGrade": "secretary-general",
+    "terms": [
+      {
+        "from": "2022-01-19",
+        "to": null,
+        "role": "Secretary General, Department of Children, Disability and Equality",
+        "bodyId": "dept-children"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-children-disability-and-equality/biographies/kevin-mccarthy/",
+        "title": "Kevin McCarthy - Secretary General, Department of Children, Disability and Equality",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "sg-dept-enterprise-declan-hughes",
+    "fullName": "Declan Hughes",
+    "partyId": null,
+    "level": "national",
+    "civilServiceGrade": "secretary-general",
+    "terms": [
+      {
+        "from": "2023-05-30",
+        "to": null,
+        "role": "Secretary General, Department of Enterprise, Trade and Employment",
+        "bodyId": "dept-enterprise"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/press-releases/minister-coveney-announces-appointment-of-new-secretary-general-at-department-of-enterprise-trade-and-employment/",
+        "title": "Minister Coveney announces appointment of new Secretary General at Department of Enterprise, Trade and Employment",
+        "publisher": "gov.ie",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      }
+    ]
   }
 ]

@@ -72,6 +72,12 @@ try {
 }
 
 const VALID_LEVELS = ["national", "local-authority", "eu", "constitutional"];
+const VALID_CIVIL_SERVICE_GRADES = [
+  "secretary-general",
+  "assistant-secretary",
+  "principal-officer",
+  "advisor",
+];
 const VALID_STATUS = [
   "promised",
   "in-progress",
@@ -164,6 +170,7 @@ function validateOfficeholderSet(label, files, { optional = false } = {}) {
 
   // --- Officeholders ---
   const seenOfficeholderIds = new Set();
+  let civilServiceCount = 0;
   officeholderList.forEach((o, i) => {
     const where = `${label}.officeholders[${i}] (${o?.id ?? "?"})`;
     requireString(o, "id", where);
@@ -186,6 +193,34 @@ function validateOfficeholderSet(label, files, { optional = false } = {}) {
         requireString(t, "role", tw);
         if (!bodyIds.has(t.bodyId)) fail(`${tw}: bodyId "${t.bodyId}" not found in structural tree`);
       });
+    }
+    // Civil-service grade (optional). When present: enforce the controlled
+    // vocabulary, require national tier, and require at least one term whose
+    // role names the grade or the department clearly. See
+    // docs/power-and-blockers.md ("The permanent government").
+    if (o.civilServiceGrade !== undefined) {
+      if (!VALID_CIVIL_SERVICE_GRADES.includes(o.civilServiceGrade)) {
+        fail(`${where}: invalid civilServiceGrade "${o.civilServiceGrade}"`);
+      }
+      if (o.level !== "national") {
+        fail(`${where}: civilServiceGrade requires level "national" (got "${o.level}")`);
+      }
+      const grade = typeof o.civilServiceGrade === "string" ? o.civilServiceGrade : "";
+      const gradeWords = grade.split("-").filter((w) => w.length > 0);
+      const termsArr = Array.isArray(o.terms) ? o.terms : [];
+      const gradeNamed = termsArr.some((t) => {
+        const role = typeof t?.role === "string" ? t.role.toLowerCase() : "";
+        const body = typeof t?.bodyId === "string" ? t.bodyId.toLowerCase() : "";
+        return (
+          gradeWords.every((w) => role.includes(w)) ||
+          body.startsWith("dept-") ||
+          role.includes("department")
+        );
+      });
+      if (!gradeNamed) {
+        fail(`${where}: civilServiceGrade set but no term names the grade or department`);
+      }
+      civilServiceCount += 1;
     }
     checkSources(o.sources, where);
   });
@@ -242,6 +277,7 @@ function validateOfficeholderSet(label, files, { optional = false } = {}) {
     parties: partyList.length,
     officeholders: officeholderList.length,
     aliases: aliases === null ? null : aliases.length,
+    civilServiceGraded: civilServiceCount,
   };
 }
 
@@ -1022,7 +1058,8 @@ if (errors.length > 0) {
 console.log("Accountability data validation passed.");
 const fmt = (c) =>
   `parties: ${c.parties}, officeholders: ${c.officeholders}` +
-  (c.aliases !== null ? `, aliases: ${c.aliases}` : "");
+  (c.aliases !== null ? `, aliases: ${c.aliases}` : "") +
+  (c.civilServiceGraded ? `, civil-service-graded: ${c.civilServiceGraded}` : "");
 console.log(
   `  sample: ${fmt(sampleCounts)}, mandates: ${mandates.length}, commitments: ${commitments.length}`,
 );
