@@ -100,6 +100,14 @@ export function CodexNavbar() {
           )}
           {isLoaded && isSignedIn && <UserButton />}
 
+          {/* Inline mount point for the accessibility widget (a11y-menu.js
+              appends its trigger button here so it sits in the navbar layer
+              rather than floating fixed over Sign-in). */}
+          <span
+            data-a11y-menu-anchor
+            className="ml-1 inline-flex items-center"
+          />
+
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}
