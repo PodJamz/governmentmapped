@@ -19,6 +19,7 @@
     "data:fetch:spending": "node scripts/fetchers/public-expenditure.mjs",
     "data:fetch:divisions": "node scripts/fetchers/oireachtas-divisions.mjs",
     "data:build:national": "node scripts/build-national-officeholders.mjs",
+    "voiceover": "node scripts/generate-voiceover.mjs",
     "test:ask": "node scripts/test-ask-intents.mjs"
   },
   "dependencies": {
