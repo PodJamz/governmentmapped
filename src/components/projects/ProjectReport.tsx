@@ -387,11 +387,16 @@ export function ProjectReport({ project: p }: { project: Project }) {
           ref={launchBtnRef}
           type="button"
           onClick={openSim}
-          className="codex-btn"
+          aria-haspopup="dialog"
+          aria-expanded={simOpen}
+          className="codex-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]"
           style={{
             display: 'inline-flex',
             alignItems: 'center',
             gap: '0.5rem',
+            // 44×44 touch target for primary CTA.
+            minWidth: 44,
+            minHeight: 44,
             padding: '0.6rem 1.25rem',
             fontFamily: 'var(--font-cinzel, "Cinzel", serif)',
             fontSize: '0.78rem',
