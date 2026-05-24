@@ -621,12 +621,18 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
         position: 'fixed',
         top: '4.5rem',
         right: '1rem',
+        // Bound the panel between the navbar and the scrubber/caption strip
+        // so content past the viewport edge becomes scrollable instead of
+        // being clipped. ~5.5rem reserves space for the scrubber + caption.
+        bottom: '5.5rem',
         zIndex: 38,
         width: 'min(340px, calc(100vw - 2rem))',
         backgroundColor: 'var(--codex-parchment)',
         border: '1px solid var(--codex-gold)',
         borderRadius: '6px',
         boxShadow: '0 2px 12px rgba(0,0,0,0.12)',
+        display: 'flex',
+        flexDirection: 'column',
         overflow: 'hidden',
       }}
       role="region"
@@ -698,13 +704,16 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
       </div>
 
       {/* ------------------------------------------------------------------ */}
-      {/* Collapsible body                                                    */}
+      {/* Collapsible body — scrolls vertically when content exceeds the      */}
+      {/* card's available height (set on the outer wrapper).                 */}
       {/* ------------------------------------------------------------------ */}
       <div
         id={safeBodyId}
         style={{
-          overflow: 'hidden',
-          maxHeight: panelOpen ? '1200px' : '0',
+          flex: panelOpen ? '1 1 auto' : '0 0 0',
+          overflowY: panelOpen ? 'auto' : 'hidden',
+          overflowX: 'hidden',
+          maxHeight: panelOpen ? 'calc(100vh - 10rem)' : '0',
           transition: collapseTransition ? `max-height ${collapseTransition}` : undefined,
         }}
       >

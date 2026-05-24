@@ -398,15 +398,8 @@ export function ProjectReport({ project: p }: { project: Project }) {
             minWidth: 44,
             minHeight: 44,
             padding: '0.6rem 1.25rem',
-            fontFamily: 'var(--font-cinzel, "Cinzel", serif)',
             fontSize: '0.78rem',
-            letterSpacing: '0.1em',
-            textTransform: 'uppercase',
-            color: 'var(--codex-ink, #1c1612)',
-            background: 'var(--codex-parchment, #e8dcc4)',
-            border: '1px solid var(--codex-gold, #a67c2a)',
             borderRadius: '4px',
-            cursor: 'pointer',
           }}
         >
           <span aria-hidden="true">▶</span>
