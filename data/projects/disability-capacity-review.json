@@ -1,0 +1,976 @@
+{
+  "project": {
+    "id": "disability-capacity-review",
+    "name": "Disability Capacity Review 2021-2032",
+    "tagline": "Department of Health's 2021 plan to close the chronic capacity gap in adult disability services through 2032, repeatedly underfunded against target by successive Budgets and shadowed by an unresolved Section 39 pay-parity dispute.",
+    "summary": "The Disability Capacity Review to 2032, published by the Department of Health on 15 July 2021, was the State's first attempt to quantify the gap between the disability services Ireland actually provides and the services demographic change, unmet need and UN CRPD compliance will require by 2032. Indecon's analysis for the Review found that current spend on specialist disability services would need to grow by between roughly a quarter and a half over 2018-2032 — an additional ~€550 million to ~€1 billion per annum by 2032, plus €500-800 million of one-off capital for residential places and the closure of remaining congregated settings. The Review identified more than 4,000 additional residential places, 2,500-10,200 additional day-service places, and a step-change in home-support and Personal Assistance hours (around 8,000 people then on an average of ~7 PA hours/week) as the core shortfalls. The first three-year implementation framework — the Action Plan for Disability Services 2024-2026 — was not published until December 2023. Successive Budgets have allocated new development funding (€64m in Budget 2024, ~€42m in Budget 2025, ~€619m in the larger Budget 2026 envelope) that disability advocacy organisations including Inclusion Ireland, the Disability Federation of Ireland (DFI) and Independent Living Movement Ireland (ILMI) say still falls short of the Review's own implied annual run-rate. The dispute over Section 39 worker pay parity — workers in the ~2,500 charities that deliver most disability services on State contracts but historically at lower pay than the HSE's Section 38 staff — has triggered repeated strike ballots in 2023, 2024 and 2025. Editorial note: the project schema's sector enum does not include 'disability', so this record is filed under 'health' — the closest available fit and consistent with the lead-department history (the Review itself was published by the Department of Health before disability policy responsibility moved fully to the renamed Department of Children, Disability and Equality).",
+    "status": "construction",
+    "sector": "health",
+    "leadDepartmentBodyId": "dept-children",
+    "leadAgencyBodyId": "hse",
+    "responsibleOfficeholderIds": ["norma-foley", "emer-higgins", "jennifer-carroll-macneill"],
+    "history": [
+      {
+        "id": "milestone-2005-disability-act",
+        "date": "2005-07-08",
+        "title": "Disability Act 2005 enacted — statutory right to an Assessment of Need",
+        "summary": "The Disability Act 2005 placed a statutory duty on the HSE to provide an Assessment of Need (AON) for any person with a disability and to deliver a Service Statement based on that assessment. The Act has run for two decades alongside chronic non-compliance: the AON backlog has been the single most-litigated thread in Irish disability rights, including a 2025 High Court ruling (Pauline Tully / David Cullinane statement, milestone-2025-aon-ruling) that the HSE's assessment methodology was unlawful. The Act is the principal domestic statute against which the Capacity Review's gap figures must be read.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2005/act/14/enacted/en/html",
+            "title": "Disability Act 2005",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2018-uncrpd-ratification",
+        "date": "2018-03-20",
+        "title": "Ireland ratifies the UN Convention on the Rights of Persons with Disabilities",
+        "summary": "Ireland deposited its instrument of ratification of the UN Convention on the Rights of Persons with Disabilities (CRPD) on 20 March 2018 — among the last EU Member States to do so, and without ratifying the Optional Protocol that would allow individual complaints to be heard in Geneva. The CRPD is the principal international-law obligation that the Capacity Review explicitly seeks to make deliverable; Articles 19 (independent living), 24 (education), 27 (work), 28 (adequate standard of living) are the most-cited provisions in subsequent advocacy.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://nda.ie/disability-policy/uncrpd",
+            "title": "Ireland and the United Nations Convention on the Rights of Persons with Disabilities",
+            "publisher": "National Disability Authority",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.ihrec.ie/downloads/Ireland-and-the-United-Nations-Convention-on-the-Rights-of-Persons-with-Disabilities-Final.pdf",
+            "title": "Ireland and the United Nations Convention on the Rights of Persons with Disabilities",
+            "publisher": "Irish Human Rights and Equality Commission",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 46.2, "lon": 6.15, "zoom": 4 }
+      },
+      {
+        "id": "milestone-2020-dcediy-established",
+        "date": "2020-09-30",
+        "title": "Department of Children, Equality, Disability, Integration and Youth (DCEDIY) established",
+        "summary": "The 33rd Government re-organised disability policy responsibility into the renamed Department of Children, Equality, Disability, Integration and Youth (DCEDIY), with Roderic O'Gorman as senior Minister and Anne Rabbitte as Minister of State for Disability. Operational responsibility for HSE-funded specialist disability services (the bulk of the Capacity Review's scope) was held by the Department of Health at this point and only fully transferred to DCEDIY on 1 March 2023.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-children-disability-and-equality/",
+            "title": "Department of Children, Disability and Equality",
+            "publisher": "Government of Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2021-07-capacity-review-published",
+        "date": "2021-07-15",
+        "title": "Disability Capacity Review to 2032 published",
+        "summary": "On 15 July 2021 the Department of Health, with Ministers Stephen Donnelly (Health), Anne Rabbitte (MoS Disability) and Roderic O'Gorman (DCEDIY), published the Disability Capacity Review to 2032: 'A Review of Social Care Demand and Capacity Requirements to 2032'. The Review found that, against a 2021 specialist-disability spend of €2.2 billion, additional annual investment of roughly €550 million to €1 billion (a quarter-to-a-half uplift) would be required by 2032 to meet unmet need and demographic change. Headline shortfalls quantified: ~4,000+ additional residential places needed; 2,500-10,200 additional day-service places; ~8,000 people then on an average of ~7 home-support hours/week needing significant uplift; an indicative €30m/year package for the un-served. Capital cost of housing and final decongregation estimated at €500m-€800m over the period to 2032. The 11-year horizon is the spine of every subsequent disability-services planning document.",
+        "kind": "study",
+        "actors": [
+          { "kind": "body", "id": "dept-health" },
+          { "kind": "body", "id": "dept-children" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-health/publications/disability-capacity-review-to-2032-a-review-of-social-care-demand-and-capacity-requirements-to-2032/",
+            "title": "Disability Capacity Review to 2032 — publication page",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/department-of-health/press-releases/minister-for-health-minister-for-disability-and-minister-for-children-equality-disability-integration-and-youth-publish-disability-capacity-review-roadmap-detailing-capacity-demands-to-2032/",
+            "title": "Ministers publish 'Disability Capacity Review' roadmap detailing capacity demands to 2032",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://assets.gov.ie/static/documents/disability-capacity-review-to-2032-a-review-of-social-care-demand-and-capacity-require.pdf",
+            "title": "Disability Capacity Review to 2032 (PDF)",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2021-12-cost-of-disability",
+        "date": "2021-12-07",
+        "title": "Indecon Cost of Disability research report published",
+        "summary": "The Department of Social Protection published Indecon's 'Cost of Disability in Ireland' research, based on a survey of 4,734 recipients of disability-related social welfare payments — one of the largest such surveys ever undertaken in Ireland. Indecon estimated the average annual additional cost of disability at €9,482-€11,734, rising to ~€9,600-€12,300 for households experiencing severe disability. The report sits alongside the Capacity Review as the principal evidentiary base for subsequent budget submissions: it quantifies what the Capacity Review's service-side gaps cost individual disabled households in cash terms.",
+        "kind": "study",
+        "actors": [{ "kind": "body", "id": "dept-social" }],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-social-protection/publications/the-cost-of-disability-in-ireland-research-report/",
+            "title": "The Cost of Disability in Ireland — Research Report",
+            "publisher": "Department of Social Protection",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/politics/2021/1207/1265396-report-cost-of-disability/",
+            "title": "Govt publishes research report on cost of disability in Ireland",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.340, "lon": -6.252, "zoom": 15 }
+      },
+      {
+        "id": "milestone-2023-10-section-39-deal",
+        "date": "2023-10-23",
+        "title": "Section 39 pay deal signed at WRC, averting October 2023 strike",
+        "summary": "Hours before indefinite strike action was due to commence across ~17 Section 39 employments, an agreement was reached at the Workplace Relations Commission between the Government and SIPTU, Fórsa and INMO covering ~5,000 community-and-voluntary sector workers. The deal provided phased increases totalling 8% (3% from April 2023, 2% from November 2023, 3% from March 2024) and committed Government to address the underlying pay-parity gap with HSE Section 38 staff. Section 39 organisations deliver a very substantial share of HSE-funded specialist disability services on charity contracts; pay erosion drives a documented recruitment-and-retention crisis that the Capacity Review's targets ultimately depend on resolving. Unions later said Government reneged on the parity element, triggering the 2024 and 2025 disputes.",
+        "kind": "statement",
+        "actors": [{ "kind": "body", "id": "hse" }],
+        "sources": [
+          {
+            "url": "https://www.irishexaminer.com/news/arid-41249545.html",
+            "title": "Strike action by health and community workers suspended",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.thejournal.ie/section-39-strike-6179556-Sep2023/",
+            "title": "Allowing health and community workers' strike to go ahead would be 'unthinkable'",
+            "publisher": "The Journal",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.forsa.ie/faqs-community-and-voluntary-sector-pay-proposal/",
+            "title": "FAQs — 2023 Community and Voluntary Sector Pay Proposal",
+            "publisher": "Fórsa",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.349, "lon": -6.255, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2023-12-action-plan-launch",
+        "date": "2023-12-14",
+        "title": "Action Plan for Disability Services 2024-2026 published",
+        "summary": "Ministers Roderic O'Gorman (DCEDIY) and Anne Rabbitte (MoS Disability) launched the Action Plan for Disability Services 2024-2026 — the first formal three-year implementation framework for the Capacity Review, two and a half years after the Review itself. The Plan was structured around three areas (better access, maximising service-delivery impact, improved planning/management) and carried a Budget 2024 first-year allocation of €64.1 million in new measures against a record €2.9 billion specialist-disability envelope. DFI and Inclusion Ireland both welcomed publication while flagging that €64 million in new development funding was below the ~€80-90 million/year run-rate implied by the Capacity Review.",
+        "kind": "announcement",
+        "actors": [{ "kind": "body", "id": "dept-children" }],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-children-disability-and-equality/publications/action-plan-for-disability-services-2024-2026/",
+            "title": "Action Plan for Disability Services 2024-2026",
+            "publisher": "Department of Children, Disability and Equality",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/2023/1214/1422017-disability-support/",
+            "title": "Govt launches disability services action plan 2024-26",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.mdi.ie/all-news-articles/disability-federation-ireland-statement-on-disability-action-plan-2024-2026",
+            "title": "Disability Federation Ireland statement on Disability Action Plan 2024-2026",
+            "publisher": "Muscular Dystrophy Ireland / DFI",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2024-10-budget-2025",
+        "date": "2024-10-01",
+        "title": "Budget 2025 — DFI calls allocation a 'missed opportunity'",
+        "summary": "Budget 2025 provided ~€42 million in additional development funding for new measures under the Action Plan for Disability Services. DFI's official response was titled 'Budget 2025 a missed opportunity to make a real difference in disabled people's lives'; Sinn Féin disability spokesperson Pauline Tully TD said the additional €42m 'comes nowhere near the level of funding required to address the issues found in the Disability Capacity Review'. The 2025 allocation was less than two-thirds of the Capacity Review's implied ~€80-90 million/year new-money requirement.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "body", "id": "dept-finance" },
+          { "kind": "body", "id": "dept-children" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.disability-federation.ie/news/press-releases/2024/10/01/budget-2025-a-missed-opportunity-to-make-a-real-di/",
+            "title": "Budget 2025 a 'missed opportunity' to make a real difference in disabled people's lives",
+            "publisher": "Disability Federation of Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://health.sinnfein.ie/delivering-on-rights-for-disabled-people/",
+            "title": "Delivering on Rights for Disabled People — Pauline Tully TD",
+            "publisher": "Sinn Féin",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.340, "lon": -6.252, "zoom": 15 }
+      },
+      {
+        "id": "milestone-2025-02-section-39-strike-ballot",
+        "date": "2025-02-27",
+        "title": "SIPTU Section 39 workers vote 96% for strike action",
+        "summary": "SIPTU's ~5,000 Section 39 members returned a 96% ballot in favour of industrial action over Government's perceived failure to honour the October 2023 commitment to restore pay parity with HSE Section 38 staff. The ballot was followed by WRC talks in March 2025 and an agreement reached on 10 March 2025 providing a further 9.25% over two years (October 2024 to October 2026) and a commitment to include Section 39 workers in future public-sector pay agreements. The dispute remains the principal workforce risk to the Capacity Review's delivery profile: pay erosion drives recruitment and retention shortfalls in the charity-sector workforce that delivers the bulk of HSE-funded disability services.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/ireland/2025/0227/1499143-section39-workers-ballot/",
+            "title": "Section 39 healthcare workers vote for strike action",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/2025/0310/1501114-section-39-talks/",
+            "title": "Agreement reached at Section 39 pay talks",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.349, "lon": -6.255, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2025-05-cde-rename",
+        "date": "2025-05-02",
+        "title": "Department renamed 'Children, Disability and Equality' with Norma Foley as senior Minister",
+        "summary": "Following the formation of the 34th Government in January 2025, the department was renamed from 'Children, Equality, Disability, Integration and Youth' (DCEDIY) to 'Children, Disability and Equality' (DCDE), elevating disability into the title for the first time. Norma Foley TD (Fianna Fáil) was appointed Minister; Hildegarde Naughton TD initially served as Minister of State, succeeded by Emer Higgins TD on 19 November 2025. A standalone Department of Disability has not been established despite advocacy from sector organisations; the disability brief remains within a multi-portfolio ministry.",
+        "kind": "other",
+        "actors": [
+          { "kind": "officeholder", "id": "norma-foley" },
+          { "kind": "officeholder", "id": "emer-higgins" }
+        ],
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Minister_for_Children,_Disability_and_Equality",
+            "title": "Minister for Children, Disability and Equality",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          },
+          {
+            "url": "https://www.gov.ie/en/department-of-children-disability-and-equality/biographies/norma-foley/",
+            "title": "Minister Norma Foley TD",
+            "publisher": "Department of Children, Disability and Equality",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2025-09-nhrs",
+        "date": "2025-09",
+        "title": "National Human Rights Strategy for Disabled People 2025-2030 launched",
+        "summary": "Government launched the National Human Rights Strategy for Disabled People 2025-2030 at the Mansion House in Dublin — the first overarching disability rights strategy published since Ireland's 2018 ratification of the UN CRPD. The Strategy is structured around five pillars and three Programme Plans of Action, the first of which (2025-2026) is to carry KPIs against the commitments. IHREC welcomed the publication as 'a significant step forward' while saying 'further detail on implementation is urgently needed'. The Strategy is intended to provide the policy/rights overlay against which the Capacity Review's service-side delivery is measured.",
+        "kind": "announcement",
+        "actors": [{ "kind": "body", "id": "dept-children" }],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-children-disability-and-equality/press-releases/government-launches-the-national-human-rights-strategy-for-disabled-people-2025-2030/",
+            "title": "Government launches the National Human Rights Strategy for Disabled People 2025-2030",
+            "publisher": "Department of Children, Disability and Equality",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.thejournal.ie/national-human-rights-strategy-disability-services-6806162-Sep2025/",
+            "title": "Government launches five-year national strategy to improve disability rights in Ireland",
+            "publisher": "The Journal",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.ihrec.ie/news-press/publication-of-disability-strategy-a-significant-step-forward-but-further-detail-on-implementation-urgently-needed",
+            "title": "Publication of Disability Strategy a Significant Step Forward — IHREC",
+            "publisher": "Irish Human Rights and Equality Commission",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2025-10-budget-2026",
+        "date": "2025-10-07",
+        "title": "Budget 2026 — €619m disability uplift but cost-of-disability one-offs withdrawn",
+        "summary": "Budget 2026 allocated a headline €619 million increase to HSE-funded disability services (HSE 2026 disability envelope ~€3.88 billion, +20% on 2025), with new funding for residential and day supports, respite, Assessment of Need capacity for children, and additional home-support and PA hours. DFI CEO Elaine Teague called the package 'a devastating setback for disabled people unable to work', because the once-off cost-of-disability lump-sum payments that had run in each of the previous three Budgets were withdrawn with no permanent replacement. Disability allowance rose €10/week to €254 from January 2026. The Irish Wheelchair Association said disabled people would be ~€1,614 worse off when one-offs were removed.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "body", "id": "dept-finance" },
+          { "kind": "body", "id": "dept-children" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-children-disability-and-equality/press-releases/budget-2026/",
+            "title": "Unprecedented investment in disability and children as Ministers Foley and Naughton announce total package of over €7 billion in Budget 2026",
+            "publisher": "Department of Children, Disability and Equality",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.disability-federation.ie/news/press-releases/2025/10/08/budget-2026-a-devastating-setback-for-disabled-peo/",
+            "title": "Budget 2026: a devastating setback for disabled people",
+            "publisher": "Disability Federation of Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/budget-2026/2025/1007/1537320-disability-budget-2026/",
+            "title": "Budget a setback for disabled people, says Federation",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/budget-2026-spotlight-on-disability/",
+            "title": "Budget 2026: Spotlight on Disability",
+            "publisher": "Department of the Taoiseach",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.340, "lon": -6.252, "zoom": 15 }
+      },
+      {
+        "id": "milestone-2025-12-aon-ruling",
+        "date": "2025-12-09",
+        "title": "Minister announces reforms to Assessment of Need process after High Court ruling",
+        "summary": "Following a 2025 High Court ruling that the HSE's existing Assessment of Need (AON) methodology under the Disability Act 2005 was unlawful, the Minister announced reforms to the AON process. Sinn Féin's Pauline Tully TD and David Cullinane TD called for the HSE to accept the ruling and end appeals. The AON backlog is the single most-litigated thread in Irish disability rights and is the upstream gate that determines how many children and adults appear in the Capacity Review's demand projections in the first place — meaning any AON methodology change directly affects the Review's measured 'gap'.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/ireland/2025/1209/1548075-assessment-of-need/",
+            "title": "Minister announces reforms to Assessment of Need process",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.sinnfein.ie/contents/63322",
+            "title": "HSE must accept High Court assessment of need ruling — Pauline Tully TD and David Cullinane TD",
+            "publisher": "Sinn Féin",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3471, "lon": -6.2884, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2026-02-hse-nsp",
+        "date": "2026-02",
+        "title": "HSE National Service Plan 2026 — DFI analysis published",
+        "summary": "The HSE National Service Plan 2026 was the first NSP to operationalise the Budget 2026 disability uplift. DFI's summary and review (February 2026) noted that while the headline 2026 disability envelope of ~€3.88bn represented a 20% year-on-year increase, the proportion of new development funding earmarked specifically for the Capacity Review's residential / day-services / PA hours shortfall was lower than the Capacity Review's own implied trajectory for the period 2024-2026. Confidence is medium pending the formal mid-term review of the Capacity Review (expected 2026-2027).",
+        "kind": "study",
+        "actors": [{ "kind": "body", "id": "hse" }],
+        "sources": [
+          {
+            "url": "https://www.disability-federation.ie/assets/files/pdf/hse_national_service_plan_2026_-_summary__analysis.pdf",
+            "title": "HSE National Service Plan 2026 — DFI Summary and Review",
+            "publisher": "Disability Federation of Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3471, "lon": -6.2884, "zoom": 14 }
+      }
+    ],
+    "alignments": [
+      {
+        "id": "alignment-cho-areas",
+        "label": "HSE Community Healthcare Organisation (CHO) areas — service delivery footprint",
+        "variant": "current",
+        "waypoints": [
+          {
+            "id": "cho-1",
+            "name": "CHO 1 — Donegal / Sligo-Leitrim / Cavan-Monaghan",
+            "kind": "waypoint",
+            "lat": 54.5,
+            "lon": -7.7,
+            "served": true,
+            "note": "Northwest region. The Capacity Review explicitly identifies regional inequities in residential, day-service and PA provision; CHO 1 covers the most rural, longest-distance-to-service population in the country."
+          },
+          {
+            "id": "cho-2",
+            "name": "CHO 2 — Galway / Mayo / Roscommon",
+            "kind": "waypoint",
+            "lat": 53.6,
+            "lon": -8.5,
+            "served": true,
+            "note": "West region. Major Section 39 disability-service provider density (Brothers of Charity, Ability West)."
+          },
+          {
+            "id": "cho-3",
+            "name": "CHO 3 — Mid-West (Clare / Limerick / North Tipperary)",
+            "kind": "waypoint",
+            "lat": 52.66,
+            "lon": -8.62,
+            "served": true,
+            "note": "Mid-West region. Significant adult-services-cliff pressure as Brothers of Charity, Daughters of Charity and similar legacy providers transition from congregated settings."
+          },
+          {
+            "id": "cho-4",
+            "name": "CHO 4 — Cork / Kerry",
+            "kind": "waypoint",
+            "lat": 52.0,
+            "lon": -8.7,
+            "served": true,
+            "note": "South. Cope Foundation, Enable Ireland and other Section 39 providers; capacity pressure on day services and Personal Assistance hours documented in DFI submissions."
+          },
+          {
+            "id": "cho-5",
+            "name": "CHO 5 — South-East (Tipperary South / Waterford / Wexford / Kilkenny / Carlow)",
+            "kind": "waypoint",
+            "lat": 52.4,
+            "lon": -7.3,
+            "served": true,
+            "note": "South-East. Regional inequities in adult day-service provision flagged by Inclusion Ireland."
+          },
+          {
+            "id": "cho-6",
+            "name": "CHO 6 — Dublin South-East / Wicklow",
+            "kind": "waypoint",
+            "lat": 53.25,
+            "lon": -6.20,
+            "served": true,
+            "note": "Greater Dublin. High service-provider density but also highest absolute waiting lists for residential places."
+          },
+          {
+            "id": "cho-7",
+            "name": "CHO 7 — Dublin South-West / Kildare / West Wicklow",
+            "kind": "waypoint",
+            "lat": 53.30,
+            "lon": -6.50,
+            "served": true,
+            "note": "Greater Dublin and Kildare. Major adult-services backlog driven by population growth in Kildare commuter belt."
+          },
+          {
+            "id": "cho-8",
+            "name": "CHO 8 — Midlands / North-East (Laois / Offaly / Longford / Westmeath / Louth / Meath)",
+            "kind": "waypoint",
+            "lat": 53.5,
+            "lon": -7.3,
+            "served": true,
+            "note": "Midlands and North-East. Lowest population density of CHO areas with disability-services pressure; significant PA-hours postcode-lottery pattern flagged by ILMI."
+          },
+          {
+            "id": "cho-9",
+            "name": "CHO 9 — Dublin North / North-West / North-East",
+            "kind": "waypoint",
+            "lat": 53.40,
+            "lon": -6.30,
+            "served": true,
+            "note": "North Dublin. St Michael's House, Daughters of Charity and other Section 39 providers; significant adult-services-cliff pressure."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.hse.ie/eng/services/list/4/disability/",
+            "title": "HSE Disability Services",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.hse.ie/eng/services/list/4/disability/about-us/",
+            "title": "About HSE Disability Services (CHO structure)",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "impacts": [
+      {
+        "id": "impact-residential-places-shortfall",
+        "category": "community",
+        "severity": "severe",
+        "title": "Shortfall of 4,000+ residential places and incomplete decongregation",
+        "description": "The Disability Capacity Review identified a need for more than 4,000 additional residential places by 2032 to clear the existing backlog and respond to demographic change, plus completion of the long-running programme to close remaining congregated (institutional) residential settings. The capital cost of meeting the residential and decongregation requirement alone was estimated at €500-800 million over the period to 2032. The shortfall is most acute for adults living with ageing parents who are themselves entering frailty — the so-called 'invisible' demand cohort. Inclusion Ireland CEO Derval McDonagh characterised Budget 2024's allocation of just 90 additional residential places as a 'sticking plaster' against thousands of people requiring independent living arrangements.",
+        "assessmentPublished": true,
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-health/publications/disability-capacity-review-to-2032-a-review-of-social-care-demand-and-capacity-requirements-to-2032/",
+            "title": "Disability Capacity Review to 2032",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.inclusionireland.ie/news-events/budget-2024-e12-increase-in-disability-and-carers-allowance-a-disturbing-blow-to-human-rights/",
+            "title": "Budget 2024: €12 increase in Disability and Carers Allowance 'a disturbing blow to human rights'",
+            "publisher": "Inclusion Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-day-services-shortfall",
+        "category": "community",
+        "severity": "severe",
+        "title": "Shortfall of 2,500-10,200 day service places and PA hours",
+        "description": "The Capacity Review identified that at the time of publication ~600 adults were without any day service and many more were receiving only partial provision, with an estimated need for an additional 2,500-10,200 day-service places over 2020-2032. Approximately 8,000 people were in receipt of home-support hours averaging just ~7 hours per week. Independent Living Movement Ireland (ILMI) characterises current Personal Assistance provision as a 'postcode lottery' dependent on the goodwill of individual HSE staff, with no standardised assessment — a structural pattern the Capacity Review documents but does not, by itself, resolve. The 'adult services cliff' (loss of supports at age 18) is an annual recurring pressure repeatedly flagged by Down Syndrome Ireland's National Advisory Council.",
+        "assessmentPublished": true,
+        "sources": [
+          {
+            "url": "https://inclusionireland.ie/wp-content/uploads/2021/07/Disability-Capacity-Review-to-2032.pdf",
+            "title": "Disability Capacity Review to 2032 (Inclusion Ireland archived copy)",
+            "publisher": "Inclusion Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://ilmi.ie/about-ilmi/",
+            "title": "About ILMI — Independent Living Movement Ireland",
+            "publisher": "Independent Living Movement Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/2026/0321/1564473-world-down-syndrome/",
+            "title": "DSI launches new strategy on supports and jobs inclusion",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-fiscal-underspend",
+        "category": "fiscal",
+        "severity": "major",
+        "title": "Cumulative Budget shortfall against the Capacity Review's annual run-rate",
+        "description": "The Capacity Review's central finding is that current annual spend on specialist disability services would need to grow by between approximately a quarter and a half over 2018-2032 — an additional ~€550 million to ~€1 billion per annum by 2032 in 2021 prices — plus €500-800 million of one-off capital. Successive Budgets have allocated new development funding well below the implied annual run-rate of roughly €80-90 million per year: Budget 2024 €64.1m, Budget 2025 ~€42m, Budget 2026's headline €619m increase larger but with the cost-of-disability lump-sum withdrawn. The cumulative gap means that even on optimistic delivery the Capacity Review's 2032 endpoint will be reached materially later than 2032 unless run-rate funding rises.",
+        "sources": [
+          {
+            "url": "https://health.sinnfein.ie/delivering-on-rights-for-disabled-people/",
+            "title": "Delivering on Rights for Disabled People — Pauline Tully TD",
+            "publisher": "Sinn Féin",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.disability-federation.ie/news/press-releases/2024/10/01/budget-2025-a-missed-opportunity-to-make-a-real-di/",
+            "title": "Budget 2025 a 'missed opportunity'",
+            "publisher": "Disability Federation of Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-section-39-workforce",
+        "category": "other",
+        "severity": "major",
+        "title": "Section 39 pay-parity gap drives the workforce that delivers the Capacity Review",
+        "description": "The majority of HSE-funded specialist disability services are delivered by Section 39 charity-sector organisations under State contracts (Brothers of Charity, Daughters of Charity, St Michael's House, Enable Ireland, Cope Foundation and ~2,500 smaller bodies). Section 39 workers are paid less than HSE Section 38 statutory colleagues for equivalent work — a documented parity gap that drives recruitment-and-retention crisis across the sector. The 2023 SIPTU/Fórsa/INMO deal (October 2023) and the 2025 follow-on agreement (March 2025) provided phased uplifts (8% + 9.25% over the cycle) and an in-principle commitment to align with future public-sector pay agreements, but unions have repeatedly accused Government of delaying implementation. The Capacity Review's service-side targets cannot be delivered if the workforce that staffs the buildings is not retained.",
+        "sources": [
+          {
+            "url": "https://siptuhealth.ie/tag/section-39/",
+            "title": "Section 39 — SIPTU Health Division",
+            "publisher": "SIPTU",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.disability-federation.ie/membership/newsfeed/2024/01/31/enable-ireland-issue-statement-on-funding-for-sect/",
+            "title": "Enable Ireland statement on funding for Section 39 pay agreement and impact of proposed public sector pay deal on pay parity",
+            "publisher": "Disability Federation of Ireland / Enable Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-carer-burnout",
+        "category": "community",
+        "severity": "major",
+        "title": "Family-carer burnout and the 'ageing parent' cohort",
+        "description": "Where Capacity Review services are not in place, disabled adults are disproportionately supported by ageing parents and other unpaid family carers. The Family Carers Ireland 'State of Caring' research and the Indecon Cost of Disability report (2021) jointly establish that the average household carrying a severe disability faces additional annual costs of ~€9,600-€12,300, the bulk of which is absorbed by an unpaid family carer. Inclusion Ireland and DFI have repeatedly flagged the cohort of disabled adults living with parents over 70 as the population most exposed to a sudden, unplanned residential placement when the parental carer dies or enters frailty.",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-social-protection/publications/the-cost-of-disability-in-ireland-research-report/",
+            "title": "The Cost of Disability in Ireland — Research Report",
+            "publisher": "Department of Social Protection",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.inclusionireland.ie/campaigns/cost-of-disability/",
+            "title": "Cost of Disability — campaign page",
+            "publisher": "Inclusion Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-uncrpd",
+        "source": "international-treaty",
+        "instrument": "UN Convention on the Rights of Persons with Disabilities (CRPD), ratified by Ireland 20 March 2018",
+        "obligation": "States Parties must take effective and appropriate measures to ensure equal recognition before the law (Art 12), liberty and security (Art 14), independent living and community inclusion (Art 19), inclusive education (Art 24), work and employment (Art 27) and an adequate standard of living and social protection (Art 28). Article 19 specifically requires the State to ensure disabled people have access to community support services (including Personal Assistance) necessary to live in the community, and that they are not obliged to live in particular living arrangements. Ireland has not ratified the Optional Protocol, which would permit individual complaints to the Committee.",
+        "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-persons-disabilities",
+        "consequenceIfBreached": "UN CRPD Committee may issue critical Concluding Observations on Ireland's State Report; without Optional Protocol ratification there is no individual-complaint mechanism. Domestic litigation can use the CRPD as an interpretive aid under the Equal Status Acts and the Constitution.",
+        "sources": [
+          {
+            "url": "https://nda.ie/disability-policy/uncrpd",
+            "title": "United Nations Convention on the Rights of Persons with Disabilities",
+            "publisher": "National Disability Authority",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.ihrec.ie/downloads/Ireland-and-the-United-Nations-Convention-on-the-Rights-of-Persons-with-Disabilities-Final.pdf",
+            "title": "Ireland and the United Nations Convention on the Rights of Persons with Disabilities",
+            "publisher": "Irish Human Rights and Equality Commission",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-eu-charter-art-26",
+        "source": "eu-regulation",
+        "instrument": "Charter of Fundamental Rights of the European Union, Article 26 (Integration of persons with disabilities)",
+        "obligation": "Article 26 of the EU Charter recognises and respects the right of persons with disabilities to benefit from measures designed to ensure their independence, social and occupational integration and participation in the life of the community. The Charter applies to Ireland when implementing EU law (Art 51 Charter).",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A12012P%2FTXT",
+        "consequenceIfBreached": "CJEU enforcement where the breach arises in EU-law implementation; domestic courts may refuse to apply national measures incompatible with the Charter when EU law is engaged.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A12012P%2FTXT",
+            "title": "Charter of Fundamental Rights of the European Union",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-european-accessibility-act",
+        "source": "eu-directive",
+        "instrument": "European Accessibility Act — Directive (EU) 2019/882",
+        "obligation": "Directive (EU) 2019/882 requires Member States to ensure that certain products and services (e.g. ATMs, ticketing terminals, e-commerce services, banking services, e-books, audiovisual media access) comply with accessibility requirements. Ireland transposed the Directive via the European Union (Accessibility Requirements of Products and Services) Regulations 2023 (S.I. No. 636/2023), with most obligations applying from 28 June 2025.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32019L0882",
+        "consequenceIfBreached": "CJEU infringement proceedings; domestic enforcement and administrative sanctions under the 2023 Regulations.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32019L0882",
+            "title": "Directive (EU) 2019/882 (European Accessibility Act)",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-disability-act-2005",
+        "source": "irish-statute",
+        "instrument": "Disability Act 2005 (No. 14 of 2005)",
+        "obligation": "Sections 7-13 confer a right to an Assessment of Need (AON) for any person with a disability, a duty on the HSE to deliver the AON, a duty to issue a Service Statement based on the AON, and a complaints and appeals mechanism. The Act is the statutory pipeline by which the Capacity Review's quantified demand is registered against the State.",
+        "url": "https://www.irishstatutebook.ie/eli/2005/act/14/enacted/en/html",
+        "consequenceIfBreached": "Judicial review (the 2025 High Court ruling that the HSE's AON methodology was unlawful is the principal recent example); Ombudsman complaints; Disability Appeals Officer findings.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2005/act/14/enacted/en/html",
+            "title": "Disability Act 2005",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-equal-status-acts",
+        "source": "irish-statute",
+        "instrument": "Equal Status Acts 2000-2018",
+        "obligation": "The Equal Status Acts prohibit discrimination in the provision of goods, services, accommodation and education on grounds including disability, and impose a duty on service providers to provide reasonable accommodation (Section 4) to enable disabled people to access goods and services.",
+        "url": "https://www.irishstatutebook.ie/eli/2000/act/8/enacted/en/html",
+        "consequenceIfBreached": "Complaints to the Workplace Relations Commission and IHREC; compensation orders.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2000/act/8/enacted/en/html",
+            "title": "Equal Status Act 2000 (as amended)",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-inclusion-ireland-budget-2024",
+        "raisedBy": "Derval McDonagh, CEO, Inclusion Ireland",
+        "raisedAt": "2023-10-10",
+        "forum": "press",
+        "summary": "Inclusion Ireland CEO Derval McDonagh characterised Budget 2024's €12/week increase in disability allowance as 'a disturbing blow to human rights' and criticised the allocation of just 90 additional residential places against a Capacity Review-identified need of 4,000+ as a 'sticking plaster'. She argued that 'tokenistic once-off payments ignore the plight of exclusion and inequality' currently experienced by disabled citizens, and noted the gap between the pandemic Pandemic Unemployment Payment rate (€350) and the then disability allowance (€232) as evidence of unequal treatment. Inclusion Ireland advocates from the perspective of people with intellectual disabilities and their families and uses person-first language.",
+        "sources": [
+          {
+            "url": "https://www.inclusionireland.ie/news-events/budget-2024-e12-increase-in-disability-and-carers-allowance-a-disturbing-blow-to-human-rights/",
+            "title": "Budget 2024: €12 increase in Disability and Carers Allowance 'a disturbing blow to human rights'",
+            "publisher": "Inclusion Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-dfi-budget-2026",
+        "raisedBy": "Elaine Teague, CEO, Disability Federation of Ireland",
+        "raisedAt": "2025-10-08",
+        "forum": "press",
+        "summary": "DFI CEO Elaine Teague called Budget 2026 'a devastating setback for disabled people' despite the €619 million headline increase in disability services funding. Her core criticism: the once-off cost-of-disability payments that had run in each of the previous three Budgets were withdrawn with no permanent replacement, and 'one in five people unable to work due to disability live in consistent poverty — for them, this Budget means less support and less security'. Teague also said 'the Government has chosen to highlight big numbers on services while quietly removing the once-off payments that made last year's Budget bearable for disabled people'. DFI is the sector-wide representative body for ~120 member organisations.",
+        "fullText": "One in five people unable to work due to disability live in consistent poverty. For them, this Budget means less support and less security. The Government has chosen to highlight big numbers on services while quietly removing the once-off payments that made last year's Budget bearable for disabled people.",
+        "sources": [
+          {
+            "url": "https://www.disability-federation.ie/news/press-releases/2025/10/08/budget-2026-a-devastating-setback-for-disabled-peo/",
+            "title": "Budget 2026: a devastating setback for disabled people",
+            "publisher": "Disability Federation of Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/budget-2026/2025/1007/1537320-disability-budget-2026/",
+            "title": "Budget a setback for disabled people, says Federation",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-ilmi-pa-postcode-lottery",
+        "raisedBy": "Independent Living Movement Ireland (ILMI)",
+        "raisedAt": "2022-01",
+        "forum": "public-statement",
+        "summary": "ILMI, the national Disabled Persons' Organisation working from an independent-living, identity-first ('disabled people') framework, published a detailed overview of the Capacity Review in January 2022. Their core objection: the Capacity Review accurately quantifies the gap in Personal Assistance hours but does not, by itself, replace the 'ad-hoc system, dependent on goodwill of HSE staff, with no standardised assessment and a postcode lottery that determines whether you get any PA hours, let alone the hours many of us need to live our lives'. ILMI's substantive ask, repeated since 2019, is legislation for a statutory right to a Personal Assistance Service — a measure the Capacity Review does not propose and successive Action Plans have not enacted.",
+        "sources": [
+          {
+            "url": "https://ilmi.ie/about-ilmi/",
+            "title": "About ILMI",
+            "publisher": "Independent Living Movement Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.iasw.ie/page/472",
+            "title": "Independent Living Movement Ireland working on legislating for a right to Personal Assistance Service",
+            "publisher": "Irish Association of Social Workers",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-tully-budget-2025",
+        "raisedBy": "Pauline Tully TD (Sinn Féin, Cavan-Monaghan; Disability and Carers Spokesperson)",
+        "raisedByRef": { "kind": "officeholder", "id": "pauline-tully" },
+        "raisedAt": "2024-10",
+        "forum": "oireachtas-statement",
+        "summary": "Sinn Féin's Disability and Carers spokesperson Pauline Tully TD said the €42m additional development funding in Budget 2025 'comes nowhere near the level of funding required to address the issues found in the Disability Capacity Review'. Sinn Féin's alternative submission proposed €155 million to progress decongregation, additional respite, day-service places, intensive home-support packages, further Personal Assistance hours, and a development fund for Disabled Persons' Organisations. Tully framed the gap as a deliberate choice by Government, not a fiscal constraint.",
+        "sources": [
+          {
+            "url": "https://health.sinnfein.ie/delivering-on-rights-for-disabled-people/",
+            "title": "Delivering on Rights for Disabled People — Pauline Tully TD",
+            "publisher": "Sinn Féin",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://vote.sinnfein.ie/budget-2024-fails-disabled-people-pauline-tully-td/",
+            "title": "Budget 2024 fails disabled people — Pauline Tully TD",
+            "publisher": "Sinn Féin",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-cairns-disability-rights",
+        "raisedBy": "Holly Cairns TD (Social Democrats, Cork South-West; Leader)",
+        "raisedByRef": { "kind": "officeholder", "id": "holly-cairns" },
+        "raisedAt": "2024-03-05",
+        "forum": "oireachtas-statement",
+        "summary": "Social Democrats leader Holly Cairns TD has used Dáil time and committee work repeatedly to argue that the Capacity Review's slow implementation is a rights breach rather than a delivery shortfall, citing UN CRPD Articles 19 and 28. Her March 2024 Private Members' Motion on Supporting People with Disabilities and Carers sought a binding commitment to fully fund the Capacity Review's annual run-rate. Cairns is one of the parliamentarians who has consistently used identity-first language in this context.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2024-03-05/19/",
+            "title": "Supporting People with Disabilities and Carers: Motion [Private Members] — 5 March 2024",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-slaintecare",
+        "name": "Sláintecare (Future of Healthcare 10-year programme, 2017)",
+        "delayYears": 5,
+        "note": "Sláintecare, the cross-party 10-year plan for universal single-tier healthcare published by the Oireachtas Committee in May 2017, is the closest structural parallel to the Disability Capacity Review: a long-horizon, evidence-based, all-party plan whose implementation has consistently lagged the published targets, and where the gap between Budget allocations and the original plan's run-rate has become the principal political dispute. The 2021 resignations of Sláintecare Implementation Advisory Council chair Tom Keane and Executive Director Laura Magahy crystallised the gap.",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-health/publications/slaintecare-implementation-strategy/",
+            "title": "Sláintecare Implementation Strategy",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/publications/committee-publications/healthcare-policy-future-of-healthcare-committee-report/",
+            "title": "Future of Healthcare — Sláintecare Report (2017)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-national-carers-strategy",
+        "name": "National Carers' Strategy 2012",
+        "delayYears": 10,
+        "note": "The National Carers' Strategy, published by the Department of Health in 2012 with the explicit acknowledgement that no additional funding accompanied it, is the canonical Irish example of a strategy-without-resources for an unpaid-care population that overlaps significantly with the Capacity Review's family-carer cohort. Family Carers Ireland have repeatedly cited the 2012 Strategy as a warning of the implementation pattern the Capacity Review risks repeating.",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-health/publications/national-carers-strategy/",
+            "title": "National Carers' Strategy",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-maternity-strategy",
+        "name": "National Maternity Strategy 2016-2026",
+        "delayYears": 5,
+        "note": "The National Maternity Strategy 2016-2026 (Creating a Better Future Together), published by the Department of Health in January 2016, is a third capacity-gap parallel: a 10-year evidence-based plan whose implementation has been documented as significantly behind the original profile, with HIQA, the Oireachtas Joint Committee on Health and the Office of the Comptroller and Auditor General each noting the implementation gap. The maternity comparison is structurally the closest: a quantified service gap, a published cost envelope, an explicit delivery horizon, and successive Budget allocations below the run-rate.",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-health/publications/national-maternity-strategy-creating-a-better-future-together-2016-2026/",
+            "title": "National Maternity Strategy — Creating a Better Future Together 2016-2026",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "cost": {
+      "lowEuros": 550000000,
+      "highEuros": 1000000000,
+      "priceBaseYear": 2021,
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/department-of-health/publications/disability-capacity-review-to-2032-a-review-of-social-care-demand-and-capacity-requirements-to-2032/",
+          "title": "Disability Capacity Review to 2032 — publication page",
+          "publisher": "Department of Health",
+          "retrievedAt": "2026-05-24",
+          "confidence": "high"
+        },
+        {
+          "url": "https://assets.gov.ie/static/documents/disability-capacity-review-to-2032-a-review-of-social-care-demand-and-capacity-require.pdf",
+          "title": "Disability Capacity Review to 2032 (PDF)",
+          "publisher": "Department of Health",
+          "retrievedAt": "2026-05-24",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.oireachtas.ie/en/debates/debate/dail/2022-07-06/8/",
+          "title": "Cost of Disability — Motion (Dáil Éireann, 6 July 2022) citing Capacity Review run-rate",
+          "publisher": "Houses of the Oireachtas",
+          "retrievedAt": "2026-05-24",
+          "confidence": "high"
+        }
+      ]
+    },
+    "schedule": {
+      "projectedOpeningYear": 2032,
+      "delayRiskYearsLow": 3,
+      "delayRiskYearsHigh": 8,
+      "delayRationale": "The Capacity Review's 2032 horizon assumes that the annual new-money run-rate identified in the Review (~€80-90m/year of additional new development funding, plus €500-800m of capital over the period) is sustained. Budgets 2024 (€64m new measures), 2025 (~€42m) and 2026 (€619m gross uplift but with cost-of-disability one-offs withdrawn) have not delivered that profile cumulatively. Based on the comparable pattern of Sláintecare and the National Maternity Strategy 2016-2026, the residential and day-service shortfall components are reasonably modelled to land 3-8 years late versus the 2032 target. A formal mid-term review of the Capacity Review is anticipated for 2026-2027 and will be the first authoritative measurement of slippage.",
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/department-of-health/publications/disability-capacity-review-to-2032-a-review-of-social-care-demand-and-capacity-requirements-to-2032/",
+          "title": "Disability Capacity Review to 2032",
+          "publisher": "Department of Health",
+          "retrievedAt": "2026-05-24",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.gov.ie/en/department-of-children-disability-and-equality/publications/action-plan-for-disability-services-2024-2026/",
+          "title": "Action Plan for Disability Services 2024-2026",
+          "publisher": "Department of Children, Disability and Equality",
+          "retrievedAt": "2026-05-24",
+          "confidence": "high"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-health/publications/disability-capacity-review-to-2032-a-review-of-social-care-demand-and-capacity-requirements-to-2032/",
+        "title": "Disability Capacity Review to 2032 — A Review of Social Care Demand and Capacity Requirements to 2032",
+        "publisher": "Department of Health",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/department-of-children-disability-and-equality/publications/action-plan-for-disability-services-2024-2026/",
+        "title": "Action Plan for Disability Services 2024-2026",
+        "publisher": "Department of Children, Disability and Equality",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/department-of-children-disability-and-equality/campaigns/the-national-human-rights-strategy-for-disabled-people-2025-2030/",
+        "title": "The National Human Rights Strategy for Disabled People 2025-2030",
+        "publisher": "Department of Children, Disability and Equality",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/department-of-the-taoiseach/publications/budget-2026-spotlight-on-disability/",
+        "title": "Budget 2026 — Spotlight on Disability",
+        "publisher": "Department of the Taoiseach",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.disability-federation.ie/news/press-releases/2025/10/08/budget-2026-a-devastating-setback-for-disabled-peo/",
+        "title": "Budget 2026: a devastating setback for disabled people (DFI)",
+        "publisher": "Disability Federation of Ireland",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2005/act/14/enacted/en/html",
+        "title": "Disability Act 2005",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      }
+    ],
+    "asOf": "2026-05-24",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}
