@@ -9,8 +9,20 @@
  */
 import type { Project, ProjectFile } from "@/types/projects";
 import navanRailJson from "../../data/projects/navan-rail.json";
+import metrolinkJson from "../../data/projects/metrolink.json";
+import childrensHospitalJson from "../../data/projects/childrens-hospital.json";
+import busConnectsDublinJson from "../../data/projects/bus-connects-dublin.json";
+import nationalBroadbandPlanJson from "../../data/projects/national-broadband-plan.json";
+import disabilityCapacityReviewJson from "../../data/projects/disability-capacity-review.json";
 
-const FILES: ProjectFile[] = [navanRailJson as ProjectFile];
+const FILES: ProjectFile[] = [
+  navanRailJson as ProjectFile,
+  metrolinkJson as ProjectFile,
+  childrensHospitalJson as ProjectFile,
+  busConnectsDublinJson as ProjectFile,
+  nationalBroadbandPlanJson as ProjectFile,
+  disabilityCapacityReviewJson as ProjectFile,
+];
 
 /** Every project case study, in declaration order. */
 export const projects: Project[] = FILES.map((f) => f.project);

@@ -27,21 +27,6 @@ const STATUS_LABEL: Record<string, string> = {
   reannounced: "Re-announced",
 };
 
-const PLANNED = [
-  { slug: "metrolink", name: "MetroLink", note: "Swords ↔ Charlemont" },
-  {
-    slug: "childrens-hospital",
-    name: "New Children's Hospital",
-    note: "St James's site",
-  },
-  { slug: "bus-connects-dublin", name: "BusConnects Dublin", note: "Core bus corridors" },
-  {
-    slug: "national-broadband-plan",
-    name: "National Broadband Plan",
-    note: "Rural rollout",
-  },
-];
-
 export default function ProjectsIndexPage() {
   return (
     <main className="mx-auto max-w-3xl px-4 py-8">
@@ -76,25 +61,6 @@ export default function ProjectsIndexPage() {
         </div>
       </section>
 
-      <section className="mt-10">
-        <h2 className={`${heading} mb-3`}>Planned</h2>
-        <p className={`mb-3 text-sm ${muted}`}>
-          These are the next case studies queued for authoring. Each will follow
-          the same schema: timeline, alignments, impacts, obligations, citizen
-          objections, comparables.
-        </p>
-        <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-          {PLANNED.map((p) => (
-            <li
-              key={p.slug}
-              className="rounded border border-dashed border-[var(--codex-border)] p-3 text-sm"
-            >
-              <span className="font-medium">{p.name}</span>
-              <span className={`ml-2 text-xs ${muted}`}>· {p.note}</span>
-            </li>
-          ))}
-        </ul>
-      </section>
     </main>
   );
 }
