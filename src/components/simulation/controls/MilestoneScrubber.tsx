@@ -155,9 +155,12 @@ export function MilestoneScrubber({
   // Styles
   // ---------------------------------------------------------------------------
 
+  // Buttons sized to comfortably exceed the WCAG 2.5.5 AA minimum target size
+  // (24×24) and the WCAG 2.5.8 minimum (24×24). 40×40 also keeps us close to the
+  // 44×44 AAA enhanced touch target without overflowing the scrubber strip.
   const btnStyle: React.CSSProperties = {
-    width: 32,
-    height: 32,
+    width: 40,
+    height: 40,
     border: '1px solid var(--codex-border)',
     borderRadius: 3,
     background: 'var(--codex-parchment)',
@@ -167,9 +170,16 @@ export function MilestoneScrubber({
     alignItems: 'center',
     justifyContent: 'center',
     fontFamily: 'var(--font-cinzel, "Cinzel", serif)',
-    fontSize: '0.78rem',
+    fontSize: '0.85rem',
     flexShrink: 0,
     padding: 0,
+  };
+
+  // Disabled visual treatment for prev/next at timeline ends.
+  const disabledBtnStyle: React.CSSProperties = {
+    ...btnStyle,
+    cursor: 'not-allowed',
+    opacity: 0.45,
   };
 
   const rangeStyle: React.CSSProperties = {
@@ -220,14 +230,16 @@ export function MilestoneScrubber({
             gap: '0.5rem',
           }}
         >
-          {/* Play / Pause */}
+          {/* Play / Pause — aria-pressed reflects play state for AT users.
+              aria-label flips so the announced action matches the next press. */}
           <button
             type="button"
-            aria-label={isPlaying ? 'Pause' : 'Play'}
+            aria-label={isPlaying ? 'Pause timeline' : 'Play timeline'}
+            aria-pressed={isPlaying}
             onClick={isPlaying ? onPause : onPlay}
             style={btnStyle}
           >
-            {isPlaying ? '⏸' : '▶'}
+            <span aria-hidden="true">{isPlaying ? '⏸' : '▶'}</span>
           </button>
 
           {/* Prev */}
@@ -236,12 +248,14 @@ export function MilestoneScrubber({
             aria-label="Previous milestone"
             onClick={() => onSeek(clamp(currentIndex - 1, 0, lastIndex))}
             disabled={currentIndex <= 0}
-            style={btnStyle}
+            style={currentIndex <= 0 ? disabledBtnStyle : btnStyle}
           >
-            ◀
+            <span aria-hidden="true">◀</span>
           </button>
 
-          {/* Range slider */}
+          {/* Range slider — aria-valuetext announces the human-readable
+              "<index> of <total>: <date>, <title>" so AT users hear the
+              full milestone context, not just the numeric index. */}
           <input
             id={labelId}
             type="range"
@@ -249,8 +263,15 @@ export function MilestoneScrubber({
             max={lastIndex}
             step={1}
             value={currentIndex}
-            aria-label="Timeline"
-            aria-valuetext={currentMilestone?.title ?? ''}
+            aria-label="Milestone timeline"
+            aria-valuemin={0}
+            aria-valuemax={lastIndex}
+            aria-valuenow={currentIndex}
+            aria-valuetext={
+              currentMilestone
+                ? `Milestone ${currentIndex + 1} of ${milestones.length}: ${currentMilestone.date}, ${currentMilestone.title}`
+                : ''
+            }
             onChange={(e) => onSeek(Number(e.target.value))}
             style={rangeStyle}
           />
@@ -261,9 +282,9 @@ export function MilestoneScrubber({
             aria-label="Next milestone"
             onClick={() => onSeek(clamp(currentIndex + 1, 0, lastIndex))}
             disabled={currentIndex >= lastIndex}
-            style={btnStyle}
+            style={currentIndex >= lastIndex ? disabledBtnStyle : btnStyle}
           >
-            ▶
+            <span aria-hidden="true">▶</span>
           </button>
         </div>
 

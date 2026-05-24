@@ -172,12 +172,16 @@ function Divider() {
 // Section heading style helper
 // ---------------------------------------------------------------------------
 
+// Section labels use ink-muted (#4a4238) — 7.27:1 on parchment — instead of
+// the codex gold (#a67c2a → 2.79:1, fails WCAG AA for normal text). Visual
+// hierarchy is preserved via Cinzel + uppercase + letter-spacing; the gold
+// remains the accent colour for borders/dividers and focus-visible rings.
 const SECTION_LABEL_STYLE: React.CSSProperties = {
   fontFamily: 'var(--font-cinzel)',
   fontSize: '0.72rem',
   textTransform: 'uppercase' as const,
   letterSpacing: '0.1em',
-  color: 'var(--codex-gold)',
+  color: 'var(--codex-ink-muted)',
   margin: 0,
 };
 
@@ -375,7 +379,8 @@ function VoteTally({ vote }: { vote: ProjectVoteRecord }) {
                     fontSize: '0.62rem',
                     textTransform: 'uppercase',
                     letterSpacing: '0.08em',
-                    color: 'var(--codex-gold)',
+                    // ink-muted (7.27:1) rather than gold (2.79:1) on parchment.
+                    color: 'var(--codex-ink-muted)',
                     borderBottom: '1px solid var(--codex-border)',
                   }}
                 >
@@ -468,17 +473,22 @@ function VoteTally({ vote }: { vote: ProjectVoteRecord }) {
         </div>
       )}
 
-      {/* Division link */}
+      {/* Division link — ink text with a gold underline keeps the codex
+          accent without sinking text contrast below WCAG AA. */}
       {vote.divisionUrl && (
         <a
           href={vote.divisionUrl}
           target="_blank"
           rel="noopener noreferrer"
+          aria-label={`View Oireachtas division record for: ${vote.motion} (opens in new tab)`}
+          className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]"
           style={{
             fontFamily: 'var(--font-cormorant)',
             fontSize: '0.78rem',
-            color: 'var(--codex-gold)',
+            color: 'var(--codex-ink)',
             textDecoration: 'underline',
+            textDecorationColor: 'var(--codex-gold)',
+            textUnderlineOffset: '2px',
             alignSelf: 'flex-start',
           }}
         >
@@ -536,7 +546,8 @@ function CommercialTieRow({ tie }: { tie: CommercialTie }) {
             style={{
               fontFamily: 'var(--font-cormorant)',
               fontSize: '0.74rem',
-              color: 'var(--codex-gold)',
+              // ink (13.2:1) — gold (2.79:1) fails WCAG AA on parchment.
+              color: 'var(--codex-ink)',
               fontWeight: 600,
               marginLeft: 'auto',
             }}
@@ -643,7 +654,8 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
             fontSize: '0.72rem',
             textTransform: 'uppercase',
             letterSpacing: '0.12em',
-            color: 'var(--codex-gold)',
+            // ink (13.2:1) — gold (2.79:1) fails WCAG AA on parchment.
+            color: 'var(--codex-ink)',
             overflow: 'hidden',
             textOverflow: 'ellipsis',
             whiteSpace: 'nowrap',
@@ -664,12 +676,16 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
             e.stopPropagation();
             setPanelOpen((o) => !o);
           }}
+          className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]"
           style={{
             background: 'none',
             border: 'none',
+            // Min 24×24 touch target (WCAG 2.5.5 AA / 2.5.8).
+            minWidth: 24,
+            minHeight: 24,
             padding: '0 0.2rem',
             cursor: 'pointer',
-            color: 'var(--codex-gold)',
+            color: 'var(--codex-ink)',
             fontSize: '0.75rem',
             lineHeight: 1,
             transition: collapseTransition ? `transform ${collapseTransition}` : undefined,
@@ -677,7 +693,7 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
             flexShrink: 0,
           }}
         >
-          ▼
+          <span aria-hidden="true">▼</span>
         </button>
       </div>
 
@@ -854,6 +870,7 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
                 aria-expanded={impactsOpen}
                 aria-controls={safeImpactsBodyId}
                 onClick={() => setImpactsOpen((o) => !o)}
+                className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]"
                 style={{
                   background: 'none',
                   border: 'none',
@@ -863,14 +880,16 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
                   alignItems: 'center',
                   gap: '0.35rem',
                   width: '100%',
+                  minHeight: 24,
                 }}
               >
                 <span style={SECTION_LABEL_STYLE}>
                   {project.impacts.length} {project.impacts.length === 1 ? 'impact' : 'impacts'}
                 </span>
                 <span
+                  aria-hidden="true"
                   style={{
-                    color: 'var(--codex-gold)',
+                    color: 'var(--codex-ink-muted)',
                     fontSize: '0.65rem',
                     marginLeft: 'auto',
                     transition: collapseTransition ? `transform ${collapseTransition}` : undefined,
@@ -919,11 +938,13 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
                     </div>
                   ))}
 
-                  {/* Show all link */}
+                  {/* Show all link — ink text with gold underline (codex
+                      palette intent) keeps WCAG AA contrast. */}
                   {!showAllImpacts && project.impacts.length > IMPACTS_PREVIEW && (
                     <button
                       type="button"
                       onClick={() => setShowAllImpacts(true)}
+                      className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]"
                       style={{
                         background: 'none',
                         border: 'none',
@@ -931,8 +952,10 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
                         cursor: 'pointer',
                         fontFamily: 'var(--font-cormorant)',
                         fontSize: '0.78rem',
-                        color: 'var(--codex-gold)',
+                        color: 'var(--codex-ink)',
                         textDecoration: 'underline',
+                        textDecorationColor: 'var(--codex-gold)',
+                        textUnderlineOffset: '2px',
                         textAlign: 'left',
                       }}
                     >
@@ -952,7 +975,7 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
         {hasObligations && (
           <div style={{ padding: '0.5rem 0.75rem' }}>
             <p style={{ ...BODY_STYLE, color: 'var(--codex-ink-muted)', fontSize: '0.78rem' }}>
-              <span style={{ fontFamily: 'var(--font-cinzel)', fontSize: '0.72rem', color: 'var(--codex-gold)', marginRight: '0.4rem' }}>
+              <span style={{ fontFamily: 'var(--font-cinzel)', fontSize: '0.72rem', color: 'var(--codex-ink)', marginRight: '0.4rem', fontWeight: 600 }}>
                 {project.obligations.length}
               </span>
               EU/statutory {project.obligations.length === 1 ? 'obligation' : 'obligations'}
@@ -972,6 +995,7 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
                 aria-expanded={commercialOpen}
                 aria-controls={safeCommercialBodyId}
                 onClick={() => setCommercialOpen((o) => !o)}
+                className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]"
                 style={{
                   background: 'none',
                   border: 'none',
@@ -981,6 +1005,7 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
                   alignItems: 'center',
                   gap: '0.35rem',
                   width: '100%',
+                  minHeight: 24,
                 }}
               >
                 <span style={SECTION_LABEL_STYLE}>
@@ -988,8 +1013,9 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
                   {project.commercialNetwork!.length === 1 ? 'tie' : 'ties'}
                 </span>
                 <span
+                  aria-hidden="true"
                   style={{
-                    color: 'var(--codex-gold)',
+                    color: 'var(--codex-ink-muted)',
                     fontSize: '0.65rem',
                     marginLeft: 'auto',
                     transition: collapseTransition ? `transform ${collapseTransition}` : undefined,

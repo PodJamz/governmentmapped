@@ -42,6 +42,7 @@ import { MilestoneScrubber } from './controls/MilestoneScrubber';
 import { CaptionTrack } from './CaptionTrack';
 import { LedgerCard } from './ledger/LedgerCard';
 import { FocusTrap } from './a11y/FocusTrap';
+import { LiveRegion } from './a11y/LiveRegion';
 import { MapTooltip } from './MapTooltip';
 
 // Dynamic import — deck.gl / MapLibre must NOT be SSR'd
@@ -302,12 +303,25 @@ function SimulationInner({
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [onClose]);
 
+  // A visually-hidden heading anchors the dialog's accessible name (preferred
+  // over aria-label so the announcement is identical to what a sighted user
+  // would read if the heading were shown).
+  const dialogTitleId = 'project-simulation-dialog-title';
+
+  // Loading announcement — true while any of the GeoJSON layers are still null.
+  // Surface a polite LiveRegion message so non-sighted users know the map is
+  // still hydrating.
+  const isLoadingGeo = !alignmentGeoJson || !historicGeoJson || !sacGeoJson || !spaGeoJson || !nhaGeoJson;
+  const loadingMessage = isLoadingGeo
+    ? 'Map data loading.'
+    : 'Map ready.';
+
   return (
     <FocusTrap active>
       <div
         role="dialog"
         aria-modal="true"
-        aria-label={`Interactive simulation: ${project.name}`}
+        aria-labelledby={dialogTitleId}
         style={{
           position: 'fixed',
           inset: 0,
@@ -315,6 +329,28 @@ function SimulationInner({
           background: 'var(--codex-parchment, #e8dcc4)',
         }}
       >
+        {/* Visually-hidden heading: provides the dialog's accessible name and
+            a stable focus target. */}
+        <h2
+          id={dialogTitleId}
+          style={{
+            position: 'absolute',
+            width: 1,
+            height: 1,
+            padding: 0,
+            margin: -1,
+            overflow: 'hidden',
+            clip: 'rect(0,0,0,0)',
+            whiteSpace: 'nowrap',
+            border: 0,
+          }}
+        >
+          Interactive simulation: {project.name}
+        </h2>
+
+        {/* Polite announcement of map-data loading state. */}
+        <LiveRegion message={loadingMessage} />
+
         {/* ---------------------------------------------------------------- */}
         {/* Close button                                                      */}
         {/* ---------------------------------------------------------------- */}
@@ -322,6 +358,9 @@ function SimulationInner({
           type="button"
           onClick={onClose}
           aria-label="Close simulation"
+          // Tailwind focus-visible utilities supply a high-contrast outline
+          // when the user reaches the button by keyboard.
+          className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]"
           style={{
             position: 'absolute',
             top: '1rem',
@@ -330,9 +369,12 @@ function SimulationInner({
             display: 'inline-flex',
             alignItems: 'center',
             gap: '0.4rem',
-            padding: '0.45rem 0.9rem',
+            // Minimum 44×44 touch target (WCAG 2.5.5 AAA).
+            minWidth: 44,
+            minHeight: 44,
+            padding: '0.5rem 0.9rem',
             fontFamily: 'var(--font-cinzel, "Cinzel", serif)',
-            fontSize: '0.7rem',
+            fontSize: '0.72rem',
             letterSpacing: '0.12em',
             textTransform: 'uppercase',
             color: 'var(--codex-ink, #1c1612)',
@@ -354,6 +396,12 @@ function SimulationInner({
           type="button"
           onClick={() => setShowBiodiversity((v) => !v)}
           aria-pressed={showBiodiversity}
+          aria-label={
+            showBiodiversity
+              ? 'Hide protected areas overlay'
+              : 'Show protected areas overlay'
+          }
+          className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]"
           style={{
             position: 'absolute',
             top: '1rem',
@@ -362,9 +410,11 @@ function SimulationInner({
             display: 'inline-flex',
             alignItems: 'center',
             gap: '0.4rem',
-            padding: '0.45rem 0.9rem',
+            minWidth: 44,
+            minHeight: 44,
+            padding: '0.5rem 0.9rem',
             fontFamily: 'var(--font-cinzel, "Cinzel", serif)',
-            fontSize: '0.7rem',
+            fontSize: '0.72rem',
             letterSpacing: '0.12em',
             textTransform: 'uppercase',
             color: 'var(--codex-ink, #1c1612)',
