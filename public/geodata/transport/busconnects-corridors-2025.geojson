@@ -1,0 +1,207 @@
+{
+  "type": "FeatureCollection",
+  "name": "busconnects-corridors-2025",
+  "metadata": {
+    "title": "BusConnects Dublin — 12 Core Bus Corridors (representative alignments)",
+    "publisher": "governmentmapped (derivation)",
+    "source": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/",
+    "retrievedAt": "2026-05-24",
+    "derivation": "fallback-from-endpoints",
+    "note": "No published authoritative GeoJSON of the 12 Core Bus Corridors was located at retrieval time. Each LineString is a straight-line derivation from the suburban terminus to a common Dublin city-centre point (College Green, lat 53.347 lon -6.26). Use for indicative cartography only — NOT for engineering, planning or compensation purposes."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "corridor_id": "clongriffin",
+        "name": "Clongriffin to City Centre",
+        "status": "consented",
+        "derivation": "fallback-from-endpoints"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-6.165, 53.405],
+          [-6.26, 53.347]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridor_id": "swords",
+        "name": "Swords to City Centre",
+        "status": "planning",
+        "derivation": "fallback-from-endpoints"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-6.2181, 53.4597],
+          [-6.26, 53.347]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridor_id": "ballymun-bombardier",
+        "name": "Ballymun / Bombardier to City Centre",
+        "status": "construction",
+        "derivation": "fallback-from-endpoints"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-6.265, 53.397],
+          [-6.26, 53.347]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridor_id": "finglas-phibsboro",
+        "name": "Finglas / Phibsboro to City Centre",
+        "status": "planning",
+        "derivation": "fallback-from-endpoints"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-6.30, 53.39],
+          [-6.26, 53.347]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridor_id": "blanchardstown",
+        "name": "Blanchardstown to City Centre",
+        "status": "planning",
+        "derivation": "fallback-from-endpoints"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-6.377, 53.387],
+          [-6.26, 53.347]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridor_id": "lucan",
+        "name": "Lucan to City Centre",
+        "status": "consented",
+        "derivation": "fallback-from-endpoints"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-6.45, 53.358],
+          [-6.26, 53.347]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridor_id": "liffey-valley",
+        "name": "Liffey Valley to City Centre",
+        "status": "construction",
+        "derivation": "fallback-from-endpoints"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-6.40, 53.346],
+          [-6.26, 53.347]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridor_id": "greenhills",
+        "name": "Greenhills to City Centre",
+        "status": "planning",
+        "derivation": "fallback-from-endpoints"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-6.34, 53.305],
+          [-6.26, 53.347]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridor_id": "tallaght-terenure",
+        "name": "Tallaght to Terenure",
+        "status": "planning",
+        "derivation": "fallback-from-endpoints"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-6.373, 53.288],
+          [-6.308, 53.308]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridor_id": "kimmage",
+        "name": "Kimmage to City Centre (incl. Templeogue / Rathfarnham)",
+        "status": "consented",
+        "derivation": "fallback-from-endpoints"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-6.30, 53.32],
+          [-6.30, 53.305],
+          [-6.26, 53.347]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridor_id": "bray",
+        "name": "Bray to City Centre",
+        "status": "planning",
+        "derivation": "fallback-from-endpoints"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-6.10, 53.20],
+          [-6.26, 53.347]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "corridor_id": "ucd-ballsbridge",
+        "name": "UCD / Ballsbridge to City Centre",
+        "status": "planning",
+        "derivation": "fallback-from-endpoints"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-6.226, 53.308],
+          [-6.26, 53.347]
+        ]
+      }
+    }
+  ]
+}
