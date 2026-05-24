@@ -1,0 +1,1056 @@
+{
+  "project": {
+    "id": "metrolink",
+    "name": "MetroLink",
+    "tagline": "Dublin's planned 18.8 km, mostly-underground metro line from Swords Estuary to Charlemont, granted a Railway Order in October 2025 after two decades of stop-start planning.",
+    "summary": "MetroLink is the latest iteration of a Dublin metro line first proposed in 2001 (Platform for Change), adopted under Transport 21 in 2005, granted planning permission as 'Metro North' in October 2011, shelved within weeks of approval in the post-bailout spending review of November 2011, relaunched in the 2015 Capital Plan, rebranded MetroLink in 2018, and re-scoped in 2019 after objections to integration with the Luas Green Line. Transport Infrastructure Ireland (TII) lodged a Railway Order application with An Bord Pleanála on 30 September 2022; a six-week oral hearing ran from 19 February to 28 March 2024; a second public consultation reopened in August 2024 to handle 'significant' new information; and An Coimisiún Pleanála (the successor to An Bord Pleanála) granted the Railway Order on 2 October 2025. The approved alignment is 18.8 km with 16 stations from Estuary (north of Swords) through Dublin Airport, Ballymun, Glasnevin, the city centre and to Charlemont, roughly 11.7 km of it in deep-bore tunnel. The 2022 preliminary business case priced the project at €9.5 bn (range €7.16–€12.25 bn); a 2025 Department of Public Expenditure briefing to Minister Darragh O'Brien gave a P95 worst-case figure of €23.39 bn. The July 2025 NDP Review allocated €2 bn from the Infrastructure, Climate and Nature Fund. As of mid-2026 the project is in early procurement with judicial-review proceedings filed by Ranelagh/Dartmouth Square residents in November 2025 (since dropped after a December 2025 buy-out agreement) and other challenges still possible.",
+    "status": "planning",
+    "sector": "transport",
+    "leadDepartmentBodyId": "dept-transport",
+    "leadAgencyBodyId": "tii",
+    "responsibleOfficeholderIds": ["darragh-obrien", "sean-canney"],
+    "history": [
+      {
+        "id": "milestone-2001-platform-for-change",
+        "date": "2001-11",
+        "title": "Dublin Transportation Office 'Platform for Change' proposes three metro lines",
+        "summary": "The Dublin Transportation Office's November 2001 strategy 'A Platform for Change — Outline of an integrated transportation strategy for the Greater Dublin Area 2000-2016' first formally proposed a Dublin metro network including a north-south line from Swords/Dublin Airport into the city centre. This is the originating document behind every subsequent Dublin metro proposal.",
+        "kind": "study",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/MetroLink_(Dublin)",
+            "title": "MetroLink (Dublin) — Wikipedia",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          },
+          {
+            "url": "https://progressireland.substack.com/p/how-dublin-never-got-a-metro",
+            "title": "How Dublin never got a metro",
+            "publisher": "Progress Ireland (Fergus McCullough)",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ],
+        "cameraTarget": { "lat": 53.4, "lon": -6.27, "zoom": 9 }
+      },
+      {
+        "id": "milestone-2005-transport-21",
+        "date": "2005-11",
+        "title": "Transport 21 adopts Metro North and Metro West as government policy",
+        "summary": "The Transport 21 capital programme, announced by Taoiseach Bertie Ahern and Minister for Transport Martin Cullen in November 2005 with a headline cost of €34 bn, formally adopted Metro North (Swords-Dublin Airport-St Stephen's Green) and Metro West (Tallaght-Dardistown orbital) as government policy. Metro North was to be delivered by the Railway Procurement Agency (later merged into Transport Infrastructure Ireland).",
+        "kind": "announcement",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Transport_21",
+            "title": "Transport 21 — Wikipedia",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/MetroLink_(Dublin)",
+            "title": "MetroLink (Dublin) — Wikipedia",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ],
+        "cameraTarget": { "lat": 53.4, "lon": -6.26, "zoom": 10 }
+      },
+      {
+        "id": "milestone-2006-route-selection",
+        "date": "2006-10",
+        "title": "Railway Procurement Agency selects East/Central (Ballymun) route",
+        "summary": "In February 2006 the Railway Procurement Agency (RPA) published three candidate Metro North routes — through Finglas via the former Broadstone alignment, through Ballymun, and through Whitehall. Following public consultation, the RPA announced in October 2006 that the 'East/Central Combined Route' running through Ballymun had been selected. This corridor remains the backbone of the 2025-approved MetroLink alignment.",
+        "kind": "consultation-result",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/MetroLink_(Dublin)",
+            "title": "MetroLink (Dublin) — Wikipedia",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ],
+        "cameraTarget": { "lat": 53.39, "lon": -6.265, "zoom": 11 }
+      },
+      {
+        "id": "milestone-2010-abp-application",
+        "date": "2010-09",
+        "title": "Metro North Railway Order application lodged with An Bord Pleanála",
+        "summary": "In September 2010 the RPA lodged a Railway Order application with An Bord Pleanála for Metro North, a 16.5 km line from Belinstown (north of Swords) to St Stephen's Green. Oral hearings ran through late 2010 into 2011.",
+        "kind": "planning-decision",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/MetroLink_(Dublin)",
+            "title": "MetroLink (Dublin) — Wikipedia",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          },
+          {
+            "url": "https://www.railway-technology.com/projects/dublin-metro/",
+            "title": "Dublin Metro North and Metro West",
+            "publisher": "Railway Technology",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.42, "lon": -6.25, "zoom": 10 }
+      },
+      {
+        "id": "milestone-2011-abp-approval",
+        "date": "2011-10-05",
+        "title": "An Bord Pleanála grants Railway Order for Metro North",
+        "summary": "An Bord Pleanála granted a Railway Order for Metro North on 5 October 2011, authorising construction of the Belinstown–St Stephen's Green line subject to conditions. The approval was issued during a Department of Transport spending review under Minister Leo Varadkar that was already publicly known to be considering shelving the project.",
+        "kind": "planning-decision",
+        "actors": [{ "kind": "body", "id": "an-bord-pleanala" }],
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/MetroLink_(Dublin)",
+            "title": "MetroLink (Dublin) — Wikipedia",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          },
+          {
+            "url": "https://www.tunneltalk.com/Ireland-spending-review-Dec11-Dublin-DART-and-Metro-North-plans-dropped.php",
+            "title": "Dublin drops metro plans (December 2011 spending review)",
+            "publisher": "TunnelTalk",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.4, "lon": -6.26, "zoom": 11 }
+      },
+      {
+        "id": "milestone-2011-cancellation",
+        "date": "2011-11-10",
+        "title": "Government shelves Metro North in post-bailout spending review",
+        "summary": "On 10 November 2011, weeks after the planning consent was granted, the Government — operating under the EU/IMF/ECB programme of financial support — formally deferred Metro North in its capital spending review. The Government stated the projects were 'deferred, not cancelled' and would 'remain key elements of the overall integrated transport strategy and will be progressed when fiscal and market conditions improve.' Metro West was not revived; Metro North would re-emerge as MetroLink in 2015–2018.",
+        "kind": "cancellation",
+        "actors": [{ "kind": "officeholder", "id": "leo-varadkar" }],
+        "sources": [
+          {
+            "url": "https://www.tunneltalk.com/Ireland-spending-review-Dec11-Dublin-DART-and-Metro-North-plans-dropped.php",
+            "title": "Dublin drops metro plans",
+            "publisher": "TunnelTalk",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/MetroLink_(Dublin)",
+            "title": "MetroLink (Dublin) — Wikipedia",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ],
+        "cameraTarget": { "lat": 53.42, "lon": -6.26, "zoom": 10 }
+      },
+      {
+        "id": "milestone-2015-capital-plan",
+        "date": "2015-09",
+        "title": "Capital Plan 2016–2021 relaunches metro project (revival)",
+        "summary": "The Government's Capital Plan 'Building on Recovery: Infrastructure and Capital Investment 2016-2021', published in September 2015, relaunched the Dublin metro proposal with a target opening date in 2026/2027. The plan returned the Swords/Airport-to-city link to the active project list after four years in mothballs.",
+        "kind": "reannouncement",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/MetroLink_(Dublin)",
+            "title": "MetroLink (Dublin) — Wikipedia",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ],
+        "cameraTarget": { "lat": 53.4, "lon": -6.26, "zoom": 9 }
+      },
+      {
+        "id": "milestone-2018-epr",
+        "date": "2018-03-22",
+        "title": "Emerging Preferred Route for 'MetroLink' published; project rebranded",
+        "summary": "On 22 March 2018 the National Transport Authority and TII jointly published the Emerging Preferred Route for the rebranded 'MetroLink' — at this stage a north-south scheme designed to integrate end-to-end with an upgraded Luas Green Line, running from Swords to Sandyford. A 12-week non-statutory public consultation drew more than 7,000 submissions, many opposing Green Line integration and the proposed Glasnevin/Drumcondra interchange.",
+        "kind": "consultation",
+        "actors": [
+          { "kind": "body", "id": "nta" },
+          { "kind": "body", "id": "tii" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/news/details-of-metrolink-emerging-preferred-route-announced/",
+            "title": "Details of MetroLink emerging preferred route announced",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.metrolink.ie/media/ogobzift/report_on_consultation_on_emerging_preferred_route.pdf",
+            "title": "Public Consultation Report — 2018 Emerging Preferred Route",
+            "publisher": "Transport Infrastructure Ireland / NTA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/dublin/2018/0516/963978-metrolink/",
+            "title": "More than 7,000 submissions received over Metro plans",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.4, "lon": -6.26, "zoom": 10 }
+      },
+      {
+        "id": "milestone-2019-revised-route",
+        "date": "2019-03",
+        "title": "Revised route published; Green Line integration deferred to a future phase",
+        "summary": "In March 2019 NTA/TII published a revised MetroLink scope that terminated the line at Charlemont (south of the city centre) rather than continuing south along the Luas Green Line. The decision was a direct response to objections from Green Line residents and commuters in the 2018 consultation about a multi-year line closure for tunnel conversion. The southern Green Line upgrade was deferred to a later 'Metro South' phase that has not since been progressed.",
+        "kind": "consultation-result",
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/wp-content/uploads/2022/07/APPENDIX-O.pdf",
+            "title": "MetroLink Railway Order — Appendix O: Evolution of MetroLink Alignment",
+            "publisher": "Transport Infrastructure Ireland / NTA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/MetroLink_(Dublin)",
+            "title": "MetroLink (Dublin) — Wikipedia",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ],
+        "cameraTarget": { "lat": 53.336, "lon": -6.262, "zoom": 12, "focusWaypointId": "wp-charlemont" }
+      },
+      {
+        "id": "milestone-2022-railway-order",
+        "date": "2022-09-30",
+        "title": "TII lodges MetroLink Railway Order application with An Bord Pleanála",
+        "summary": "Transport Infrastructure Ireland lodged the MetroLink Railway Order application with An Bord Pleanála on 30 September 2022. The application covered an 18.8 km line with 16 stations from Estuary (north of Swords) to Charlemont (south of the city centre), of which approximately 11.7 km would be underground in a deep-bore tunnel from Northwood to Charlemont. The 2022 preliminary business case priced the scheme at €9.5 bn central estimate (range €7.16–€12.25 bn).",
+        "kind": "planning-decision",
+        "actors": [{ "kind": "body", "id": "tii" }],
+        "sources": [
+          {
+            "url": "https://www.metrolink.ie/en/news/latest-news/railway-order-application-for-metrolink-300922/",
+            "title": "Railway Order Application for MetroLink — 30 September 2022",
+            "publisher": "MetroLink / TII",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.metrolinkro.ie/",
+            "title": "MetroLink Railway Order documents portal",
+            "publisher": "Transport Infrastructure Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.4, "lon": -6.26, "zoom": 10 }
+      },
+      {
+        "id": "milestone-2023-pac-warning",
+        "date": "2023-07-04",
+        "title": "Public Accounts Committee warns cost must not exceed €9.5 bn",
+        "summary": "On 4 July 2023 the Oireachtas Joint Committee of Public Accounts published a press statement warning that the planned cost of MetroLink must not exceed the €9.5 bn central estimate. The statement was the first formal parliamentary marker that the project's escalation risk was on the political agenda before any construction contract had been signed.",
+        "kind": "statement",
+        "actors": [{ "kind": "body", "id": "pac" }],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/press-centre/press-releases/20230704-committee-of-public-accounts-pac-warns-cost-of-planned-dublin-metrolink-project-must-not-exceed-9-5bn/",
+            "title": "PAC warns cost of planned Dublin Metrolink project must not exceed €9.5bn",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.34, "lon": -6.26, "zoom": 11 }
+      },
+      {
+        "id": "milestone-2024-oral-hearing",
+        "date": "2024-02-19",
+        "title": "An Bord Pleanála oral hearing on MetroLink Railway Order opens",
+        "summary": "An Bord Pleanála's oral hearing on the MetroLink Railway Order opened on 19 February 2024 and ran until 28 March 2024 — six weeks across 26 sitting days. Hundreds of submissions were heard including residents' associations from Shandon, Glasnevin, Drumcondra, Ballymun, Northwood, Dartmouth Square/Charlemont, the Mater Hospital, and Dublin Airport. The hearing inspector recommended that the application be reopened for further consultation, which it was in August 2024.",
+        "kind": "planning-decision",
+        "actors": [{ "kind": "body", "id": "an-bord-pleanala" }],
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/2024/0219/1433034-metrolink/",
+            "title": "First oral hearing on proposed MetroLink to take place",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishtimes.com/transport/2024/04/02/six-weeks-of-metrolink-hearings-a-vital-step-in-a-long-process-to-bring-metro-to-dublin/",
+            "title": "Six weeks of MetroLink hearings: a vital step",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.36, "lon": -6.27, "zoom": 12 }
+      },
+      {
+        "id": "milestone-2024-consultation-reopen",
+        "date": "2024-08-12",
+        "title": "Second public consultation opens on 'significant' new information",
+        "summary": "In August 2024 An Bord Pleanála ordered the Railway Order public consultation reopened on the basis of 'significant' new information submitted by TII in response to issues raised at the oral hearing. The reopened consultation was widely seen as delaying any opening date out of the mid-2030s.",
+        "kind": "consultation",
+        "sources": [
+          {
+            "url": "https://www.metrolink.ie/en/news/latest-news/second-public-consultation-on-metrolink-opens-august-2024/",
+            "title": "Second Public Consultation on MetroLink Opens (August 2024)",
+            "publisher": "MetroLink / TII",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/transport/2024/08/12/public-consultation-on-dublins-long-awaited-metrolink-reopens/",
+            "title": "Public consultation on Dublin's long-awaited MetroLink reopens",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.4, "lon": -6.26, "zoom": 10 }
+      },
+      {
+        "id": "milestone-2025-cost-briefing",
+        "date": "2025-03-10",
+        "title": "Department briefing puts P95 cost at €23.39 bn",
+        "summary": "Briefing documents prepared for Minister for Transport Darragh O'Brien in early 2025, reported by the Irish Times on 10 March 2025, gave a P95 (95th-percentile worst case) cost figure of €23.39 bn — derived from the original €7.16–€12.25 bn 'credible range' inflated for construction-cost increases of approximately 30% since 2021 and contingency loading. The Department stressed the €9.5 bn central estimate remained the planning figure; The Journal's FactCheck noted the €23 bn figure represented a less-than-1-in-20 worst-case scenario.",
+        "kind": "statement",
+        "actors": [{ "kind": "officeholder", "id": "darragh-obrien" }],
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/transport/2025/03/10/cost-of-long-delayed-metrolink-project-could-rise-to-more-than-23bn-minister-told/",
+            "title": "Cost of long-delayed Dublin Airport Metrolink could rise to more than €23bn, Minister told",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.thejournal.ie/how-much-will-metrolink-cost-factcheck-23-billion-euro-6655017-Mar2025/",
+            "title": "FactCheck: Will the MetroLink cost more than €23 billion?",
+            "publisher": "TheJournal.ie",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.35, "lon": -6.26, "zoom": 11 }
+      },
+      {
+        "id": "milestone-2025-ndp-funding",
+        "date": "2025-07-22",
+        "title": "NDP Review allocates €2 bn from Infrastructure, Climate and Nature Fund",
+        "summary": "The July 2025 National Development Plan Review allocated €2 bn from the Infrastructure, Climate and Nature Fund (ICNF) to MetroLink, providing the first defined construction funding pathway. The same NDP Review was criticised by the Environmental Pillar for 'gutting of nature' from the ICNF, with the bulk of the fund now serving large transport infrastructure rather than biodiversity restoration.",
+        "kind": "announcement",
+        "actors": [{ "kind": "officeholder", "id": "darragh-obrien" }],
+        "sources": [
+          {
+            "url": "https://www.thejournal.ie/national-development-plan-key-points-6769760-Jul2025/",
+            "title": "Houses, water, health and Metrolink: The key points from the National Development Plan",
+            "publisher": "TheJournal.ie",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.environmentalpillar.ie/environmental-pillar-shocked-and-alarmed-at-gutting-of-nature-from-the-infrastructure-climate-nature-fund-in-ndp/",
+            "title": "Environmental Pillar shocked and alarmed at gutting of nature from the Infrastructure, Climate & Nature Fund in NDP",
+            "publisher": "Environmental Pillar",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.4, "lon": -6.26, "zoom": 9 }
+      },
+      {
+        "id": "milestone-2025-railway-order-granted",
+        "date": "2025-10-02",
+        "title": "An Coimisiún Pleanála grants Railway Order for MetroLink",
+        "summary": "On 2 October 2025 An Coimisiún Pleanála (the renamed successor to An Bord Pleanála) granted the Railway Order for MetroLink — three years and two days after TII's application. The decision authorises construction of the 18.8 km, 16-station line subject to conditions on heritage protection, protected structures, expert assessment panels and a community-disruption framework. The Coimisiún acknowledged the scheme would have 'adverse effects' across Dublin during construction.",
+        "kind": "planning-decision",
+        "actors": [
+          { "kind": "body", "id": "an-coimisiun-pleanala" },
+          { "kind": "body", "id": "tii" },
+          { "kind": "officeholder", "id": "darragh-obrien" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/2025/1002/1536440-metrolink-approved/",
+            "title": "MetroLink project given green light by An Coimisiún Pleanála",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.gov.ie/en/department-of-transport/press-releases/transport-minister-and-government-agencies-welcome-metrolink-railway-order/",
+            "title": "Transport Minister and government agencies welcome MetroLink Railway Order",
+            "publisher": "Department of Transport",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/ireland/dublin/2025/10/02/metrolink-will-have-adverse-effects-across-dublin-planning-commission-acknowledges/",
+            "title": "MetroLink will have adverse effects across Dublin, planning commission acknowledges",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.4, "lon": -6.255, "zoom": 10 }
+      },
+      {
+        "id": "milestone-2025-dartmouth-jr",
+        "date": "2025-11-25",
+        "title": "Ranelagh/Dartmouth Square residents file judicial review",
+        "summary": "On 25 November 2025 a group of Ranelagh residents, including a Trinity College Dublin professor, filed judicial review proceedings in the High Court against the An Coimisiún Pleanála Railway Order decision. Core grounds included failure to carry out a lawful Environmental Impact Assessment for the southern terminus and Dartmouth Square area, and inadequate consideration of construction impacts on protected structures.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://irishcycle.com/2025/11/25/judicial-review-papers-against-metrolink-filed-by-residents-of-dartmouth-square/",
+            "title": "Judicial review papers against MetroLink filed by residents of Dartmouth Square",
+            "publisher": "IrishCycle.com",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishtimes.com/ireland/2025/11/25/dublins-metrolink-to-face-legal-challenge-from-ranelagh-residents/",
+            "title": "MetroLink facing 'inevitable delay' following legal challenge from Ranelagh residents",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.328, "lon": -6.262, "zoom": 14, "focusWaypointId": "wp-charlemont" }
+      },
+      {
+        "id": "milestone-2025-dartmouth-buyout",
+        "date": "2025-12-23",
+        "title": "TII buys out Dartmouth Square objectors; JR challenge withdrawn",
+        "summary": "On 23 December 2025 the Irish Times reported that TII had reached an agreement to purchase the houses of the Dartmouth Square objectors, leading to the withdrawal of the November 2025 judicial review challenge. The settlement removed the principal litigation threat from MetroLink's critical path heading into 2026 procurement but did not foreclose objections from other affected communities.",
+        "kind": "litigation",
+        "actors": [{ "kind": "body", "id": "tii" }],
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/ireland/dublin/2025/12/23/tii-to-buy-dartmouth-square-objectors-houses-as-challenge-to-metrolink-is-dropped-2/",
+            "title": "TII to buy Dartmouth Square objectors' houses as challenge to MetroLink is dropped",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.328, "lon": -6.262, "zoom": 14, "focusWaypointId": "wp-charlemont" }
+      },
+      {
+        "id": "milestone-2026-first-tenders",
+        "date": "2026-02-04",
+        "title": "First MetroLink construction phases go to tender",
+        "summary": "On 4 February 2026 TII announced the first MetroLink procurement packages had gone to tender — characterised by Minister O'Brien as a 'pivotal milestone' moving the project from planning into delivery. The procurement schedule envisages early-works contracts in late 2026/2027, with main civils contract award subject to final Cabinet approval and completion of the design competition.",
+        "kind": "announcement",
+        "actors": [{ "kind": "body", "id": "tii" }],
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/dublin/2026/0204/1556766-metrolink-tender/",
+            "title": "'Pivotal milestone' — First MetroLink phases go to tender",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.4, "lon": -6.26, "zoom": 10 }
+      },
+      {
+        "id": "milestone-2026-spending-360m",
+        "date": "2026-04-18",
+        "title": "Pre-construction spend on MetroLink passes €360m",
+        "summary": "Department of Transport figures published in April 2026 showed cumulative spend on MetroLink had topped €360m before construction had begun — covering planning, design, statutory consenting, oral hearing, and associated TII overhead from 2018 onwards. The figure is the running fiscal accountability marker against which any final cost overrun is measured.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/transport/2026/04/18/metrolink-spending-tops-360m-before-construction-begins-department-figures-show/",
+            "title": "MetroLink spending tops €360m before construction begins",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.4, "lon": -6.26, "zoom": 9 }
+      }
+    ],
+    "alignments": [
+      {
+        "id": "alignment-2025-railway-order",
+        "label": "2025 Railway-Order-approved MetroLink alignment (Estuary–Charlemont)",
+        "variant": "current",
+        "totalLengthKm": 18.8,
+        "waypoints": [
+          { "id": "wp-estuary", "name": "Estuary", "kind": "terminus", "lat": 53.4922, "lon": -6.2192, "served": true, "note": "Northern terminus, north of Swords; surface station with park-and-ride." },
+          { "id": "wp-seatown", "name": "Seatown", "kind": "station", "lat": 53.4789, "lon": -6.2202, "served": true, "note": "Surface station serving northern Swords." },
+          { "id": "wp-swords-central", "name": "Swords Central", "kind": "station", "lat": 53.4597, "lon": -6.2178, "served": true, "note": "Central Swords station serving Swords town centre." },
+          { "id": "wp-fosterstown", "name": "Fosterstown", "kind": "station", "lat": 53.4444, "lon": -6.2186, "served": true, "note": "South Swords; surface station." },
+          { "id": "wp-dublin-airport", "name": "Dublin Airport", "kind": "station", "lat": 53.4264, "lon": -6.2499, "served": true, "note": "Underground station between T1 and T2; the project's principal demand anchor." },
+          { "id": "wp-dardistown", "name": "Dardistown", "kind": "station", "lat": 53.4119, "lon": -6.2389, "served": true, "note": "Surface station serving northern industrial estates." },
+          { "id": "wp-northwood", "name": "Northwood", "kind": "station", "lat": 53.4019, "lon": -6.2369, "served": true, "note": "Transition point from surface to deep-bore tunnel southwards." },
+          { "id": "wp-ballymun", "name": "Ballymun", "kind": "station", "lat": 53.3914, "lon": -6.2647, "served": true, "note": "Underground station serving Ballymun." },
+          { "id": "wp-collins-avenue", "name": "Collins Avenue", "kind": "station", "lat": 53.3819, "lon": -6.2603, "served": true, "note": "Underground station serving DCU and the wider Whitehall area." },
+          { "id": "wp-griffith-park", "name": "Griffith Park", "kind": "station", "lat": 53.3717, "lon": -6.2664, "served": true, "note": "Underground station near the River Tolka." },
+          { "id": "wp-glasnevin", "name": "Glasnevin", "kind": "station", "lat": 53.3625, "lon": -6.2719, "served": true, "note": "Underground interchange with Maynooth and Kildare commuter rail at the new Whitworth/Glasnevin heavy-rail station. Built on the Des Kelly Interiors / Brian Boru pub site." },
+          { "id": "wp-mater", "name": "Mater", "kind": "station", "lat": 53.3589, "lon": -6.2664, "served": true, "note": "Underground station beneath Four Masters Park between Berkeley Road and Eccles Street, serving Mater Misericordiae University Hospital." },
+          { "id": "wp-oconnell-street", "name": "O'Connell Street", "kind": "station", "lat": 53.3503, "lon": -6.2603, "served": true, "note": "Underground station with interchange to Luas Red Line at Abbey Street." },
+          { "id": "wp-tara-street", "name": "Tara Street", "kind": "station", "lat": 53.3458, "lon": -6.2528, "served": true, "note": "Underground station with interchange to DART/commuter rail at Tara Street heavy-rail station." },
+          { "id": "wp-st-stephens-green", "name": "St Stephen's Green", "kind": "station", "lat": 53.3389, "lon": -6.2611, "served": true, "note": "Underground station with interchange to Luas Green Line." },
+          { "id": "wp-charlemont", "name": "Charlemont", "kind": "terminus", "lat": 53.3289, "lon": -6.2625, "served": true, "note": "Southern terminus; underground; interchange with Luas Green Line at Charlemont. Focus of Ranelagh/Dartmouth Square objections and the November 2025 judicial review." }
+        ],
+        "sources": [
+          {
+            "url": "https://www.metrolink.ie/en/route/route-description",
+            "title": "MetroLink Route Description",
+            "publisher": "Transport Infrastructure Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.metrolinkro.ie/",
+            "title": "MetroLink Railway Order documents portal",
+            "publisher": "Transport Infrastructure Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/MetroLink_(Dublin)",
+            "title": "MetroLink (Dublin) — Wikipedia",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      },
+      {
+        "id": "alignment-2011-metro-north",
+        "label": "Metro North 2011 (Belinstown–St Stephen's Green; approved then shelved)",
+        "variant": "abandoned",
+        "totalLengthKm": 16.5,
+        "waypoints": [
+          { "id": "wph-belinstown", "name": "Belinstown", "kind": "terminus", "lat": 53.5050, "lon": -6.2200, "served": true, "note": "Northern terminus of the 2011-approved Metro North, further north than MetroLink's Estuary." },
+          { "id": "wph-swords", "name": "Swords (2011)", "kind": "station", "lat": 53.4597, "lon": -6.2178, "served": true },
+          { "id": "wph-airport", "name": "Dublin Airport (2011)", "kind": "station", "lat": 53.4264, "lon": -6.2499, "served": true },
+          { "id": "wph-ballymun", "name": "Ballymun (2011)", "kind": "station", "lat": 53.3914, "lon": -6.2647, "served": true },
+          { "id": "wph-mater", "name": "Mater (2011)", "kind": "station", "lat": 53.3589, "lon": -6.2664, "served": true },
+          { "id": "wph-oconnell", "name": "O'Connell (2011)", "kind": "station", "lat": 53.3503, "lon": -6.2603, "served": true },
+          { "id": "wph-stephens-green", "name": "St Stephen's Green (2011)", "kind": "terminus", "lat": 53.3389, "lon": -6.2611, "served": true, "note": "Southern terminus of the 2011 alignment; MetroLink extends a further station to Charlemont." }
+        ],
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/MetroLink_(Dublin)",
+            "title": "MetroLink (Dublin) — Wikipedia",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          },
+          {
+            "url": "https://www.railway-technology.com/projects/dublin-metro/",
+            "title": "Dublin Metro North and Metro West",
+            "publisher": "Railway Technology",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "impacts": [
+      {
+        "id": "impact-modal-shift",
+        "category": "transport-modal",
+        "severity": "major",
+        "title": "Step-change in north Dublin and airport public transport capacity",
+        "description": "MetroLink is forecast to carry up to 53 million passengers per year at opening, with peak-direction capacity of around 20,000 passengers per hour — replacing diffuse bus capacity into Dublin Airport and along the Swords/Ballymun corridor. The line provides Dublin Airport's first rail link and a heavy-rail interchange at Glasnevin/Whitworth onto the Maynooth and Kildare commuter lines.",
+        "mitigation": "N/A — the modal-shift effect is the project's primary stated benefit.",
+        "assessmentPublished": true,
+        "sources": [
+          {
+            "url": "https://www.metrolink.ie/en/about/faqs",
+            "title": "MetroLink FAQs (capacity and forecast demand)",
+            "publisher": "Transport Infrastructure Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/brainstorm/2025/1002/1528006-metrolink-north-county-dublin-benefits-costs-analysis-brian-caulfield/",
+            "title": "Why Metrolink is a much needed connection for north Co Dublin",
+            "publisher": "RTÉ Brainstorm (Prof Brian Caulfield, TCD)",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-fiscal-overrun",
+        "category": "fiscal",
+        "severity": "severe",
+        "title": "Cost envelope ranging from €9.5 bn central to €23.39 bn P95 worst case",
+        "description": "The 2022 preliminary business case priced MetroLink at €9.5 bn central (range €7.16–€12.25 bn, 2021 prices). A 2025 Department of Public Expenditure brief to Minister O'Brien gave a P95 (95th-percentile worst case) figure of €23.39 bn, derived from construction-cost inflation of approximately 30% since 2021 plus contingency loading. Pre-construction spend has already passed €360m as of April 2026. The Oireachtas Public Accounts Committee issued a public marker in July 2023 warning the cost must not exceed €9.5 bn. The fiscal-overrun risk is the principal accountability concern for this project.",
+        "mitigation": "Cabinet approval gating, NDP Review allocation of €2 bn from Infrastructure, Climate and Nature Fund, PAC oversight, P50/P95 cost-band reporting.",
+        "assessmentPublished": true,
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/press-centre/press-releases/20230704-committee-of-public-accounts-pac-warns-cost-of-planned-dublin-metrolink-project-must-not-exceed-9-5bn/",
+            "title": "PAC warns cost of planned Dublin Metrolink project must not exceed €9.5bn",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/transport/2025/03/10/cost-of-long-delayed-metrolink-project-could-rise-to-more-than-23bn-minister-told/",
+            "title": "Cost of long-delayed Metrolink project could rise to more than €23bn, Minister told",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishtimes.com/transport/2026/04/18/metrolink-spending-tops-360m-before-construction-begins-department-figures-show/",
+            "title": "MetroLink spending tops €360m before construction begins",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-displacement-charlemont",
+        "category": "displacement",
+        "severity": "major",
+        "title": "Displacement and acquisition at Charlemont southern terminus and Glasnevin station box",
+        "description": "The Charlemont terminus and Glasnevin station box are the principal residential and commercial-displacement footprints on the line. At Charlemont/Dartmouth Square, TII reached compulsory-purchase/buy-out agreements with objectors in December 2025 to remove the principal judicial review obstacle. At Glasnevin, the station box footprint occupies the Des Kelly Interiors site and the Brian Boru pub (named in James Joyce's Ulysses), with hedgerow clearance affecting the gardens of Coke Ovens Cottages.",
+        "mitigation": "Compulsory purchase under the Railway Order; case-by-case settlement (Dartmouth Square buy-out, December 2025); heritage assessment conditions imposed by An Coimisiún Pleanála as part of the Railway Order grant.",
+        "assessmentPublished": true,
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/ireland/dublin/2025/12/23/tii-to-buy-dartmouth-square-objectors-houses-as-challenge-to-metrolink-is-dropped-2/",
+            "title": "TII to buy Dartmouth Square objectors' houses as challenge to MetroLink is dropped",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishtimes.com/transport/2024/02/17/the-10-places-in-dublin-where-metrolink-will-cause-the-most-disruption-and-destruction/",
+            "title": "Ten places in Dublin where MetroLink will mean the most disruption and destruction",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-community-mater-park",
+        "category": "community",
+        "severity": "moderate",
+        "title": "Construction impact on Four Masters Park (Mater Hospital station)",
+        "description": "The Mater MetroLink station box is sited beneath Four Masters Park between Berkeley Road and Eccles Street, on land owned by the Mater Misericordiae University Hospital. In its submission to the 2024 oral hearing the Mater raised 'profound adverse impacts' on Four Masters Park from the scale of clearance and excavation works and from extended construction-period presence inside the park, including for symbolic and historical hospital occasions.",
+        "affectedAssets": [
+          {
+            "id": "asset-four-masters-park",
+            "kind": "other",
+            "name": "Four Masters Park, Berkeley Road / Eccles Street",
+            "designatedBy": "Dublin City Council (public park); Mater Misericordiae University Hospital (freehold)",
+            "lat": 53.3589,
+            "lon": -6.2664,
+            "sources": [
+              {
+                "url": "https://www.irishtimes.com/transport/2024/04/02/six-weeks-of-metrolink-hearings-a-vital-step-in-a-long-process-to-bring-metro-to-dublin/",
+                "title": "Six weeks of MetroLink hearings: a vital step",
+                "publisher": "Irish Times",
+                "retrievedAt": "2026-05-24",
+                "confidence": "medium"
+              }
+            ]
+          }
+        ],
+        "mitigation": "Park-reinstatement plan committed in the Railway Order conditions; expert assessment panel for protected structures and heritage features.",
+        "assessmentPublished": true,
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/transport/2024/02/17/the-10-places-in-dublin-where-metrolink-will-cause-the-most-disruption-and-destruction/",
+            "title": "Ten places in Dublin where MetroLink will mean the most disruption and destruction",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-biodiversity-tolka",
+        "category": "biodiversity",
+        "severity": "moderate",
+        "title": "River Tolka crossing and Glasnevin biodiversity footprint",
+        "description": "The MetroLink tunnel and Griffith Park / Glasnevin station boxes cross the River Tolka corridor. Construction requires hedgerow clearance and works affecting riparian habitat used by otter, kingfisher and salmonid species. Environmental groups argued during the oral hearing that the EIA inadequately addressed cumulative contamination effects (PFAS) and groundwater impacts; the Ranelagh residents' November 2025 judicial review explicitly alleged the EIA was unlawful — that challenge was withdrawn after the Dartmouth Square buy-out in December 2025 but the underlying biodiversity concerns remain on the record.",
+        "mitigation": "Environmental management plan, aquatic and fisheries assessment reports submitted with the Railway Order; riparian buffer reinstatement conditions imposed by An Coimisiún Pleanála.",
+        "assessmentPublished": true,
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/news/environment/metrolink-plan-the-whole-environment-is-going-to-be-completely-destroyed-1.3980965",
+            "title": "MetroLink plan: 'The whole environment is going to be completely destroyed'",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://irishcycle.com/2025/11/25/judicial-review-papers-against-metrolink-filed-by-residents-of-dartmouth-square/",
+            "title": "Judicial review papers against MetroLink filed by residents of Dartmouth Square",
+            "publisher": "IrishCycle.com",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-eia-directive",
+        "source": "eu-directive",
+        "instrument": "EIA Directive 2011/92/EU as amended by 2014/52/EU",
+        "obligation": "Member States must ensure that, before development consent is given, projects likely to have significant effects on the environment by virtue of, inter alia, their nature, size or location are made subject to a requirement for development consent and an assessment with regard to their effects on the environment. Annex I projects (which include 'lines for long-distance railway traffic' and metro systems above a threshold) must always be subject to an EIA.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32011L0092",
+        "consequenceIfBreached": "Project consent (Railway Order) can be quashed by judicial review; CJEU infringement proceedings against Ireland. The Ranelagh residents' November 2025 judicial review explicitly alleged EIA inadequacy as its principal ground.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32011L0092",
+            "title": "Directive 2011/92/EU on the assessment of the effects of certain public and private projects on the environment",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/ireland/2025/11/25/dublins-metrolink-to-face-legal-challenge-from-ranelagh-residents/",
+            "title": "MetroLink facing 'inevitable delay' following legal challenge from Ranelagh residents",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "obligation-habitats-art-6",
+        "source": "eu-directive",
+        "instrument": "Habitats Directive 92/43/EEC, Articles 6(3) and 6(4)",
+        "obligation": "Any plan or project not directly connected with the management of a Natura 2000 site, but likely to have a significant effect on it, must be subject to an 'appropriate assessment' of its implications for the site's conservation objectives. The MetroLink corridor passes near multiple Natura 2000 sites including the South Dublin Bay and River Tolka Estuary SPA and SAC; an Appropriate Assessment was carried out as part of the Railway Order application.",
+        "url": "https://environment.ec.europa.eu/topics/nature-and-biodiversity/habitats-directive_en",
+        "consequenceIfBreached": "Railway Order may be quashed on judicial review; CJEU infringement proceedings; pattern of multi-year delay as seen in N6 Galway Ring Road.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A31992L0043",
+            "title": "Council Directive 92/43/EEC on the conservation of natural habitats and of wild fauna and flora",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-public-spending-code",
+        "source": "irish-statute",
+        "instrument": "Public Spending Code / Infrastructure Guidelines (DPER)",
+        "obligation": "All public capital projects above the major-project threshold must complete a Strategic Assessment Report, Preliminary Business Case, Detailed Project Brief, Cost-Benefit Analysis and Final Business Case, with Government approval gates at decision points. The Code requires P50/P95 cost-band reporting and re-baselining when scope or unit-rate changes are material.",
+        "url": "https://www.gov.ie/en/publication/public-spending-code/",
+        "consequenceIfBreached": "Loss of Cabinet approval; project funding may be withheld; PAC scrutiny and Comptroller and Auditor General review. The PAC's July 2023 €9.5 bn cost-ceiling statement is the explicit live oversight marker on this project.",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/public-spending-code/",
+            "title": "Public Spending Code",
+            "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/press-centre/press-releases/20230704-committee-of-public-accounts-pac-warns-cost-of-planned-dublin-metrolink-project-must-not-exceed-9-5bn/",
+            "title": "PAC warns cost of planned Dublin Metrolink project must not exceed €9.5bn",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-planning-act-2000",
+        "source": "irish-statute",
+        "instrument": "Planning and Development Act 2000 (as amended) and Transport (Railway Infrastructure) Act 2001",
+        "obligation": "A new railway must obtain a Railway Order from An Coimisiún Pleanála (formerly An Bord Pleanála) under the Transport (Railway Infrastructure) Act 2001 as amended. The Railway Order is the statutory consent for construction, operation, and ancillary works including compulsory acquisition of land; it must be informed by EIA and, where applicable, Appropriate Assessment under the Habitats Directive.",
+        "url": "https://www.irishstatutebook.ie/eli/2001/act/55/",
+        "consequenceIfBreached": "Without a Railway Order, no construction works may lawfully commence; judicial review of the Railway Order can quash it on procedural, substantive or environmental grounds.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2001/act/55/",
+            "title": "Transport (Railway Infrastructure) Act 2001",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.williamfry.com/knowledge/major-milestone-for-metro-as-railway-order-granted/",
+            "title": "Major Milestone for Metro as Railway Order Granted",
+            "publisher": "William Fry (legal commentary)",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-charlemont-dartmouth-2025",
+        "raisedBy": "Ranelagh / Dartmouth Square residents (incl. a Trinity College Dublin professor)",
+        "raisedAt": "2025-11-25",
+        "forum": "litigation",
+        "summary": "A group of residents living near the Charlemont southern terminus filed judicial review proceedings against the An Coimisiún Pleanála Railway Order decision on 25 November 2025. Core grounds: (i) failure to carry out a lawful Environmental Impact Assessment; (ii) inadequate assessment of construction impacts on protected structures and listed Georgian terraces around Dartmouth Square; (iii) questioned whether the Charlemont terminus is justified given existing Luas Green Line service from St Stephen's Green to Charlemont. TII reached a property buy-out agreement with the principal objectors on 23 December 2025 and the JR was withdrawn.",
+        "sources": [
+          {
+            "url": "https://irishcycle.com/2025/11/25/judicial-review-papers-against-metrolink-filed-by-residents-of-dartmouth-square/",
+            "title": "Judicial review papers against MetroLink filed by residents of Dartmouth Square",
+            "publisher": "IrishCycle.com",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.trinitynews.ie/2025/11/inevitable-delay-to-metrolink-after-objection-to-charlemont-hub/",
+            "title": "Trinity professor among those mounting legal challenges to oppose Metrolink",
+            "publisher": "Trinity News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishtimes.com/ireland/dublin/2025/12/23/tii-to-buy-dartmouth-square-objectors-houses-as-challenge-to-metrolink-is-dropped-2/",
+            "title": "TII to buy Dartmouth Square objectors' houses as challenge to MetroLink is dropped",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-mater-2024",
+        "raisedBy": "Mater Misericordiae University Hospital",
+        "raisedAt": "2024-03",
+        "forum": "public-consultation",
+        "summary": "In its submission to the 2024 An Bord Pleanála oral hearing, the Mater Hospital — which owns the Four Masters Park site under which the Mater station box would be constructed — argued there was 'little or no recognition in the application documentation as to the historical import of this park' or of its periodic use for the benefit of the hospital and its patients. It identified 'profound adverse impacts' from the scale of clearance and excavation works and required construction presence within the park for prolonged periods. The Mater also raised concerns about vibration, ventilation-shaft siting and emergency-vehicle access to the hospital during construction.",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/transport/2024/02/17/the-10-places-in-dublin-where-metrolink-will-cause-the-most-disruption-and-destruction/",
+            "title": "Ten places in Dublin where MetroLink will mean the most disruption and destruction",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.thejournal.ie/mater-metrolink-metro-north-nta-dublin-4585274-Apr2019/",
+            "title": "NTA defends new MetroLink stop despite €12 million spend on nearby underground station site",
+            "publisher": "TheJournal.ie",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-glasnevin-residents-2024",
+        "raisedBy": "Glasnevin residents and the Shandon Residents' Association",
+        "raisedAt": "2024-03-13",
+        "forum": "public-consultation",
+        "summary": "Glasnevin residents and the Shandon Residents' Association made submissions to the An Bord Pleanála oral hearing in March 2024 objecting to the scale and duration of construction works around the Glasnevin station box. Concerns included: loss of hedgerow and impact on the gardens of the Coke Ovens Cottages; the demolition of the Brian Boru pub (referenced in James Joyce's Ulysses) and the Des Kelly Interiors site; the absence of detailed mitigation for tunnelling under residential terraces; and inadequate compensation/buy-out provisions for properties along the corridor. Homeowners further accused the project team in February 2024 of being 'economical with the truth' about tunnelling effects.",
+        "sources": [
+          {
+            "url": "https://www.pleanala.ie/publicaccess/Case%20Documentation/314724/Oral%20Hearing%20Documents%20(19th%20February%20-%2028th%20March%202024)/Day%2015%20-%2013th%20March%202024/No.19%20-%20Shandon%20Residents%20Association%20-%20An%20Bord%20Pleanala%20Oral%20Hearing%20Metrolink.pdf",
+            "title": "Shandon Residents Association — An Bord Pleanála Oral Hearing MetroLink (Day 15)",
+            "publisher": "An Bord Pleanála",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/ireland/dublin/2024/02/27/homeowners-accuse-metrolink-body-of-being-economical-with-the-truth-about-effects-of-tunnelling/",
+            "title": "Homeowners accuse Metrolink body of being 'economical with the truth' about effects of tunnelling",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://dublinpeople.com/news/northsidewest/articles/2024/03/06/glasnevin-metrolink-works/",
+            "title": "Glasnevin residents concerned about Metrolink works",
+            "publisher": "Dublin People",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      },
+      {
+        "id": "objection-pac-cost-2023",
+        "raisedBy": "Oireachtas Joint Committee of Public Accounts",
+        "raisedAt": "2023-07-04",
+        "forum": "oireachtas-statement",
+        "summary": "The Public Accounts Committee issued a press statement on 4 July 2023 warning that MetroLink's cost must not exceed the €9.5 bn central estimate. The statement reflected committee concern at briefing material indicating P95 cost estimates significantly above the central figure, and was the first formal parliamentary marker that fiscal-overrun risk was on the political agenda. This is a procedural/fiscal objection rather than an environmental one.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/press-centre/press-releases/20230704-committee-of-public-accounts-pac-warns-cost-of-planned-dublin-metrolink-project-must-not-exceed-9-5bn/",
+            "title": "Committee of Public Accounts (PAC) warns cost of planned Dublin Metrolink project must not exceed €9.5bn",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-edinburgh-trams",
+        "name": "Edinburgh Trams (Phase 1a)",
+        "delayYears": 5,
+        "costOverrunEuros": 525000000,
+        "note": "Originally priced at £375m for ~20 miles, the scheme was cut back to 8.5 miles and delivered at £835m — opening on 31 May 2014, five years late. The 2023 Hardie Inquiry put the true cost above £1 bn (roughly €1.17 bn at then-rates). Failure modes were design-immaturity at award, undocumented utilities, and management dysfunction across multiple arms-length council bodies — comparable risk vectors to MetroLink's tunnel-and-station-box phase. Cost-overrun figure shown is the difference between Hardie's £1 bn final cost and the £545m initial estimate, converted at ~1.17 EUR/GBP (~€525m).",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Edinburgh_Trams",
+            "title": "Edinburgh Trams — Wikipedia",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          },
+          {
+            "url": "https://www.constructionnews.co.uk/civils/edinburgh-trams-late-and-overbudget-due-to-avoidable-failures-21-09-2023/",
+            "title": "Edinburgh trams late and overbudget due to 'avoidable failures'",
+            "publisher": "Construction News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Edinburgh_Tram_Inquiry",
+            "title": "Edinburgh Tram Inquiry — Wikipedia",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      },
+      {
+        "id": "comparable-crossrail",
+        "name": "Crossrail / Elizabeth Line, London",
+        "delayYears": 4,
+        "costOverrunEuros": 4000000000,
+        "note": "Approved in late 2007 at £15.9 bn, expected to open December 2018. Delivered in stages from May 2022 with full through-running in 2023 — roughly 4 years late. Final cost approximately £18.9 bn (~£3.3 bn / ~€4 bn over the 2007 baseline, including a Covid-era top-up of up to £1.1 bn). The UK National Audit Office and Public Accounts Committee findings centred on systems-integration underestimation by the Crossrail Ltd board — directly analogous to the systems-integration phase MetroLink will enter post-Railway Order.",
+        "sources": [
+          {
+            "url": "https://committees.parliament.uk/work/4006/crossrail-inquiry/news/98461/taxpayers-let-down-by-delay-and-climbing-costs-of-crossrail/",
+            "title": "Taxpayers let down by delay and climbing costs of Crossrail",
+            "publisher": "UK Parliament (Public Accounts Committee)",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.railway-technology.com/features/timeline-crossrail-delays/",
+            "title": "A timeline of Crossrail delays",
+            "publisher": "Railway Technology",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "cost": {
+      "centralEuros": 9500000000,
+      "lowEuros": 7160000000,
+      "highEuros": 23390000000,
+      "priceBaseYear": 2021,
+      "sources": [
+        {
+          "url": "https://www.oireachtas.ie/en/press-centre/press-releases/20230704-committee-of-public-accounts-pac-warns-cost-of-planned-dublin-metrolink-project-must-not-exceed-9-5bn/",
+          "title": "PAC warns cost of planned Dublin Metrolink project must not exceed €9.5bn",
+          "publisher": "Houses of the Oireachtas",
+          "retrievedAt": "2026-05-24",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.irishtimes.com/transport/2025/03/10/cost-of-long-delayed-metrolink-project-could-rise-to-more-than-23bn-minister-told/",
+          "title": "Cost of long-delayed Metrolink project could rise to more than €23bn, Minister told",
+          "publisher": "Irish Times",
+          "retrievedAt": "2026-05-24",
+          "confidence": "medium"
+        },
+        {
+          "url": "https://www.thejournal.ie/how-much-will-metrolink-cost-factcheck-23-billion-euro-6655017-Mar2025/",
+          "title": "FactCheck: Will the MetroLink cost more than €23 billion?",
+          "publisher": "TheJournal.ie",
+          "retrievedAt": "2026-05-24",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "schedule": {
+      "projectedOpeningYear": 2035,
+      "delayRiskYearsLow": 2,
+      "delayRiskYearsHigh": 8,
+      "delayRationale": "Sponsor (TII) targets opening in the early-to-mid 2030s assuming early-works contracts award in 2026/2027 and main civils thereafter. Delay risk is bounded on the low end by analogous Crossrail systems-integration overruns (approx. 4 years) and on the high end by Edinburgh Trams' 5-year delay plus the residual Irish judicial-review pattern (e.g. N6 Galway Ring Road, ~15 years from initial CJEU finding to final approval). Settlement of the Dartmouth Square JR in December 2025 removes the most acute litigation risk but does not foreclose objections from other affected communities along the 18.8 km corridor.",
+      "sources": [
+        {
+          "url": "https://www.irishtimes.com/transport/2025/09/29/planned-dublin-metro-linking-city-centre-with-airport-and-swords-could-open-in-stages/",
+          "title": "Planned Dublin Metro linking city centre with airport and Swords could open in stages",
+          "publisher": "Irish Times",
+          "retrievedAt": "2026-05-24",
+          "confidence": "medium"
+        },
+        {
+          "url": "https://www.rte.ie/news/dublin/2026/0204/1556766-metrolink-tender/",
+          "title": "'Pivotal milestone' — First MetroLink phases go to tender",
+          "publisher": "RTÉ News",
+          "retrievedAt": "2026-05-24",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.metrolink.ie/",
+        "title": "MetroLink — official project website",
+        "publisher": "Transport Infrastructure Ireland",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.metrolinkro.ie/",
+        "title": "MetroLink Railway Order documents portal",
+        "publisher": "Transport Infrastructure Ireland",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/department-of-transport/press-releases/transport-minister-and-government-agencies-welcome-metrolink-railway-order/",
+        "title": "Transport Minister and government agencies welcome MetroLink Railway Order",
+        "publisher": "Department of Transport",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.nationaltransport.ie/news/details-of-metrolink-emerging-preferred-route-announced/",
+        "title": "Details of MetroLink emerging preferred route announced (2018)",
+        "publisher": "National Transport Authority",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.oireachtas.ie/en/press-centre/press-releases/20230704-committee-of-public-accounts-pac-warns-cost-of-planned-dublin-metrolink-project-must-not-exceed-9-5bn/",
+        "title": "PAC warns cost of planned Dublin Metrolink project must not exceed €9.5bn",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/MetroLink_(Dublin)",
+        "title": "MetroLink (Dublin) — Wikipedia",
+        "publisher": "Wikipedia",
+        "retrievedAt": "2026-05-24",
+        "confidence": "low"
+      }
+    ],
+    "asOf": "2026-05-24",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}
