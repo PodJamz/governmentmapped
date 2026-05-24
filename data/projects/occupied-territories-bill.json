@@ -452,6 +452,91 @@
         "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
       },
       {
+        "id": "milestone-2024-05-connolly-dual-use-pq",
+        "date": "2024-05-23",
+        "title": "Catherine Connolly PQ surfaces €52m of post-7 October dual-use exports to Israel",
+        "summary": "In a written reply on 23 May 2024 to a parliamentary question by Independent TD Catherine Connolly (Galway West), Minister of State for Trade Promotion Dara Calleary disclosed that the value of dual-use export licences issued by the Department of Enterprise to Israel in the seven months from 7 October 2023 totalled €52 million, dominated by ICT hardware and software (networking, data storage, cybersecurity, encryption-bearing products). The figure was subsequently set in context by the DETE 2023 annual report (32 licences, €70.4m total to Israel) and is cited by bill proponents alongside the ICJ Advisory Opinion as direct factual basis for commencing the OTB and/or restricting export licensing under the Article 36 TFEU public-morality exception.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "catherine-connolly" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-05-23/56/",
+            "title": "Export Controls — Written Answer 23 May 2024 (Dara Calleary to Catherine Connolly)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishexaminer.com/business/economy/arid-41404601.html",
+            "title": "Ireland issued 14 more licences for military exports to Israel since October 7 attacks",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 17 }
+      },
+      {
+        "id": "milestone-2024-08-defence-forces-israel-ban",
+        "date": "2024-08-30",
+        "title": "Tánaiste Micheál Martin halts Defence Forces procurement from Israeli vendors",
+        "summary": "Tánaiste and Minister for Defence Micheál Martin announced on 29–30 August 2024 that no new contracts would be awarded by the Department of Defence to Israeli arms vendors and instructed officials to review existing procurement packages. The decision was framed by the Minister with reference to the ICJ Advisory Opinion of 19 July 2024 (\"it is not appropriate that Ireland should procure military equipment or material from Israel\"). The decision applies to direct Defence Forces procurement and includes a then-pending ~€600,000 drone contract; it does not extend to An Garda Síochána (whose Cellebrite licensing continued) and the Department of Defence subsequently confirmed that Elbit-manufactured sub-components within Airbus-supplied H145M helicopters (Helionix avionics) and Airbus CASA C-295 maritime patrol aircraft (Israeli-manufactured radar) remain part of contracted Irish platforms.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "micheal-martin" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/politics/2024/08/30/ireland-will-cease-purchases-of-israeli-military-equipment-says-tanaiste/",
+            "title": "Ireland will cease purchases of Israeli military equipment, says Tánaiste",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.thejournal.ie/new-helicopters-will-have-israeli-tech-despite-govt-aim-to-avoid-kit-from-the-country-6601446-Jan2025/",
+            "title": "New helicopters will have Israeli tech despite Govt aim to avoid kit from the country",
+            "publisher": "The Journal",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3398, "lon": -6.2575, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2025-03-cellebrite-commissioner",
+        "date": "2025-03-07",
+        "title": "Garda Commissioner Drew Harris defends Cellebrite use; opposition calls for cessation",
+        "summary": "Garda Commissioner Drew Harris stated publicly on 7 March 2025 that An Garda Síochána would be \"very reluctant\" to discontinue use of Israeli-origin digital-forensics tooling supplied by Cellebrite (used among other cases in the 2023 Anna Mooney murder investigation). FOI-derived figures reported by the Irish Times put Garda spend on Cellebrite at approximately €500,000 in 2024; the technology has been in use by the force since at least 2015. Sinn Féin justice spokesman Matt Carthy and Social Democrats justice spokesman Gary Gannon called for replacement with non-Israeli vendors. Minister for Justice Jim O'Callaghan asked the Commissioner to examine alternatives but stated the procurement decision was a matter for An Garda Síochána; the August 2024 Defence Forces cessation does not extend to AGS.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/crime-law/courts/2025/03/07/garda-chief-very-reluctant-to-stop-force-using-israeli-made-cellebrite-tech/",
+            "title": "Garda chief 'very reluctant' to stop force using Israeli-made Cellebrite tech",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishtimes.com/crime-law/2025/03/04/opposition-calls-for-gardai-to-stop-buying-israeli-made-decryption-technology/",
+            "title": "Opposition calls for gardaí to stop buying Israeli-made decryption technology",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2025/0307/1500788-legislation-gardai/",
+            "title": "Minister to introduce new legislation to free up gardaí",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3387, "lon": -6.2729, "zoom": 16 }
+      },
+      {
         "id": "milestone-2026-current-status",
         "date": "2026-05",
         "title": "Current status — original Bill remains stalled at Committee Stage",
@@ -1048,6 +1133,257 @@
             "url": "https://www.ohchr.org/en/hr-bodies/hrc/regular-sessions/session43/list-reports",
             "title": "UN Human Rights Council database of business enterprises (A/HRC/43/71)",
             "publisher": "UN Office of the High Commissioner for Human Rights",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "trade-ireland-israel-goods-imports-2024",
+        "name": "Ireland–Israel goods imports 2024 — CSO External Trade",
+        "kind": "trade-relationship",
+        "description": "Per CSO External Trade provisional estimates cited by the Minister for Enterprise, Tourism and Employment Peter Burke in reply to PQ 17 of 19 June 2025 (Donna McGettigan TD, Sinn Féin), Ireland imported approximately €3.8 billion of goods from Israel in 2024 (Irish Times reporting on the same CSO release gives €3.83bn). Over 95% of the value (€3.65bn) fell under SITC division \"Electrical Machinery, Apparatus and Appliances\" — concentrated in HS-8542 electronic integrated circuits and microassemblies, consistent with intra-firm flows between Intel Leixlip and Intel's Kiryat Gat fabrication site. CSO does not publish a sub-national or settlement-origin breakdown of imports from Israel; this is a documented data gap repeatedly flagged in OTB-related pre-legislative scrutiny submissions.",
+        "valueEuros": 3830000000,
+        "valueAsOfYear": 2024,
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2025-06-19/17/",
+            "title": "Trade Data — Written Answer, 19 June 2025 (Peter Burke, Minister for Enterprise, Tourism and Employment, to Donna McGettigan TD)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.cso.ie/en/statistics/externaltrade/goodsexportsandimports/",
+            "title": "CSO Goods Exports and Imports — partner country tables",
+            "publisher": "Central Statistics Office",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/business/economy/2025/06/08/despite-the-politics-ireland-is-israels-second-biggest-export-market-for-goods/",
+            "title": "Despite the politics, Ireland is Israel's second-biggest export market for goods",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "trade-ireland-israel-goods-exports-2024",
+        "name": "Ireland–Israel goods exports 2024 — CSO External Trade",
+        "kind": "trade-relationship",
+        "description": "Ireland's merchandise goods exports to Israel in 2024 were valued at approximately €2.89 billion per UN Comtrade data cited in PQ 17 of 19 June 2025 (Sinn Féin TD Donna McGettigan), making Ireland Israel's second-largest goods export destination globally after the United States and its largest in Europe (ahead of the Netherlands, Germany, the UK, Belgium and France). The Minister for Enterprise noted in his reply that figures derived from UN Comtrade and from CSO can diverge by methodology. Exports are dominated by pharmaceuticals and medical / scientific instruments. As with imports, no settlement-destination breakdown is published.",
+        "valueEuros": 2890000000,
+        "valueAsOfYear": 2024,
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2025-06-19/17/",
+            "title": "Trade Data — Written Answer, 19 June 2025",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/business/economy/2025/06/08/despite-the-politics-ireland-is-israels-second-biggest-export-market-for-goods/",
+            "title": "Despite the politics, Ireland is Israel's second-biggest export market for goods (CSO + UN Comtrade analysis)",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "dual-use-exports-ireland-israel-2023",
+        "name": "Dual-use export licences Ireland → Israel 2023 — DETE Annual Report",
+        "kind": "trade-relationship",
+        "description": "Per Annex II of the DETE \"Report under the Control of Exports Act 2008\" for 2023 (signed by Minister for Enterprise, Trade and Employment Peter Burke), 32 individual dual-use export licences were issued in respect of Israel in 2023 with a combined value of €70,376,677. The breakdown by Annex I category of EU Regulation 2021/821: Category 0 (Nuclear materials, facilities and equipment / specialist medicines as applied) 1 licence — €173,371; Category 2 (Materials processing) 4 licences — €30,187; Category 5 (Telecommunications and Information Security) 27 licences — €70,173,119. The Minister has stated in PQ replies (Dara Calleary, Minister of State, 23 May 2024) that the bulk of Cat 5 exports comprise \"mainstream business ICT products, both hardware and software — networking, data storage, cybersecurity\" containing strong encryption and therefore subject to controls. This case study records the regime as a \"trade-relationship\" tie because no more specific enum exists in the schema; the underlying activity is licensed export.",
+        "valueEuros": 70376677,
+        "valueAsOfYear": 2023,
+        "sources": [
+          {
+            "url": "https://enterprise.gov.ie/en/publications/publication-files/report-under-the-control-of-exports-act-2008-1-january-31-december-2023.pdf",
+            "title": "Report under the Control of Exports Act 2008 — 1 January to 31 December 2023 (Annex II, country breakdown)",
+            "publisher": "Department of Enterprise, Trade and Employment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-05-23/56/",
+            "title": "Export Controls — Written Answer 23 May 2024 (Dara Calleary, Minister of State, to Catherine Connolly TD)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/ireland/2024/05/28/sharp-increase-in-export-of-irish-goods-to-israel-that-could-be-used-for-military-purposes-report-shows/",
+            "title": "Sharp increase in export of Irish goods to Israel that could be used for military purposes",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "dual-use-exports-ireland-israel-2024",
+        "name": "Dual-use export licences Ireland → Israel 2024 — PQ-disclosed",
+        "kind": "trade-relationship",
+        "description": "Per the written reply of Minister of State Niamh Smyth on 20 February 2025 (PQ 9, 34th Dáil — Cathy Bennett TD, Sinn Féin; Catherine Connolly TD, Independent), 29 individual dual-use export licences were issued in respect of Israel in 2024 with a combined value of €64.27 million, broken down by quarter as: Q1 7 licences €1.18m; Q2 10 licences €20.59m; Q3 6 licences €8.57m; Q4 6 licences €33.93m. The Minister stated the items were mainstream business ICT products, both hardware and software — networking, data-storage and cyber-security. The DETE \"Control of Exports Annual Report 2024\" (published 2025) reports aggregate dual-use licence values but does not include a country-by-country annex in the same form as the 2023 report; the PQ disclosure is the primary source for the 2024 Israel-specific figure. Dual-use exports represented an outlier share of total Irish exports to Israel — Catherine Connolly cited a comparison of ~13% of bilateral exports versus an average of 0–1% across Ireland's other trading partners.",
+        "valueEuros": 64270000,
+        "valueAsOfYear": 2024,
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2025-02-20/9/",
+            "title": "Military Exports — Written Answer 20 February 2025 (Niamh Smyth, Minister of State)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/politics/2025/0220/1497931-ireland-exports-israel/",
+            "title": "Ireland exported €64m worth of dual-use products to Israel in 2024",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://enterprise.gov.ie/en/publications/publication-files/control-of-exports-annual-report-2024.pdf",
+            "title": "Control of Exports Annual Report 2024",
+            "publisher": "Department of Enterprise, Tourism and Employment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "contract-cellebrite-ags-2024",
+        "name": "Cellebrite digital-forensics licensing — An Garda Síochána (2024 spend)",
+        "kind": "procurement-contract",
+        "description": "An Garda Síochána paid approximately €500,000 to Cellebrite in 2024 for digital-forensics tooling used to extract data from seized phones and computers in criminal investigations (figure reported by the Irish Times in March 2025, derived from FOI request FOI/000439/2024). Cellebrite is headquartered in Petah Tikva, Israel and listed on Nasdaq; majority ownership has rested with Japanese conglomerate Sun Corporation since 2007. Garda Commissioner Drew Harris stated publicly on 7 March 2025 that the force would be \"very reluctant\" to discontinue use, citing the technology's role in (among others) the 2023 Anna Mooney murder investigation. Minister for Justice Jim O'Callaghan asked the Commissioner to examine whether equivalent capability could be sourced from non-Israeli vendors; the Government's August 2024 cessation of Israeli military procurement does not apply to An Garda Síochána. The Garda has used Cellebrite tooling since at least 2015; cumulative multi-year spend has not been published.",
+        "lat": 53.3387,
+        "lon": -6.2729,
+        "valueEuros": 500000,
+        "valueAsOfYear": 2024,
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/crime-law/2025/03/04/opposition-calls-for-gardai-to-stop-buying-israeli-made-decryption-technology/",
+            "title": "Opposition calls for gardaí to stop buying Israeli-made decryption technology",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishtimes.com/crime-law/courts/2025/03/07/garda-chief-very-reluctant-to-stop-force-using-israeli-made-cellebrite-tech/",
+            "title": "Garda chief 'very reluctant' to stop force using Israeli-made Cellebrite tech",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2024.html",
+            "title": "An Garda Síochána — Finance General FOI decision log 2024 (includes FOI/000439/2024 on Cellebrite)",
+            "publisher": "An Garda Síochána",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2025/0307/1500788-legislation-gardai/",
+            "title": "Minister to introduce new legislation to free up gardaí; comments on Cellebrite",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "contract-aeronautics-defence-forces",
+        "name": "Aeronautics Defence Industries — Defence Forces UAV / surveillance contracts (cumulative 2014–2023)",
+        "kind": "procurement-contract",
+        "description": "Defence Forces procurement data released to People Before Profit TD Paul Murphy under FOI / PQ and reported by the Irish Times on 22 February 2024 shows the Department of Defence paid at least €4,503,444 (ex-VAT) to Aeronautics Defence Industries Ltd (Yavne, Israel) between 2014 and 2023, principally for Orbiter unmanned aerial vehicles (UAVs) operated by the Defence Forces for reconnaissance, surveillance and artillery spotting. The reported figure captures payments above €20,000 only and excludes classified security expenses, so the true cumulative spend is likely higher. The procurement stream was effectively closed by Tánaiste and Minister for Defence Micheál Martin's August 2024 cessation of Israeli military procurement.",
+        "valueEuros": 4503444,
+        "valueAsOfYear": 2023,
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/politics/2024/02/22/ireland-spends-85m-on-israeli-surveillance-drones-and-military-equipment/",
+            "title": "Ireland spends €8.5m on Israeli surveillance drones and military equipment",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.ipsc.ie/noarmstrade",
+            "title": "End the Irish Arms Trade with Israel — campaign briefing collating PQ replies",
+            "publisher": "Ireland-Palestine Solidarity Campaign",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      },
+      {
+        "id": "contract-elbit-defence-forces",
+        "name": "Elbit Systems — Defence Forces contracts (cumulative 2014–2023)",
+        "kind": "procurement-contract",
+        "description": "Defence Forces procurement data released to People Before Profit TD Paul Murphy and reported by the Irish Times on 22 February 2024 shows the Department of Defence paid approximately €2.6 million to Elbit Systems Ltd (Haifa, Israel) over the decade to 2023, with more than €4 million in the five years to 2023 inclusive — covering advanced targeting equipment, ground radar, communications systems, maintenance and training. Elbit is the largest Israeli defence company and is repeatedly named in the Norwegian Government Pension Fund Global exclusion list and in pension-fund divestment decisions (KLP 2021) cited in the comparableProjects section. Direct Defence Forces procurement from Elbit was halted by the Tánaiste's August 2024 decision; however, Elbit-manufactured sub-components (notably the Helionix avionics suite co-developed with Airbus for the H145M helicopters on order for the Air Corps and Israeli-manufactured radar on the CASA C-295 maritime patrol aircraft contracted in December 2019) remain part of contracted Irish defence platforms — a fact confirmed to The Journal in January 2025 by a Department of Defence spokesperson.",
+        "valueEuros": 4000000,
+        "valueAsOfYear": 2023,
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/politics/2024/02/22/ireland-spends-85m-on-israeli-surveillance-drones-and-military-equipment/",
+            "title": "Ireland spends €8.5m on Israeli surveillance drones and military equipment",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.thejournal.ie/new-helicopters-will-have-israeli-tech-despite-govt-aim-to-avoid-kit-from-the-country-6601446-Jan2025/",
+            "title": "New helicopters will have Israeli tech despite Govt aim to avoid kit from the country (H145M Helionix; CASA-295 radar)",
+            "publisher": "The Journal",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "fdi-wix-dublin",
+        "name": "Wix.com — Dublin customer-support hub (IDA-supported Israeli FDI)",
+        "kind": "company-presence",
+        "description": "Wix.com Ltd (headquartered Tel Aviv) opened its Dublin customer-support centre in September 2018 with initial staffing of nine, scaling to approximately 100 employees by mid-2019 per IDA Ireland press release and Irish Times reporting at the time. The Dublin centre supports Wix users globally in English, French, Spanish, Portuguese, German, Italian and Russian. Listed here for transparency on the Israeli-headquartered FDI portfolio referenced in the existing 'ida-israeli-portfolio' tie; no specific commercial connection to settlement activity is documented.",
+        "lat": 53.3445,
+        "lon": -6.2674,
+        "sources": [
+          {
+            "url": "https://www.idaireland.com/latest-news/press-release/wix-com-opens-dublin-customer-support-centre",
+            "title": "Wix.com Opens Dublin Customer Support Centre",
+            "publisher": "IDA Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/business/technology/wix-com-opens-customer-support-centre-in-dublin-1.3923323",
+            "title": "Wix.com opens customer support centre in Dublin",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "procurement-data-gap",
+        "name": "Documented data gap — comprehensive State procurement from Israeli-headquartered vendors",
+        "kind": "other",
+        "description": "There is no consolidated public dataset of all Irish State procurement from Israeli-headquartered companies. eTenders contract-award notices are published per-contracting-authority and do not carry a vendor-nationality field; many lower-value contracts (under EU OJEU thresholds) and security-sensitive contracts (e.g. parts of Garda and Defence Forces procurement) are not required to be published in full. The figures captured above for Cellebrite (Garda 2024), Aeronautics (Defence Forces cumulative) and Elbit (Defence Forces cumulative) are surfaced via Freedom of Information requests, parliamentary questions and quality-press reporting rather than via direct eTenders extraction. This entry is recorded as 'kind: other' specifically to flag the gap; bill proponents have repeatedly called for a sectoral procurement audit and any future audit should be linked here.",
+        "sources": [
+          {
+            "url": "https://www.etenders.gov.ie/",
+            "title": "eTenders — Office of Government Procurement public portal",
+            "publisher": "Office of Government Procurement",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-05-23/56/",
+            "title": "Export Controls — Written Answer 23 May 2024 (illustrative of PQ-driven disclosure pattern)",
+            "publisher": "Houses of the Oireachtas",
             "retrievedAt": "2026-05-24",
             "confidence": "high"
           }
