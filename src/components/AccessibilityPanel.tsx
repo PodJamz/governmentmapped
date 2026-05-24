@@ -2,18 +2,15 @@
 
 import Script from "next/script"
 
-type AccessibilityPanelProps = {
-  position?: "top-right" | "bottom-left"
-}
-
-export function AccessibilityPanel({ position = "top-right" }: AccessibilityPanelProps = {}) {
-  const anchorStyle: React.CSSProperties =
-    position === "top-right"
-      ? { position: "fixed", top: "12px", right: "12px", zIndex: 50 }
-      : { position: "fixed", bottom: "12px", left: "12px", zIndex: 50 }
+/**
+ * Renders the SVG colour-blindness filter defs and loads the a11y-menu script.
+ * The trigger button itself is mounted inside the navbar via the
+ * [data-a11y-menu-anchor] span in CodexNavbar, so it sits inline with Sign-in
+ * instead of floating over it.
+ */
+export function AccessibilityPanel() {
   return (
     <>
-      <span data-a11y-menu-anchor style={anchorStyle} />
       <svg
         width="0"
         height="0"
