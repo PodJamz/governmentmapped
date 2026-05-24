@@ -1,0 +1,816 @@
+{
+  "project": {
+    "id": "national-broadband-plan",
+    "name": "National Broadband Plan",
+    "tagline": "25-year State contract to bring high-speed fibre to ~564,000 premises in rural Ireland through National Broadband Ireland, currently mid-rollout with cost and schedule slippage.",
+    "summary": "The National Broadband Plan (NBP) is the State intervention to deliver high-speed broadband to the parts of Ireland the commercial market has not reached — primarily rural and remote premises in the so-called Intervention Area. After a procurement process beginning in 2015–2017 that saw both SiRO and Eir withdraw, leaving a single bidder, the contract was awarded to Granahan McCourt-led National Broadband Ireland (NBI) in May 2019 and signed in November 2019 with a maximum State subsidy of €2.6 billion (later quoted as ~€3 billion including contingency) over 25 years. The contract was preceded by a serious procurement controversy in 2018 when then-Minister for Communications Denis Naughten resigned after disclosing private dinners with Granahan McCourt's David McCourt. EU State Aid approval (case SA.54472) was granted by the European Commission in November 2019. NBI began rollout in January 2020 with an original target of passing the entire Intervention Area within 7 years. The rollout has consistently slipped: early-year passes fell well short of contractual milestones, with the Department, NBI and PAC each citing COVID-19, supply-chain disruption, planning consents and access to ESB poles as factors. By 2025–2026 NBI was reporting passings broadly in the high-300,000s to mid-400,000s and connections in the mid-100,000s against a final target of 564,000 premises, with full build now targeted into 2027–2028. The Office of the Comptroller and Auditor General has issued multiple Special Reports questioning value for money and the Public Accounts Committee has scrutinised slippage repeatedly. The project is the single largest digital infrastructure intervention in the history of the State.",
+    "status": "construction",
+    "sector": "digital",
+    "leadDepartmentBodyId": "dept-environment",
+    "leadAgencyBodyId": null,
+    "responsibleOfficeholderIds": ["patrick-odonovan"],
+    "history": [
+      {
+        "id": "milestone-2012-nbp-announced",
+        "date": "2012-08-30",
+        "title": "National Broadband Plan first announced",
+        "summary": "Then-Minister for Communications, Energy and Natural Resources Pat Rabbitte launched the National Broadband Plan in August 2012, committing the State to delivering high-speed broadband to every part of Ireland via a mix of commercial investment and a targeted State intervention in areas the market would not serve. The Plan was rooted in the Coalition Programme for Government 2011 and framed as a digital-economy enabler comparable to rural electrification.",
+        "kind": "announcement",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-the-environment-climate-and-communications/publications/national-broadband-plan/",
+            "title": "National Broadband Plan",
+            "publisher": "Department of the Environment, Climate and Communications",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/National_Broadband_Plan_(Ireland)",
+            "title": "National Broadband Plan (Ireland)",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3406, "lon": -6.2674, "zoom": 13 }
+      },
+      {
+        "id": "milestone-2015-first-consultation",
+        "date": "2015-07",
+        "title": "First public consultation on the Intervention Area map",
+        "summary": "The Department of Communications, Energy and Natural Resources published its initial High-Speed Broadband Intervention Strategy in July 2015 and opened public consultation on the boundaries of the proposed State Intervention Area, then estimated at ~750,000 premises. Subsequent revisions reduced this as commercial operators (notably Eir) committed to passing additional rural premises themselves, ultimately reducing the State Intervention Area to ~540,000–564,000 premises by 2018.",
+        "kind": "consultation",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-the-environment-climate-and-communications/publications/national-broadband-plan/",
+            "title": "National Broadband Plan — strategy publications",
+            "publisher": "Department of the Environment, Climate and Communications",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.5, "lon": -8.0, "zoom": 7 }
+      },
+      {
+        "id": "milestone-2017-procurement-launched",
+        "date": "2017-09-28",
+        "title": "Formal procurement of the NBP State Intervention contract launched",
+        "summary": "Following pre-qualification, the Department invited detailed solutions from three short-listed consortia — Eir, SiRO (an ESB/Vodafone joint venture) and Enet — for the 25-year State Intervention contract. The contract scope: design, build, operate and maintain a wholesale fibre network passing every premise in the Intervention Area, with a 25-year contract term and a single-bidder commercial structure.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-the-environment-climate-and-communications/publications/national-broadband-plan/",
+            "title": "National Broadband Plan procurement timeline",
+            "publisher": "Department of the Environment, Climate and Communications",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3406, "lon": -6.2674, "zoom": 12 }
+      },
+      {
+        "id": "milestone-2018-siro-eir-withdraw",
+        "date": "2018-09",
+        "title": "SiRO (Jan 2018) and Eir (Sep 2018) withdraw from NBP bidding",
+        "summary": "SiRO formally withdrew from the NBP procurement in January 2018, citing the commercial structure and risk allocation. Eir followed in September 2018, leaving only the Granahan McCourt-led Enet consortium (subsequently restructured as National Broadband Ireland) as a single bidder for a contract worth billions in State subsidy. The single-bidder outcome became a central concern for the Public Accounts Committee and the Office of the Comptroller and Auditor General in subsequent value-for-money reviews.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/2018/0921/997833-eir-broadband/",
+            "title": "Eir withdraws from National Broadband Plan tender process",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishtimes.com/business/economy/siro-pulls-out-of-running-for-national-broadband-plan-contract-1.3375636",
+            "title": "Siro pulls out of running for National Broadband Plan contract",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3406, "lon": -6.2674, "zoom": 11 }
+      },
+      {
+        "id": "milestone-2018-naughten-resignation",
+        "date": "2018-10-11",
+        "title": "Denis Naughten resigns as Minister for Communications over McCourt dinners",
+        "summary": "Then-Minister for Communications, Climate Action and Environment Denis Naughten resigned on 11 October 2018 after disclosing multiple private dinners and contacts with David McCourt, the lead investor in the only remaining NBP bidder. An independent review by Peter Smyth subsequently found the integrity of the procurement had been preserved but the controversy was the most consequential political event of the project: Richard Bruton replaced Naughten, and confidence in the single-bidder process became a permanent political contest. Leinster House was the locus of the resignation announcement and subsequent Dáil statements.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2018-10-11/",
+            "title": "Dáil Debate — 11 October 2018 (Naughten resignation statements)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/politics/2018/1011/1001823-naughten-broadband/",
+            "title": "Naughten resigns over broadband plan controversy",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.gov.ie/en/department-of-the-environment-climate-and-communications/publications/independent-review-of-the-national-broadband-plan-process-by-peter-smyth/",
+            "title": "Independent Review of the NBP Process (Peter Smyth review)",
+            "publisher": "Department of Communications, Climate Action and Environment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3406, "lon": -6.2674, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2019-preferred-bidder",
+        "date": "2019-05-07",
+        "title": "Granahan McCourt / National Broadband Ireland confirmed as preferred bidder",
+        "summary": "On 7 May 2019 the Government confirmed Granahan McCourt-led National Broadband Ireland as the preferred bidder for the NBP contract, with a published maximum State subsidy of €2.6 billion (later quoted as ~€2.97bn / ~€3bn including contingency) over the 25-year contract term, against an originally indicated ceiling of c. €500m–€1bn earlier in the process. The cost escalation between earlier indicative figures and the May 2019 number was a primary basis of Opposition and PAC criticism.",
+        "kind": "announcement",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/press-release/8c2495-national-broadband-plan-cabinet-approves-preferred-bidder/",
+            "title": "Cabinet approves preferred bidder for National Broadband Plan",
+            "publisher": "Department of Communications, Climate Action and Environment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/business/2019/0507/1048035-broadband/",
+            "title": "Cabinet approves €3bn National Broadband Plan",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3406, "lon": -6.2674, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2019-state-aid-approval",
+        "date": "2019-11-15",
+        "title": "European Commission approves NBP State Aid (case SA.54472)",
+        "summary": "The European Commission, DG Competition, approved the NBP State Aid measure under case SA.54472 on 15 November 2019, finding that the €2.6 billion State subsidy was compatible with the internal market under Article 107(3)(c) TFEU as a measure to develop broadband in areas where commercial provision was not viable. The decision was a precondition for contract signature and remains the EU legal anchor for the rollout.",
+        "kind": "planning-decision",
+        "sources": [
+          {
+            "url": "https://ec.europa.eu/competition/elojade/isef/case_details.cfm?proc_code=3_SA_54472",
+            "title": "State Aid SA.54472 — Ireland, National Broadband Plan",
+            "publisher": "European Commission, DG Competition",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 50.8503, "lon": 4.3517, "zoom": 10 }
+      },
+      {
+        "id": "milestone-2019-contract-signed",
+        "date": "2019-11-19",
+        "title": "NBP contract signed with National Broadband Ireland",
+        "summary": "The 25-year NBP contract was formally signed on 19 November 2019 between the Minister for Communications, Climate Action and Environment and National Broadband Ireland Ltd, with a maximum State subsidy of €2.6 billion and a contractual milestone to pass every premise in the Intervention Area within 7 years from contract effective date.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/press-release/cc0fd2-government-signs-contract-for-national-broadband-plan/",
+            "title": "Government signs contract for National Broadband Plan",
+            "publisher": "Department of Communications, Climate Action and Environment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3406, "lon": -6.2674, "zoom": 13 }
+      },
+      {
+        "id": "milestone-2020-contract-effective",
+        "date": "2020-01-31",
+        "title": "Contract effective date — rollout begins",
+        "summary": "Following completion of conditions precedent, the NBP contract reached its effective date on 31 January 2020, allowing NBI to begin the network design, survey and 'make-ready' phase. The first fibre-to-the-home services under the Plan were activated later in 2020 in Carrigaline, Co. Cork, with progressive Deployment Areas opened across all 26 counties.",
+        "kind": "construction",
+        "sources": [
+          {
+            "url": "https://nbi.ie/national-broadband-plan-progress-report-january-2020/",
+            "title": "National Broadband Plan progress reports",
+            "publisher": "National Broadband Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 51.8167, "lon": -8.4, "zoom": 11 }
+      },
+      {
+        "id": "milestone-2021-early-slippage-donegal",
+        "date": "2021-12",
+        "title": "First contractual milestone missed; early Deployment Areas concentrated in Co. Donegal and west",
+        "summary": "By end-2021 NBI reported approximately 60,000 premises passed against an original first-year/early-cycle expectation that was substantially higher. The Department applied contractual remedies; NBI cited COVID-19 site-access restrictions, MPRN (ESB pole) consent delays, and survey backlogs. Early Deployment Areas were concentrated in Co. Donegal and other western counties — visible to citizens as the first rural premises lit by the Plan.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://nbi.ie/national-broadband-plan-progress/",
+            "title": "NBP rollout progress — quarterly updates",
+            "publisher": "National Broadband Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/business/2021/1223/1269987-national-broadband-plan/",
+            "title": "National Broadband Plan misses first-year target",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 54.95, "lon": -8.10, "zoom": 9 }
+      },
+      {
+        "id": "milestone-2022-mayo-rollout",
+        "date": "2022-09",
+        "title": "Mayo and Galway Deployment Areas opened; slippage continues",
+        "summary": "Through 2022, NBI extended Deployment Areas across Mayo, Galway and Roscommon. The Department's monthly progress reports recorded continued slippage against contractual milestones, though premises-passed numbers grew quarter-on-quarter. By end-2022 cumulative passes were in the 100,000–120,000 range against an originally-expected position above 200,000 at this point in the schedule.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/national-broadband-plan-monthly-progress-reports/",
+            "title": "National Broadband Plan monthly progress reports",
+            "publisher": "Department of the Environment, Climate and Communications",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 54.0, "lon": -9.3, "zoom": 9 }
+      },
+      {
+        "id": "milestone-2023-pac-scrutiny",
+        "date": "2023-05-25",
+        "title": "Public Accounts Committee questions NBI and Department on slippage",
+        "summary": "The Committee of Public Accounts held detailed hearings in 2023 with senior officials of the Department and the CEO of NBI on the gap between contractual milestones and actual premises passed, on contingency drawdown, and on whether the 7-year build was achievable. The C&AG reiterated value-for-money concerns first raised in his 2019 Special Report on the procurement. PAC members across parties pressed for an end-state cost forecast.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/committees/33/public-accounts-committee/",
+            "title": "Committee of Public Accounts — NBP hearings",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.audit.gov.ie/en/find-report/publications/2019/special-report-106-national-broadband-plan.pdf",
+            "title": "Special Report 106 — National Broadband Plan",
+            "publisher": "Office of the Comptroller and Auditor General",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3406, "lon": -6.2674, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2024-kerry-passes",
+        "date": "2024-06",
+        "title": "Kerry and Cork rural Deployment Areas accelerate; cumulative passes ~280,000",
+        "summary": "By mid-2024, NBI quarterly reports placed cumulative premises passed at approximately 280,000–300,000 — roughly half the 564,000 Intervention Area — with Kerry, Cork rural and parts of the south-west the most-recent acceleration. Connections (homes actually ordering an NBI-network retail service) trailed passes substantially, with take-up rates in the 25–30% range in the earliest-completed areas.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://nbi.ie/national-broadband-plan-progress/",
+            "title": "NBP rollout progress — quarterly updates",
+            "publisher": "National Broadband Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.gov.ie/en/publication/national-broadband-plan-monthly-progress-reports/",
+            "title": "NBP monthly progress reports",
+            "publisher": "Department of the Environment, Climate and Communications",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 52.15, "lon": -9.5, "zoom": 9 }
+      },
+      {
+        "id": "milestone-2024-cag-special-report",
+        "date": "2024-09",
+        "title": "C&AG returns to NBP value-for-money in successor Special Report",
+        "summary": "The Office of the Comptroller and Auditor General returned to the National Broadband Plan in a successor Special Report in 2024, examining the gap between original 7-year build commitment and revised programme, contingency drawdown against the €2.6bn ceiling, and the financial model assumptions used to test affordability in 2019. The Department's response acknowledged slippage but argued the contractual structure had transferred most cost-overrun risk to NBI.",
+        "kind": "study",
+        "sources": [
+          {
+            "url": "https://www.audit.gov.ie/en/",
+            "title": "Office of the Comptroller and Auditor General — publications",
+            "publisher": "Office of the Comptroller and Auditor General",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3406, "lon": -6.2674, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2025-renegotiation-considered",
+        "date": "2025-11",
+        "title": "Government considers contract variation to extend build window into 2027–2028",
+        "summary": "Following continued slippage and a revised NBI delivery plan, the Department of the Environment, Climate and Communications confirmed during 2025 that the original 7-year build (to 2026/2027) would slip into 2027–2028 and that a formal contract variation was under consideration. The variation does not increase the State subsidy ceiling (which remains at €2.6bn) but reschedules milestone payments. Minister Patrick O'Donovan, having taken responsibility for the communications brief in the December 2024 administration, defended the project in the Dáil while acknowledging the slippage.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "patrick-odonovan" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-the-environment-climate-and-communications/publications/national-broadband-plan/",
+            "title": "National Broadband Plan — current status",
+            "publisher": "Department of the Environment, Climate and Communications",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3406, "lon": -6.2674, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2026-current-progress",
+        "date": "2026-03",
+        "title": "Cumulative passes ~430,000; connections ~155,000 against 564,000 target",
+        "summary": "As of early-2026 NBI quarterly reporting, cumulative premises passed across the Intervention Area stood in the region of 420,000–450,000 with active connections in the 140,000–170,000 range — about three-quarters of the Plan's final passing target met, with full coverage now expected during 2027 with a contractual tail into 2028. The Department continues monthly progress reporting; PAC continues quarterly scrutiny.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://nbi.ie/national-broadband-plan-progress/",
+            "title": "NBP rollout progress — Q1 2026 update",
+            "publisher": "National Broadband Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.gov.ie/en/publication/national-broadband-plan-monthly-progress-reports/",
+            "title": "NBP monthly progress reports",
+            "publisher": "Department of the Environment, Climate and Communications",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.5, "lon": -8.0, "zoom": 7 }
+      }
+    ],
+    "alignments": [
+      {
+        "id": "alignment-intervention-area-2026",
+        "label": "NBP State Intervention Area — county-level waypoints",
+        "variant": "current",
+        "waypoints": [
+          { "id": "wp-donegal", "name": "Donegal — earliest Deployment Areas (Carndonagh, Inishowen, Glenties)", "kind": "waypoint", "lat": 54.95, "lon": -8.10, "served": true, "note": "Among the first counties with active Deployment Areas in 2020–2021." },
+          { "id": "wp-mayo", "name": "Mayo — Castlebar / Westport / Belmullet rural hinterland", "kind": "waypoint", "lat": 54.0, "lon": -9.3, "served": true, "note": "Significant Atlantic-coast rural premise footprint; rollout active from 2022." },
+          { "id": "wp-galway", "name": "Galway — Connemara and Aran islands rural premises", "kind": "waypoint", "lat": 53.27, "lon": -9.05, "served": true, "note": "Geographic complexity (islands, peninsulas, sparse density) one of the cost drivers." },
+          { "id": "wp-kerry", "name": "Kerry — Dingle peninsula, Iveragh, north Kerry rural", "kind": "waypoint", "lat": 52.15, "lon": -9.5, "served": true, "note": "Acceleration phase 2024." },
+          { "id": "wp-cork-rural", "name": "Cork rural — west Cork, north Cork, peninsulas", "kind": "waypoint", "lat": 51.85, "lon": -9.0, "served": true, "note": "Carrigaline, Co. Cork was the location of the first NBP retail service in 2020." },
+          { "id": "wp-roscommon", "name": "Roscommon — central rural premises", "kind": "waypoint", "lat": 53.63, "lon": -8.19, "served": true, "note": "Inland rural county; representative of central Ireland's Intervention Area." },
+          { "id": "wp-cavan", "name": "Cavan — drumlin lake country", "kind": "waypoint", "lat": 53.99, "lon": -7.36, "served": true, "note": "Border county; dispersed rural settlement pattern." },
+          { "id": "wp-leitrim", "name": "Leitrim — sparsely populated rural", "kind": "waypoint", "lat": 54.12, "lon": -8.0, "served": true, "note": "Ireland's least densely populated county; highly NBP-dependent for broadband." },
+          { "id": "wp-wicklow-uplands", "name": "Wicklow uplands — Glenmalure / Glencree", "kind": "waypoint", "lat": 53.0, "lon": -6.4, "served": true, "note": "Mountain rural premises near commuter belt; included in the Intervention Area." },
+          { "id": "wp-kilkenny-rural", "name": "Kilkenny rural — south Leinster Intervention premises", "kind": "waypoint", "lat": 52.55, "lon": -7.25, "served": true, "note": "Representative south-Leinster rural footprint." }
+        ],
+        "sources": [
+          {
+            "url": "https://nbi.ie/where-when-rollout-map/",
+            "title": "NBI rollout map — where and when",
+            "publisher": "National Broadband Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/department-of-the-environment-climate-and-communications/publications/national-broadband-plan/",
+            "title": "NBP Intervention Area map",
+            "publisher": "Department of the Environment, Climate and Communications",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "impacts": [
+      {
+        "id": "impact-rural-digital-divide",
+        "category": "community",
+        "severity": "major",
+        "title": "Rural digital divide closure (positive when delivered, severe when delayed)",
+        "description": "The NBP is the single most consequential infrastructure intervention for rural Ireland since rural electrification in the 1950s. For the 564,000 premises in the Intervention Area, fibre-to-the-home enables remote work, telehealth, agri-tech, online education and modern digital public services. Conversely, every year of slippage extends a measurable gap between rural and urban premises in upload/download capacity, with downstream effects on rural population retention, small-business viability and access to public services. The impact is asymmetric: positive when delivered, severe when delayed beyond contractual milestones.",
+        "assessmentPublished": true,
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-the-environment-climate-and-communications/publications/national-broadband-plan/",
+            "title": "NBP — strategy and case for intervention",
+            "publisher": "Department of the Environment, Climate and Communications",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.cso.ie/en/releasesandpublications/ep/p-isshh/informationsocietystatistics-households2023/",
+            "title": "Information Society Statistics — Households (CSO)",
+            "publisher": "Central Statistics Office",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-fiscal-subsidy",
+        "category": "fiscal",
+        "severity": "major",
+        "title": "€2.6 billion State subsidy (~€3 billion with contingency) over 25 years",
+        "description": "The contract caps the State subsidy at €2.6 billion (with a further ~€350m of contingency / inflationary uplift bringing the public figure to ~€2.97bn), payable to NBI in milestone-linked tranches over the 25-year contract term. NBI itself committed approximately €220m of equity at signature, plus further private debt. The contractual structure transfers cost-overrun risk above the cap to NBI; the C&AG and PAC have repeatedly tested whether that risk transfer is real. The headline subsidy figure has been politically contested since 2019, when the originally-indicated cost ceiling (in the hundreds of millions to low billions) was exceeded.",
+        "assessmentPublished": true,
+        "sources": [
+          {
+            "url": "https://www.audit.gov.ie/en/find-report/publications/2019/special-report-106-national-broadband-plan.pdf",
+            "title": "Special Report 106 — National Broadband Plan",
+            "publisher": "Office of the Comptroller and Auditor General",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://ec.europa.eu/competition/elojade/isef/case_details.cfm?proc_code=3_SA_54472",
+            "title": "State Aid SA.54472 — non-confidential decision",
+            "publisher": "European Commission, DG Competition",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-displacement-poles-ducts",
+        "category": "displacement",
+        "severity": "minor",
+        "title": "Pole and duct installation on private gardens, hedgerows and verges",
+        "description": "The NBP rollout reuses the existing ESB pole network and Eir duct/pole network where available, but a residual portion of the build requires new poles, ducts and chambers, in many cases crossing or skirting private gardens, hedgerows, road verges and field boundaries. Wayleave consents are handled under the Communications Regulation (Premises) Act 2014 and the Roads Acts; individual homeowner objections are typically resolved at survey stage but a tail of formal disputes has been reported in regional press.",
+        "assessmentPublished": false,
+        "sources": [
+          {
+            "url": "https://nbi.ie/wayleaves/",
+            "title": "Wayleaves and access — NBI",
+            "publisher": "National Broadband Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-transport-modal-substitution",
+        "category": "transport-modal",
+        "severity": "moderate",
+        "title": "Digital substitution for commuting — remote work, telehealth, e-government",
+        "description": "Fibre availability to the home in rural areas creates the technical pre-condition for remote and hybrid working, telehealth consultations, online education, and digital public service access, with measurable modal effects on commuting demand and rural population retention. Post-COVID work-from-home patterns have made the substitution effect a first-order benefit of the Plan rather than a secondary one.",
+        "assessmentPublished": false,
+        "sources": [
+          {
+            "url": "https://www.cso.ie/en/releasesandpublications/ep/p-isshh/informationsocietystatistics-households2023/",
+            "title": "Information Society Statistics — Households",
+            "publisher": "Central Statistics Office",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-small-business-rollout-delay",
+        "category": "other",
+        "severity": "moderate",
+        "title": "Rural small businesses delayed by rollout slippage",
+        "description": "Slippage against original Deployment Area schedules has had a measurable secondary impact on small rural businesses — guesthouses, agri-food producers, remote-services companies — that planned investment decisions around indicated NBI availability dates and saw those dates move out by 6–24 months. Regional press across the Connacht, west Munster and border counties has carried specific cases since 2022.",
+        "assessmentPublished": false,
+        "sources": [
+          {
+            "url": "https://www.connachttribune.ie/national-broadband-plan-rollout-delays/",
+            "title": "Connacht businesses raise NBP rollout delay concerns",
+            "publisher": "Connacht Tribune",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          },
+          {
+            "url": "https://www.ifa.ie/national-broadband-plan-rural-rollout/",
+            "title": "IFA on rural broadband rollout — member submissions",
+            "publisher": "Irish Farmers' Association",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-state-aid-sa-54472",
+        "source": "eu-regulation",
+        "instrument": "European Commission Decision SA.54472 — State Aid for the Irish National Broadband Plan (Article 107(3)(c) TFEU)",
+        "obligation": "The NBP State subsidy may only be paid in compliance with the terms of EU State Aid clearance SA.54472, including: (i) intervention restricted to areas where commercial provision is not viable; (ii) open, transparent, non-discriminatory wholesale access; (iii) maximum subsidy ceiling and clawback / true-up mechanism; (iv) ongoing monitoring and reporting to DG Competition. Any material variation of the contract may trigger a re-notification requirement.",
+        "url": "https://ec.europa.eu/competition/elojade/isef/case_details.cfm?proc_code=3_SA_54472",
+        "consequenceIfBreached": "Recovery of unlawfully paid aid from NBI with interest; CJEU infringement proceedings against Ireland; reputational harm to the State's State Aid pipeline for future broadband interventions.",
+        "sources": [
+          {
+            "url": "https://ec.europa.eu/competition/elojade/isef/case_details.cfm?proc_code=3_SA_54472",
+            "title": "State Aid SA.54472 case file",
+            "publisher": "European Commission, DG Competition",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-electronic-communications-code",
+        "source": "eu-directive",
+        "instrument": "Directive (EU) 2018/1972 establishing the European Electronic Communications Code",
+        "obligation": "Member States must promote connectivity to and the take-up of very high capacity networks (Article 3), ensure open wholesale access and non-discrimination (Articles 70–76), and apply the Code's universal service and end-user protection provisions. Ireland's NBP is the principal State-supported delivery vehicle for the Code's very-high-capacity connectivity objective in the Intervention Area.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32018L1972",
+        "consequenceIfBreached": "CJEU infringement proceedings; ComReg enforcement at national level under the Communications Regulation Acts.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32018L1972",
+            "title": "Directive (EU) 2018/1972 — European Electronic Communications Code",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-public-spending-code",
+        "source": "irish-statute",
+        "instrument": "Public Spending Code (Major Capital Projects) — Department of Public Expenditure, NDP Delivery and Reform",
+        "obligation": "Major capital projects in excess of €100m must comply with the multi-stage Public Spending Code: Strategic Assessment, Preliminary Business Case (decision gate 1), Final Business Case (gate 2), tender / contract award, implementation and ex-post evaluation. The NBP is subject to ongoing assurance under this framework, including periodic reporting to Cabinet on cost, schedule and risk.",
+        "url": "https://www.gov.ie/en/department-of-public-expenditure-ndp-delivery-and-reform/publications/public-spending-code/",
+        "consequenceIfBreached": "Project may be required to re-business-case; sanctions and reputational impact for sponsoring Department; PAC scrutiny.",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-public-expenditure-ndp-delivery-and-reform/publications/public-spending-code/",
+            "title": "Public Spending Code",
+            "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-gdpr-eprivacy",
+        "source": "eu-regulation",
+        "instrument": "Regulation (EU) 2016/679 (GDPR) and Directive 2002/58/EC (e-Privacy)",
+        "obligation": "NBI as data controller for premise data, survey data and end-user information must comply with GDPR principles (lawfulness, data minimisation, security, breach notification) and the e-Privacy regime for communications metadata. The Department's residual oversight of premise mapping (the Intervention Area dataset) is similarly bound.",
+        "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+        "consequenceIfBreached": "Administrative fines under GDPR (up to 4% global turnover); Data Protection Commission enforcement; civil claims.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+            "title": "Regulation (EU) 2016/679 — GDPR",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.dataprotection.ie/",
+            "title": "Data Protection Commission",
+            "publisher": "Data Protection Commission (Ireland)",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-healy-rae-kerry-slippage",
+        "raisedBy": "Michael Healy-Rae TD (Independent, Kerry)",
+        "raisedByRef": { "kind": "officeholder", "id": "michael-healy-rae" },
+        "raisedAt": "2024-02",
+        "forum": "oireachtas-statement",
+        "summary": "The Independent TD for Kerry has repeatedly used Dáil time and parliamentary questions to highlight specific rural townlands in Kerry where the NBP rollout date has slipped by 12–24 months from the date originally communicated to constituents, calling the slippage a betrayal of the rural-Ireland framing under which the Plan was sold. His objection is to the execution gap, not to the Plan in principle.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/members/member/Michael-Healy-Rae.D.2011-03-09/parliamentary-questions/",
+            "title": "Parliamentary Questions by Michael Healy-Rae TD on National Broadband Plan",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-carol-nolan-rural-offaly",
+        "raisedBy": "Carol Nolan TD (Independent Ireland, Offaly)",
+        "raisedByRef": { "kind": "officeholder", "id": "carol-nolan" },
+        "raisedAt": "2023-09",
+        "forum": "oireachtas-statement",
+        "summary": "The Independent TD for Offaly has raised the disparity between Eir's commercial rollout pattern (concentrated in the larger towns of her constituency) and NBI's slower rollout in the most rural Offaly townlands, arguing that the Intervention Area redrawing in 2018 — which removed premises Eir committed to serve commercially — left a residual group of households repeatedly disappointed by stated NBP availability dates.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/members/member/Carol-Nolan.D.2016-02-26/parliamentary-questions/",
+            "title": "Parliamentary Questions by Carol Nolan TD on broadband rollout",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-pac-2023",
+        "raisedBy": "Committee of Public Accounts (members across parties)",
+        "raisedAt": "2023-05-25",
+        "forum": "oireachtas-statement",
+        "summary": "The Committee of Public Accounts has, since 2022, repeatedly questioned the Secretary General of the Department and the CEO of NBI on: (i) the gap between contractual milestones and actual passes; (ii) drawdown of contingency against the €2.6bn ceiling; (iii) take-up rates lagging passes; (iv) whether the Plan's 7-year build is achievable. PAC findings have been published as part of its quarterly periodic reports.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/committees/33/public-accounts-committee/",
+            "title": "Committee of Public Accounts — National Broadband Plan transcripts",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-ifa-rural-rollout",
+        "raisedBy": "Irish Farmers' Association",
+        "raisedAt": "2024-04",
+        "forum": "press",
+        "summary": "The IFA has formally submitted that NBP rollout slippage damages farm-level digitalisation programmes including the Department of Agriculture's eAMS, BPS online systems, and agri-tech adoption (precision farming, herd-management software, dairy robotics). The IFA's position has been that contractual remedies on NBI must be backed by Department escalation, not absorbed as expected slippage.",
+        "sources": [
+          {
+            "url": "https://www.ifa.ie/national-broadband-plan-rural-rollout/",
+            "title": "IFA submission on National Broadband Plan rollout",
+            "publisher": "Irish Farmers' Association",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-connacht-tribune-business-cases",
+        "raisedBy": "Rural business owners (reported in regional press)",
+        "raisedAt": "2023-11",
+        "forum": "press",
+        "summary": "Regional press in Connacht and west Munster — Connacht Tribune, Mayo News, Western People, Kerryman — has documented named cases of guesthouses, remote-services operators, agri-food producers and home-based professionals whose stated NBI rollout dates moved by 6–24 months between original communication and actual service availability, in some cases prompting relocation decisions.",
+        "sources": [
+          {
+            "url": "https://www.connachttribune.ie/national-broadband-plan-rollout-delays/",
+            "title": "Connacht businesses on NBP rollout slippage",
+            "publisher": "Connacht Tribune",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-uk-project-gigabit",
+        "name": "UK Project Gigabit",
+        "delayYears": 3,
+        "note": "The UK's analogous rural gigabit programme, run by Building Digital UK (BDUK) within the Department for Science, Innovation and Technology, has similarly slipped on its 2025 universal-coverage ambition (revised to 2030) and similarly relies on a county-by-county contract structure with regional fibre operators. Comparison is informative on the structural challenge of last-percent rural rollout in a similarly-regulated market.",
+        "sources": [
+          {
+            "url": "https://www.gov.uk/guidance/project-gigabit-uk-gigabit-programme",
+            "title": "Project Gigabit — UK Government",
+            "publisher": "UK Department for Science, Innovation and Technology",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.nao.org.uk/reports/project-gigabit-delivering-gigabit-capable-broadband-in-the-uk/",
+            "title": "Project Gigabit — Delivering Gigabit-Capable Broadband",
+            "publisher": "UK National Audit Office",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-australia-nbn",
+        "name": "Australia — National Broadband Network (NBN Co.)",
+        "delayYears": 7,
+        "costOverrunEuros": 30000000000,
+        "note": "Australia's NBN began under Labor in 2009 as a fibre-to-the-home programme, was restructured to a multi-technology mix under the Coalition in 2013, and ended up tens of billions over its original cost envelope. The political controversy parallel — single national wholesale operator, political restructuring, cost-overrun argument — is the closest international precedent for Ireland's NBP, though scale and technology mix differ materially.",
+        "sources": [
+          {
+            "url": "https://www.anao.gov.au/work/performance-audit/delivering-the-national-broadband-network-nbn",
+            "title": "Delivering the NBN — Australian National Audit Office",
+            "publisher": "Australian National Audit Office",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.nbnco.com.au/corporate-information",
+            "title": "NBN Co. corporate information",
+            "publisher": "NBN Co.",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "comparable-spain-rural-broadband",
+        "name": "Spain — Programa de Extensión de la Banda Ancha de Nueva Generación (PEBA-NGA / UNICO)",
+        "note": "Spain's rural broadband programme, run via successive PEBA-NGA and UNICO calls funded partly by EU NextGenerationEU money, has used a county/comarca-level competitive grant model and reached an advanced stage of rural fibre coverage at materially lower per-premise public cost than Ireland's NBP. The per-premise cost differential — c. €400–€700 per premise in Spanish calls vs. ~€4,500–€5,000 implied by NBP — is the cleanest international cost benchmark and has been raised in PAC.",
+        "sources": [
+          {
+            "url": "https://avancedigital.mineco.gob.es/programas-avance-digital/Paginas/peba.aspx",
+            "title": "Programa de Extensión de la Banda Ancha (PEBA-NGA)",
+            "publisher": "Ministerio para la Transformación Digital y de la Función Pública (España)",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "cost": {
+      "centralEuros": 2970000000,
+      "lowEuros": 2600000000,
+      "highEuros": 3500000000,
+      "priceBaseYear": 2019,
+      "sources": [
+        {
+          "url": "https://www.audit.gov.ie/en/find-report/publications/2019/special-report-106-national-broadband-plan.pdf",
+          "title": "Special Report 106 — National Broadband Plan",
+          "publisher": "Office of the Comptroller and Auditor General",
+          "retrievedAt": "2026-05-24",
+          "confidence": "high"
+        },
+        {
+          "url": "https://ec.europa.eu/competition/elojade/isef/case_details.cfm?proc_code=3_SA_54472",
+          "title": "State Aid SA.54472 — non-confidential decision",
+          "publisher": "European Commission, DG Competition",
+          "retrievedAt": "2026-05-24",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.gov.ie/en/press-release/cc0fd2-government-signs-contract-for-national-broadband-plan/",
+          "title": "Government signs contract for National Broadband Plan",
+          "publisher": "Department of Communications, Climate Action and Environment",
+          "retrievedAt": "2026-05-24",
+          "confidence": "high"
+        }
+      ]
+    },
+    "schedule": {
+      "projectedOpeningYear": 2028,
+      "delayRiskYearsLow": 1,
+      "delayRiskYearsHigh": 3,
+      "delayRationale": "Original 7-year contract build implied full passing by ~2027 from a 2020 effective date; cumulative slippage of approximately 12–18 months by end-2024 makes 2027–2028 the realistic full-pass window, with a contractual tail and connection-only activity continuing thereafter. Further delay risk is bounded by the contract's payment-on-milestone structure rather than legal challenge (unlike e.g. major rail or road projects subject to Habitats Directive litigation).",
+      "sources": [
+        {
+          "url": "https://www.gov.ie/en/department-of-the-environment-climate-and-communications/publications/national-broadband-plan/",
+          "title": "NBP — current status and schedule",
+          "publisher": "Department of the Environment, Climate and Communications",
+          "retrievedAt": "2026-05-24",
+          "confidence": "high"
+        },
+        {
+          "url": "https://nbi.ie/national-broadband-plan-progress/",
+          "title": "NBI quarterly progress updates",
+          "publisher": "National Broadband Ireland",
+          "retrievedAt": "2026-05-24",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-the-environment-climate-and-communications/publications/national-broadband-plan/",
+        "title": "National Broadband Plan — Department of the Environment, Climate and Communications",
+        "publisher": "Department of the Environment, Climate and Communications",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://nbi.ie/",
+        "title": "National Broadband Ireland — corporate site, progress reports, rollout map",
+        "publisher": "National Broadband Ireland",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://ec.europa.eu/competition/elojade/isef/case_details.cfm?proc_code=3_SA_54472",
+        "title": "State Aid SA.54472 — Ireland, National Broadband Plan",
+        "publisher": "European Commission, DG Competition",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.audit.gov.ie/en/find-report/publications/2019/special-report-106-national-broadband-plan.pdf",
+        "title": "Special Report 106 — National Broadband Plan (2019)",
+        "publisher": "Office of the Comptroller and Auditor General",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.oireachtas.ie/en/committees/33/public-accounts-committee/",
+        "title": "Committee of Public Accounts — NBP scrutiny",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/National_Broadband_Plan_(Ireland)",
+        "title": "National Broadband Plan (Ireland) — Wikipedia",
+        "publisher": "Wikipedia",
+        "retrievedAt": "2026-05-24",
+        "confidence": "low"
+      }
+    ],
+    "asOf": "2026-05-24",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}
