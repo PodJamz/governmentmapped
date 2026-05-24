@@ -65,6 +65,100 @@ export type CameraTarget = {
   bearing?: number;
 };
 
+/**
+ * Chamber in which a legislative vote was held. Used by `ProjectVoteRecord`
+ * to attribute a TÁ/NÍL division to the correct decision-making body.
+ */
+export type LegislativeChamber =
+  | "dail"
+  | "seanad"
+  | "joint-oireachtas-committee"
+  | "european-parliament"
+  | "cabinet";
+
+/**
+ * Legislative stage of a bill at the time of a vote. Mirrors the Oireachtas
+ * progression of a bill (First Stage → Fifth Stage), with a few special
+ * procedural markers (`private-members`, `money-message`, `guillotine`).
+ */
+export type LegislativeStage =
+  | "first-stage"
+  | "second-stage"
+  | "committee-stage"
+  | "report-stage"
+  | "fifth-stage"
+  | "private-members"
+  | "money-message"
+  | "guillotine"
+  | "other";
+
+/**
+ * Outcome of a legislative vote. `without-vote` is used when a motion is
+ * agreed (or declared lost) without a formal division being called.
+ */
+export type VoteOutcome =
+  | "passed"
+  | "failed"
+  | "withdrawn"
+  | "deferred"
+  | "without-vote";
+
+/**
+ * Per-party breakdown of a single legislative vote. Counts are non-negative
+ * integers. Where a party's whip applied uniformly, the relevant non-zero
+ * field captures the entire group; otherwise the optional fields record any
+ * abstentions / pairings / absences.
+ */
+export type PartyVoteBreakdown = {
+  /** Party id matching `data/accountability/parties.json` (e.g., "sinn-fein", "fianna-fail"). */
+  partyId: string;
+  /** Display label fallback if party id can't be resolved. */
+  partyLabel?: string;
+  /** Number voting TÁ (yes). */
+  ta: number;
+  /** Number voting NÍL (no). */
+  nil: number;
+  /** Number abstaining (STAON). */
+  staon?: number;
+  /** Number paired (PAIREÁIL). */
+  paireor?: number;
+  /** Number absent. */
+  absent?: number;
+};
+
+/**
+ * A single legislative vote record attached to a milestone. Carries the full
+ * structured TÁ/NÍL tally as well as optional per-party breakdown and link to
+ * the official Oireachtas division record. Designed for milestones of
+ * `kind === "vote"`, but the field is optional on every milestone.
+ */
+export type ProjectVoteRecord = {
+  /** Chamber where the vote occurred. */
+  chamber: LegislativeChamber;
+  /** Bill / motion title as it appeared on the division paper. */
+  motion: string;
+  /** Stage of the bill, when applicable. */
+  stage?: LegislativeStage;
+  /** Outcome. */
+  result: VoteOutcome;
+  /** Total voting TÁ (yes). */
+  taCount: number;
+  /** Total voting NÍL (no). */
+  nilCount: number;
+  /** Total abstaining. */
+  staonCount?: number;
+  /** Total paired. */
+  paireorCount?: number;
+  /** Total absent. */
+  absentCount?: number;
+  /** Per-party breakdown. */
+  partyBreakdown?: PartyVoteBreakdown[];
+  /** Canonical URL of the Oireachtas division record. */
+  divisionUrl?: string;
+  /** Date of the vote (ISO YYYY-MM-DD), redundant with the milestone date but useful for renderers. */
+  votedAt?: string;
+};
+
 /** A single dated event in the project's history. */
 export type ProjectMilestone = {
   /** Stable slug within the project. */
@@ -88,11 +182,19 @@ export type ProjectMilestone = {
     | "statement"
     | "study"
     | "litigation"
+    | "vote"
     | "other";
   /** Actors (officeholders / bodies / parties) who took the action. */
   actors?: EntityRef[];
   /** Citations backing this milestone. At least one required. */
   sources: Source[];
+  /**
+   * Structured vote record. Required-in-practice when `kind === "vote"`, but
+   * left optional in the type so existing milestone records remain valid and
+   * so a kind-vote milestone can still load if the tally is being authored
+   * incrementally.
+   */
+  voteRecord?: ProjectVoteRecord;
   /**
    * Optional camera target the map flies to when this milestone becomes
    * active. When omitted, the map keeps its current viewport.
@@ -316,6 +418,48 @@ export type ProjectSchedule = {
 };
 
 /**
+ * Kind of commercial relationship captured by a `CommercialTie`. Distinguishes
+ * foreign companies operating in Ireland from Irish entities investing abroad
+ * (`outward-investment`), supply-chain links, research partnerships, trade
+ * relationships, and procurement contracts.
+ */
+export type CommercialTieKind =
+  | "company-presence"
+  | "outward-investment"
+  | "supply-chain"
+  | "research-partnership"
+  | "trade-relationship"
+  | "procurement-contract"
+  | "other";
+
+/**
+ * A commercial relationship relevant to the project's accountability
+ * narrative. Used (for example) on the Occupied Territories Bill case study
+ * to enumerate companies operating in settlements, Irish state-fund holdings,
+ * or research partnerships flagged by campaigners.
+ */
+export type CommercialTie = {
+  /** Stable slug within the project. */
+  id: string;
+  /** Display name. */
+  name: string;
+  /** Type of tie. */
+  kind: CommercialTieKind;
+  /** Plain-language description of the relationship. */
+  description: string;
+  /** Optional latitude (WGS-84) for map rendering. */
+  lat?: number;
+  /** Optional longitude (WGS-84) for map rendering. */
+  lon?: number;
+  /** Estimated value in euros, when published. */
+  valueEuros?: number;
+  /** Year of the latest published figure. */
+  valueAsOfYear?: number;
+  /** Citations backing this tie. */
+  sources: Source[];
+};
+
+/**
  * A structured case study of a large public project. One JSON file per project
  * under `data/projects/<id>.json`.
  */
@@ -353,6 +497,14 @@ export type Project = {
   // Headline figures
   cost?: ProjectCost;
   schedule?: ProjectSchedule;
+
+  /**
+   * Commercial ties relevant to the project (e.g. companies operating in
+   * occupied territories for the OTB case study, Irish state-fund holdings,
+   * supply-chain partners). Optional; only populated where commercial
+   * relationships are load-bearing to the accountability narrative.
+   */
+  commercialNetwork?: CommercialTie[];
 
   /** Citations supporting the project record as a whole (top-level press releases / strategic outline business cases). */
   sources: Source[];

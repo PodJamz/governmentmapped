@@ -13,7 +13,19 @@
  */
 
 import { useState, useId } from 'react';
-import type { Project, ProjectMilestone, ProjectImpact, ProjectCost, ProjectSchedule } from '@/types/projects';
+import type {
+  Project,
+  ProjectMilestone,
+  ProjectImpact,
+  ProjectCost,
+  ProjectSchedule,
+  ProjectVoteRecord,
+  LegislativeChamber,
+  LegislativeStage,
+  VoteOutcome,
+  CommercialTie,
+  CommercialTieKind,
+} from '@/types/projects';
 import { useReducedMotion } from '@/hooks/simulation/useReducedMotion';
 
 // ---------------------------------------------------------------------------
@@ -177,6 +189,378 @@ const BODY_STYLE: React.CSSProperties = {
 };
 
 // ---------------------------------------------------------------------------
+// Vote tally block (rendered when activeMilestone.voteRecord is present)
+// ---------------------------------------------------------------------------
+
+const CHAMBER_LABELS: Record<LegislativeChamber, string> = {
+  dail: 'Dáil',
+  seanad: 'Seanad',
+  'joint-oireachtas-committee': 'Joint Committee',
+  'european-parliament': 'European Parliament',
+  cabinet: 'Cabinet',
+};
+
+const STAGE_LABELS: Record<LegislativeStage, string> = {
+  'first-stage': 'First Stage',
+  'second-stage': 'Second Stage',
+  'committee-stage': 'Committee Stage',
+  'report-stage': 'Report Stage',
+  'fifth-stage': 'Fifth Stage',
+  'private-members': "Private Members'",
+  'money-message': 'Money Message',
+  guillotine: 'Guillotine',
+  other: 'Other',
+};
+
+const RESULT_LABELS: Record<VoteOutcome, string> = {
+  passed: 'Passed',
+  failed: 'Failed',
+  withdrawn: 'Withdrawn',
+  deferred: 'Deferred',
+  'without-vote': 'Without vote',
+};
+
+const RESULT_COLOURS: Record<VoteOutcome, { bg: string; color: string }> = {
+  passed:        { bg: '#d4edda', color: '#155724' },
+  failed:        { bg: '#f8d7da', color: 'var(--codex-crimson)' },
+  withdrawn:     { bg: '#ece6d6', color: 'var(--codex-ink-muted)' },
+  deferred:      { bg: '#ece6d6', color: 'var(--codex-ink-muted)' },
+  'without-vote':{ bg: '#ece6d6', color: 'var(--codex-ink-muted)' },
+};
+
+const VOTE_BADGE_STYLE: React.CSSProperties = {
+  borderRadius: '3px',
+  fontSize: '0.6rem',
+  padding: '2px 6px',
+  fontFamily: 'var(--font-cinzel)',
+  textTransform: 'uppercase',
+  letterSpacing: '0.1em',
+  flexShrink: 0,
+};
+
+function VoteTally({ vote }: { vote: ProjectVoteRecord }) {
+  const chamberLabel = CHAMBER_LABELS[vote.chamber] ?? vote.chamber;
+  const stageLabel = vote.stage ? STAGE_LABELS[vote.stage] ?? vote.stage : undefined;
+  const resultLabel = RESULT_LABELS[vote.result] ?? vote.result;
+  const resultColour = RESULT_COLOURS[vote.result] ?? { bg: '#ece6d6', color: 'var(--codex-ink-muted)' };
+
+  return (
+    <div
+      style={{
+        marginTop: '0.5rem',
+        padding: '0.55rem 0.6rem',
+        border: '1px solid var(--codex-gold)',
+        borderRadius: '4px',
+        backgroundColor: 'rgba(245, 230, 192, 0.35)',
+        display: 'flex',
+        flexDirection: 'column',
+        gap: '0.4rem',
+      }}
+    >
+      {/* Header: chamber + stage + result badges */}
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.3rem', alignItems: 'center' }}>
+        <span
+          style={{
+            ...VOTE_BADGE_STYLE,
+            backgroundColor: 'var(--codex-parchment-mid, #dccfaf)',
+            color: 'var(--codex-ink)',
+            border: '1px solid var(--codex-border)',
+          }}
+        >
+          {chamberLabel}
+        </span>
+        {stageLabel && (
+          <span
+            style={{
+              ...VOTE_BADGE_STYLE,
+              backgroundColor: 'transparent',
+              color: 'var(--codex-ink-muted)',
+              border: '1px solid var(--codex-border)',
+            }}
+          >
+            {stageLabel}
+          </span>
+        )}
+        <span
+          style={{
+            ...VOTE_BADGE_STYLE,
+            backgroundColor: resultColour.bg,
+            color: resultColour.color,
+          }}
+        >
+          {resultLabel}
+        </span>
+      </div>
+
+      {/* Motion */}
+      <p
+        style={{
+          fontFamily: 'var(--font-cormorant)',
+          fontStyle: 'italic',
+          fontSize: '0.88rem',
+          lineHeight: 1.4,
+          color: 'var(--codex-ink)',
+          margin: 0,
+        }}
+      >
+        {vote.motion}
+      </p>
+
+      {/* Big tally row */}
+      <div
+        style={{
+          display: 'flex',
+          flexWrap: 'wrap',
+          gap: '0.6rem',
+          alignItems: 'baseline',
+          fontFamily: 'var(--font-cinzel)',
+          fontVariant: 'small-caps',
+          fontSize: '0.75rem',
+          letterSpacing: '0.04em',
+        }}
+      >
+        <span style={{ color: '#155724', fontWeight: 700 }}>
+          TÁ {vote.taCount}
+        </span>
+        <span style={{ color: 'var(--codex-ink-muted)' }}>·</span>
+        <span style={{ color: 'var(--codex-crimson)', fontWeight: 700 }}>
+          NÍL {vote.nilCount}
+        </span>
+        {vote.staonCount != null && vote.staonCount > 0 && (
+          <>
+            <span style={{ color: 'var(--codex-ink-muted)' }}>·</span>
+            <span style={{ color: 'var(--codex-ink-muted)' }}>
+              STAON {vote.staonCount}
+            </span>
+          </>
+        )}
+        {vote.paireorCount != null && vote.paireorCount > 0 && (
+          <>
+            <span style={{ color: 'var(--codex-ink-muted)' }}>·</span>
+            <span style={{ color: 'var(--codex-ink-muted)' }}>
+              PAIREÁIL {vote.paireorCount}
+            </span>
+          </>
+        )}
+        {vote.absentCount != null && vote.absentCount > 0 && (
+          <>
+            <span style={{ color: 'var(--codex-ink-muted)' }}>·</span>
+            <span style={{ color: 'var(--codex-ink-muted)' }}>
+              ABSENT {vote.absentCount}
+            </span>
+          </>
+        )}
+      </div>
+
+      {/* Party breakdown */}
+      {vote.partyBreakdown && vote.partyBreakdown.length > 0 && (
+        <div style={{ overflowX: 'auto' }}>
+          <table
+            style={{
+              width: '100%',
+              borderCollapse: 'collapse',
+              fontFamily: 'var(--font-cormorant)',
+              fontSize: '0.78rem',
+              color: 'var(--codex-ink)',
+            }}
+          >
+            <thead>
+              <tr>
+                <th
+                  scope="col"
+                  style={{
+                    textAlign: 'left',
+                    padding: '2px 6px 2px 0',
+                    fontFamily: 'var(--font-cinzel)',
+                    fontSize: '0.62rem',
+                    textTransform: 'uppercase',
+                    letterSpacing: '0.08em',
+                    color: 'var(--codex-gold)',
+                    borderBottom: '1px solid var(--codex-border)',
+                  }}
+                >
+                  Party
+                </th>
+                <th
+                  scope="col"
+                  style={{
+                    textAlign: 'right',
+                    padding: '2px 6px',
+                    fontFamily: 'var(--font-cinzel)',
+                    fontSize: '0.62rem',
+                    textTransform: 'uppercase',
+                    letterSpacing: '0.08em',
+                    color: '#155724',
+                    borderBottom: '1px solid var(--codex-border)',
+                  }}
+                >
+                  TÁ
+                </th>
+                <th
+                  scope="col"
+                  style={{
+                    textAlign: 'right',
+                    padding: '2px 6px',
+                    fontFamily: 'var(--font-cinzel)',
+                    fontSize: '0.62rem',
+                    textTransform: 'uppercase',
+                    letterSpacing: '0.08em',
+                    color: 'var(--codex-crimson)',
+                    borderBottom: '1px solid var(--codex-border)',
+                  }}
+                >
+                  NÍL
+                </th>
+                <th
+                  scope="col"
+                  style={{
+                    textAlign: 'right',
+                    padding: '2px 6px',
+                    fontFamily: 'var(--font-cinzel)',
+                    fontSize: '0.62rem',
+                    textTransform: 'uppercase',
+                    letterSpacing: '0.08em',
+                    color: 'var(--codex-ink-muted)',
+                    borderBottom: '1px solid var(--codex-border)',
+                  }}
+                >
+                  Staon
+                </th>
+                <th
+                  scope="col"
+                  style={{
+                    textAlign: 'right',
+                    padding: '2px 0 2px 6px',
+                    fontFamily: 'var(--font-cinzel)',
+                    fontSize: '0.62rem',
+                    textTransform: 'uppercase',
+                    letterSpacing: '0.08em',
+                    color: 'var(--codex-ink-muted)',
+                    borderBottom: '1px solid var(--codex-border)',
+                  }}
+                >
+                  Absent
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {vote.partyBreakdown.map((row) => (
+                <tr key={row.partyId}>
+                  <td style={{ padding: '2px 6px 2px 0' }}>
+                    {row.partyLabel ?? row.partyId}
+                  </td>
+                  <td style={{ padding: '2px 6px', textAlign: 'right', color: '#155724' }}>
+                    {row.ta}
+                  </td>
+                  <td style={{ padding: '2px 6px', textAlign: 'right', color: 'var(--codex-crimson)' }}>
+                    {row.nil}
+                  </td>
+                  <td style={{ padding: '2px 6px', textAlign: 'right', color: 'var(--codex-ink-muted)' }}>
+                    {row.staon ?? 0}
+                  </td>
+                  <td style={{ padding: '2px 0 2px 6px', textAlign: 'right', color: 'var(--codex-ink-muted)' }}>
+                    {row.absent ?? 0}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+
+      {/* Division link */}
+      {vote.divisionUrl && (
+        <a
+          href={vote.divisionUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{
+            fontFamily: 'var(--font-cormorant)',
+            fontSize: '0.78rem',
+            color: 'var(--codex-gold)',
+            textDecoration: 'underline',
+            alignSelf: 'flex-start',
+          }}
+        >
+          View on Oireachtas →
+        </a>
+      )}
+    </div>
+  );
+}
+
+// ---------------------------------------------------------------------------
+// Commercial tie kind labels
+// ---------------------------------------------------------------------------
+
+const COMMERCIAL_TIE_LABELS: Record<CommercialTieKind, string> = {
+  'company-presence': 'Company Presence',
+  'outward-investment': 'Outward Investment',
+  'supply-chain': 'Supply Chain',
+  'research-partnership': 'Research Partnership',
+  'trade-relationship': 'Trade Relationship',
+  'procurement-contract': 'Procurement Contract',
+  other: 'Other',
+};
+
+function CommercialTieRow({ tie }: { tie: CommercialTie }) {
+  const valueText =
+    tie.valueEuros != null
+      ? `${formatEuros(tie.valueEuros)}${tie.valueAsOfYear ? ` (${tie.valueAsOfYear})` : ''}`
+      : null;
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.15rem' }}>
+      <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', flexWrap: 'wrap' }}>
+        <span
+          style={{
+            fontFamily: 'var(--font-cinzel)',
+            fontSize: '0.74rem',
+            color: 'var(--codex-ink)',
+          }}
+        >
+          {tie.name}
+        </span>
+        <span
+          style={{
+            ...VOTE_BADGE_STYLE,
+            fontSize: '0.55rem',
+            backgroundColor: 'transparent',
+            color: 'var(--codex-ink-muted)',
+            border: '1px solid var(--codex-border)',
+          }}
+        >
+          {COMMERCIAL_TIE_LABELS[tie.kind] ?? tie.kind}
+        </span>
+        {valueText && (
+          <span
+            style={{
+              fontFamily: 'var(--font-cormorant)',
+              fontSize: '0.74rem',
+              color: 'var(--codex-gold)',
+              fontWeight: 600,
+              marginLeft: 'auto',
+            }}
+          >
+            {valueText}
+          </span>
+        )}
+      </div>
+      <p
+        style={{
+          fontFamily: 'var(--font-cormorant)',
+          fontSize: '0.8rem',
+          color: 'var(--codex-ink-muted)',
+          margin: 0,
+          lineHeight: 1.45,
+        }}
+      >
+        {tie.description}
+      </p>
+    </div>
+  );
+}
+
+// ---------------------------------------------------------------------------
 // Main component
 // ---------------------------------------------------------------------------
 
@@ -184,15 +568,18 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
   const [panelOpen, setPanelOpen] = useState(true);
   const [impactsOpen, setImpactsOpen] = useState(false);
   const [showAllImpacts, setShowAllImpacts] = useState(false);
+  const [commercialOpen, setCommercialOpen] = useState(false);
 
   const reducedMotion = useReducedMotion();
 
   const bodyId = useId();
   const impactsBodyId = useId();
+  const commercialBodyId = useId();
 
   // Sanitise IDs — useId returns strings like ":r0:" which are valid for aria
   const safeBodyId = `ledger-card-body-${bodyId.replace(/:/g, '')}`;
   const safeImpactsBodyId = `ledger-impacts-${impactsBodyId.replace(/:/g, '')}`;
+  const safeCommercialBodyId = `ledger-commercial-${commercialBodyId.replace(/:/g, '')}`;
 
   const activeMilestone: ProjectMilestone | undefined =
     activeMilestoneId
@@ -202,6 +589,8 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
   const hasCostOrSchedule = !!(project.cost ?? project.schedule);
   const hasImpacts = project.impacts && project.impacts.length > 0;
   const hasObligations = project.obligations && project.obligations.length > 0;
+  const hasCommercial =
+    !!project.commercialNetwork && project.commercialNetwork.length > 0;
 
   const IMPACTS_PREVIEW = 3;
   const visibleImpacts =
@@ -342,7 +731,7 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
                 </div>
               )}
             </div>
-            {(activeMilestone || hasImpacts || hasObligations) && <Divider />}
+            {(activeMilestone || hasImpacts || hasObligations || hasCommercial) && <Divider />}
           </>
         )}
 
@@ -388,6 +777,11 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
               >
                 {activeMilestone.summary}
               </p>
+
+              {/* Vote tally (when present) */}
+              {activeMilestone.voteRecord && (
+                <VoteTally vote={activeMilestone.voteRecord} />
+              )}
 
               {/* Kind badge */}
               <span
@@ -444,7 +838,7 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
                 </div>
               )}
             </div>
-            {(hasImpacts || hasObligations) && <Divider />}
+            {(hasImpacts || hasObligations || hasCommercial) && <Divider />}
           </>
         )}
 
@@ -548,7 +942,7 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
                 </div>
               </div>
             </div>
-            {hasObligations && <Divider />}
+            {(hasObligations || hasCommercial) && <Divider />}
           </>
         )}
 
@@ -564,6 +958,64 @@ export function LedgerCard({ project, activeMilestoneId, className }: LedgerCard
               EU/statutory {project.obligations.length === 1 ? 'obligation' : 'obligations'}
             </p>
           </div>
+        )}
+
+        {/* ---------------------------------------------------------------- */}
+        {/* Commercial ties (collapsible sub-section, default closed)         */}
+        {/* ---------------------------------------------------------------- */}
+        {hasCommercial && (
+          <>
+            {hasObligations && <Divider />}
+            <div style={{ padding: '0.5rem 0.75rem' }}>
+              <button
+                type="button"
+                aria-expanded={commercialOpen}
+                aria-controls={safeCommercialBodyId}
+                onClick={() => setCommercialOpen((o) => !o)}
+                style={{
+                  background: 'none',
+                  border: 'none',
+                  padding: 0,
+                  cursor: 'pointer',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '0.35rem',
+                  width: '100%',
+                }}
+              >
+                <span style={SECTION_LABEL_STYLE}>
+                  {project.commercialNetwork!.length} commercial{' '}
+                  {project.commercialNetwork!.length === 1 ? 'tie' : 'ties'}
+                </span>
+                <span
+                  style={{
+                    color: 'var(--codex-gold)',
+                    fontSize: '0.65rem',
+                    marginLeft: 'auto',
+                    transition: collapseTransition ? `transform ${collapseTransition}` : undefined,
+                    transform: commercialOpen ? 'rotate(0deg)' : 'rotate(-90deg)',
+                  }}
+                >
+                  ▼
+                </span>
+              </button>
+
+              <div
+                id={safeCommercialBodyId}
+                style={{
+                  overflow: 'hidden',
+                  maxHeight: commercialOpen ? '800px' : '0',
+                  transition: collapseTransition ? `max-height ${collapseTransition}` : undefined,
+                }}
+              >
+                <div style={{ paddingTop: '0.4rem', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
+                  {project.commercialNetwork!.map((tie) => (
+                    <CommercialTieRow key={tie.id} tie={tie} />
+                  ))}
+                </div>
+              </div>
+            </div>
+          </>
         )}
       </div>
     </div>
