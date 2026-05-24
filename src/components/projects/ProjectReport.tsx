@@ -1,4 +1,8 @@
+'use client';
+
 import Link from "next/link";
+import dynamic from "next/dynamic";
+import { useState, useRef } from "react";
 import type {
   Project,
   ProjectMilestone,
@@ -25,6 +29,12 @@ import {
   billHref,
   mandateHref,
 } from "@/lib/accountability-routes";
+
+// Dynamic import keeps the static bundle lean (deck.gl is ~1.1 MB gzipped).
+const ProjectSimulation = dynamic(
+  () => import("@/components/simulation/ProjectSimulation"),
+  { ssr: false },
+);
 
 const muted = "text-[var(--codex-ink-muted)]";
 const card =
@@ -353,8 +363,56 @@ export function ProjectReport({ project: p }: { project: Project }) {
   const dept = p.leadDepartmentBodyId ? getBodyName(p.leadDepartmentBodyId) : null;
   const agency = p.leadAgencyBodyId ? getBodyName(p.leadAgencyBodyId) : null;
 
+  const [simOpen, setSimOpen] = useState(false);
+  // Capture ref to the launch button so we can restore focus when the sim closes.
+  const launchBtnRef = useRef<HTMLButtonElement>(null);
+
+  function openSim() {
+    setSimOpen(true);
+  }
+
+  function closeSim() {
+    setSimOpen(false);
+    // Restore focus to the trigger after the overlay unmounts.
+    requestAnimationFrame(() => {
+      launchBtnRef.current?.focus();
+    });
+  }
+
   return (
     <div className="mx-auto max-w-3xl px-4 py-8">
+      {/* Simulation launcher */}
+      <div style={{ marginBottom: '1.5rem' }}>
+        <button
+          ref={launchBtnRef}
+          type="button"
+          onClick={openSim}
+          className="codex-btn"
+          style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: '0.5rem',
+            padding: '0.6rem 1.25rem',
+            fontFamily: 'var(--font-cinzel, "Cinzel", serif)',
+            fontSize: '0.78rem',
+            letterSpacing: '0.1em',
+            textTransform: 'uppercase',
+            color: 'var(--codex-ink, #1c1612)',
+            background: 'var(--codex-parchment, #e8dcc4)',
+            border: '1px solid var(--codex-gold, #a67c2a)',
+            borderRadius: '4px',
+            cursor: 'pointer',
+          }}
+        >
+          <span aria-hidden="true">▶</span>
+          Launch interactive simulation
+        </button>
+      </div>
+
+      {simOpen && (
+        <ProjectSimulation project={p} onClose={closeSim} />
+      )}
+
       <header>
         <p className={`text-xs uppercase tracking-[0.2em] ${muted}`}>
           Project case study · {p.sector}
