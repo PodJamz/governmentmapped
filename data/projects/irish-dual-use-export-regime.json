@@ -1,0 +1,1244 @@
+{
+  "project": {
+    "id": "irish-dual-use-export-regime",
+    "name": "Irish dual-use export licensing regime",
+    "tagline": "Ireland's export licensing regime under EU Regulation 2021/821 for goods with civilian and military uses, including documented exports to Israel and transparency gaps highlighted by TDs and civil society.",
+    "summary": "Dual-use items — goods, software and technology that can be used for both civilian and military applications — are controlled by the EU under Regulation (EU) 2021/821 (the recast Dual-Use Regulation, replacing Regulation (EC) 428/2009), Annex I of which lists the controlled items across categories 0-9 (nuclear materials; materials and equipment; electronics; computers; telecommunications and information security; sensors and lasers; navigation and avionics; marine; aerospace and propulsion). The Department of Enterprise, Trade and Employment (DETE) — specifically the Export Licensing Unit on Kildare Street — is Ireland's national licensing authority and assesses each export authorisation application on a case-by-case basis, taking account of the catch-all and human-rights criteria in Article 4 and Article 15 of the Regulation, the EU Common Position 2008/944/CFSP eight criteria on arms exports, and Ireland's obligations under the Wassenaar Arrangement (joined 1995) and the Arms Trade Treaty (ratified 2014). The Control of Exports Act 2023 (commenced 22 August 2024) replaced the 2008 Act and introduced a new Export Authorisation System (EAS). DETE publishes an annual Control of Exports report listing aggregate licence counts and values; for 2024 it recorded 676 individual dual-use authorisations worth €1.59 billion, with Category 5 (telecommunications and information security) accounting for 558 authorisations worth nearly €888m. Civil-society organisations including the ICCL and Privacy International, and TDs including Catherine Connolly, Cathy Bennett, John Brady, Holly Cairns and Paul Murphy, have used Parliamentary Questions and FOI to surface specific Israel-destined export totals (€97m approved across 42 licences from October 2023 to early 2025; ~€20m approved specifically to the IDF / Israeli Ministry of Defence in 2024); the Government's published position is that all applications are subject to rigorous case-by-case assessment and that licence-holder identities are commercially sensitive. The case study sits under sector \"other\" because export-control administration is a trade-regulatory regime, not a capital project.",
+    "status": "construction",
+    "sector": "other",
+    "leadDepartmentBodyId": "dept-enterprise",
+    "leadAgencyBodyId": null,
+    "responsibleOfficeholderIds": ["peter-burke"],
+    "history": [
+      {
+        "id": "milestone-1995-wassenaar",
+        "date": "1995-12-19",
+        "title": "Wassenaar Arrangement established; Ireland is a founding participating state",
+        "summary": "The Wassenaar Arrangement on Export Controls for Conventional Arms and Dual-Use Goods and Technologies was established on 19 December 1995 in Wassenaar, Netherlands, as the successor to the Cold War-era COCOM regime. The Secretariat is located in Vienna. The 42 participating states (including Ireland from inception) maintain two control lists — the Munitions List and the List of Dual-Use Goods and Technologies — which are translated into the EU Dual-Use Regulation Annex I. Wassenaar is the principal multilateral framework against which Ireland's national licensing assessments are made.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://www.wassenaar.org/",
+            "title": "The Wassenaar Arrangement — official site",
+            "publisher": "Wassenaar Arrangement Secretariat",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.wassenaar.org/about-us/",
+            "title": "About the Wassenaar Arrangement — participating states",
+            "publisher": "Wassenaar Arrangement Secretariat",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 48.2082, "lon": 16.3738, "zoom": 12 }
+      },
+      {
+        "id": "milestone-2008-control-of-exports-act",
+        "date": "2008-12-15",
+        "title": "Control of Exports Act 2008 enacted — Irish primary legislation for dual-use and military exports",
+        "summary": "The Control of Exports Act 2008 (No. 1 of 2008) provided the Irish statutory framework for the control of dual-use and military exports, giving effect to the then-EU dual-use regime and providing for offences and penalties enforced by the Revenue Commissioners and the Director of Public Prosecutions. The Act vested licensing authority in the Minister for Enterprise, Trade and Employment, delegated in practice to the Export Licensing Unit in DETE. It remained the primary domestic legislation until commencement of the Control of Exports Act 2023 on 22 August 2024.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2008/act/1/enacted/en/html",
+            "title": "Control of Exports Act 2008",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3411, "lon": -6.2575, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2009-eu-reg-428",
+        "date": "2009-05-05",
+        "title": "EU Regulation 428/2009 — first consolidated EU dual-use regime",
+        "summary": "Council Regulation (EC) No 428/2009 of 5 May 2009 setting up a Community regime for the control of exports, transfer, brokering and transit of dual-use items was the first consolidated EU framework. Annex I set out the EU dual-use control list (mirroring the Wassenaar, MTCR, Australia Group, NSG and CWC lists). The Regulation imposed an authorisation requirement for exports outside the customs territory of the Union and introduced Community General Export Authorisations (CGEAs) for low-risk destinations. It remained in force until repealed and replaced by Regulation (EU) 2021/821.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009R0428",
+            "title": "Council Regulation (EC) No 428/2009",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 50.8466, "lon": 4.3528, "zoom": 12 }
+      },
+      {
+        "id": "milestone-2014-ireland-att",
+        "date": "2014-04-02",
+        "title": "Ireland ratifies the Arms Trade Treaty",
+        "summary": "Ireland deposited its instrument of ratification of the Arms Trade Treaty (ATT) on 2 April 2014, having signed on 3 June 2013. The ATT entered into force on 24 December 2014. Article 7 of the ATT requires States Parties, before authorising any export of conventional arms or items under Article 2(1), to assess the potential that the items could be used to commit or facilitate a serious violation of international humanitarian law or human rights law, or acts of terrorism or transnational organised crime; if there is an overriding risk, the export shall not be authorised. The ATT is one of the principal end-user risk-assessment instruments cited in DETE's case-by-case framework.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://thearmstradetreaty.org/treaty-status.html",
+            "title": "Arms Trade Treaty — Status of treaty",
+            "publisher": "ATT Secretariat",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://thearmstradetreaty.org/hyper-images/file/ATT_English/ATT_English.pdf",
+            "title": "Arms Trade Treaty — text",
+            "publisher": "United Nations / ATT Secretariat",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 40.7489, "lon": -73.9680, "zoom": 12 }
+      },
+      {
+        "id": "milestone-2021-05-eu-reg-2021-821",
+        "date": "2021-05-20",
+        "title": "EU Regulation 2021/821 (recast Dual-Use Regulation) enters into force",
+        "summary": "Regulation (EU) 2021/821 of the European Parliament and of the Council of 20 May 2021 setting up a Union regime for the control of exports, brokering, technical assistance, transit and transfer of dual-use items entered into force on 9 September 2021, repealing Regulation 428/2009. The recast added (Article 5) controls on cyber-surveillance items not listed in Annex I where the exporter is aware they may be used in connection with internal repression and/or serious violations of human rights, expanded the catch-all clause (Article 4), and required Member States to consider an explicit human-rights criterion in licence assessment (Article 15). Annex I retains the category structure: 0 Nuclear materials, 1 Materials/Chemicals/Microorganisms/Toxins, 2 Materials processing, 3 Electronics, 4 Computers, 5 Telecommunications and information security, 6 Sensors and lasers, 7 Navigation and avionics, 8 Marine, 9 Aerospace and propulsion.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0821",
+            "title": "Regulation (EU) 2021/821",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://policy.trade.ec.europa.eu/help-exporters-and-importers/exporting-dual-use-items_en",
+            "title": "Exporting dual-use items — European Commission DG TRADE",
+            "publisher": "European Commission",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 50.8466, "lon": 4.3528, "zoom": 12 }
+      },
+      {
+        "id": "milestone-2023-control-of-exports-act-2023",
+        "date": "2023-12-13",
+        "title": "Control of Exports Act 2023 enacted",
+        "summary": "The Control of Exports Act 2023 (No. 27 of 2023) was enacted on 13 December 2023, replacing the Control of Exports Act 2008 and giving updated effect in Irish law to Regulation (EU) 2021/821, related EU restrictive-measures regimes, and the Arms Trade Treaty. The Act provides for licensing of dual-use and military exports, brokering, technical assistance, transit and transfer, and creates offences with penalties on summary conviction and on indictment. Commencement of operational provisions was reserved for ministerial order.",
+        "kind": "other",
+        "actors": [
+          { "kind": "body", "id": "dept-enterprise" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2023/act/27/enacted/en/html",
+            "title": "Control of Exports Act 2023 (No. 27 of 2023)",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/bills/bill/2023/38/",
+            "title": "Control of Exports Bill 2023 — bill page",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2024-02-pq-trade-relations",
+        "date": "2024-02-28",
+        "title": "Parliamentary Question — Catherine Connolly raises dual-use exports to Israel",
+        "summary": "On 28 February 2024 Trade Relations was the subject of Parliamentary Questions in the Dáil. Independent TD Catherine Connolly (Galway West) was among the TDs pressing the Minister for Enterprise, Trade and Employment on the operation of the dual-use export-licensing regime in the context of the Gaza conflict. The Minister of State at DETE responded that all applications are considered in accordance with the criteria of the relevant dual-use and military EU and national regulations, and that DETE seeks the views of the Department of Foreign Affairs in respect of all applications for export licences, including those destined for Israeli end users. Connolly stated she was not convinced by the Government's 'robust' risk-assessment framing.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "catherine-connolly" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-02-28/37/",
+            "title": "Trade Relations — Parliamentary Questions, 28 February 2024",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.galwaybayfm.ie/galway-bay-fm-news-desk/catherine-connolly-raises-questions-over-dramatic-increase-in-dual-use-exports-to-israel-188600",
+            "title": "Catherine Connolly raises questions over dramatic increase in dual-use exports to Israel",
+            "publisher": "Galway Bay FM",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2024-05-pq-export-controls",
+        "date": "2024-05-23",
+        "title": "Parliamentary Question — Export Controls (Connolly + Carthy): suspension request rejected",
+        "summary": "On 23 May 2024 the Dáil heard a written Parliamentary Question grouping on Export Controls. Sinn Féin TD Matt Carthy asked the Minister for Enterprise, Trade and Employment if he would immediately suspend the granting of export licences for dual-use items to Israel in light of the UN Human Rights Council resolution demanding an arms embargo on Israel; Catherine Connolly tabled related questions. The Minister responded that all applications, including those indicating an end destination in Israel, are considered in accordance with the criteria in the relevant EU and national regulations and that DETE seeks the views of the Department of Foreign Affairs in respect of all such applications. No suspension was announced at this point.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "catherine-connolly" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-05-23/56/",
+            "title": "Export Controls — Parliamentary Questions, 23 May 2024",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2024-07-icj-advisory",
+        "date": "2024-07-19",
+        "title": "ICJ Advisory Opinion on the OPT — third-State obligation context for end-user assessment",
+        "summary": "The International Court of Justice delivered its Advisory Opinion on the Legal Consequences arising from the Policies and Practices of Israel in the Occupied Palestinian Territory on 19 July 2024. Operative paragraph 279 found that all States are under an obligation 'not to render aid or assistance in maintaining the situation' created by Israel's unlawful presence; paragraph 280 invited States to 'take steps to prevent trade or investment relations that assist in the maintenance' of the illegal situation. The Opinion is invoked by TDs and civil-society organisations as material to the human-rights assessment under Article 15 of EU Regulation 2021/821 for licences with Israeli end users.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.icj-cij.org/case/186",
+            "title": "Legal Consequences arising from the Policies and Practices of Israel in the OPT — Advisory Opinion of 19 July 2024",
+            "publisher": "International Court of Justice",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.icj-cij.org/sites/default/files/case-related/186/186-20240719-adv-01-00-en.pdf",
+            "title": "Advisory Opinion (full text PDF, 19 July 2024)",
+            "publisher": "International Court of Justice",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 52.0865, "lon": 4.2954, "zoom": 12 }
+      },
+      {
+        "id": "milestone-2024-07-rte-dual-use-53m",
+        "date": "2024-07-17",
+        "title": "RTÉ: €53m in Irish dual-use exports to Israel since October 2023 disclosed in PQ response",
+        "summary": "RTÉ reported on 17 July 2024 that the value of dual-use exports licensed from Ireland to Israel in the seven months following the 7 October 2023 attacks totalled €52-53 million, the majority being ICT hardware and software in EU Regulation 2021/821 Annex I Category 5 (Telecommunications and Information Security). The figure was disclosed in response to Parliamentary Questions tabled by Catherine Connolly and other opposition TDs. The Minister of State at DETE confirmed that no licences had been refused over the period covered by the response and offered officials' meetings with TDs to discuss the assessment framework.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "catherine-connolly" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/politics/2024/0717/1460477-dual-use-products-israel/",
+            "title": "Ireland exported €53m in dual-use products to Israel",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2024-08-coe-act-commencement",
+        "date": "2024-08-22",
+        "title": "Control of Exports Act 2023 commenced; new Export Authorisation System (EAS) goes live",
+        "summary": "Minister of State for Trade Promotion, Digital and Company Regulation Dara Calleary commenced the Control of Exports Act 2023 on 22 August 2024, replacing the 2008 Act as the operational primary legislation. A new IT system — the Export Authorisation System (EAS) — went live the same day to administer licence applications, replacing legacy DETE workflows. The commencement is the demarcation point between the 2008 and 2023 statutory regimes for purposes of subsequent annual reporting.",
+        "kind": "other",
+        "actors": [
+          { "kind": "body", "id": "dept-enterprise" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/press-releases/minister-calleary-commences-control-of-exports-act/",
+            "title": "Minister Calleary commences Control of Exports Act",
+            "publisher": "Department of Enterprise, Trade and Employment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://enterprise.gov.ie/en/what-we-do/trade-investment/export-controls/",
+            "title": "Export controls — Department of Enterprise, Trade and Employment",
+            "publisher": "Department of Enterprise, Trade and Employment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3411, "lon": -6.2575, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2024-10-pq-export-controls",
+        "date": "2024-10-24",
+        "title": "Parliamentary Question — Export Controls, October 2024",
+        "summary": "On 24 October 2024 Export Controls was again the subject of Parliamentary Questions in the Dáil, with TDs across opposition parties pressing for figures on dual-use licences to Israel and for explanation of the catch-all and human-rights criteria of Regulation 2021/821 in light of the July 2024 ICJ Advisory Opinion. The Minister maintained the case-by-case assessment framing and the position that aggregate licence-holder identities are commercially sensitive and not disclosed.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-10-24/89/",
+            "title": "Export Controls — Parliamentary Questions, 24 October 2024",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2024-11-icc-warrants",
+        "date": "2024-11-21",
+        "title": "ICC arrest warrants for Netanyahu and Gallant — end-user context",
+        "summary": "Pre-Trial Chamber I of the International Criminal Court issued arrest warrants on 21 November 2024 for Israeli Prime Minister Benjamin Netanyahu and former Defence Minister Yoav Gallant for alleged war crimes and crimes against humanity in Gaza. Tánaiste Micheál Martin confirmed Ireland, as a State Party to the Rome Statute, would meet its obligations to execute the warrants. The warrants are cited by TDs and civil-society organisations as material to the end-user / end-use risk assessment under Article 15 of Regulation 2021/821 and Article 7 of the Arms Trade Treaty for any licence with an Israeli state or security end user.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.icc-cpi.int/news/situation-state-palestine-icc-pre-trial-chamber-i-rejects-state-israels-challenges",
+            "title": "Situation in the State of Palestine: ICC Pre-Trial Chamber I issues warrants of arrest",
+            "publisher": "International Criminal Court",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 52.0843, "lon": 4.3473, "zoom": 12 }
+      },
+      {
+        "id": "milestone-2025-02-pq-97m",
+        "date": "2025-02-25",
+        "title": "Parliamentary Question — €97m dual-use exports to Israel across 42 licences disclosed",
+        "summary": "In a Dáil reply on 25 February 2025 (originally surfaced 20 February 2025), Minister of State Niamh Smyth confirmed that the cumulative value of dual-use products licensed for export from Ireland to Israel since October 2023 was €97,077,000 across 42 licences. The breakdown was: 2023 Q3 €1.14m (7 licences), 2023 Q4 €31.24m (3 licences), 2024 €64.27m (29 licences), 2025 Q1 €0.427m (3 licences). The Minister described the exports as 'mainstream business ICT products, both hardware and software, networking, data-storage and cyber-security'. Sinn Féin TD Cathy Bennett and Independent TD Catherine Connolly led the questioning; both said they were not reassured and asked how many applications had been refused and on what grounds. Catherine Connolly noted dual-use exports to Israel were €10.7m in 2022, before the post-October 2023 escalation.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "catherine-connolly" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/politics/2025/0220/1497931-ireland-exports-israel/",
+            "title": "Ireland exported €97m worth of dual-use products to Israel",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2025-02-20/9/",
+            "title": "Military Exports — Parliamentary Questions, 20 February 2025",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2025-dete-blocks-israel",
+        "date": "2025-09",
+        "title": "DETE begins refusing dual-use licence applications to Israel citing diversion risk",
+        "summary": "During 2025, in response to FOI requests and PQ activity, DETE confirmed that applications for dual-use export authorisations destined for Israeli state or security end users were being refused on the basis that there is a 'high risk' the items could be diverted to support military actions of Israel in the region. The shift represented a material change from the 2023-2024 posture in which no refusals had been reported. The Currency reported on 9 December 2025 on the documented refusal rationales, citing FOI disclosures.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "body", "id": "dept-enterprise" }
+        ],
+        "sources": [
+          {
+            "url": "https://thecurrency.news/articles/210747/revealed-ireland-blocks-dual-use-exports-to-israel-over-high-risk-of-military-diversion/",
+            "title": "Revealed: Ireland blocks dual-use exports to Israel due to the 'high risk' of military diversion",
+            "publisher": "The Currency",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3411, "lon": -6.2575, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2026-05-currency-20m-idf",
+        "date": "2026-05-13",
+        "title": "FOI disclosure: €20m in dual-use exports approved to IDF / Israeli MoD during 2024 Gaza war",
+        "summary": "The Currency reported on 13 May 2026, based on Freedom of Information disclosures from the Department of Enterprise, Trade and Employment, that approximately €20 million of dual-use export authorisations had been granted in 2024 with the Israeli Defence Forces (IDF) or the Israeli Ministry of Defence named as the end user, during the period of active military operations in Gaza. The same FOI release indicated that DETE had subsequently reversed its position during 2025 citing risks to human rights and regional stability. The disclosure prompted further PQ activity and renewed civil-society calls for an independent statutory review of the licensing assessment process.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "body", "id": "dept-enterprise" }
+        ],
+        "sources": [
+          {
+            "url": "https://thecurrency.news/articles/226977/revealed-ireland-approved-e20m-in-dual-use-exports-to-idf-and-israeli-defence-ministry-at-height-of-gaza-war/",
+            "title": "Revealed: Ireland approved €20m in dual-use exports to IDF and Israeli Defence Ministry at height of Gaza war",
+            "publisher": "The Currency",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://novaramedia.com/2026/05/15/ireland-sent-dual-use-tech-worth-e20m-to-israel-despite-genocide/",
+            "title": "Ireland Sent Dual-Use Tech Worth €20m to Israel Despite Genocide",
+            "publisher": "Novara Media",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3411, "lon": -6.2575, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2026-dete-annual-report-2024",
+        "date": "2026-03",
+        "title": "DETE Control of Exports Annual Report 2024 published — 676 dual-use authorisations, €1.59bn",
+        "summary": "DETE published its Control of Exports Annual Report 2024 covering 1 January – 31 December 2024. The report records 676 individual dual-use authorisations granted with a combined value of approximately €1.59 billion. Category 5 (Telecommunications and Information Security — the politically sensitive 'cyber-surveillance' category at sub-category 5A) accounted for 558 authorisations worth nearly €888 million, by far the largest single category. The report also documents the August 2024 commencement of the Control of Exports Act 2023 and the EAS system. The annual report aggregates by category and lists destination countries but, consistent with DETE's commercial-sensitivity practice, does not name individual licence-holders.",
+        "kind": "study",
+        "actors": [
+          { "kind": "body", "id": "dept-enterprise" }
+        ],
+        "sources": [
+          {
+            "url": "https://enterprise.gov.ie/en/publications/publication-files/control-of-exports-annual-report-2024.pdf",
+            "title": "Control of Exports Annual Report 2024",
+            "publisher": "Department of Enterprise, Trade and Employment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://enterprise.gov.ie/en/publications/?t=Export+controls",
+            "title": "DETE Export Controls — publications index (annual reports)",
+            "publisher": "Department of Enterprise, Trade and Employment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3411, "lon": -6.2575, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2026-current-status",
+        "date": "2026-05",
+        "title": "Current status — Burke as Minister; PQ scrutiny continues; annual reporting ongoing",
+        "summary": "As of May 2026 Peter Burke TD (Fine Gael) is Minister for Enterprise, Trade and Employment with responsibility for export-control licensing under the Control of Exports Act 2023 and Regulation (EU) 2021/821. PQ scrutiny continues from Catherine Connolly, John Brady, Holly Cairns, Paul Murphy and other opposition TDs, focusing on (i) the disaggregation gap in published figures, (ii) the absence of routine end-use verification, and (iii) the appropriate weighting of the July 2024 ICJ Advisory Opinion and the November 2024 ICC arrest warrants in Article 15 / ATT Article 7 assessments. The 2024 Annual Report is the most recent authoritative aggregate; the 2025 Annual Report is expected in 2026.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "peter-burke" }
+        ],
+        "sources": [
+          {
+            "url": "https://enterprise.gov.ie/en/what-we-do/trade-investment/export-controls/",
+            "title": "Export controls — current DETE page",
+            "publisher": "Department of Enterprise, Trade and Employment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3411, "lon": -6.2575, "zoom": 16 }
+      }
+    ],
+    "alignments": [
+      {
+        "id": "alignment-regime-network",
+        "label": "Dual-use export licensing regime + reported destinations",
+        "variant": "current",
+        "waypoints": [
+          {
+            "id": "dete-kildare-street",
+            "name": "DETE / Export Licensing Unit, Kildare Street",
+            "kind": "terminus",
+            "lat": 53.3411,
+            "lon": -6.2575,
+            "served": true,
+            "note": "National licensing authority. The Export Licensing Unit at the Department of Enterprise, Trade and Employment, 23 Kildare Street, Dublin 2, assesses every individual dual-use export authorisation application under Regulation (EU) 2021/821 and the Control of Exports Act 2023."
+          },
+          {
+            "id": "leinster-house-dail",
+            "name": "Dáil chamber, Leinster House — PQ scrutiny",
+            "kind": "waypoint",
+            "lat": 53.3401,
+            "lon": -6.2538,
+            "served": true,
+            "note": "Locus of Parliamentary Question scrutiny by TDs including Catherine Connolly, John Brady, Cathy Bennett, Holly Cairns, Paul Murphy. The Joint Committee on Enterprise, Trade and Employment is the related committee forum."
+          },
+          {
+            "id": "iveagh-house-dfa",
+            "name": "Department of Foreign Affairs, Iveagh House",
+            "kind": "waypoint",
+            "lat": 53.3361,
+            "lon": -6.2603,
+            "served": true,
+            "note": "DETE confirms in PQ responses that it 'seeks the views of the Department of Foreign Affairs in respect of all applications for export licences', particularly for sensitive destinations. DFA input is part of the case-by-case assessment but is not separately published."
+          },
+          {
+            "id": "brussels-eu-commission",
+            "name": "European Commission DG TRADE, Brussels",
+            "kind": "waypoint",
+            "lat": 50.8466,
+            "lon": 4.3528,
+            "served": true,
+            "note": "European Commission DG TRADE is the EU body responsible for the dual-use regime, including the Annex I update process and the EU Dual-Use Coordination Group. Regulation (EU) 2021/821 and its predecessors are the direct legal frame."
+          },
+          {
+            "id": "wassenaar-vienna",
+            "name": "Wassenaar Arrangement Secretariat, Vienna",
+            "kind": "waypoint",
+            "lat": 48.2082,
+            "lon": 16.3738,
+            "served": true,
+            "note": "The Wassenaar Arrangement Secretariat in Vienna maintains the multilateral control lists translated into EU Annex I. Ireland has been a participating state since the Arrangement's foundation on 19 December 1995."
+          },
+          {
+            "id": "icj-the-hague",
+            "name": "International Court of Justice, Peace Palace, The Hague",
+            "kind": "waypoint",
+            "lat": 52.0865,
+            "lon": 4.2954,
+            "served": true,
+            "note": "Source of the 19 July 2024 Advisory Opinion on the OPT, cited by TDs and civil society as material to the human-rights criterion in Article 15 of Regulation (EU) 2021/821."
+          },
+          {
+            "id": "icc-the-hague",
+            "name": "International Criminal Court, The Hague",
+            "kind": "waypoint",
+            "lat": 52.0843,
+            "lon": 4.3473,
+            "served": true,
+            "note": "Source of the 21 November 2024 arrest warrants for Israeli Prime Minister Netanyahu and former Defence Minister Gallant, cited as material to end-user risk assessment for Israeli state-security end users."
+          },
+          {
+            "id": "dest-usa-washington",
+            "name": "Destination — United States (Washington, DC)",
+            "kind": "waypoint",
+            "lat": 38.9072,
+            "lon": -77.0369,
+            "served": true,
+            "note": "The United States is consistently the largest single destination for Irish dual-use authorisations by value and by number, reflecting the integrated cross-Atlantic ICT supply chain anchored by US-headquartered firms operating from Ireland."
+          },
+          {
+            "id": "dest-uk-london",
+            "name": "Destination — United Kingdom (London)",
+            "kind": "waypoint",
+            "lat": 51.5074,
+            "lon": -0.1278,
+            "served": true,
+            "note": "Post-Brexit the UK is a third country for EU dual-use control purposes and a top destination for Irish authorisations, again driven by ICT supply chains."
+          },
+          {
+            "id": "dest-germany-berlin",
+            "name": "Destination — Germany (Berlin)",
+            "kind": "waypoint",
+            "lat": 52.5200,
+            "lon": 13.4050,
+            "served": true,
+            "note": "Intra-Community transfers to other EU Member States operate under a different (lighter-touch) regime; Germany remains a major recipient for items falling within Annex IV (the intra-EU transfer list) and for non-EU re-export chains."
+          },
+          {
+            "id": "dest-israel-tel-aviv",
+            "name": "Destination — Israel (Tel Aviv)",
+            "kind": "waypoint",
+            "lat": 32.0853,
+            "lon": 34.7818,
+            "served": true,
+            "note": "Israel was the most politically scrutinised destination during the 33rd and 34th Dáil. Dáil-disclosed cumulative value of dual-use authorisations October 2023 to early 2025 was €97m across 42 licences; ~€20m of 2024 authorisations had IDF or Israeli MoD as the end user (FOI to The Currency, May 2026)."
+          },
+          {
+            "id": "dest-china-beijing",
+            "name": "Destination — China (Beijing)",
+            "kind": "waypoint",
+            "lat": 39.9042,
+            "lon": 116.4074,
+            "served": true,
+            "note": "China is subject to enhanced controls under EU dual-use practice (catch-all clause, increasingly tight Category 3 electronics and Category 4 computer controls); destination volumes vary year-on-year and are reported in aggregate in the DETE Annual Report."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://enterprise.gov.ie/en/publications/publication-files/control-of-exports-annual-report-2024.pdf",
+            "title": "Control of Exports Annual Report 2024",
+            "publisher": "Department of Enterprise, Trade and Employment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0821",
+            "title": "Regulation (EU) 2021/821",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "impacts": [
+      {
+        "id": "impact-foreign-policy-posture",
+        "category": "other",
+        "severity": "major",
+        "title": "Foreign-policy and human-rights posture exposure",
+        "description": "Export-licence decisions on sensitive destinations directly affect Ireland's international human-rights posture. The same Government that intervened in South Africa v. Israel under Article 63 of the ICJ Statute (January 2025) and recognised the State of Palestine (May 2024) was simultaneously authorising dual-use exports to Israeli state or security end users during 2024 — a contradiction repeatedly flagged by opposition TDs and civil-society organisations. The disclosure of €97m in cumulative authorisations to Israel since October 2023 (PQ to Smyth, 25 February 2025) and the FOI disclosure of ~€20m specifically to the IDF / Israeli MoD in 2024 (The Currency, 13 May 2026) is the material that drove the substantive criticism. The 2025 shift to refusing such applications on diversion-risk grounds is the related policy response.",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/politics/2025/0220/1497931-ireland-exports-israel/",
+            "title": "Ireland exported €97m worth of dual-use products to Israel",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://thecurrency.news/articles/226977/revealed-ireland-approved-e20m-in-dual-use-exports-to-idf-and-israeli-defence-ministry-at-height-of-gaza-war/",
+            "title": "Revealed: Ireland approved €20m in dual-use exports to IDF and Israeli Defence Ministry at height of Gaza war",
+            "publisher": "The Currency",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-cybersurveillance-cat5",
+        "category": "community",
+        "severity": "moderate",
+        "title": "Civil-liberties exposure from Category 5 (information security / cyber-surveillance) exports",
+        "description": "Category 5 of Annex I to Regulation (EU) 2021/821 — Telecommunications and Information Security — accounted for 558 of 676 dual-use authorisations and nearly €888m of €1.59bn total value granted by DETE in 2024. The same category covers the cyber-surveillance items that Article 5 of the recast Regulation specifically targets where there is awareness of likely use in internal repression or serious human-rights violations. Privacy International and Human Rights Watch have documented EU-wide patterns of Category 5 cyber-surveillance authorisations to states with poor human-rights records; the EU-wide May 2026 HRW report 'Looking the Other Way' identified 317 grants of 331 controlled-surveillance applications across 17 EU authorities. Ireland-specific Category 5 destination disaggregation is not published in the DETE Annual Report.",
+        "sources": [
+          {
+            "url": "https://enterprise.gov.ie/en/publications/publication-files/control-of-exports-annual-report-2024.pdf",
+            "title": "Control of Exports Annual Report 2024 — Category 5 figures",
+            "publisher": "Department of Enterprise, Trade and Employment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.hrw.org/report/2026/05/12/looking-the-other-way/eu-failure-to-prevent-surveillance-exports-to-rights",
+            "title": "Looking the Other Way: EU Failure to Prevent Surveillance Exports to Rights Violators",
+            "publisher": "Human Rights Watch",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://privacyinternational.org/location/ireland",
+            "title": "Privacy International — Ireland",
+            "publisher": "Privacy International",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-fiscal-tech-sector",
+        "category": "fiscal",
+        "severity": "moderate",
+        "title": "Administrative cost of the regime and exposure of the Irish tech sector to refusal decisions",
+        "description": "The Export Licensing Unit at DETE administers the regime within a relatively small staff footprint; the 2024 commencement of the Control of Exports Act 2023 and the EAS IT system was intended to streamline application processing. €1.59bn in approved dual-use authorisations in 2024 represents a material slice of Ireland's high-tech exports, concentrated in Category 5 ICT items shipped largely by US-headquartered multinationals operating from Ireland. The 2025 shift to refusing Israel-destined applications on diversion-risk grounds is the most visible recent commercial exposure; the published Annual Report does not quantify refusals separately and the Government's stated position is that licence-holder identities are commercially sensitive.",
+        "assessmentPublished": false,
+        "sources": [
+          {
+            "url": "https://enterprise.gov.ie/en/publications/publication-files/control-of-exports-annual-report-2024.pdf",
+            "title": "Control of Exports Annual Report 2024",
+            "publisher": "Department of Enterprise, Trade and Employment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/press-releases/minister-calleary-commences-control-of-exports-act/",
+            "title": "Minister Calleary commences Control of Exports Act",
+            "publisher": "Department of Enterprise, Trade and Employment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-oversight-gap",
+        "category": "other",
+        "severity": "major",
+        "title": "Oversight gap between licensing and end-use verification",
+        "description": "There is a structural gap between the pre-shipment licensing decision (made by DETE under Regulation (EU) 2021/821 and the Control of Exports Act 2023) and any post-shipment end-use verification on the territory of the destination state. Ireland, like most EU Member States, does not operate a routine end-use verification regime for civilian-use authorisations. DETE relies on the importer's End-User Statement and on the views of the Department of Foreign Affairs at the application stage. ICCL, Privacy International and TDs including Catherine Connolly have pointed to this gap as the principal accountability failure of the regime as it currently operates. Aggregate-only annual reporting (no licence-holder identities) compounds the gap by limiting independent verification.",
+        "assessmentPublished": false,
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-05-23/56/",
+            "title": "Export Controls — Parliamentary Questions, 23 May 2024",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://privacyinternational.org/explainer/1632/global-surveillance-industry",
+            "title": "The Global Surveillance Industry",
+            "publisher": "Privacy International",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-eu-reg-2021-821",
+        "source": "eu-regulation",
+        "instrument": "Regulation (EU) 2021/821 of the European Parliament and of the Council of 20 May 2021 (recast Dual-Use Regulation)",
+        "obligation": "Establishes a Union regime for the control of exports, brokering, technical assistance, transit and transfer of dual-use items. Annex I lists the controlled items across categories 0-9. Article 4 contains the catch-all clause requiring authorisation for non-listed items where the exporter is informed they may be intended for use in connection with WMD-related end uses, military end use in an arms-embargoed destination, or use as parts of military items. Article 5 imposes specific controls on cyber-surveillance items not listed in Annex I where there is awareness of likely use in internal repression or serious human-rights violations. Article 15 requires Member States to consider, when assessing licence applications, respect for human rights in the country of final destination as well as respect by that country of international humanitarian law, alongside other listed criteria.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0821",
+        "consequenceIfBreached": "Infringement proceedings against Ireland under Articles 258–260 TFEU; potential criminal enforcement under the Control of Exports Act 2023 for individual exporters; reputational and forum consequences for the State at the EU Dual-Use Coordination Group.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0821",
+            "title": "Regulation (EU) 2021/821 — full text",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-eu-common-position-2008-944",
+        "source": "eu-regulation",
+        "instrument": "Council Common Position 2008/944/CFSP of 8 December 2008 defining common rules governing control of exports of military technology and equipment (updated by Council Decision (CFSP) 2019/1560)",
+        "obligation": "Lays down eight criteria that Member States must apply when assessing export-licence applications for military technology and equipment: (1) respect for international obligations including UN sanctions, (2) respect for human rights and international humanitarian law in the country of final destination, (3) internal situation of the country (existence of tensions or armed conflicts), (4) preservation of regional peace, security and stability, (5) national security of Member States and of allied or friendly countries, (6) behaviour of the buyer country with regard to the international community, (7) risk of diversion, (8) compatibility with the technical and economic capacity of the recipient country. Criterion 2 is the human-rights criterion. Although the Common Position primarily addresses military items (covered in Ireland by the Military List under the Control of Exports Act 2023), DETE applies the eight-criterion framework as part of its case-by-case assessment for dual-use authorisations.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008E0944",
+        "consequenceIfBreached": "Political consequences within the EU CFSP framework and at the Council Working Party on Conventional Arms Exports (COARM); domestic litigation possible where breach is also a breach of EU Regulation 2021/821 or domestic legislation.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008E0944",
+            "title": "Council Common Position 2008/944/CFSP",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-wassenaar",
+        "source": "international-treaty",
+        "instrument": "Wassenaar Arrangement on Export Controls for Conventional Arms and Dual-Use Goods and Technologies (1995)",
+        "obligation": "Participating states (including Ireland) commit to maintain effective national export controls covering items on the WA Munitions List and the WA List of Dual-Use Goods and Technologies, to exchange information about export licences and denials, to consult on items of concern, and to apply the criteria in the WA Initial Elements when issuing authorisations. The WA lists are the international source for the EU dual-use Annex I.",
+        "url": "https://www.wassenaar.org/the-wassenaar-arrangement/",
+        "consequenceIfBreached": "Wassenaar is a politically (not legally) binding regime; consequences are reputational and consultative, exercised through the WA plenary and working bodies in Vienna.",
+        "sources": [
+          {
+            "url": "https://www.wassenaar.org/the-wassenaar-arrangement/",
+            "title": "The Wassenaar Arrangement — Initial Elements",
+            "publisher": "Wassenaar Arrangement Secretariat",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-att",
+        "source": "international-treaty",
+        "instrument": "Arms Trade Treaty (ATT), 2 April 2013; ratified by Ireland 2 April 2014; entered into force 24 December 2014",
+        "obligation": "Article 6 prohibits authorisation of transfers that would violate UN Charter obligations, relevant international agreements, or where there is knowledge the items would be used in genocide, crimes against humanity or war crimes. Article 7 requires the exporting State Party, prior to authorisation, to assess the potential that the items could be used to commit or facilitate a serious violation of international humanitarian law or human rights law; if the State Party determines there is an overriding risk of any of the negative consequences in Article 7(1), the export shall not be authorised. While the ATT applies primarily to conventional arms in eight categories, the Article 7 risk-assessment approach is influential on dual-use practice.",
+        "url": "https://thearmstradetreaty.org/treaty-text.html",
+        "consequenceIfBreached": "State responsibility under the ATT; political consequences at the Conference of States Parties; potential domestic-court use as interpretive aid.",
+        "sources": [
+          {
+            "url": "https://thearmstradetreaty.org/hyper-images/file/ATT_English/ATT_English.pdf",
+            "title": "Arms Trade Treaty — text",
+            "publisher": "ATT Secretariat",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-control-of-exports-act-2023",
+        "source": "irish-statute",
+        "instrument": "Control of Exports Act 2023 (No. 27 of 2023)",
+        "obligation": "Provides the Irish statutory framework for licensing of dual-use and military exports, brokering, technical assistance, transit and transfer; gives effect to Regulation (EU) 2021/821 and related EU instruments; vests licensing authority in the Minister for Enterprise, Trade and Employment (operating in practice through the Export Licensing Unit of DETE); creates offences with penalties on summary conviction (Class A fine or 12 months) and on indictment (fine of up to €5m or imprisonment of up to 5 years). Commenced 22 August 2024 (S.I. 2024).",
+        "url": "https://www.irishstatutebook.ie/eli/2023/act/27/enacted/en/html",
+        "consequenceIfBreached": "Criminal enforcement against individual exporters (Revenue Commissioners / DPP); judicial review of licensing decisions.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2023/act/27/enacted/en/html",
+            "title": "Control of Exports Act 2023",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-icj-advisory-2024",
+        "source": "case-law",
+        "instrument": "ICJ Advisory Opinion 19 July 2024 — Legal Consequences of Israel's policies and practices in the OPT",
+        "obligation": "Paragraph 279 holds that all States are under an obligation not to render aid or assistance in maintaining the situation arising from Israel's unlawful presence in the OPT; paragraph 280 invites all States to take steps to prevent trade or investment relations that assist in the maintenance of the illegal situation. Cited as a material consideration in the Article 15 human-rights assessment under Regulation (EU) 2021/821 and the ATT Article 7 risk assessment for licences with Israeli state or security end users.",
+        "url": "https://www.icj-cij.org/case/186",
+        "consequenceIfBreached": "Advisory opinions are non-binding in form but authoritative as statements of international law; non-compliance carries reputational and forum consequences.",
+        "sources": [
+          {
+            "url": "https://www.icj-cij.org/sites/default/files/case-related/186/186-20240719-adv-01-00-en.pdf",
+            "title": "Advisory Opinion (full text, 19 July 2024)",
+            "publisher": "International Court of Justice",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-eu-charter-art-47",
+        "source": "eu-regulation",
+        "instrument": "Charter of Fundamental Rights of the European Union, Article 47 (right to an effective remedy and to a fair trial)",
+        "obligation": "Article 47 of the EU Charter guarantees the right to an effective remedy before a tribunal in respect of rights and freedoms guaranteed by EU law. Where licence applications are refused under Regulation (EU) 2021/821, applicants must have access to an effective remedy. The Charter applies to Ireland when implementing EU law (Article 51 Charter). Article 47 is relevant to the (uncommon) judicial-review challenges of licensing decisions and the (theoretical) third-party standing to challenge a licence grant on human-rights grounds.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12012P/TXT",
+        "consequenceIfBreached": "CJEU enforcement where the breach arises in EU-law implementation; domestic judicial review under the European Communities Act and the Charter.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12012P/TXT",
+            "title": "Charter of Fundamental Rights of the European Union",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-connolly-dual-use",
+        "raisedBy": "Catherine Connolly TD (Independent, Galway West)",
+        "raisedByRef": { "kind": "officeholder", "id": "catherine-connolly" },
+        "raisedAt": "2024-02-28",
+        "forum": "oireachtas-statement",
+        "summary": "Independent TD Catherine Connolly has been the most sustained Dáil interrogator of dual-use exports to Israel from late 2023 onward. Connolly drew the year-on-year comparison — €10.7m in dual-use exports to Israel in 2022, ballooning post-October 2023 to €52-53m by July 2024 and €97m across 42 licences by February 2025 — and stated she was 'not convinced' by the Government's case-by-case 'robust' assessment framing. Her PQs forced the disclosure of cumulative values and licence counts that DETE had not been publishing on its own initiative. Connolly framed the question as one of consistency between Ireland's stated foreign-policy positions (recognition of Palestine, ICJ intervention) and its export-licence decisions.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-02-28/37/",
+            "title": "Trade Relations — Parliamentary Questions, 28 February 2024",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.galwaybayfm.ie/galway-bay-fm-news-desk/catherine-connolly-raises-questions-over-dramatic-increase-in-dual-use-exports-to-israel-188600",
+            "title": "Catherine Connolly raises questions over dramatic increase in dual-use exports to Israel",
+            "publisher": "Galway Bay FM",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://connachttribune.ie/catherine-connolly-raises-questions-over-dramatic-increase-in-dual-use-exports-to-israel/",
+            "title": "Catherine Connolly raises questions over dramatic increase in dual-use exports to Israel",
+            "publisher": "Connacht Tribune",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-brady-divestment",
+        "raisedBy": "John Brady TD (Sinn Féin, Wicklow)",
+        "raisedByRef": { "kind": "officeholder", "id": "john-brady" },
+        "raisedAt": "2023",
+        "forum": "oireachtas-statement",
+        "summary": "Sinn Féin TD John Brady has used PQs to the Minister for Foreign Affairs and the Minister for Enterprise, Trade and Employment to press on Israel-destined trade, brought forward the Illegal Israeli Settlements Divestment Bill, and contributed to Second Stage debate on the Control of Exports Bill 2023. Brady has called for an immediate suspension of dual-use export licences with Israeli end users and for a statutory end-use verification regime. Together with Matt Carthy, Brady has been the principal Sinn Féin parliamentary lead on the dual-use file.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/members/member/John-Brady.D.2016-10-03/",
+            "title": "John Brady — Oireachtas profile and parliamentary record",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2023-05-11/36/",
+            "title": "Control of Exports Bill 2023: Second Stage (Resumed), 11 May 2023",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-cairns-soc-dems",
+        "raisedBy": "Holly Cairns TD (Social Democrats, Cork South-West; party leader)",
+        "raisedByRef": { "kind": "officeholder", "id": "holly-cairns" },
+        "raisedAt": "2024",
+        "forum": "oireachtas-statement",
+        "summary": "Social Democrats leader Holly Cairns TD has called in Dáil interventions for the suspension of dual-use export licences with Israeli state or security end users in light of the July 2024 ICJ Advisory Opinion and the November 2024 ICC arrest warrants, and for routine publication of destination-country and end-user-category disaggregation in the DETE Annual Report. Cairns has framed the issue as one of consistency between Ireland's recognition of Palestine and its commercial export-control decisions.",
+        "sources": [
+          {
+            "url": "https://www.socialdemocrats.ie/",
+            "title": "Social Democrats — party site",
+            "publisher": "Social Democrats",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      },
+      {
+        "id": "objection-murphy-pbp",
+        "raisedBy": "Paul Murphy TD (People Before Profit–Solidarity, Dublin South-West)",
+        "raisedByRef": { "kind": "officeholder", "id": "paul-murphy" },
+        "raisedAt": "2024",
+        "forum": "oireachtas-statement",
+        "summary": "People Before Profit TD Paul Murphy and his party colleague Bríd Smith TD (Dublin South-Central) have campaigned in the Dáil for an outright ban on dual-use exports with any Israeli end user and for an immediate end to the use of Irish airspace for arms flights to Israel. Murphy has endorsed the IPSC 'End the Irish Arms Trade with Israel' campaign and used Private Members' Bills and motions to seek statutory change. Smith reported in 2024 that two Israeli-operated flights from the United States overflew Ireland on 1 February and 24 February 2024 carrying a combined 31.7 tonnes of weaponry.",
+        "sources": [
+          {
+            "url": "https://www.pbp.ie/brid-smith-td-demands-answers-on-reported-use-of-irish-airspace-to-transport-weapons-for-israels-genocide-in-gaza/",
+            "title": "Bríd Smith TD demands answers on reported use of Irish airspace to transport weapons for Israel's genocide in Gaza",
+            "publisher": "People Before Profit",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.ipsc.ie/noarmstrade",
+            "title": "End the Irish Arms Trade with Israel — campaign endorsement list",
+            "publisher": "Ireland-Palestine Solidarity Campaign",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-iccl",
+        "raisedBy": "Irish Council for Civil Liberties (ICCL)",
+        "raisedAt": "2024",
+        "forum": "public-statement",
+        "summary": "The ICCL has called for greater transparency in the operation of the dual-use export-licensing regime, in particular for routine publication of destination-country disaggregation by Annex I category, for a published refusal rate, and for an independent statutory review of the assessment framework against the July 2024 ICJ Advisory Opinion and the November 2024 ICC arrest warrants. The ICCL also intervenes on the cyber-surveillance Category 5 dimension under Article 5 of Regulation (EU) 2021/821, on which it has joined Privacy International in pan-EU advocacy.",
+        "sources": [
+          {
+            "url": "https://www.iccl.ie/",
+            "title": "Irish Council for Civil Liberties",
+            "publisher": "Irish Council for Civil Liberties",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      },
+      {
+        "id": "objection-privacy-international",
+        "raisedBy": "Privacy International",
+        "raisedAt": "2024",
+        "forum": "public-statement",
+        "summary": "Privacy International, the international NGO that has investigated the global surveillance industry since 1995, maintains an Ireland country page and has consistently called on EU Member States — Ireland included — to apply Article 5 of Regulation (EU) 2021/821 strictly to refuse cyber-surveillance authorisations where there is awareness of likely use in internal repression or serious human-rights violations. Its work fed into the May 2026 Human Rights Watch report 'Looking the Other Way', which documented that 317 of 331 controlled-surveillance applications across 17 EU authorities had been granted — evidence Bill-side critics cite for Ireland's relative non-transparency.",
+        "sources": [
+          {
+            "url": "https://privacyinternational.org/location/ireland",
+            "title": "Privacy International — Ireland",
+            "publisher": "Privacy International",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.hrw.org/report/2026/05/12/looking-the-other-way/eu-failure-to-prevent-surveillance-exports-to-rights",
+            "title": "Looking the Other Way: EU Failure to Prevent Surveillance Exports to Rights Violators",
+            "publisher": "Human Rights Watch",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-sadaka-ipsc",
+        "raisedBy": "Sadaka — the Ireland Palestine Alliance, and Ireland-Palestine Solidarity Campaign (IPSC)",
+        "raisedAt": "2024",
+        "forum": "public-statement",
+        "summary": "Sadaka and the IPSC together run the principal civil-society campaign on Ireland's commercial relationship with Israel, of which dual-use licences are one strand alongside the Occupied Territories Bill, ISIF divestment and Irish airspace overflights. The IPSC 'End the Irish Arms Trade with Israel' campaign explicitly calls for the suspension of all dual-use export authorisations with Israeli state, security or settlement-linked end users.",
+        "sources": [
+          {
+            "url": "https://www.ipsc.ie/noarmstrade",
+            "title": "End the Irish Arms Trade with Israel — IPSC campaign",
+            "publisher": "Ireland-Palestine Solidarity Campaign",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.sadaka.ie/",
+            "title": "Sadaka — the Ireland Palestine Alliance",
+            "publisher": "Sadaka",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      },
+      {
+        "id": "objection-government-position",
+        "raisedBy": "Government / DETE published position (Ministers of State Smyth, Calleary; Minister Burke)",
+        "raisedByRef": { "kind": "officeholder", "id": "peter-burke" },
+        "raisedAt": "2024-05-23",
+        "forum": "oireachtas-statement",
+        "summary": "Included for balance. The Government's published position, repeated across Ministerial PQ replies through 2024 and 2025, is that (i) every application — including those with Israeli end users — is rigorously assessed on a case-by-case basis against the criteria of Regulation (EU) 2021/821, Common Position 2008/944/CFSP, and the Arms Trade Treaty, with the views of the Department of Foreign Affairs sought in respect of all sensitive-destination applications; (ii) the identity of individual licence-holders is commercially sensitive and cannot be disclosed; (iii) the aggregate figures published in the DETE Annual Report meet Ireland's transparency obligations; (iv) during 2025 the assessment outcome on Israeli state-security applications shifted to refusal on diversion-risk grounds (per FOI disclosures reported December 2025). The Government rejects the framing that the 2023-2024 grants were inconsistent with Ireland's foreign-policy positions, citing the legal-test architecture of the Regulation.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-05-23/56/",
+            "title": "Export Controls — Parliamentary Questions, 23 May 2024 (Government position)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2025-02-20/9/",
+            "title": "Military Exports — Parliamentary Questions, 20 February 2025 (Government reply detailing €97m / 42 licences figures)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://enterprise.gov.ie/en/what-we-do/trade-investment/export-controls/",
+            "title": "Export controls — current DETE published position",
+            "publisher": "Department of Enterprise, Trade and Employment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-uk-export-control",
+        "name": "United Kingdom — Export Control Joint Unit (ECJU) post-Brexit dual-use regime",
+        "note": "Following Brexit, the UK operates its own dual-use control list (substantially aligned with EU Annex I but capable of divergence) administered by the Export Control Joint Unit (ECJU) within the Department for Business and Trade. The UK publishes quarterly licensing data on GOV.UK including country-of-destination tables; the dedicated 'Israel export control licensing data' publication (most recently 28 February 2026) is materially more transparent than Ireland's annual aggregate figures, and has been cited by Irish opposition TDs as a precedent for improved DETE reporting.",
+        "sources": [
+          {
+            "url": "https://www.gov.uk/government/publications/export-control-licensing-management-information-for-israel/israel-export-control-licensing-data-28-february-2026",
+            "title": "Israel export control licensing data: 28 February 2026",
+            "publisher": "GOV.UK — Export Control Joint Unit",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-germany-bafa",
+        "name": "Germany — Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA) dual-use regime",
+        "note": "Germany's Federal Office for Economic Affairs and Export Control (BAFA) administers the largest EU Member State dual-use regime. Germany imposed a de facto pause on weapons-export approvals to Israel for items deployable in Gaza during parts of 2024-2025, repeatedly tested in court, and publishes more detailed end-user disaggregation than Ireland. A parallel comparator for the divergence between political-level policy and case-by-case licensing assessment.",
+        "sources": [
+          {
+            "url": "https://www.bafa.de/EN/Foreign_Trade/Export_Control/export_control_node.html",
+            "title": "BAFA — Export Control",
+            "publisher": "Bundesamt für Wirtschaft und Ausfuhrkontrolle",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "comparable-netherlands-dcsa",
+        "name": "Netherlands — Centraal Justitieel Incassobureau / Dutch Customs export-control regime",
+        "note": "The Netherlands operates a comparatively transparent dual-use regime including periodic publication of refused-licence figures and country-level disaggregation, and was the subject of the high-profile 2024 Court of Appeal judgment ordering the Dutch State to halt deliveries of F-35 parts to Israel because of clear risk of contribution to serious violations of international humanitarian law. The judgment is cited by Irish OTB and dual-use proponents as evidence that judicial review can constrain licensing decisions where the State's risk assessment is found inadequate.",
+        "sources": [
+          {
+            "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHDHA:2024:130",
+            "title": "Court of Appeal of The Hague — F-35 parts judgment (12 February 2024)",
+            "publisher": "Rechtspraak.nl",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "comparable-spain-arms-suspension",
+        "name": "Spain — suspension of arms-export licences to Israel from October 2023",
+        "note": "Spain announced and subsequently formalised the suspension of arms-export licences to Israel from October 2023, through Ministry of Defence and Ministry of Industry decisions in 2024-2025. Cited as the closest EU parallel to a publicly announced and policy-level export pause on Israel — in contrast to Ireland's case-by-case framework that quietly continued grants through 2024 before shifting to refusals only during 2025.",
+        "sources": [
+          {
+            "url": "https://www.reuters.com/world/europe/spain-says-it-stopped-selling-weapons-israel-2023-10-2024-05-29/",
+            "title": "Spain confirms suspension of arms sales to Israel",
+            "publisher": "Reuters",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "commercialNetwork": [
+      {
+        "id": "dual-use-exports-total-2024",
+        "name": "All Irish dual-use authorisations — 2024",
+        "kind": "trade-relationship",
+        "description": "DETE Control of Exports Annual Report 2024: 676 individual dual-use authorisations granted, combined value approximately €1.59 billion. Categories 0-9 of Annex I to Regulation (EU) 2021/821 covered; aggregate-only — licence-holder identities not published. Figure is the authoritative top-line baseline against which destination- and category-specific figures are read.",
+        "valueEuros": 1590000000,
+        "valueAsOfYear": 2024,
+        "sources": [
+          {
+            "url": "https://enterprise.gov.ie/en/publications/publication-files/control-of-exports-annual-report-2024.pdf",
+            "title": "Control of Exports Annual Report 2024",
+            "publisher": "Department of Enterprise, Trade and Employment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "dual-use-exports-israel-cumulative",
+        "name": "Dual-use authorisations with Israeli end users — October 2023 to early 2025 (cumulative)",
+        "kind": "trade-relationship",
+        "description": "Per Dáil PQ reply by Minister of State Niamh Smyth (25 February 2025): cumulative value of dual-use authorisations from Ireland to Israel from October 2023 to early Q1 2025 was €97,077,000 across 42 licences. Quarter breakdown: 2023 Q3 €1.14m / 7 licences; 2023 Q4 €31.24m / 3 licences; 2024 €64.27m / 29 licences; 2025 Q1 €0.427m / 3 licences. The Minister described the items as 'mainstream business ICT products, both hardware and software, networking, data-storage and cyber-security' — i.e., predominantly Annex I Category 5. For prior-year comparison, Connolly cited a 2022 baseline of €10.7m to Israel.",
+        "lat": 32.0853,
+        "lon": 34.7818,
+        "valueEuros": 97077000,
+        "valueAsOfYear": 2025,
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/politics/2025/0220/1497931-ireland-exports-israel/",
+            "title": "Ireland exported €97m worth of dual-use products to Israel",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2025-02-20/9/",
+            "title": "Military Exports — Parliamentary Questions, 20 February 2025",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/politics/2024/0717/1460477-dual-use-products-israel/",
+            "title": "Ireland exported €53m in dual-use products to Israel (interim July 2024 figure)",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "dual-use-exports-idf-2024",
+        "name": "Dual-use authorisations with IDF / Israeli Ministry of Defence end users — 2024",
+        "kind": "trade-relationship",
+        "description": "Per Freedom of Information disclosure reported by The Currency (13 May 2026): approximately €20 million of 2024 dual-use export authorisations issued by DETE had the Israeli Defence Forces or the Israeli Ministry of Defence named as the end user, during the period of active military operations in Gaza. The FOI release also indicated that DETE reversed its position during 2025 citing risks to human rights and regional stability, refusing subsequent applications on diversion-risk grounds. Figure derived from FOI rather than published DETE reporting; included with medium confidence and explicit attribution to the FOI source.",
+        "lat": 32.0853,
+        "lon": 34.7818,
+        "valueEuros": 20000000,
+        "valueAsOfYear": 2024,
+        "sources": [
+          {
+            "url": "https://thecurrency.news/articles/226977/revealed-ireland-approved-e20m-in-dual-use-exports-to-idf-and-israeli-defence-ministry-at-height-of-gaza-war/",
+            "title": "Revealed: Ireland approved €20m in dual-use exports to IDF and Israeli Defence Ministry at height of Gaza war",
+            "publisher": "The Currency",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://thecurrency.news/articles/210747/revealed-ireland-blocks-dual-use-exports-to-israel-over-high-risk-of-military-diversion/",
+            "title": "Revealed: Ireland blocks dual-use exports to Israel due to the 'high risk' of military diversion",
+            "publisher": "The Currency",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "cybersurveillance-cat-5-2024",
+        "name": "Annex I Category 5 — Telecommunications and Information Security — 2024",
+        "kind": "trade-relationship",
+        "description": "Per DETE Control of Exports Annual Report 2024: Category 5 (Telecommunications and Information Security) accounted for 558 of 676 dual-use authorisations and approximately €888 million of the €1.59 billion total value granted in 2024 — i.e., the dominant category by both count and value. Category 5 sub-part 5A is the politically sensitive 'cyber-surveillance' grouping that Article 5 of Regulation (EU) 2021/821 specifically targets for autonomous controls. The annual report does not separately disaggregate Category 5 grants by destination country or by 5A sub-category.",
+        "valueEuros": 888000000,
+        "valueAsOfYear": 2024,
+        "sources": [
+          {
+            "url": "https://enterprise.gov.ie/en/publications/publication-files/control-of-exports-annual-report-2024.pdf",
+            "title": "Control of Exports Annual Report 2024 — Category 5 figures",
+            "publisher": "Department of Enterprise, Trade and Employment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0821",
+            "title": "Regulation (EU) 2021/821 — Article 5 on cyber-surveillance items",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "aerospace-cat-9-context",
+        "name": "Annex I Category 9 — Aerospace and Propulsion — 2024 (context)",
+        "kind": "trade-relationship",
+        "description": "Annex I Category 9 (Aerospace and Propulsion) covers components and software for aircraft, spacecraft, unmanned aerial vehicles, propulsion systems and related items. Category 9 authorisations are a small share of Irish dual-use volume by count (Category 5 dominates) but are politically salient because of overlap with military end-use risk. The DETE Annual Report 2024 publishes the by-category breakdown but does not separately disaggregate Category 9 figures by destination country or by end-user-type. The civil aerospace components flowing through Irish-based aviation leasing / MRO / supply-chain operations are the principal Category 9 underlying activity.",
+        "valueAsOfYear": 2024,
+        "sources": [
+          {
+            "url": "https://enterprise.gov.ie/en/publications/publication-files/control-of-exports-annual-report-2024.pdf",
+            "title": "Control of Exports Annual Report 2024 — category breakdown",
+            "publisher": "Department of Enterprise, Trade and Employment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0821",
+            "title": "Regulation (EU) 2021/821 — Annex I structure",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "dual-use-share-israel-trade",
+        "name": "Dual-use as share of Ireland-Israel trade (campaign figure)",
+        "kind": "trade-relationship",
+        "description": "Campaign figure circulated by Uplift / IPSC in 2024-2025: dual-use trade is approximately 1.8% of total EU trade on average, but approximately 13.5% of Irish trade with Israel — making Ireland's dual-use exposure disproportionately concentrated in this bilateral relationship relative to EU norms. Figure is a derived ratio reported by civil-society organisations rather than a primary DETE / CSO publication; included with low-to-medium confidence and explicit attribution.",
+        "lat": 32.0853,
+        "lon": 34.7818,
+        "sources": [
+          {
+            "url": "https://www.uplift.ie/arms-trade-with-israel/",
+            "title": "Arms Trade with Israel — Uplift campaign brief (13.5% figure)",
+            "publisher": "Uplift",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://enterprise.gov.ie/en/publications/publication-files/control-of-exports-annual-report-2024.pdf",
+        "title": "Control of Exports Annual Report 2024",
+        "publisher": "Department of Enterprise, Trade and Employment",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://enterprise.gov.ie/en/what-we-do/trade-investment/export-controls/",
+        "title": "Export controls — Department of Enterprise, Trade and Employment",
+        "publisher": "Department of Enterprise, Trade and Employment",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0821",
+        "title": "Regulation (EU) 2021/821 — recast Dual-Use Regulation",
+        "publisher": "EUR-Lex",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008E0944",
+        "title": "Council Common Position 2008/944/CFSP on arms exports",
+        "publisher": "EUR-Lex",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.wassenaar.org/",
+        "title": "The Wassenaar Arrangement",
+        "publisher": "Wassenaar Arrangement Secretariat",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2023/act/27/enacted/en/html",
+        "title": "Control of Exports Act 2023",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.oireachtas.ie/en/debates/question/2025-02-20/9/",
+        "title": "Military Exports — Parliamentary Questions, 20 February 2025 (€97m / 42 licences disclosure)",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.rte.ie/news/politics/2025/0220/1497931-ireland-exports-israel/",
+        "title": "Ireland exported €97m worth of dual-use products to Israel",
+        "publisher": "RTÉ News",
+        "retrievedAt": "2026-05-24",
+        "confidence": "medium"
+      },
+      {
+        "url": "https://www.icj-cij.org/case/186",
+        "title": "ICJ Advisory Opinion 19 July 2024 — Legal Consequences arising from the Policies and Practices of Israel in the OPT",
+        "publisher": "International Court of Justice",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.icc-cpi.int/news/situation-state-palestine-icc-pre-trial-chamber-i-rejects-state-israels-challenges",
+        "title": "Situation in the State of Palestine: ICC Pre-Trial Chamber I issues warrants of arrest",
+        "publisher": "International Criminal Court",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      }
+    ],
+    "asOf": "2026-05-24",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}
