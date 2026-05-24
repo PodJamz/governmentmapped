@@ -389,7 +389,7 @@ export function ProjectReport({ project: p }: { project: Project }) {
           onClick={openSim}
           aria-haspopup="dialog"
           aria-expanded={simOpen}
-          className="codex-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]"
+          className={`codex-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]${!simOpen ? ' codex-glow-pulse' : ''}`}
           style={{
             display: 'inline-flex',
             alignItems: 'center',

@@ -237,6 +237,7 @@ export function MilestoneScrubber({
             aria-label={isPlaying ? 'Pause timeline' : 'Play timeline'}
             aria-pressed={isPlaying}
             onClick={isPlaying ? onPause : onPlay}
+            className={!isPlaying ? 'codex-glow-pulse' : undefined}
             style={btnStyle}
           >
             <span aria-hidden="true">{isPlaying ? '⏸' : '▶'}</span>

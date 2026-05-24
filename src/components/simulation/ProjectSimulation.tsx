@@ -390,43 +390,88 @@ function SimulationInner({
         </button>
 
         {/* ---------------------------------------------------------------- */}
-        {/* Biodiversity toggle                                               */}
+        {/* Top-right toolbar: ACCESS proxy + biodiversity toggle            */}
         {/* ---------------------------------------------------------------- */}
-        <button
-          type="button"
-          onClick={() => setShowBiodiversity((v) => !v)}
-          aria-pressed={showBiodiversity}
-          aria-label={
-            showBiodiversity
-              ? 'Hide protected areas overlay'
-              : 'Show protected areas overlay'
-          }
-          className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]"
+        <div
           style={{
             position: 'absolute',
             top: '1rem',
             right: '1rem',
             zIndex: 110,
-            display: 'inline-flex',
+            display: 'flex',
             alignItems: 'center',
-            gap: '0.4rem',
-            minWidth: 44,
-            minHeight: 44,
-            padding: '0.5rem 0.9rem',
-            fontFamily: 'var(--font-cinzel, "Cinzel", serif)',
-            fontSize: '0.72rem',
-            letterSpacing: '0.12em',
-            textTransform: 'uppercase',
-            color: 'var(--codex-ink, #1c1612)',
-            background: 'var(--codex-parchment, #e8dcc4)',
-            border: `1px solid ${showBiodiversity ? 'var(--codex-gold, #a67c2a)' : 'var(--codex-border, #8c7a5e)'}`,
-            borderRadius: '4px',
-            cursor: 'pointer',
-            boxShadow: '0 1px 4px rgba(0,0,0,0.15)',
+            gap: '0.5rem',
           }}
         >
-          {showBiodiversity ? 'Hide' : 'Show'} protected areas
-        </button>
+          {/* ACCESS widget proxy — clicks the real trigger in the navbar.
+              The a11y-menu panel is position:fixed z-index:9999 so it renders
+              above this overlay after the click. */}
+          <button
+            type="button"
+            aria-label="Accessibility and personalisation"
+            onClick={() => {
+              const trigger = document.querySelector('.a11y-trigger') as HTMLElement | null;
+              trigger?.click();
+            }}
+            className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '0.4rem',
+              minWidth: 44,
+              minHeight: 44,
+              padding: '0.5rem 0.9rem',
+              fontFamily: 'var(--font-cinzel, "Cinzel", serif)',
+              fontSize: '0.72rem',
+              letterSpacing: '0.12em',
+              textTransform: 'uppercase',
+              color: 'var(--codex-ink, #1c1612)',
+              background: 'var(--codex-parchment, #e8dcc4)',
+              border: '1px solid var(--codex-border, #8c7a5e)',
+              borderRadius: '4px',
+              cursor: 'pointer',
+              boxShadow: '0 1px 4px rgba(0,0,0,0.15)',
+            }}
+          >
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <circle cx="12" cy="4" r="2"/><path d="M12 6v6m0 0l-4 10m4-10l4 10M8 10h8"/>
+            </svg>
+            Access
+          </button>
+
+          {/* Biodiversity toggle */}
+          <button
+            type="button"
+            onClick={() => setShowBiodiversity((v) => !v)}
+            aria-pressed={showBiodiversity}
+            aria-label={
+              showBiodiversity
+                ? 'Hide protected areas overlay'
+                : 'Show protected areas overlay'
+            }
+            className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '0.4rem',
+              minWidth: 44,
+              minHeight: 44,
+              padding: '0.5rem 0.9rem',
+              fontFamily: 'var(--font-cinzel, "Cinzel", serif)',
+              fontSize: '0.72rem',
+              letterSpacing: '0.12em',
+              textTransform: 'uppercase',
+              color: 'var(--codex-ink, #1c1612)',
+              background: 'var(--codex-parchment, #e8dcc4)',
+              border: `1px solid ${showBiodiversity ? 'var(--codex-gold, #a67c2a)' : 'var(--codex-border, #8c7a5e)'}`,
+              borderRadius: '4px',
+              cursor: 'pointer',
+              boxShadow: '0 1px 4px rgba(0,0,0,0.15)',
+            }}
+          >
+            {showBiodiversity ? 'Hide' : 'Show'} protected areas
+          </button>
+        </div>
 
         {/* ---------------------------------------------------------------- */}
         {/* Full-viewport map + tooltip                                       */}

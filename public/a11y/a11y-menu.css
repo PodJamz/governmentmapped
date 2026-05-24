@@ -47,13 +47,13 @@ body[style*="--a11y-hue-rotate"] .a11y-amber-hue { filter: hue-rotate(var(--a11y
 .a11y-trigger .chev { transition: transform .2s; }
 .a11y-trigger[aria-expanded="true"] .chev { transform: rotate(180deg); }
 
-/* Panel - drops down from top-right anchor */
+/* Panel - fixed to viewport so it escapes any stacking context (e.g. simulation overlay) */
 .a11y-menu {
-  position: absolute; top: calc(100% + 10px); right: 0;
+  position: fixed; top: 60px; right: 12px;
   width: min(380px, calc(100vw - 24px)); max-height: min(640px, 80vh); overflow: auto;
   background: var(--card); border: 1px solid var(--border); border-radius: 12px;
   box-shadow: 0 0 40px rgba(212, 137, 12, 0.08), 0 24px 48px rgba(0,0,0,0.5);
-  padding: 20px; z-index: 60;
+  padding: 20px; z-index: 9999;
   opacity: 0; pointer-events: none; transform: translateY(-6px);
   transition: opacity .18s, transform .18s;
   color: var(--text);

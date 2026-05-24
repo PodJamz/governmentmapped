@@ -246,3 +246,23 @@ body {
   border: 1px solid var(--codex-border);
   background: var(--codex-parchment-edge);
 }
+
+/* Gold pulse glow — primary CTA emphasis. Apply .codex-glow-pulse on a button
+   to draw attention. Respects prefers-reduced-motion: class is a no-op when
+   the user has requested reduced motion. */
+@keyframes codex-glow-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--codex-gold) 0%, transparent);
+  }
+  50% {
+    box-shadow:
+      0 0 8px 2px color-mix(in srgb, var(--codex-gold) 45%, transparent),
+      0 0 24px 4px color-mix(in srgb, var(--codex-gold) 20%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .codex-glow-pulse {
+    animation: codex-glow-pulse 2s ease-in-out infinite;
+  }
+}

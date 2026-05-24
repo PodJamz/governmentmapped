@@ -390,6 +390,18 @@ export function useNarration(project: Project): UseNarrationReturn {
       const utterance = new SpeechSynthesisUtterance(milestone.summary);
       utteranceRef.current = utterance;
 
+      // Pick up speech settings saved by the ACCESS widget (8gi.a11y.v2).
+      // Falls back to defaults if the widget hasn't been used yet.
+      try {
+        const a11y = JSON.parse(localStorage.getItem('8gi.a11y.v2') ?? '{}') as Record<string, unknown>;
+        utterance.rate  = typeof a11y.speechRate  === 'number' ? a11y.speechRate  : 1.0;
+        utterance.pitch = typeof a11y.speechPitch === 'number' ? a11y.speechPitch : 1.0;
+        if (typeof a11y.speechVoice === 'string' && a11y.speechVoice) {
+          const v = window.speechSynthesis.getVoices().find((vx) => vx.voiceURI === a11y.speechVoice);
+          if (v) utterance.voice = v;
+        }
+      } catch { /* localStorage unavailable — use browser defaults */ }
+
       // Show full summary immediately as caption fallback
       dispatch({ type: "CAPTION_UPDATE", text: milestone.summary });
 
