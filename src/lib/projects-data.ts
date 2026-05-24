@@ -1,0 +1,23 @@
+/**
+ * Projects data layer. Loads every `data/projects/*.json` file at build time,
+ * lightly type-checks the contents, and exposes typed accessors. Static-export
+ * safe: no server fetch, all data is bundled.
+ *
+ * New projects are picked up by adding a `<slug>.json` file under
+ * `data/projects/` AND adding the import below — Next.js' static analysis
+ * cannot discover JSON files dynamically.
+ */
+import type { Project, ProjectFile } from "@/types/projects";
+import navanRailJson from "../../data/projects/navan-rail.json";
+
+const FILES: ProjectFile[] = [navanRailJson as ProjectFile];
+
+/** Every project case study, in declaration order. */
+export const projects: Project[] = FILES.map((f) => f.project);
+
+const projectById = new Map(projects.map((p) => [p.id, p]));
+
+/** Resolve a project by its slug id. Returns undefined when not found. */
+export function getProject(id: string | null | undefined): Project | undefined {
+  return id ? projectById.get(id) : undefined;
+}

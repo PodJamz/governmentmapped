@@ -14,6 +14,11 @@ const PRIMARY_LINKS: { href: string; label: string; match: (p: string) => boolea
   },
   { href: "/ask/", label: "Ask", match: (p) => p.startsWith("/ask") },
   {
+    href: "/projects/",
+    label: "Projects",
+    match: (p) => p.startsWith("/projects"),
+  },
+  {
     href: "/accountability/methodology/",
     label: "Methodology",
     match: (p) => p.startsWith("/accountability/methodology"),

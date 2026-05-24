@@ -1,0 +1,653 @@
+{
+  "project": {
+    "id": "navan-rail",
+    "name": "Navan Rail Line",
+    "tagline": "Re-announced 2026 commuter rail link from Dublin (M3 Parkway) to Navan, routed past the Dunsany rewilding project.",
+    "summary": "The Navan Rail Line is a long-planned 34 km commuter rail extension from M3 Parkway (Dunboyne) through Dunshaughlin, Kilmessan and into Navan, where it would terminate at two new stations (Navan Central and Navan North). The Dublin–Navan line lost passenger services in 1958 and was lifted in 1963; campaigning to reopen it began in the 1980s. In November 2021 the NTA published a Navan Rail Line Assessment Report; the 2022 Greater Dublin Area Transport Strategy upgraded the project from a post-2042 horizon to the 2031–2036 medium-term band after roughly a thousand consultation submissions. On 20 May 2026 the National Transport Authority and Iarnród Éireann jointly published the Emerging Preferred Route and opened a non-statutory public consultation, with Minister for Transport Darragh O'Brien and Minister of State Seán Canney attending the launch in Navan. The published route bypasses Ashbourne, Ratoath, Trim, Summerhill and Kells; Dunsany Estate's principal has publicly stated the alignment threatens the largest private rewilding project in Ireland and is likely to face years of EU Habitats Directive challenge. The cost envelope is given as 'over €1 billion'; current funding only covers the planning phase, with a Railway Order application targeted for 2028 and construction start for 2030.",
+    "status": "reannounced",
+    "sector": "transport",
+    "leadDepartmentBodyId": "dept-transport",
+    "leadAgencyBodyId": "nta",
+    "responsibleOfficeholderIds": ["darragh-obrien", "sean-canney"],
+    "history": [
+      {
+        "id": "milestone-1958-passenger-closure",
+        "date": "1958",
+        "title": "Passenger services on the Dublin–Navan line withdrawn",
+        "summary": "Passenger services on the Oldcastle branch through Navan ended in 1958, ending the historic Dublin–Navan rail link that had run via Clonsilla, Dunboyne, Drumree, Dunshaughlin and Kilmessan since the 19th century.",
+        "kind": "cancellation",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Dublin%E2%80%93Navan_railway_line",
+            "title": "Dublin–Navan railway line",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      },
+      {
+        "id": "milestone-1963-track-lifted",
+        "date": "1963",
+        "title": "Tracks between Clonsilla and Navan lifted",
+        "summary": "Following the loss of passenger services, the railway infrastructure between Clonsilla and Navan was physically lifted in 1963; only industrial freight survived on a fragment of the line until 2001.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Dublin%E2%80%93Navan_railway_line",
+            "title": "Dublin–Navan railway line",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      },
+      {
+        "id": "milestone-1980s-campaign",
+        "date": "1980",
+        "title": "Local advocacy campaign to reopen the line begins",
+        "summary": "From the 1980s onward, councillors and community campaigners (notably Cllr Mary Silver) pushed for reinstatement of the Dublin–Navan rail line. The speaker's 'created in the 80s' reference appears to refer to this campaign era rather than to an active 1980s rail design.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.meathchronicle.ie/2026/05/20/timeline-navans-train-journey-rumbling-along-for-best-part-of-40-years/",
+            "title": "Timeline: Navan's train journey, rumbling along for best part of 40 years",
+            "publisher": "Meath Chronicle",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2019-biodiversity-emergency",
+        "date": "2019-05-09",
+        "title": "Dáil Éireann declares climate and biodiversity emergency",
+        "summary": "On 9 May 2019, Dáil Éireann approved an amendment to the Joint Oireachtas Committee on Climate Action report 'Climate Change: A Cross-Party Consensus for Action' declaring a climate and biodiversity emergency, making Ireland the second country in the world to do so. The motion is the framing commitment against which subsequent biodiversity-affecting infrastructure decisions are measured.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2019-05-09/32/",
+            "title": "Dáil Debate – Climate Change: A Cross-Party Consensus for Action (9 May 2019)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/environment/2019/0509/1048525-climate-emergency/",
+            "title": "Ireland becomes second country to declare climate emergency",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2021-nta-assessment",
+        "date": "2021-11",
+        "title": "NTA publishes Navan Rail Line Assessment Report",
+        "summary": "The National Transport Authority published a technical assessment of the Navan Rail Line, examining route options and cost-benefit cases. This became the basis on which the project re-entered the 2022 GDA Transport Strategy.",
+        "kind": "study",
+        "actors": [{ "kind": "body", "id": "nta" }],
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/wp-content/uploads/2021/11/Navan-Rail-Line-Assessment-Report.pdf",
+            "title": "Navan Rail Line Assessment Report",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2022-gda-consultation",
+        "date": "2022-06-28",
+        "title": "GDA Transport Strategy consultation upgrades Navan Rail to medium-term",
+        "summary": "The draft Greater Dublin Area Transport Strategy 2022–2042 drew roughly a thousand formal submissions (NTA CEO Anne Graham cited 1,020 to the Oireachtas Joint Committee on Transport on 28 June 2022; the Meath Chronicle's local reporting cited ~4,000 total submissions to the GDA process with about half from Meath). The strategy upgraded Navan Rail from a post-2042 horizon to the 2031–2036 medium-term band. Anne Graham was NTA CEO at the time; Fred Barry was NTA chair.",
+        "kind": "consultation",
+        "actors": [{ "kind": "body", "id": "nta" }],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/joint_committee_on_transport_and_communications/2022-06-28/2/",
+            "title": "Joint Committee on Transport and Communications – 28 June 2022 (Anne Graham, NTA CEO)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.meathchronicle.ie/2023/02/02/people-power-pushed-the-navan-rail-link-back-on-track-but-the-reality-is-a-commuter-service-is-still-well-down-the-line/",
+            "title": "People power pushed the Navan rail link back on track",
+            "publisher": "Meath Chronicle",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2023-citizens-assembly",
+        "date": "2023-04-05",
+        "title": "Citizens' Assembly on Biodiversity Loss publishes final report",
+        "summary": "The Citizens' Assembly on Biodiversity Loss, chaired by Dr Aoibhinn Ní Shúilleabháin, published 159 recommendations on 5 April 2023 — 73 high-level and 86 sectoral — including a referendum on the rights of nature and full enforcement of EU nature law. The assembly's findings form part of the policy context against which the Navan rail alignment's biodiversity impact will be assessed.",
+        "kind": "study",
+        "sources": [
+          {
+            "url": "https://citizensassembly.ie/report-of-the-citizens-assembly-on-biodiversity-loss-report-launches/",
+            "title": "Report of the Citizens' Assembly on Biodiversity Loss launched",
+            "publisher": "Citizens' Assembly",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-nbap",
+        "date": "2024-01-25",
+        "title": "4th National Biodiversity Action Plan 2023–2030 published",
+        "summary": "The Department of Housing, Local Government and Heritage published Ireland's 4th National Biodiversity Action Plan on 25 January 2024 — the first to be placed on a statutory footing via the Wildlife (Amendment) Act 2023. It contains 194 actions across 5 strategic objectives. Any project requiring an Article 6(3) appropriate assessment is implicitly measured against the NBAP's targets.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/publications/irelands-4th-national-biodiversity-action-plan-20232030/",
+            "title": "Ireland's 4th National Biodiversity Action Plan 2023–2030",
+            "publisher": "Department of Housing, Local Government and Heritage",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.npws.ie/sites/default/files/files/4th_National_Biodiversity_Action_Plan.pdf",
+            "title": "4th National Biodiversity Action Plan (PDF)",
+            "publisher": "National Parks and Wildlife Service",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2026-epr",
+        "date": "2026-05-20",
+        "title": "Emerging Preferred Route published; Phase 1 consultation opens",
+        "summary": "On 20 May 2026 the National Transport Authority and Iarnród Éireann jointly published the Emerging Preferred Route: a 34 km electrified extension from M3 Parkway through new stations at Dunshaughlin, Kilmessan, Navan Central and Navan North, with park-and-ride at three of the four. Trains projected at up to one every 15 minutes peak; ~60-minute journey to Connolly. Minister for Transport Darragh O'Brien and Minister of State Seán Canney attended the launch in Navan. Iarnród Éireann CEO Mary Considine, NTA CEO Anne Shaw, and Meath County Council CEO Kieran Kehoe were named. Cost framed as 'over €1 billion'; non-statutory consultation closes 5 pm Friday 3 July 2026.",
+        "kind": "reannouncement",
+        "actors": [
+          { "kind": "body", "id": "nta" },
+          { "kind": "body", "id": "irish-rail" },
+          { "kind": "officeholder", "id": "darragh-obrien" },
+          { "kind": "officeholder", "id": "sean-canney" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/news/plans-for-new-navan-railway-published/",
+            "title": "Plans for new Navan railway published",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishrail.ie/en-ie/news/plans-for-new-navan-railway-published",
+            "title": "Plans for new Navan railway published",
+            "publisher": "Iarnród Éireann",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2026/0520/1574264-navan-rail-line/",
+            "title": "Long-awaited Navan rail line plans published",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2026-toibin-statement",
+        "date": "2026-05-20",
+        "title": "Tóibín calls for the line to be designated critical infrastructure",
+        "summary": "Aontú leader and Meath West TD Peadar Tóibín, on the day of the EPR launch, welcomed the publication but warned of judicial review risk and asked the Government to designate the Navan-to-Dublin Rail Line as a critical infrastructure project under the forthcoming Critical Infrastructure Bill, so as to short-circuit the delay pattern seen on comparable schemes.",
+        "kind": "statement",
+        "actors": [{ "kind": "officeholder", "id": "peadar-toibin" }],
+        "sources": [
+          {
+            "url": "https://aontu.ie/call-for-the-navan-to-dublin-to-be-designated-critical-infrastructure-toibin/",
+            "title": "Call for the Navan-to-Dublin to be designated critical infrastructure — Tóibín",
+            "publisher": "Aontú",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2026-plunkett-objection",
+        "date": "2026-05",
+        "title": "Lord Plunkett of Dunsany publicly objects to the EPR alignment",
+        "summary": "Randal Plunkett, 21st Baron of Dunsany and operator of Ireland's largest private rewilding project, publicly stated that the EPR is 'almost the same project as the previous one — much worse for us', that it threatens the Black Lodge (his claim that the Lodge is on the NIAH heritage list is not independently verified), that the alignment fails to serve Ashbourne, Ratoath, Trim or Summerhill, and that the project is likely to be tied up in EU Habitats Directive litigation for 3–12 years. Full text of the objection is captured in the citizen-objection record below.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.newstalk.com/podcasts/highlights-from-the-pat-kenny-show/im-prepared-to-go-to-mountjoy-baron-of-dunsany-fights-to-save-his-nature-reserve-from-railway-line",
+            "title": "'I'm prepared to go to Mountjoy': Baron of Dunsany fights to save his nature reserve from railway line",
+            "publisher": "Newstalk",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2026-consultation-close",
+        "date": "2026-07-03",
+        "title": "Phase 1 (EPR) public consultation closes",
+        "summary": "The non-statutory Emerging Preferred Route consultation closes at 5pm on Friday 3 July 2026. A second non-statutory consultation will follow once the Preferred Option is finalised.",
+        "kind": "consultation",
+        "sources": [
+          {
+            "url": "https://www.irishrail.ie/en-ie/about-us/iarnrod-eireann-projects-and-investments/navan-railway-line/nspc1-epr",
+            "title": "Navan Railway Line — NSPC1 EPR consultation page",
+            "publisher": "Iarnród Éireann",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2028-railway-order",
+        "date": "2028",
+        "title": "Railway Order application targeted",
+        "summary": "Sponsor's target for lodging a Railway Order application with An Coimisiún Pleanála (formerly An Bord Pleanála). Funding beyond planning has not yet been secured.",
+        "kind": "planning-decision",
+        "sources": [
+          {
+            "url": "https://www.irishrail.ie/en-ie/news/plans-for-new-navan-railway-published",
+            "title": "Plans for new Navan railway published",
+            "publisher": "Iarnród Éireann",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2030-construction",
+        "date": "2030",
+        "title": "Construction start targeted",
+        "summary": "Sponsor's target for construction commencement, subject to Railway Order grant, judicial review outcomes and funding being secured beyond the current planning-phase envelope.",
+        "kind": "construction",
+        "sources": [
+          {
+            "url": "https://www.irishrail.ie/en-ie/news/plans-for-new-navan-railway-published",
+            "title": "Plans for new Navan railway published",
+            "publisher": "Iarnród Éireann",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "alignments": [
+      {
+        "id": "alignment-2026-epr",
+        "label": "2026 Emerging Preferred Route",
+        "variant": "current",
+        "totalLengthKm": 34,
+        "waypoints": [
+          { "id": "wp-m3-parkway", "name": "M3 Parkway (Dunboyne)", "kind": "terminus", "lat": 53.4146, "lon": -6.5269, "served": true, "note": "Existing terminus of the M3 Parkway commuter line; the extension starts here." },
+          { "id": "wp-dunshaughlin", "name": "Dunshaughlin", "kind": "station", "lat": 53.5103, "lon": -6.5450, "served": true, "note": "New station + park-and-ride. Speaker agrees this stop makes sense." },
+          { "id": "wp-kilmessan", "name": "Kilmessan", "kind": "station", "lat": 53.5556, "lon": -6.6586, "served": true, "note": "New station + park-and-ride. Speaker disputes whether this stop is well placed." },
+          { "id": "wp-navan-central", "name": "Navan Central", "kind": "station", "lat": 53.6528, "lon": -6.6839, "served": true },
+          { "id": "wp-navan-north", "name": "Navan North", "kind": "terminus", "lat": 53.6694, "lon": -6.6886, "served": true, "note": "New northern terminus + park-and-ride." },
+          { "id": "wp-ashbourne", "name": "Ashbourne", "kind": "waypoint", "lat": 53.5106, "lon": -6.3958, "served": false, "note": "Bypassed by the EPR; one of the fastest-growing commuter towns in the GDA." },
+          { "id": "wp-ratoath", "name": "Ratoath", "kind": "waypoint", "lat": 53.5061, "lon": -6.4636, "served": false, "note": "Bypassed by the EPR." },
+          { "id": "wp-trim", "name": "Trim", "kind": "waypoint", "lat": 53.5547, "lon": -6.7894, "served": false, "note": "Bypassed by the EPR; Meath's principal tourism town." },
+          { "id": "wp-summerhill", "name": "Summerhill", "kind": "waypoint", "lat": 53.5108, "lon": -6.7300, "served": false, "note": "Bypassed by the EPR." },
+          { "id": "wp-kells", "name": "Kells", "kind": "waypoint", "lat": 53.7261, "lon": -6.8783, "served": false, "note": "Bypassed by the EPR; no rail beyond Navan in the current scheme." }
+        ],
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/news/plans-for-new-navan-railway-published/",
+            "title": "Plans for new Navan railway published",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishrail.ie/en-ie/about-us/iarnrod-eireann-projects-and-investments/navan-railway-line/nspc1-epr",
+            "title": "Navan Railway Line — NSPC1 EPR",
+            "publisher": "Iarnród Éireann",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "alignment-historic",
+        "label": "Historic Dublin–Navan line (closed 1958, lifted 1963)",
+        "variant": "historic",
+        "waypoints": [
+          { "id": "wph-clonsilla", "name": "Clonsilla", "kind": "junction", "lat": 53.3833, "lon": -6.4214, "served": true, "note": "Junction with the Dublin–Sligo line; surviving on the modern network." },
+          { "id": "wph-dunboyne", "name": "Dunboyne", "kind": "station", "lat": 53.4097, "lon": -6.4761, "served": true, "note": "On the historic line; today served by M3 Parkway." },
+          { "id": "wph-drumree", "name": "Drumree", "kind": "station", "lat": 53.4844, "lon": -6.5786, "served": true, "note": "Intermediate stop on the historic line, not included in the 2026 EPR." },
+          { "id": "wph-dunshaughlin", "name": "Dunshaughlin", "kind": "station", "lat": 53.5103, "lon": -6.5450, "served": true },
+          { "id": "wph-kilmessan", "name": "Kilmessan", "kind": "station", "lat": 53.5556, "lon": -6.6586, "served": true },
+          { "id": "wph-navan-junction", "name": "Navan Junction", "kind": "terminus", "lat": 53.6528, "lon": -6.6900, "served": true, "note": "Historic terminus; the 2026 EPR ends at a different new location (Navan North)." }
+        ],
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Dublin%E2%80%93Navan_railway_line",
+            "title": "Dublin–Navan railway line",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      }
+    ],
+    "impacts": [
+      {
+        "id": "impact-biodiversity-dunsany",
+        "category": "biodiversity",
+        "severity": "major",
+        "title": "Routing past the Dunsany Estate rewilding project",
+        "description": "The EPR alignment runs near the Dunsany Estate, where ~750 acres have been under active rewilding since 2014 — the largest private nature reserve in Ireland. The estate has documented return of bats, otters, barn owls, snipe, corncrake, peregrine, and red kite, and collaborates with Trinity College Dublin and DCU on ecological monitoring. The estate's principal contests that the alignment can avoid significant ecological damage; the project sponsor has not yet published an Article 6(3) appropriate assessment, which will determine the extent of the legal constraint.",
+        "affectedAssets": [
+          {
+            "id": "asset-dunsany-rewilding",
+            "kind": "rewilding-project",
+            "name": "Dunsany Estate rewilding project",
+            "designatedBy": "Private (Lord Dunsany)",
+            "lat": 53.5800,
+            "lon": -6.6500,
+            "sources": [
+              {
+                "url": "https://dunsany.estate/history-of-dunsany-estate/",
+                "title": "History of Dunsany Estate",
+                "publisher": "Dunsany Estate",
+                "retrievedAt": "2026-05-24",
+                "confidence": "medium"
+              },
+              {
+                "url": "https://www.farmingfornature.ie/nominees/randal-plunkett/",
+                "title": "Randal Plunkett — Farming for Nature nominee profile",
+                "publisher": "Farming for Nature",
+                "retrievedAt": "2026-05-24",
+                "confidence": "medium"
+              }
+            ]
+          },
+          {
+            "id": "asset-annex-iv-bats",
+            "kind": "biodiversity-area",
+            "name": "Annex IV bat habitat (claimed: 8 of 9 protected Irish bat species)",
+            "designatedBy": "EU Habitats Directive Annex IV (all Irish bat species are strictly protected)",
+            "sources": [
+              {
+                "url": "https://environment.ec.europa.eu/topics/nature-and-biodiversity/habitats-directive_en",
+                "title": "Habitats Directive — strict protection of Annex IV species",
+                "publisher": "European Commission",
+                "retrievedAt": "2026-05-24",
+                "confidence": "high"
+              }
+            ]
+          }
+        ],
+        "assessmentPublished": false,
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/upfront/2023/0526/1385830-the-aristocrat-leading-irelands-rewilding-revolution/",
+            "title": "The aristocrat leading Ireland's rewilding revolution",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://dunsany.estate/history-of-dunsany-estate/",
+            "title": "History of Dunsany Estate",
+            "publisher": "Dunsany Estate",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-heritage-dunsany-aca",
+        "category": "heritage",
+        "severity": "moderate",
+        "title": "Proximity to Dunsany Castle Demesne Architectural Conservation Area",
+        "description": "Dunsany Castle Demesne is a designated Architectural Conservation Area (ACA) under the Meath County Development Plan. The speaker's specific claim that the Black Lodge is on the NIAH heritage list could not be independently verified in the National Inventory of Architectural Heritage; the broader ACA designation is, however, on record.",
+        "affectedAssets": [
+          {
+            "id": "asset-dunsany-aca",
+            "kind": "protected-structure",
+            "name": "Dunsany Castle Demesne Architectural Conservation Area",
+            "designatedBy": "Meath County Council (County Development Plan)",
+            "sources": [
+              {
+                "url": "https://consult.meath.ie/en/consultation/meath-draft-county-development-plan/chapter/dunsany-castle-demesne-architectural-conservation-area",
+                "title": "Dunsany Castle Demesne ACA — Meath Draft County Development Plan",
+                "publisher": "Meath County Council",
+                "retrievedAt": "2026-05-24",
+                "confidence": "high"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://consult.meath.ie/en/consultation/meath-draft-county-development-plan/chapter/dunsany-castle-demesne-architectural-conservation-area",
+            "title": "Dunsany Castle Demesne ACA — Meath County Development Plan",
+            "publisher": "Meath County Council",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-bypass-eastern-meath",
+        "category": "transport-modal",
+        "severity": "moderate",
+        "title": "Bypass of fast-growing eastern and southern Meath population centres",
+        "description": "The EPR does not serve Ashbourne, Ratoath, Trim, Summerhill or Kells — population centres the speaker identifies as undergoing rapid residential expansion. With no rail and no published interim provision (e.g. shuttle bus, BusConnects extension), the scheme as drawn leaves a substantial portion of County Meath's modern commuter demand unaddressed. The bypass is partly geographic — those towns are not on a viable line — but the speaker warns it creates a long-term planning problem if future rail extensions then collide with new housing.",
+        "sources": [
+          {
+            "url": "https://www.irishrail.ie/en-ie/about-us/iarnrod-eireann-projects-and-investments/navan-railway-line/nspc1-epr",
+            "title": "Navan Railway Line — NSPC1 EPR",
+            "publisher": "Iarnród Éireann",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-habitats-art-6",
+        "source": "eu-directive",
+        "instrument": "Habitats Directive 92/43/EEC, Article 6(3) and 6(4)",
+        "obligation": "Any plan or project not directly connected with the management of a Natura 2000 site, but likely to have a significant effect on it, must be subject to an 'appropriate assessment' of its implications for the site's conservation objectives (Art 6(3)). Where mitigation cannot avoid adverse effects, the project may only proceed under Imperative Reasons of Overriding Public Interest (IROPI), with compensatory measures (Art 6(4)).",
+        "url": "https://environment.ec.europa.eu/topics/nature-and-biodiversity/habitats-directive_en",
+        "consequenceIfBreached": "Project consent can be quashed by judicial review; CJEU infringement proceedings against the Member State; the project pathway used on the N6 Galway Ring Road shows ~15 years' delay between an early CJEU finding and final planning approval.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A31992L0043",
+            "title": "Council Directive 92/43/EEC on the conservation of natural habitats and of wild fauna and flora",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-habitats-art-12",
+        "source": "eu-directive",
+        "instrument": "Habitats Directive 92/43/EEC, Article 12 (strict species protection)",
+        "obligation": "Member States must establish a system of strict protection for all species listed in Annex IV — including every bat species occurring in Ireland — prohibiting deliberate disturbance, deterioration or destruction of breeding sites and resting places.",
+        "url": "https://environment.ec.europa.eu/topics/nature-and-biodiversity/habitats-directive_en",
+        "consequenceIfBreached": "Project-level licences under the Wildlife Acts may be refused; planning consent may be quashed for failure to consider Art 12 implications.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A31992L0043",
+            "title": "Habitats Directive 92/43/EEC",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-birds-directive",
+        "source": "eu-directive",
+        "instrument": "Birds Directive 2009/147/EC, Articles 4 and 5",
+        "obligation": "Member States must designate Special Protection Areas (SPAs) for listed species, and operate a general protection regime for all wild bird species (prohibiting deliberate killing, capture, or disturbance, especially during breeding and rearing).",
+        "url": "https://environment.ec.europa.eu/topics/nature-and-biodiversity/birds-directive_en",
+        "consequenceIfBreached": "Project consent may be quashed; CJEU infringement proceedings.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32009L0147",
+            "title": "Directive 2009/147/EC on the conservation of wild birds",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-cjeu-c-444-21",
+        "source": "case-law",
+        "instrument": "CJEU Case C-444/21 Commission v Ireland (2023)",
+        "obligation": "The Court of Justice ruled that Ireland had systemically failed to designate sufficient SACs under the Habitats Directive and to adopt site-specific conservation objectives. The judgment is the live enforcement backdrop against which any new project routed near or through a candidate Natura 2000 site is assessed.",
+        "url": "https://curia.europa.eu/juris/liste.jsf?num=C-444/21",
+        "consequenceIfBreached": "Further infringement / lump-sum and periodic penalty payments against Ireland; tightened scrutiny of every domestic project requiring an Art 6(3) appropriate assessment.",
+        "sources": [
+          {
+            "url": "https://ireland.representation.ec.europa.eu/news-and-events/news/commission-refer-ireland-court-justice-european-union-failure-protect-its-peat-bogs-2024-03-13_en",
+            "title": "Commission refers Ireland to CJEU for failure to protect peat bogs (March 2024)",
+            "publisher": "European Commission Representation in Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [
+      {
+        "commitmentId": "pfg-2025-transport-rail-review",
+        "relevance": "The Navan Rail Line is one of the projects sitting under the All-Island Strategic Rail Review framework that the Programme for Government 2025 committed to act on. The Navan EPR is the most concrete piece of delivery against that broader commitment so far."
+      }
+    ],
+    "citizenObjections": [
+      {
+        "id": "objection-plunkett-2026-05",
+        "raisedBy": "Lord Randal Plunkett, 21st Baron of Dunsany",
+        "raisedAt": "2026-05",
+        "forum": "public-statement",
+        "summary": "Plunkett, who runs Ireland's largest private rewilding project at Dunsany (~750 acres since 2014), argues the re-announced 2026 EPR is broadly the same as the paused 2022 design: it threatens biodiversity assets including habitat used by bats listed under the Habitats Directive Annex IV; it threatens the Black Lodge (his specific NIAH claim is not independently verified; the wider Dunsany Castle Demesne Architectural Conservation Area is on record); it fails to serve Ashbourne, Ratoath, Trim, Summerhill or Kells; and on his reading the project will be tied up in EU Habitats Directive litigation for 3–12 years. His asks: object to the line, not to the project; protect biodiversity obligations Ireland signed up to in Europe.",
+        "fullText": "In 2022 there was a huge push for the Navan Rail. That project dissected Dunsany and destroyed an enormous amount of forestry. Over several hundred submissions came in and challenged the project, citing that it was detrimental to biodiversity and the environment. It eventually was pulled, and the NTA chairman, in a conversation with the relevant minister, said he was worried it would cause some sort of legal quagmire and could delay the project for years. He was right.\n\nWhat I now see looks like a slightly hybrid version of what was created in the 80s. It is almost the same project as the previous one — much worse for us, because they're going to do even more damage this time. They're threatening to destroy the Black Lodge, which is on the national heritage list. So not only will they destroy protected monuments, they are going to absolutely destroy an enormous amount of Dunsany — actually even worse than the previous one. And with no mitigation, no adjustments to cater for the massive growing populations of Ashbourne, Ratoath, Trim, Summerhill and Kells. Dunshaughlin makes sense. Navan makes sense. Kilmessan makes a lot less sense. Trim, which is the most important town in County Meath for tourism, has no connection at all.\n\nInstead they are going to disrupt the only functioning rewilding project of large scale in Ireland. They are going to destroy an area that has 25% of the red species in this country, has seen massive amounts of biodiversity return — at a time where the government hasn't been able to get one single project to work, Dunsany has been working for a decade. The Furers group did a massive study about three years ago on the forests they're going to destroy: environmentally excellent, huge amounts of biodiversity, eight of the nine rare Irish bat species — all of which are protected by Ireland and Europe.\n\nWhen they do their EPA studies, there is no reality on this planet that means they're going to be able to get away with just pushing through. They'll get stuck in exactly what was said: a legal quagmire. And this is European law — it's not me, they signed it.\n\nIn the same breath of announcing a biodiversity emergency in Ireland, they are going to destroy the only large-scale project on the east of the country that is having huge benefits. Object to the line. We want a project for County Meath. We want a real project. Not this half-assed 1980s sequel.",
+        "sources": [
+          {
+            "url": "https://www.newstalk.com/podcasts/highlights-from-the-pat-kenny-show/im-prepared-to-go-to-mountjoy-baron-of-dunsany-fights-to-save-his-nature-reserve-from-railway-line",
+            "title": "'I'm prepared to go to Mountjoy': Baron of Dunsany fights to save his nature reserve from railway line",
+            "publisher": "Newstalk",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://dunsany.estate/history-of-dunsany-estate/",
+            "title": "History of Dunsany Estate",
+            "publisher": "Dunsany Estate",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-toibin-2026-05",
+        "raisedBy": "Peadar Tóibín TD (Aontú, Meath West)",
+        "raisedByRef": { "kind": "officeholder", "id": "peadar-toibin" },
+        "raisedAt": "2026-05-20",
+        "forum": "public-statement",
+        "summary": "Tóibín welcomed the EPR but warned that without intervention the project will face the same multi-year judicial-review pattern as comparable schemes. He called on the Government to designate the Navan-to-Dublin Rail Line as a critical infrastructure project under the forthcoming Critical Infrastructure Bill, so as to compress the Railway Order / judicial review timeline. This is a procedural — not environmental — objection: it accepts the alignment but disputes the speed.",
+        "sources": [
+          {
+            "url": "https://aontu.ie/call-for-the-navan-to-dublin-to-be-designated-critical-infrastructure-toibin/",
+            "title": "Call for the Navan-to-Dublin to be designated critical infrastructure — Tóibín",
+            "publisher": "Aontú",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-n6-galway",
+        "name": "N6 Galway City Ring Road",
+        "delayYears": 15,
+        "note": "An earlier (pre-2015) iteration of the N6 GCRR was found in breach of the Habitats Directive by the CJEU in 2011. A revised scheme was lodged with An Bord Pleanála in 2018; ABP approval was quashed by the High Court in January 2023 across three judicial-review proceedings; the re-determined scheme was finally approved by An Coimisiún Pleanála on 7 April 2026 — roughly 15 years between the original CJEU finding and final planning approval. The pattern is the substantive basis for the speaker's 3–12 year delay-risk estimate for Navan.",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/2026/0409/1567346-galway-ring-road/",
+            "title": "N6 Galway Ring Road granted planning approval after years of delays",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishtimes.com/ireland/2026/04/09/n6-galway-ring-road-is-granted-planning-approval-after-years-of-delays/",
+            "title": "N6 Galway Ring Road is granted planning approval after years of delays",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "cost": {
+      "centralEuros": 1000000000,
+      "priceBaseYear": 2026,
+      "sources": [
+        {
+          "url": "https://www.rte.ie/news/2026/0524/1574920-navan-railine/",
+          "title": "Navan rail line cost over €1 billion — Minister O'Brien",
+          "publisher": "RTÉ News",
+          "retrievedAt": "2026-05-24",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "schedule": {
+      "projectedOpeningYear": 2035,
+      "delayRiskYearsLow": 3,
+      "delayRiskYearsHigh": 12,
+      "delayRationale": "Range derived from comparable Irish projects subject to Habitats Directive challenge — most prominently the N6 Galway City Ring Road, which took ~15 years from the original CJEU finding to final planning approval. The speaker's stated 3–12 year band is consistent with that pattern. The sponsor has not published an opening year; 2035 is a planning-horizon estimate consistent with construction start in 2030 and a typical 4–5 year rail build.",
+      "sources": [
+        {
+          "url": "https://www.irishrail.ie/en-ie/news/plans-for-new-navan-railway-published",
+          "title": "Plans for new Navan railway published",
+          "publisher": "Iarnród Éireann",
+          "retrievedAt": "2026-05-24",
+          "confidence": "high"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.nationaltransport.ie/news/plans-for-new-navan-railway-published/",
+        "title": "Plans for new Navan railway published — NTA press release",
+        "publisher": "National Transport Authority",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.irishrail.ie/en-ie/about-us/iarnrod-eireann-projects-and-investments/navan-railway-line/nspc1-epr",
+        "title": "Navan Railway Line — NSPC1 EPR project page",
+        "publisher": "Iarnród Éireann",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.nationaltransport.ie/wp-content/uploads/2021/11/Navan-Rail-Line-Assessment-Report.pdf",
+        "title": "Navan Rail Line Assessment Report (NTA, 2021)",
+        "publisher": "National Transport Authority",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      }
+    ],
+    "asOf": "2026-05-24",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}
