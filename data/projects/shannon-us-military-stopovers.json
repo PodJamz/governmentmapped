@@ -1,0 +1,1404 @@
+{
+  "project": {
+    "id": "shannon-us-military-stopovers",
+    "name": "Shannon Airport US-military stopovers + activist trials",
+    "tagline": "Since 2002, Shannon Airport has hosted continuous US military transit despite Ireland's stated neutrality; activist prosecutions for inspections and protests run on multi-year delays through the Limerick, Ennis, Dublin and Supreme Court system.",
+    "summary": "Shannon Airport in County Clare has been used as a permitted stopover for United States military personnel and chartered carriers under successive Irish Governments since 2002. The Government's published legal architecture rests on the Air Navigation and Transport Act 1946 (ministerial permission for foreign military aircraft), the Air Navigation (Foreign Military Aircraft) Order 1952 (Department of Foreign Affairs diplomatic clearance), and a standing policy condition that aircraft carry no weapons, ammunition or explosives and that they are not on military exercise or intelligence operations; that condition is enforced by certification from the requesting State rather than physical inspection. Government statements consistently invoke Ireland's neutrality posture and the 'Triple Lock' as the broader frame. From 2003 onward, the regime has generated a parallel record of activist direct action and prosecutions — the Pitstop Ploughshares (Shannon Five) and Mary Kelly cases of 2003, Margaretta D'Arcy's 2014 imprisonment, the 2017 Dan Dowling / Edward Horgan action (Supreme Court appeal pending as of 2026), the 2024 'Shannon Three' Palestine-protest case adjourned February 2026 pending that Supreme Court ruling, and the long-running Shannonwatch monitoring archive. The Council of Europe Marty reports of 2006–2007 named Ireland as having passively colluded in CIA extraordinary-rendition flights through Shannon. The case study documents the regime, the prosecutions, the court-listing delay pattern, and the FOI and parliamentary-question record from named TDs and former Defence Forces personnel.",
+    "status": "construction",
+    "sector": "other",
+    "leadDepartmentBodyId": "dept-foreign",
+    "leadAgencyBodyId": null,
+    "responsibleOfficeholderIds": ["simon-harris", "helen-mcentee", "jim-ocallaghan"],
+    "history": [
+      {
+        "id": "milestone-1946-air-navigation-act",
+        "date": "1946",
+        "title": "Air Navigation and Transport Act 1946 enacted — ministerial control of foreign military aircraft",
+        "summary": "The Air Navigation and Transport Act 1946 (Act No. 23 of 1946) provides the statutory backbone for ministerial control of aviation in the State. Read with the Air Navigation (Foreign Military Aircraft) Order 1952 (S.I. No. 74 of 1952), foreign military aircraft seeking to overfly or land in Ireland require diplomatic clearance from the Minister for Foreign Affairs (carrying the political responsibility for clearances) while the Minister for Transport handles civil aviation including 'munitions of war' exemptions on civil flights. This is the legal scaffolding repeatedly cited in subsequent Government parliamentary answers and the basis on which Shannon stopovers are authorised.",
+        "kind": "announcement",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/1946/act/23/enacted/en/html",
+            "title": "Air Navigation and Transport Act, 1946 (No. 23 of 1946)",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-06-27/10/",
+            "title": "Shannon Airport Facilities — Parliamentary Question reply citing the 1946 Act and 1952 Order",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2002-shannon-transit-begins",
+        "date": "2002",
+        "title": "US military transit through Shannon ramps up ahead of Iraq build-up",
+        "summary": "From 2002, against the backdrop of the post-9/11 US deployments and the build-up to the 2003 Iraq War, the Fianna Fáil / Progressive Democrats Government led by Taoiseach Bertie Ahern granted regular permission for US military personnel and chartered carriers to transit Shannon Airport. Shannonwatch and successor monitoring efforts date the contemporary regime from this period; the Government's cumulative figure cited by Shannonwatch and reproduced in subsequent press coverage is that approximately three million US troops have passed through Shannon since 2002.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.shannonwatch.org/content/us-military-use-shannon-airport-evidence-and-statistics",
+            "title": "US Military Use of Shannon Airport — Evidence and Statistics",
+            "publisher": "Shannonwatch",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.shannonwatch.org/Military",
+            "title": "Military Use of Shannon Airport — overview",
+            "publisher": "Shannonwatch",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 52.7019, "lon": -8.9248, "zoom": 13 }
+      },
+      {
+        "id": "milestone-2003-01-mary-kelly-incident",
+        "date": "2003-01-29",
+        "title": "Mary Kelly damages US Navy aircraft at Shannon with axe",
+        "summary": "Mary Kelly, then aged 51 of Fort Lorenzo, Galway, gained access to the airside at Shannon and struck a parked US Navy Boeing 737 with an axe on 29 January 2003, causing criminal damage. She was arrested and charged. Coverage at the time was carried by the Irish Times, the Irish Examiner and RTÉ News. The incident is the first of the high-profile 2003 direct actions.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/news/suspended-sentence-for-taking-axe-to-us-aircraft-1.1168249",
+            "title": "Suspended sentence for taking axe to US aircraft",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/2004/1201/57383-kellym/",
+            "title": "Kelly gets suspended sentence for plane damage (1 December 2004)",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 52.7019, "lon": -8.9248, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2003-02-pitstop-ploughshares-action",
+        "date": "2003-02-03",
+        "title": "Pitstop Ploughshares ('Shannon Five') disable US Navy C-40 aircraft",
+        "summary": "In the early hours of 3 February 2003, five members of the Catholic Worker movement — Ciaron O'Reilly, Karen Fallon, Damien Moran, Deirdre Clancy and Nuin Dunlop — entered the airside at Shannon and damaged a United States Navy C-40 Clipper transport aircraft and a hangar door using hammers. The US Department of Defense valued the damage at approximately USD 2.5 million; the criminal damage charges relating to the hangar door were valued at €100. The five were arrested at the scene. Coverage was carried by RTÉ News, the Irish Times and the Irish Examiner at the time.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Pitstop_Ploughshares",
+            "title": "Pitstop Ploughshares — incident and trial history",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          },
+          {
+            "url": "https://www.counterpunch.org/2006/07/25/activists-found-not-guilty-in-irish-ploughshares-case/",
+            "title": "Activists Found Not Guilty in Irish Ploughshares Case",
+            "publisher": "CounterPunch",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 52.7019, "lon": -8.9248, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2003-03-dail-shannon-vote",
+        "date": "2003-03-20",
+        "title": "Dáil approves continued US military landings at Shannon — 77 to 60",
+        "summary": "On 20 March 2003, with the US-led invasion of Iraq under way, the Dáil voted 77 to 60 in favour of the Government motion supporting continued overflight and landing rights for US military and civilian aircraft at Shannon. Taoiseach Bertie Ahern told the Dáil that withdrawal of facilities would be 'a radical change in Irish foreign policy' and 'seen as a hostile act'. The Government's stated legal position was that provision of landing facilities did not amount to active participation in a war.",
+        "kind": "vote",
+        "voteRecord": {
+          "chamber": "dail",
+          "motion": "Motion re Use of Shannon Airport by US Military Aircraft (continuation of overflight and landing rights)",
+          "result": "passed",
+          "taCount": 77,
+          "nilCount": 60,
+          "divisionUrl": "https://www.rte.ie/news/2003/0320/36388-iraq02/",
+          "votedAt": "2003-03-20"
+        },
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/2003/0320/36388-iraq02/",
+            "title": "Government wins Dáil vote on Shannon (20 March 2003)",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 17 }
+      },
+      {
+        "id": "milestone-2004-horgan-high-court",
+        "date": "2004",
+        "title": "Horgan v An Taoiseach — High Court holds breach of customary international law on neutrality",
+        "summary": "Retired Defence Forces Commandant Edward Horgan brought a constitutional and customary-international-law challenge in the High Court in 2003–2004 to the Government's grant of landing facilities to US military aircraft at Shannon. The High Court (Kearns J., judgment delivered in 2003) dismissed the plenary claim that Article 28 of the Constitution required a Dáil resolution before facilities could be granted, but found that Ireland was in breach of the customary international law of neutrality in time of war. The judgment is repeatedly cited by subsequent litigants and by parliamentary questioners. Coverage at the time was carried by the Irish Times.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/news/state-in-court-over-us-use-of-shannon-1.354491",
+            "title": "State in court over US use of Shannon",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.statewatch.org/media/documents/cia/documents/cv-edward-horgan.pdf",
+            "title": "Curriculum Vitae — Edward J. Horgan, Commandant (retd.)",
+            "publisher": "Statewatch (hosted)",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3469, "lon": -6.2719, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2004-10-mary-kelly-conviction",
+        "date": "2004-10",
+        "title": "Mary Kelly convicted at Ennis Circuit Court; suspended sentence December 2004",
+        "summary": "Following an earlier trial that was discontinued, Mary Kelly was convicted by an Ennis jury in October 2004 of causing criminal damage without lawful excuse to the US Navy 737 aircraft at Shannon on 29 January 2003. On 1 December 2004 she received a two-year suspended sentence at Limerick Circuit Court and a further 12-month suspended sentence for entering the airport illegally. Delay pattern from incident to sentence: ~22 months (29 January 2003 → 1 December 2004). Coverage carried by RTÉ News and the Irish Times; the Limerick Leader carried local coverage of the Ennis trial.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/2004/1201/57383-kellym/",
+            "title": "Kelly gets suspended sentence for plane damage (1 December 2004)",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/news/suspended-sentence-for-taking-axe-to-us-aircraft-1.1168249",
+            "title": "Suspended sentence for taking axe to US aircraft",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/news/activist-s-conviction-for-damage-to-us-military-aircraft-at-shannon-quashed-1.582543",
+            "title": "Activist's conviction for damage to US military aircraft at Shannon quashed (later Court of Criminal Appeal disposition)",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 52.6601, "lon": -8.6194, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2005-shannon-five-first-trials",
+        "date": "2005-03",
+        "title": "Shannon Five — first trial collapses; second trial March / October 2005",
+        "summary": "The first trial of the Pitstop Ploughshares ('Shannon Five') opened at Dublin Circuit Criminal Court in March 2005 on two counts of criminal damage. It collapsed on the sixth day when Judge O'Donnell declared a mistrial after comments about a defence witness; reporting restrictions imposed by the court were lifted at the end of proceedings. A second trial in October 2005 (Judge Donagh McDonagh presiding) ended without a unanimous verdict and the jury was discharged. The delay arithmetic: original incident 3 February 2003 → first trial collapse March 2005 (~25 months) → second trial October 2005 (~32 months) → eventual acquittal July 2006 (~41 months end-to-end).",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/2005/0308/60712-shannon/",
+            "title": "Five go on trial on US plane damage charges (8 March 2005)",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/news/trial-of-shannon-activists-begins-in-dublin-1.1174525",
+            "title": "Trial of Shannon activists begins in Dublin",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/news/shannon-jury-fails-to-reach-verdict-on-second-charge-1.830226",
+            "title": "Shannon jury fails to reach verdict on second charge",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3469, "lon": -6.2719, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2006-shannon-five-acquittal",
+        "date": "2006-07-25",
+        "title": "Pitstop Ploughshares acquitted — Dublin Circuit Criminal Court, 25 July 2006",
+        "summary": "The third trial of the Pitstop Ploughshares opened at Dublin Circuit Criminal Court on 10 July 2006 before Judge Donagh McDonagh and ran for twelve days. On 25 July 2006 the jury returned a unanimous not-guilty verdict on both charges of criminal damage (the US Navy C-40 and the hangar door). The defendants had argued lawful excuse under section 6 of the Criminal Damage Act 1991, contending they acted to protect lives and property in the context of the Iraq War. Coverage carried by RTÉ News, the Irish Times, the Irish Examiner; international coverage by CounterPunch and the Catholic Worker network.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.counterpunch.org/2006/07/25/activists-found-not-guilty-in-irish-ploughshares-case/",
+            "title": "Activists Found Not Guilty in Irish Ploughshares Case (25 July 2006)",
+            "publisher": "CounterPunch",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Pitstop_Ploughshares",
+            "title": "Pitstop Ploughshares — trial outcome and verdict",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          },
+          {
+            "url": "https://magill.ie/archive/fifth-time-lucky-lawful-excuse-defence",
+            "title": "Fifth time lucky for 'lawful excuse' defence",
+            "publisher": "Magill",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3469, "lon": -6.2719, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2006-marty-report",
+        "date": "2006-06-07",
+        "title": "Council of Europe Marty Report (first) — Ireland named on rendition transit routes",
+        "summary": "Council of Europe Parliamentary Assembly rapporteur Dick Marty published his first comprehensive report on 7 June 2006 on alleged secret detentions and unlawful inter-state transfers of detainees by the United States (Doc. 10957). Ireland was identified as having 'passively colluded' in CIA rendition operations by allowing aircraft linked to the practice to transit Shannon without restriction or inspection. Marty published a follow-up report in June 2007 (Doc. 11302). The Irish Government disputed the findings, citing 'categorical and unambiguous assurances' from the US authorities that prisoners had not been and would not be transferred through Irish territory without permission. The Irish Human Rights Commission later published its own 2007 review on extraordinary rendition.",
+        "kind": "consultation-result",
+        "sources": [
+          {
+            "url": "https://www.ihrec.ie/app/uploads/download/pdf/ihrc_rendition_report_final.pdf",
+            "title": "Extraordinary Rendition — A Review (IHRC, 2007)",
+            "publisher": "Irish Human Rights Commission",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.shannonwatch.org/Rendition",
+            "title": "Rendition — Shannonwatch archive",
+            "publisher": "Shannonwatch",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.amnesty.ie/wp-content/uploads/2016/04/Breaking-the-Chain.pdf",
+            "title": "Breaking the Chain — Ending Ireland's Role in Renditions (2016)",
+            "publisher": "Amnesty International Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 52.7019, "lon": -8.9248, "zoom": 13 }
+      },
+      {
+        "id": "milestone-2007-european-parliament-report",
+        "date": "2007",
+        "title": "European Parliament TDIP Committee final report cites 147 CIA stopovers in Ireland",
+        "summary": "The European Parliament's Temporary Committee on Alleged Use of European Countries by the CIA for the Transportation and Illegal Detention of Prisoners (TDIP, the 'Fava Committee') published its final report in 2007. It found that 147 stopovers in Ireland had been made by aircraft operated by the CIA across the relevant period and recommended that 'a ban should be imposed on all CIA-operated aircraft landing in Ireland'. The recommendation was not implemented; the Government re-stated the 'assurances' position. The Council of Europe Marty follow-up (Doc. 11302, June 2007) reinforced the Strasbourg-level concerns.",
+        "kind": "consultation-result",
+        "sources": [
+          {
+            "url": "https://www.amnesty.ie/wp-content/uploads/2016/04/Breaking-the-Chain.pdf",
+            "title": "Breaking the Chain — Ending Ireland's Role in Renditions (cites EP TDIP figures)",
+            "publisher": "Amnesty International Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.shannonwatch.org/Rendition",
+            "title": "Rendition — Shannonwatch archive (EP TDIP coverage)",
+            "publisher": "Shannonwatch",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 52.7019, "lon": -8.9248, "zoom": 13 }
+      },
+      {
+        "id": "milestone-2012-10-darcy-runway-incursion",
+        "date": "2012-10",
+        "title": "Margaretta D'Arcy and Niall Farrell enter Shannon runway in protest",
+        "summary": "In October 2012 the writer and Aosdána member Margaretta D'Arcy (then aged 78) and fellow activist Niall Farrell crossed the perimeter and walked onto a Shannon Airport runway in orange Guantánamo-style jumpsuits for approximately half an hour without being detected, before calling airport security from their mobile phones to report their presence. They were arrested and charged under the Air Navigation and Transport Act 1988 with interfering with the operation, management and security of an airport. The case was subsequently prosecuted at Ennis District Court.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Margaretta_D%27Arcy",
+            "title": "Margaretta D'Arcy — Wikipedia (career and activism)",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          },
+          {
+            "url": "https://www.thejournal.ie/79-margaretta-darcy-jailed-for-three-months-for-trespassing-shannon-airport-1267179-Jan2014/",
+            "title": "79-year-old Margaretta D'Arcy jailed for three months for trespassing Shannon Airport",
+            "publisher": "The Journal",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 52.8407, "lon": -8.9863, "zoom": 15 }
+      },
+      {
+        "id": "milestone-2014-01-darcy-jailed",
+        "date": "2014-01-15",
+        "title": "Margaretta D'Arcy jailed for three months at Limerick Prison",
+        "summary": "On 15 January 2014 Margaretta D'Arcy, then aged 79 and undergoing cancer treatment, was committed to Limerick Prison for three months after refusing to sign a bond to stay out of unauthorised zones at Shannon Airport for two years; the trial judge had indicated that signing the bond would have resulted in suspension of the sentence. She served approximately nine and a half weeks across Limerick Prison and the Dóchas Centre at Mountjoy. A second arrest later in 2014 returned her to prison for a short further period after a follow-up runway incursion. Delay pattern from runway incursion to sentence: ~15 months (October 2012 → January 2014). Coverage: The Journal, RTÉ, Irish Times, Connacht Tribune (Galway local), Hot Press.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.thejournal.ie/79-margaretta-darcy-jailed-for-three-months-for-trespassing-shannon-airport-1267179-Jan2014/",
+            "title": "79-year-old Margaretta D'Arcy jailed for three months for trespassing Shannon Airport (15 January 2014)",
+            "publisher": "The Journal",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/news/politics/margaretta-d-arcy-80-returned-to-prison-1.1860821",
+            "title": "Margaretta D'Arcy (80) returned to prison",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.nukeresister.org/2014/01/16/irish-peace-activist-margaretta-darcy-jailed/",
+            "title": "Irish peace activist Margaretta D'Arcy jailed (Nuclear Resister)",
+            "publisher": "The Nuclear Resister",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ],
+        "cameraTarget": { "lat": 52.6601, "lon": -8.6194, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2017-04-dowling-horgan-action",
+        "date": "2017-04-25",
+        "title": "Dan Dowling and Edward Horgan enter Shannon and mark US Navy aircraft",
+        "summary": "On 25 April 2017 peace activists Dan Dowling and retired Defence Forces Commandant Edward Horgan crossed the perimeter at Shannon and wrote 'Danger, danger, don't fly' in marker on a US Navy aircraft before being stopped by Defence Forces personnel deployed in aid of the civil power. They were arrested and charged with criminal damage and trespass.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.shannonwatch.org/content/peace-activists-edward-horgan-and-dan-dowling-acquitted-charge-criminal-damage",
+            "title": "Peace Activists Edward Horgan and Dan Dowling Acquitted on Charge of Criminal Damage",
+            "publisher": "Shannonwatch",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishtimes.com/crime-law/courts/2026/04/16/peace-activist-tells-court-trespass-at-us-aircraft-in-shannon-was-to-protect-lives/",
+            "title": "Peace activist's trespass at US aircraft in Shannon Airport was to protect lives, court hears",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 52.7019, "lon": -8.9248, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2023-01-dowling-horgan-acquittal",
+        "date": "2023-01-25",
+        "title": "Dowling / Horgan acquitted on criminal damage; convicted on trespass",
+        "summary": "After a ten-day trial at the Circuit Criminal Court, Parkgate Street, Dublin (commencing in January 2023, almost six years after the incident), Edward Horgan and Dan Dowling were acquitted on the criminal damage charge with the jury accepting the lawful-excuse defence under section 6 of the Criminal Damage Act 1991. They were nonetheless convicted of trespass. Judge Martina Baxter ordered each to pay €5,000 to a women's refuge in County Clare in lieu of a custodial sentence. Delay pattern: incident 25 April 2017 → trial concluded January 2023, ~5 years 9 months. Coverage: Irish Times, Limerick Leader, Clare Echo, Shannonwatch.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/crime-law/courts/2023/01/25/peace-activists-spared-jail-over-trespassing-at-shannon-airport/",
+            "title": "Peace activists spared jail over trespassing at Shannon Airport (25 January 2023)",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.shannonwatch.org/content/peace-activists-edward-horgan-and-dan-dowling-acquitted-charge-criminal-damage",
+            "title": "Peace Activists Edward Horgan and Dan Dowling Acquitted on Charge of Criminal Damage — case report",
+            "publisher": "Shannonwatch",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3469, "lon": -6.2719, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2024-03-shannon-three-action",
+        "date": "2024-03-30",
+        "title": "'Shannon Three' Palestine-context runway protest",
+        "summary": "On 30 March 2024 Áine Treanor, Aindriú de Buitléir and Eimear Walshe entered the runway area at Shannon Airport in a protest aimed at the use of the airport during the Israel–Gaza conflict; the action was framed in the context of the ICJ provisional-measures order in South Africa v. Israel (26 January 2024). The three were arrested and charged under section 11 of the Public Order Act 1994 (trespass) and section 47 of the Air Navigation and Transport (Amendment) Act 1998 (interference with the operation, management and security of an airport).",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.frontlinedefenders.org/en/case/human-rights-defenders-trial-peaceful-protest-shannon-airport-hold-pending-supreme-court-ruli-2",
+            "title": "Human rights defenders' trial for peaceful protest at Shannon Airport on hold pending Supreme Court ruling",
+            "publisher": "Front Line Defenders",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.clareecho.ie/supreme-court-appeal-prompts-judge-to-adjourn-trial-of-pro-palestinian-activists-at-shannon-airport/",
+            "title": "Supreme Court appeal prompts judge to adjourn trial of pro-Palestinian activists at Shannon Airport",
+            "publisher": "Clare Echo",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 52.7019, "lon": -8.9248, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2024-06-dfa-pq-munitions",
+        "date": "2024-06-27",
+        "title": "DFA PQ reply — 'no inspection' policy and 'no exemptions granted to Israel'",
+        "summary": "In a parliamentary question reply on 27 June 2024 (PQ 28049/24 et seq., 33rd Dáil) the Minister for Foreign Affairs re-stated that foreign military aircraft are 'only authorised to land or fly through Ireland by the Department of Foreign Affairs on the condition that they are not carrying weapons' and that 'Ireland as a matter of policy does not search military aircraft landing in Shannon Airport'. The Minister stated that in 2023 and to date in 2024 no applications had been received or exemptions granted for the carriage of munitions of war on civil aircraft to Israel. The reply is repeatedly cited by Bill proponents and by Shannonwatch in subsequent commentary; later reporting (Irish Examiner, April 2025) put the broader 2024 figure for munitions-of-war exemptions across all destinations at more than 1,260 approved flights.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "micheal-martin" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-06-27/10/",
+            "title": "Shannon Airport Facilities — Parliamentary Questions, 27 June 2024",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishexaminer.com/news/munster/arid-41545903.html",
+            "title": "More than 1,260 flights approved to carry munitions through Irish airspace in 2024",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3361, "lon": -6.2603, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2024-07-icj-advisory-opinion",
+        "date": "2024-07-19",
+        "title": "ICJ Advisory Opinion on OPT — third-State obligations dimension",
+        "summary": "The International Court of Justice delivered its Advisory Opinion on the Legal Consequences arising from the Policies and Practices of Israel in the Occupied Palestinian Territory on 19 July 2024. The Court held (paragraph 279) that all States are under an obligation 'not to render aid or assistance in maintaining the situation created by Israel's illegal presence' and (paragraph 280) to take steps to prevent trade or investment relations that assist in the maintenance of the illegal situation. Bill proponents and Shannonwatch invoke the Opinion in calling for inspection of US military aircraft transiting Shannon; the Government position remains that civil aircraft 'munitions of war' exemptions and military diplomatic clearances are managed within existing statutory architecture and assurances.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.icj-cij.org/case/186",
+            "title": "Legal Consequences arising from the Policies and Practices of Israel in the OPT — Advisory Opinion of 19 July 2024",
+            "publisher": "International Court of Justice",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.icj-cij.org/sites/default/files/case-related/186/186-20240719-adv-01-00-en.pdf",
+            "title": "Advisory Opinion (full text PDF, 19 July 2024)",
+            "publisher": "International Court of Justice",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 52.0865, "lon": 4.2954, "zoom": 12 }
+      },
+      {
+        "id": "milestone-2024-10-connolly-pq",
+        "date": "2024-10-10",
+        "title": "Catherine Connolly Dáil PQ — US military aircraft inspections",
+        "summary": "On 10 October 2024 Independent TD Catherine Connolly (Galway West) tabled parliamentary questions to the Minister for Foreign Affairs Micheál Martin on the use of Shannon Airport by US military aircraft and on Ireland's continued non-inspection policy in light of the ICJ provisional-measures order. The Minister's reply re-stated the standing policy condition that aircraft do not carry weapons or munitions and the diplomatic-assurances framework. Connolly's intervention is one of a sustained series across the 33rd Dáil from herself, Paul Murphy TD (PBP), John Brady TD (SF, until 2024) and Pádraig Mac Lochlainn TD (SF).",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "catherine-connolly" },
+          { "kind": "officeholder", "id": "micheal-martin" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-10-10/9/",
+            "title": "Military Aircraft — Parliamentary Questions, 10 October 2024",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 17 }
+      },
+      {
+        "id": "milestone-2025-03-triple-lock-cabinet",
+        "date": "2025-03-04",
+        "title": "Cabinet approves Tánaiste Harris proposal to reform Triple Lock",
+        "summary": "On 4 March 2025 the Government approved Tánaiste and Minister for Defence Simon Harris's proposal to bring forward a Defence (Amendment) Bill removing the requirement for a UN Security Council or General Assembly mandate before more than 12 Defence Forces personnel may be deployed overseas (the so-called 'Triple Lock'), and raising the unilateral deployment threshold from 12 to 50. The Government's stated rationale is to remove a perceived UNSC permanent-member veto over Irish sovereign deployment decisions. Opposition parties and several named TDs (Catherine Connolly, Paul Murphy, Mac Lochlainn) have argued the reform weakens the framework alongside the long-standing Shannon facilitation, and have linked the two in Dáil debate.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "simon-harris" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-defence/press-releases/t%C3%A1naiste-secures-government-approval-to-reform-the-triple-lock/",
+            "title": "Tánaiste secures government approval to reform the Triple Lock",
+            "publisher": "Department of Defence",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.thejournal.ie/triple-lock-ireland-defence-forces-bill-6639465-Mar2025/",
+            "title": "Government approves plan to dismantle Triple Lock",
+            "publisher": "The Journal",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3398, "lon": -6.2575, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2025-04-munitions-exemptions",
+        "date": "2025-04-01",
+        "title": "Munitions-of-war exemptions on civil flights up ~70% in a decade",
+        "summary": "The Irish Times reported on 1 April 2025 that the number of 'munitions of war' exemptions granted by the Department of Transport for civil aircraft carrying weapons or military equipment through Irish airspace had increased by almost 70% over the previous decade. The Irish Examiner had reported in February 2025 that more than 1,260 exemption applications were approved in 2024 alone. The reporting is the most recent quantitative confirmation of the scale of the regime and is repeatedly cited in 2025 Oireachtas exchanges.",
+        "kind": "consultation-result",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/ireland/2025/04/01/weapons-flights-exemptions-have-increased-almost-70-in-a-decade/",
+            "title": "Weapons flights exemptions have increased almost 70% in a decade",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishexaminer.com/news/munster/arid-41545903.html",
+            "title": "More than 1,260 flights approved to carry munitions through Irish airspace in 2024",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 52.7019, "lon": -8.9248, "zoom": 13 }
+      },
+      {
+        "id": "milestone-2026-02-shannon-three-adjourned",
+        "date": "2026-02-10",
+        "title": "'Shannon Three' trial adjourned pending Supreme Court ruling in Dowling",
+        "summary": "On 10 February 2026 the judge in the trial of the 'Shannon Three' (Áine Treanor, Aindriú de Buitléir and Eimear Walshe, arrested 30 March 2024) ordered the trial adjourned pending the outcome of the Supreme Court appeal in Director of Public Prosecutions v Dowling. The Supreme Court granted leave on the basis that clarification of the necessity / lawful-excuse defence in the context of trespass with alleged intent to carry out criminal damage is a matter of 'general public importance'. Delay pattern for the Shannon Three so far: incident 30 March 2024 → adjournment 10 February 2026, ~22 months and counting with no trial yet completed. Coverage: Irish Times, Clare FM, Clare Echo, Western People; no comparable national-prime-time RTÉ Six One or Nine O'Clock News bulletin item identified during the trial-listing period.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/crime-law/courts/2026/02/10/case-over-shannon-airport-protest-adjourned-as-clarity-on-common-law-defence-awaited/",
+            "title": "Case over Shannon Airport protest adjourned as clarity on common law defence awaited (10 February 2026)",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.clare.fm/news/shannon-three-trial-adjourned-pending-supreme-court-ruling/",
+            "title": "'Shannon Three' Trial Adjourned Pending Supreme Court Ruling",
+            "publisher": "Clare FM",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.frontlinedefenders.org/en/case/human-rights-defenders-trial-peaceful-protest-shannon-airport-hold-pending-supreme-court-ruli-2",
+            "title": "Trial on hold pending Supreme Court ruling — case page",
+            "publisher": "Front Line Defenders",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3469, "lon": -6.2719, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2026-04-dowling-supreme-court",
+        "date": "2026-04-16",
+        "title": "Supreme Court hears Dowling appeal on necessity / lawful-excuse defence",
+        "summary": "On 16 April 2026 a five-judge Supreme Court heard the appeal in Director of Public Prosecutions v Dowling on whether the common-law defence of necessity, available as part of lawful excuse to a criminal damage charge, is also available to a charge of trespass with alleged intent to carry out criminal damage. The Irish Council for Civil Liberties (ICCL) was granted leave to intervene as amicus curiae. The court reserved judgment. The outcome will materially affect the 'Shannon Three' trial and other pending Shannon-related prosecutions; as of May 2026 judgment is awaited.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/crime-law/courts/2026/04/16/peace-activist-tells-court-trespass-at-us-aircraft-in-shannon-was-to-protect-lives/",
+            "title": "Peace activist's trespass at US aircraft in Shannon was to protect lives, court hears (16 April 2026)",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishlegal.com/articles/rights-watchdog-to-intervene-in-shannon-airport-direct-action-case",
+            "title": "Rights watchdog to intervene in Shannon Airport direct action case",
+            "publisher": "Irish Legal News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3469, "lon": -6.2719, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2026-05-current-status",
+        "date": "2026-05",
+        "title": "Current status — regime continues; Supreme Court judgment awaited; trials in queue",
+        "summary": "As of May 2026 the Shannon stopover regime continues under the 1946 Act / 1952 Order architecture. The Government has not introduced inspections of foreign military aircraft. The 'Shannon Three' trial is adjourned awaiting Supreme Court judgment in Dowling. The Defence (Amendment) Bill (Triple Lock reform) is at pre-legislative scrutiny. Shannonwatch continues monthly monitoring at the airport perimeter. A January 2026 reportarchive on Military.com records that Senator Tom Clonan (Independent, NUI) is preparing legislation requiring inspection of US military aircraft.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.military.com/daily-news/2026/01/23/irish-lawmaker-wants-legislation-requiring-us-military-aircraft-inspections.html",
+            "title": "Irish Lawmaker Wants Legislation Requiring US Military Aircraft Inspections (23 January 2026)",
+            "publisher": "Military.com",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.shannonwatch.org/",
+            "title": "Shannonwatch — Monitoring foreign military use of Shannon Airport",
+            "publisher": "Shannonwatch",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 52.7019, "lon": -8.9248, "zoom": 13 }
+      }
+    ],
+    "alignments": [
+      {
+        "id": "alignment-current",
+        "label": "Shannon transit network + activist court venues",
+        "variant": "current",
+        "waypoints": [
+          { "id": "shannon-airport", "name": "Shannon International Airport (apron + runway)", "kind": "terminus", "lat": 52.7019, "lon": -8.9248, "served": true, "note": "Site of all US military stopover landings since 2002 and of the 2003 Mary Kelly and Pitstop Ploughshares actions, 2012/2014 D'Arcy runway incursions, 2017 Dowling/Horgan action, and 2024 Shannon Three protest." },
+          { "id": "shannon-perimeter-rineanna", "name": "Shannon Airport perimeter (Rineanna area) — Shannonwatch vigil point", "kind": "waypoint", "lat": 52.7068, "lon": -8.9015, "served": true, "note": "Approximate vigil location used by Shannonwatch for monthly monitoring vigils since 2008. Lat/lon approximate (perimeter access point area)." },
+          { "id": "ennis-courthouse", "name": "Ennis Courthouse (Co. Clare)", "kind": "waypoint", "lat": 52.8459, "lon": -8.9842, "served": true, "note": "Lifford Road, Ennis. Venue for Mary Kelly trial (October 2004) and earlier procedural listings for Shannon-related charges originating in Co. Clare." },
+          { "id": "limerick-courthouse", "name": "Limerick Courthouse (Mulgrave Street)", "kind": "waypoint", "lat": 52.6601, "lon": -8.6194, "served": true, "note": "Venue for Mary Kelly sentencing (1 December 2004) and Margaretta D'Arcy committal to Limerick Prison (January 2014)." },
+          { "id": "limerick-prison", "name": "Limerick Prison", "kind": "waypoint", "lat": 52.6618, "lon": -8.6155, "served": true, "note": "Margaretta D'Arcy served part of her 2014 sentence here before transfer to the Dóchas Centre at Mountjoy." },
+          { "id": "four-courts-dublin", "name": "Four Courts (Inns Quay, Dublin) — Supreme Court / Court of Appeal", "kind": "waypoint", "lat": 53.3469, "lon": -6.2719, "served": true, "note": "Venue of Horgan v An Taoiseach (High Court, 2003–2004) and the Supreme Court appeal in DPP v Dowling heard 16 April 2026." },
+          { "id": "criminal-courts-of-justice", "name": "Criminal Courts of Justice (Parkgate Street, Dublin) — Circuit Criminal Court", "kind": "waypoint", "lat": 53.3475, "lon": -6.2891, "served": true, "note": "Venue of the Pitstop Ploughshares trials (2005–2006) and the 2023 Dowling/Horgan Circuit Criminal Court trial." },
+          { "id": "intel-leixlip", "name": "Intel Ireland (Leixlip, Co. Kildare)", "kind": "waypoint", "lat": 53.3658, "lon": -6.5044, "served": true, "note": "Cross-referenced for context with the Occupied Territories Bill case study; Intel Corporation maintains separate R&D operations in Israel. The Leixlip site is not itself a settlement-goods producer." },
+          { "id": "leinster-house-dail", "name": "Dáil chamber, Leinster House", "kind": "waypoint", "lat": 53.3401, "lon": -6.2538, "served": true, "note": "Venue of the 20 March 2003 vote (77–60) endorsing continued US military landings and of subsequent parliamentary questions from Connolly, Murphy, Brady, Mac Lochlainn and others." },
+          { "id": "dfa-iveagh-house", "name": "Department of Foreign Affairs, Iveagh House", "kind": "waypoint", "lat": 53.3361, "lon": -6.2603, "served": true, "note": "Lead department issuing diplomatic clearances under the 1952 Order; politically responsible Minister is the Tánaiste." },
+          { "id": "government-buildings", "name": "Government Buildings (Department of Defence wing)", "kind": "waypoint", "lat": 53.3398, "lon": -6.2575, "served": true, "note": "Department of Defence — Minister McEntee carries the defence-side portfolio; site of the March 2025 Cabinet approval of the Triple Lock reform proposal." },
+          { "id": "icj-the-hague", "name": "International Court of Justice, Peace Palace, The Hague", "kind": "waypoint", "lat": 52.0865, "lon": 4.2954, "served": true, "note": "Out of country — included for the 19 July 2024 Advisory Opinion on the OPT and the South Africa v. Israel provisional measures (26 January 2024) both invoked by Bill proponents as triggering third-State obligations relevant to the Shannon regime." },
+          { "id": "strasbourg-coe", "name": "Council of Europe, Strasbourg", "kind": "waypoint", "lat": 48.5872, "lon": 7.7723, "served": true, "note": "Out of country — Parliamentary Assembly site of the Marty Report (Doc. 10957, June 2006; Doc. 11302, June 2007) naming Ireland on the rendition transit map." }
+        ],
+        "sources": [
+          {
+            "url": "https://www.shannonwatch.org/Military",
+            "title": "Military Use of Shannon Airport — Shannonwatch",
+            "publisher": "Shannonwatch",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.courts.ie/limerick-courthouse-mulgrave-street",
+            "title": "Limerick Courthouse Mulgrave Street — venue details",
+            "publisher": "Courts Service of Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.courts.ie/ennis-courthouse",
+            "title": "Ennis Courthouse — venue details",
+            "publisher": "Courts Service of Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "impacts": [
+      {
+        "id": "impact-foreign-policy-neutrality",
+        "category": "other",
+        "severity": "major",
+        "title": "Foreign-policy: stated neutrality posture vs documented US military facilitation",
+        "description": "The Shannon regime sits in continuing tension with Ireland's stated policy of military neutrality and the 'Triple Lock' framing of Defence Forces deployment. Successive Tánaistí (Cowen, Ahern, Martin, Coveney, Harris) have characterised landing facilities as compatible with neutrality on the basis that they do not amount to active participation in war. The High Court in Horgan v An Taoiseach (2003) found Ireland to be in breach of the customary international law of neutrality in time of war while dismissing the constitutional claim. The 2025 reform of the Triple Lock and the cumulative US military transit (Shannonwatch / Government PQ figure: of the order of three million personnel since 2002) frame the contemporary debate.",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/news/state-in-court-over-us-use-of-shannon-1.354491",
+            "title": "State in court over US use of Shannon (Horgan case)",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.shannonwatch.org/content/us-military-use-shannon-airport-evidence-and-statistics",
+            "title": "US Military Use of Shannon Airport — Evidence and Statistics",
+            "publisher": "Shannonwatch",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.gov.ie/en/department-of-defence/press-releases/t%C3%A1naiste-secures-government-approval-to-reform-the-triple-lock/",
+            "title": "Tánaiste secures government approval to reform the Triple Lock",
+            "publisher": "Department of Defence",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-civil-liberties-prosecution-delay",
+        "category": "community",
+        "severity": "major",
+        "title": "Civil liberties: court-listing delays in Shannon-related prosecutions",
+        "description": "The case-by-case record shows multi-year intervals between incident and final disposition for high-profile Shannon prosecutions. Mary Kelly: ~22 months (29 Jan 2003 → 1 Dec 2004 sentence). Pitstop Ploughshares: ~41 months end-to-end (3 Feb 2003 → 25 July 2006 acquittal) across three trials including a mistrial. Margaretta D'Arcy: ~15 months (October 2012 incursion → 15 January 2014 committal). Dowling / Horgan: ~5 years 9 months (25 April 2017 → 25 January 2023 trial outcome). Shannon Three: ~22 months and counting (30 March 2024 → 10 February 2026 adjournment pending Supreme Court). The ICCL has commented on the chilling effect of prolonged prosecution exposure for peaceful protest defendants.",
+        "sources": [
+          {
+            "url": "https://www.iccl.ie/",
+            "title": "Irish Council for Civil Liberties — civil liberties commentary",
+            "publisher": "Irish Council for Civil Liberties",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.frontlinedefenders.org/en/case/human-rights-defenders-trial-peaceful-protest-shannon-airport-hold-pending-supreme-court-ruli-2",
+            "title": "Front Line Defenders — Shannon Three case page",
+            "publisher": "Front Line Defenders",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-international-law-third-state",
+        "category": "other",
+        "severity": "severe",
+        "title": "International law: Marty Report findings + ICJ third-State obligations after July 2024",
+        "description": "The Council of Europe Marty reports (2006, 2007) and the European Parliament TDIP report (2007) named Ireland as a transit jurisdiction for CIA rendition flights, putting Ireland in named-jurisdiction company alongside the UK, Poland, Romania and others. The Irish Government disputed the characterisation and relied on diplomatic assurances. The ICJ Advisory Opinion of 19 July 2024 on the OPT explicitly addressed third-State obligations not to render aid or assistance in maintaining the unlawful situation, and to prevent trade or investment relations that assist it. Bill proponents and Shannonwatch argue this analysis extends to non-inspection of military and civil aircraft transiting Shannon; the Government has not adopted that reading.",
+        "sources": [
+          {
+            "url": "https://www.amnesty.ie/wp-content/uploads/2016/04/Breaking-the-Chain.pdf",
+            "title": "Breaking the Chain — Ending Ireland's Role in Renditions",
+            "publisher": "Amnesty International Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.icj-cij.org/sites/default/files/case-related/186/186-20240719-adv-01-00-en.pdf",
+            "title": "ICJ Advisory Opinion of 19 July 2024 — paras 279–280",
+            "publisher": "International Court of Justice",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-fiscal-court-and-garda",
+        "category": "fiscal",
+        "severity": "moderate",
+        "title": "Fiscal: court costs of multi-year prosecutions, Garda overtime, airline fees",
+        "description": "Shannon-related prosecutions have generated repeat court-listing costs across the District, Circuit Criminal and Supreme Court system over more than two decades, including a mistrial (Pitstop Ploughshares, 2005), multiple appeals (Mary Kelly to the Court of Criminal Appeal; Dan Dowling to Supreme Court), and adjournments. Garda overtime at Shannon Airport perimeter for monthly Shannonwatch vigils and arrest operations is routinely cited in vote-of-€-on-account Garda figures. Airline-fee revenue from US military charters paid to Shannon Airport Authority / DAA is published in part in IAA / DAA annual reports but is not separately disaggregated. The case study does not attempt a single fiscal-impact total; figures here are illustrative of category rather than total quantum.",
+        "assessmentPublished": false,
+        "sources": [
+          {
+            "url": "https://www.shannonwatch.org/",
+            "title": "Shannonwatch — perimeter vigil and Garda interaction record",
+            "publisher": "Shannonwatch",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.shannonairport.ie/Corporate/Investor-Relations",
+            "title": "Shannon Airport Group — corporate / annual reports",
+            "publisher": "Shannon Airport Authority",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      },
+      {
+        "id": "impact-media-coverage-pattern",
+        "category": "community",
+        "severity": "moderate",
+        "title": "Media coverage pattern across the prosecution timeline",
+        "description": "Documented as a sourced observation rather than an editorial claim: high-profile early prosecutions (Mary Kelly 2003–2004; Pitstop Ploughshares 2005–2006) received Irish Times, RTÉ News, Irish Examiner and international (CounterPunch, The Guardian) coverage. The 2014 D'Arcy imprisonment received Irish Times, RTÉ, The Journal and Hot Press coverage with Connacht Tribune local angle. The 2023 Dowling/Horgan trial received Irish Times court-report coverage (25 January 2023) and Shannonwatch case reports; no equivalent prime-time national television news package identified during the trial-listing period. The 2024 'Shannon Three' adjournment of February 2026 was carried by Irish Times, Clare Echo, Clare FM, Western People, Limerick Leader, Front Line Defenders; mainstream Dublin-print follow-up was limited. The pattern is presented as a sourced observation drawn from search of irishtimes.com and rte.ie archives at retrievedAt = 2026-05-24.",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/crime-law/courts/2023/01/25/peace-activists-spared-jail-over-trespassing-at-shannon-airport/",
+            "title": "Peace activists spared jail over trespassing at Shannon Airport (Irish Times court report)",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.clareecho.ie/supreme-court-appeal-prompts-judge-to-adjourn-trial-of-pro-palestinian-activists-at-shannon-airport/",
+            "title": "Supreme Court appeal prompts judge to adjourn trial of pro-Palestinian activists at Shannon Airport (Clare Echo)",
+            "publisher": "Clare Echo",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-air-nav-1946",
+        "source": "irish-statute",
+        "instrument": "Air Navigation and Transport Act 1946 (No. 23 of 1946) and Air Navigation (Foreign Military Aircraft) Order 1952 (S.I. No. 74 of 1952)",
+        "obligation": "The Minister with statutory responsibility for aviation may regulate aviation generally; foreign military aircraft seeking to overfly or land in Ireland require prior diplomatic clearance from the Minister for Foreign Affairs under the 1952 Order. Standing conditions include that aircraft are unarmed, carry no arms, ammunition or explosives, are not engaged in intelligence-gathering, and are not part of military exercises or operations. Compliance is certified by the requesting State rather than verified by Irish inspection.",
+        "url": "https://www.irishstatutebook.ie/eli/1946/act/23/enacted/en/html",
+        "consequenceIfBreached": "Permission may be refused or revoked; criminal offences under section 13 of the 1946 Act (as amended) for unauthorised operations.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/1946/act/23/enacted/en/html",
+            "title": "Air Navigation and Transport Act, 1946",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-06-27/10/",
+            "title": "Shannon Airport Facilities — PQ reply citing 1946 Act and 1952 Order",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-hague-convention-v",
+        "source": "international-treaty",
+        "instrument": "Hague Convention V (1907) on the Rights and Duties of Neutral Powers and Persons in case of War on Land — Article 2 and Article 5",
+        "obligation": "Belligerents are forbidden to move troops or convoys of either munitions of war or supplies across the territory of a neutral Power (Article 2). A neutral Power must not allow any of the acts referred to in Articles 2 to 4 to occur on its territory (Article 5). The Convention is widely treated as reflecting customary international law on the law of neutrality. The High Court in Horgan v An Taoiseach (2003) found Ireland to be in breach of the customary international law of neutrality in time of war.",
+        "url": "https://ihl-databases.icrc.org/en/ihl-treaties/hague-conv-v-1907",
+        "consequenceIfBreached": "State responsibility under customary international law; loss of neutral status in respect of the conflict in question.",
+        "sources": [
+          {
+            "url": "https://ihl-databases.icrc.org/en/ihl-treaties/hague-conv-v-1907",
+            "title": "Hague Convention (V) — Rights and Duties of Neutral Powers and Persons in case of War on Land",
+            "publisher": "International Committee of the Red Cross",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-geneva-common-art-1",
+        "source": "international-treaty",
+        "instrument": "Geneva Conventions of 1949, Common Article 1",
+        "obligation": "The High Contracting Parties undertake to respect and to ensure respect for the present Conventions in all circumstances. The ICRC's authoritative Commentary (updated 2016 for GCI) reads Common Article 1 as imposing a positive duty on third States not to encourage, aid or assist violations and to take steps to bring violations to an end. Bill proponents cite Common Article 1 in the Shannon context where transiting aircraft may be supporting operations alleged to involve serious violations of IHL.",
+        "url": "https://ihl-databases.icrc.org/en/ihl-treaties/gci-1949/article-1",
+        "consequenceIfBreached": "State responsibility under customary international law; potential individual criminal responsibility under the laws of armed conflict for serious violations.",
+        "sources": [
+          {
+            "url": "https://ihl-databases.icrc.org/en/ihl-treaties/gci-1949/article-1/commentary/2016",
+            "title": "ICRC Commentary on Common Article 1 (2016 update)",
+            "publisher": "International Committee of the Red Cross",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-icj-advisory-2024",
+        "source": "case-law",
+        "instrument": "ICJ Advisory Opinion 19 July 2024 — Legal Consequences arising from the Policies and Practices of Israel in the OPT",
+        "obligation": "All States are under an obligation 'not to render aid or assistance in maintaining the situation created by Israel's illegal presence' (para 279) and to take steps to prevent trade or investment relations that assist in the maintenance of the illegal situation (para 280). Bill proponents and Shannonwatch argue these third-State obligations apply to permitting military and chartered flights through Shannon without inspection where those flights may support the situation under review; the Government has not adopted that reading.",
+        "url": "https://www.icj-cij.org/case/186",
+        "consequenceIfBreached": "Advisory opinions are non-binding in form but authoritative as statements of international law; sustained non-compliance exposes States to reputational and forum consequences including treatment in UN General Assembly resolutions.",
+        "sources": [
+          {
+            "url": "https://www.icj-cij.org/sites/default/files/case-related/186/186-20240719-adv-01-00-en.pdf",
+            "title": "Advisory Opinion (full text PDF, 19 July 2024)",
+            "publisher": "International Court of Justice",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-marty-report-coe",
+        "source": "case-law",
+        "instrument": "Council of Europe Parliamentary Assembly — Marty Reports (Doc. 10957, 7 June 2006; Doc. 11302, 8 June 2007)",
+        "obligation": "Rapporteur Dick Marty's reports found Ireland to have 'passively colluded' in CIA secret detentions and unlawful inter-state transfers by allowing aircraft linked to those operations to transit Shannon without restriction or inspection. The reports called on named States to investigate and to put in place inspection regimes. The Irish Government disputed the characterisation and relied on US diplomatic assurances.",
+        "url": "https://assembly.coe.int/nw/xml/XRef/Xref-DocDetails-EN.asp?FileID=11527",
+        "consequenceIfBreached": "Political and reputational; reflected in subsequent EP TDIP and IHRC reporting; no direct legal sanction at Council of Europe level for the named transit States.",
+        "sources": [
+          {
+            "url": "https://www.ihrec.ie/app/uploads/download/pdf/ihrc_rendition_report_final.pdf",
+            "title": "Extraordinary Rendition — A Review (IHRC, 2007) — discusses Marty findings",
+            "publisher": "Irish Human Rights Commission",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.amnesty.ie/wp-content/uploads/2016/04/Breaking-the-Chain.pdf",
+            "title": "Breaking the Chain — Ending Ireland's Role in Renditions",
+            "publisher": "Amnesty International Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-echr-fair-trial-assembly",
+        "source": "international-treaty",
+        "instrument": "European Convention on Human Rights — Articles 5, 6, 10 and 11",
+        "obligation": "Articles 5 (liberty), 6 (fair trial within a reasonable time), 10 (freedom of expression) and 11 (freedom of assembly and association) are engaged by the prosecution of Shannon-related protests. The Article 6 'reasonable time' guarantee is repeatedly engaged by the multi-year listing pattern documented in the history above. The ICCL has filed submissions in this area.",
+        "url": "https://www.echr.coe.int/documents/d/echr/convention_ENG",
+        "consequenceIfBreached": "Domestic remedy and, if exhausted, individual application to the European Court of Human Rights; potential just-satisfaction award.",
+        "sources": [
+          {
+            "url": "https://www.echr.coe.int/documents/d/echr/convention_ENG",
+            "title": "European Convention on Human Rights — consolidated text",
+            "publisher": "European Court of Human Rights",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.iccl.ie/",
+            "title": "Irish Council for Civil Liberties",
+            "publisher": "ICCL",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-edward-horgan",
+        "raisedBy": "Edward Horgan (retired Defence Forces Commandant; Shannonwatch / Veterans For Peace Ireland)",
+        "raisedAt": "2003",
+        "forum": "litigation",
+        "summary": "Retired Defence Forces Commandant Edward Horgan brought the leading constitutional / customary-international-law challenge to US military landings at Shannon in Horgan v An Taoiseach (High Court, 2003), in which Kearns J. found Ireland to be in breach of customary international law on neutrality in time of war while dismissing the constitutional claim. Horgan was subsequently a co-accused in the 2017 Dowling action and was acquitted on criminal damage in January 2023. He has filed FOI requests with the Department of Foreign Affairs and the Department of Transport on the volume of US military stopovers and 'munitions of war' exemptions.",
+        "sources": [
+          {
+            "url": "https://www.statewatch.org/media/documents/cia/documents/cv-edward-horgan.pdf",
+            "title": "Curriculum Vitae — Edward J. Horgan, Commandant (retd.)",
+            "publisher": "Statewatch (hosted)",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://worldbeyondwar.org/ed-horgan/",
+            "title": "Ed Horgan — World BEYOND War board profile",
+            "publisher": "World BEYOND War",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.shannonwatch.org/content/peace-activists-edward-horgan-and-dan-dowling-acquitted-charge-criminal-damage",
+            "title": "Peace Activists Edward Horgan and Dan Dowling Acquitted on Charge of Criminal Damage",
+            "publisher": "Shannonwatch",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-shannonwatch",
+        "raisedBy": "Shannonwatch (John Lannon, Tim Hourigan and others)",
+        "raisedAt": "2008",
+        "forum": "public-statement",
+        "summary": "Shannonwatch has conducted monthly perimeter vigils at Shannon Airport since 2008 and maintains the largest publicly accessible monitoring archive of US military stopovers, civil 'munitions of war' exemption applications and aircraft logs. Shannonwatch made written and oral submissions to the European Parliament Petitions Committee on the use of Shannon for transit of US troops and rendition-linked aircraft. The position is summarised as: physical inspection of foreign military aircraft (or evidence-based refusal of clearances) is required to give effect to the standing 'no weapons' condition.",
+        "sources": [
+          {
+            "url": "https://www.shannonwatch.org/",
+            "title": "Shannonwatch — homepage and monitoring archive",
+            "publisher": "Shannonwatch",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.shannonwatch.org/Military",
+            "title": "Military Use of Shannon Airport",
+            "publisher": "Shannonwatch",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-pitstop-ploughshares",
+        "raisedBy": "Pitstop Ploughshares (Ciaron O'Reilly, Karen Fallon, Damien Moran, Deirdre Clancy, Nuin Dunlop)",
+        "raisedAt": "2003-02-03",
+        "forum": "litigation",
+        "summary": "The five Catholic Worker defendants pleaded the defence of lawful excuse under section 6 of the Criminal Damage Act 1991, arguing they had a genuine belief that disabling the US Navy C-40 was necessary to protect life and property in Iraq. The defence succeeded on the third trial (Dublin Circuit Criminal Court, 25 July 2006). Ciaron O'Reilly has continued to speak publicly on the case in Ireland, Australia and the UK.",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Pitstop_Ploughshares",
+            "title": "Pitstop Ploughshares — trial outcome",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          },
+          {
+            "url": "https://magill.ie/archive/ploughshares-acquittal-anniversary-statement",
+            "title": "Ploughshares acquittal anniversary statement",
+            "publisher": "Magill",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-margaretta-darcy",
+        "raisedBy": "Margaretta D'Arcy (Aosdána; writer and activist, 1934–2025)",
+        "raisedAt": "2012-10",
+        "forum": "public-statement",
+        "summary": "Margaretta D'Arcy framed her 2012 and 2014 runway incursions and her subsequent imprisonment at Limerick Prison as a stand against Shannon's use by the US military. She refused to sign a bond to stay away from unauthorised zones at Shannon, accepting a custodial sentence at age 79 while undergoing cancer treatment. President Michael D. Higgins led tributes on her death on 23 November 2025; the position attributed to her is preserved in court reporting and in Hot Press / Connacht Tribune / RTÉ obituaries.",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/news/politics/margaretta-d-arcy-80-returned-to-prison-1.1860821",
+            "title": "Margaretta D'Arcy (80) returned to prison",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/culture/2025/1123/1545447-peace-activist-death/",
+            "title": "Activist and artist Margaretta D'Arcy dies age 91 (23 November 2025)",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.connachttribune.ie/news/president-leads-tributes-on-death-of-margaretta-darcy-5595177",
+            "title": "President leads tributes on death of Margaretta D'Arcy",
+            "publisher": "Connacht Tribune",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-catherine-connolly",
+        "raisedBy": "Catherine Connolly TD (Independent, Galway West)",
+        "raisedByRef": { "kind": "officeholder", "id": "catherine-connolly" },
+        "raisedAt": "2024-10-10",
+        "forum": "oireachtas-statement",
+        "summary": "Catherine Connolly has tabled sustained parliamentary questions to the Minister for Foreign Affairs on US military use of Shannon, on inspection of aircraft, and on the compatibility of the regime with Ireland's neutrality and with the ICJ provisional-measures order of 26 January 2024 and Advisory Opinion of 19 July 2024. Her 10 October 2024 PQ exchange is one of the most direct contemporary records of the Government's position re-statement.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-10-10/9/",
+            "title": "Military Aircraft — Parliamentary Questions, 10 October 2024",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-paul-murphy",
+        "raisedBy": "Paul Murphy TD (People Before Profit–Solidarity, Dublin South-West)",
+        "raisedByRef": { "kind": "officeholder", "id": "paul-murphy" },
+        "raisedAt": "2024",
+        "forum": "oireachtas-statement",
+        "summary": "Paul Murphy has tabled repeat questions and motions on Shannon Airport's role and on weapons-transit exemptions, and has spoken in Dáil debate calling for legislative inspection of US military aircraft. Murphy's position is preserved in the Oireachtas record.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/members/member/Paul-Murphy.D.2014-10-10/",
+            "title": "Paul Murphy TD — Oireachtas profile and parliamentary questions",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-john-brady",
+        "raisedBy": "John Brady TD (Sinn Féin, Wicklow, 32nd–33rd Dáil)",
+        "raisedByRef": { "kind": "officeholder", "id": "john-brady" },
+        "raisedAt": "2019",
+        "forum": "oireachtas-statement",
+        "summary": "John Brady, in his role as Sinn Féin spokesperson on Foreign Affairs and Defence, tabled multiple parliamentary questions across the 32nd and 33rd Dála on US military transit figures and on Ireland's continued non-inspection policy. His position is preserved in the Oireachtas record.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/members/member/John-Brady.D.2016-03-10/",
+            "title": "John Brady TD — Oireachtas profile and parliamentary questions",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-padraig-mac-lochlainn",
+        "raisedBy": "Pádraig Mac Lochlainn TD (Sinn Féin, Donegal)",
+        "raisedByRef": { "kind": "officeholder", "id": "padraig-mac-lochlainn" },
+        "raisedAt": "2024",
+        "forum": "oireachtas-statement",
+        "summary": "Pádraig Mac Lochlainn has spoken in Dáil debate against US military use of Shannon and against the proposed Triple Lock reform, linking the two as a coherent move away from Ireland's traditional neutrality posture.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/members/member/P%C3%A1draig-MacLochlainn.D.2011-03-09/",
+            "title": "Pádraig Mac Lochlainn TD — Oireachtas profile",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-amnesty-ireland",
+        "raisedBy": "Amnesty International Ireland",
+        "raisedAt": "2016",
+        "forum": "public-statement",
+        "summary": "Amnesty International Ireland published the 'Breaking the Chain' report in 2016 documenting Ireland's role in extraordinary rendition transit and calling for inspection of aircraft suspected to be involved in unlawful transfer of detainees. The report systematically reviewed the Marty findings, the EP TDIP report and the Irish Government's diplomatic-assurances position.",
+        "sources": [
+          {
+            "url": "https://www.amnesty.ie/wp-content/uploads/2016/04/Breaking-the-Chain.pdf",
+            "title": "Breaking the Chain — Ending Ireland's Role in Renditions",
+            "publisher": "Amnesty International Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-iccl",
+        "raisedBy": "Irish Council for Civil Liberties (ICCL)",
+        "raisedAt": "2025",
+        "forum": "litigation",
+        "summary": "The ICCL was granted leave to intervene as amicus curiae in the Supreme Court appeal in DPP v Dowling on the scope of the necessity / lawful-excuse defence in the context of trespass with alleged intent to carry out criminal damage. The ICCL's published commentary frames the Shannon prosecutions in terms of fair-trial (ECHR Article 6) and freedom-of-assembly (Article 11) concerns.",
+        "sources": [
+          {
+            "url": "https://www.irishlegal.com/articles/rights-watchdog-to-intervene-in-shannon-airport-direct-action-case",
+            "title": "Rights watchdog to intervene in Shannon Airport direct action case",
+            "publisher": "Irish Legal News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.iccl.ie/",
+            "title": "Irish Council for Civil Liberties",
+            "publisher": "ICCL",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-action-from-ireland",
+        "raisedBy": "Action from Ireland (Afri)",
+        "raisedAt": "2003",
+        "forum": "public-statement",
+        "summary": "Action from Ireland (Afri) has campaigned on Shannon since 2003, organising annual peace events at Doolough (the Famine Walk) and at the Shannon perimeter, and publishing statements aligning the issue with Ireland's neutrality tradition. Afri's position has been preserved across its annual reports and media releases.",
+        "sources": [
+          {
+            "url": "https://www.afri.ie/",
+            "title": "Action from Ireland (Afri) — campaigns and publications",
+            "publisher": "Afri",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-government-position",
+        "raisedBy": "Government position (Tánaiste statements — Cowen, Ahern, Martin, Coveney, Harris)",
+        "raisedByRef": { "kind": "officeholder", "id": "simon-harris" },
+        "raisedAt": "2003-03-20",
+        "forum": "oireachtas-statement",
+        "summary": "Included for balance and at the prompting of the case-study methodology: the consistent Government position from 2003 to 2026 has been that Shannon stopovers are managed within the Air Navigation and Transport Act 1946 architecture and the 1952 Foreign Military Aircraft Order, that standing conditions prohibit aircraft from carrying weapons and from being engaged in intelligence or military operations, that compliance is certified by the requesting State on the basis of long-standing diplomatic assurances, and that physical inspection is not required as a matter of policy. The Government has framed the regime as consistent with Ireland's military neutrality (no participation in military alliances or active engagement in armed conflict) and with the Triple Lock for Defence Forces deployment (now under reform). Successive Tánaistí — Brian Cowen, Dermot Ahern, Micheál Martin, Simon Coveney and Simon Harris — have re-stated this position in Dáil debate.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-06-27/10/",
+            "title": "Shannon Airport Facilities — PQ reply (27 June 2024)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/2003/0320/36388-iraq02/",
+            "title": "Government wins Dáil vote on Shannon (20 March 2003) — Ahern Government position",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/department-of-defence/press-releases/t%C3%A1naiste-secures-government-approval-to-reform-the-triple-lock/",
+            "title": "Tánaiste secures government approval to reform the Triple Lock (Harris position)",
+            "publisher": "Department of Defence",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-raytheon-9-derry",
+        "name": "Raytheon 9 (Derry, Northern Ireland) — 2006 occupation, 2008 acquittal",
+        "note": "On 9 August 2006 nine activists occupied the Raytheon offices on Branch Road, Derry and damaged servers and equipment, framing the action as preventing war crimes in the 2006 Lebanon war. On 11 June 2008 a Belfast jury unanimously acquitted six men of criminal damage; the remaining defendants were similarly acquitted on follow-up charges. The case is directly comparable to the Pitstop Ploughshares acquittal as a successful 'lawful excuse / preventing war crimes' defence in a same-island jurisdiction. (Northern Ireland: distinct legal system from the State; included as a comparator only.)",
+        "sources": [
+          {
+            "url": "https://wri-irg.org/en/story/2008/raytheon-9-not-guilty",
+            "title": "The Raytheon 9 — Not guilty!",
+            "publisher": "War Resisters' International",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Raytheon_9",
+            "title": "Raytheon 9 — Wikipedia",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      },
+      {
+        "id": "comparable-iceland-keflavik",
+        "name": "Iceland — Keflavík Air Base (post-2006 NATO arrangement)",
+        "note": "Following the US closure of Naval Air Station Keflavík in 2006, Iceland (a NATO member without standing armed forces) hosts rotational NATO air-policing detachments and US ASW aircraft transit through Keflavík under a 1951 Defense Agreement. Comparable as a small-State / large-power transit arrangement; differs in that Iceland is a NATO member while Ireland is not.",
+        "sources": [
+          {
+            "url": "https://www.government.is/topics/foreign-affairs/defence/",
+            "title": "Iceland Ministry for Foreign Affairs — Defence",
+            "publisher": "Government of Iceland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "comparable-niscemi-muos",
+        "name": "Italy — Niscemi MUOS protests and prosecutions (Sicily)",
+        "note": "The US Navy's MUOS (Mobile User Objective System) ground station at Niscemi, Sicily has been the focus of long-running 'No MUOS' protests since 2008 with multiple criminal trials against activists and challenges in the Sicilian administrative courts (TAR Sicilia, 2015, 2017) over health and environmental risks. Comparable as a long-running European civil-society challenge to US military infrastructure on neutral / non-NATO-front-line territory.",
+        "sources": [
+          {
+            "url": "https://www.giustizia-amministrativa.it/",
+            "title": "Italian administrative justice — TAR Sicilia and Consiglio di Stato judgments archive",
+            "publisher": "Giustizia Amministrativa Italiana",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      },
+      {
+        "id": "comparable-trident-ploughshares",
+        "name": "UK — Trident Ploughshares / Faslane peace camp",
+        "note": "Trident Ploughshares has organised civil-disobedience direct actions at HMNB Clyde (Faslane) since 1998, with hundreds of arrests and prosecutions in Scottish courts. Comparable as a Ploughshares-tradition civil-disobedience campaign with sustained court-listing and prosecution patterns; differs in that the target is the UK's own nuclear deterrent rather than a third-country military presence.",
+        "sources": [
+          {
+            "url": "https://www.tridentploughshares.org/",
+            "title": "Trident Ploughshares — campaign archive",
+            "publisher": "Trident Ploughshares",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      },
+      {
+        "id": "comparable-diego-garcia",
+        "name": "Diego Garcia (Chagos Archipelago) — UK indirect complicity comparator",
+        "note": "The UK-administered British Indian Ocean Territory (BIOT) has hosted US military operations at Diego Garcia since 1971, including documented use for CIA rendition refuelling stops as found by the UK Foreign Affairs Select Committee (2007) and named in the European Parliament TDIP report. Comparable as a third-State territory used for US military transit and rendition refuelling. The ICJ Advisory Opinion of 25 February 2019 on the Chagos Archipelago found UK administration of the territory to be unlawful.",
+        "sources": [
+          {
+            "url": "https://www.icj-cij.org/case/169",
+            "title": "Legal Consequences of the Separation of the Chagos Archipelago from Mauritius in 1965 — Advisory Opinion of 25 February 2019",
+            "publisher": "International Court of Justice",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "commercialNetwork": [
+      {
+        "id": "us-military-shannon-throughput",
+        "name": "Cumulative US military personnel transit through Shannon",
+        "kind": "other",
+        "description": "Per Shannonwatch monitoring and parliamentary-question replies, of the order of three million US military personnel have transited Shannon Airport since 2002, with associated commercial fees paid to the Shannon Airport Authority (now Shannon Airport Group / part of the DAA group structure since 2022). Annualised figures fluctuate (e.g. 24,521 personnel in Q1 2021 per a PQ reply to a Murphy / Brady question; ~2,000 US military aircraft and US civil operators with declared munitions on board sought exemptions from 2022 to 2024). Figures are cited at medium confidence as the cumulative total is a Shannonwatch / press synthesis rather than a single published government figure.",
+        "lat": 52.7019,
+        "lon": -8.9248,
+        "valueAsOfYear": 2024,
+        "sources": [
+          {
+            "url": "https://www.shannonwatch.org/content/us-military-use-shannon-airport-evidence-and-statistics",
+            "title": "US Military Use of Shannon Airport — Evidence and Statistics",
+            "publisher": "Shannonwatch",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-06-27/10/",
+            "title": "Shannon Airport Facilities — PQ reply (27 June 2024)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "munitions-of-war-exemptions",
+        "name": "Civil-flight 'munitions of war' exemptions — Department of Transport",
+        "kind": "procurement-contract",
+        "description": "The Department of Transport grants exemptions allowing civil aircraft to carry 'munitions of war' through Irish sovereign territory under the Air Navigation (Carriage of Munitions of War, Weapons and Dangerous Goods) Order 1973 (S.I. No. 224 of 1973). Irish Examiner reporting (February 2025) established that more than 1,260 exemptions were approved in 2024 alone; the Irish Times (April 2025) reported the figure had increased almost 70% over the prior decade. The system is administered separately from the foreign military aircraft clearance system run by DFA.",
+        "lat": 53.3398,
+        "lon": -6.2438,
+        "valueAsOfYear": 2024,
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/ireland/2025/04/01/weapons-flights-exemptions-have-increased-almost-70-in-a-decade/",
+            "title": "Weapons flights exemptions have increased almost 70% in a decade",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishexaminer.com/news/munster/arid-41545903.html",
+            "title": "More than 1,260 flights approved to carry munitions through Irish airspace in 2024",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "shannon-airport-group",
+        "name": "Shannon Airport Group — airport operator",
+        "kind": "company-presence",
+        "description": "Shannon Airport is operated by Shannon Airport Authority within the Shannon Airport Group (re-merged into the DAA corporate group in 2022 following the Aviation Action Plan). The operator receives landing and aircraft-handling fees from carriers (including US military charter operators); the operator-level revenue from US military transit is not separately disaggregated in DAA annual reports. The airport is regularly cited by Government in PQ replies as commercially significant to the Mid-West region.",
+        "lat": 52.7019,
+        "lon": -8.9248,
+        "sources": [
+          {
+            "url": "https://www.daa.ie/",
+            "title": "DAA — Shannon Airport Group corporate parent",
+            "publisher": "DAA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1946/act/23/enacted/en/html",
+        "title": "Air Navigation and Transport Act, 1946 — full text",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.oireachtas.ie/en/debates/question/2024-06-27/10/",
+        "title": "Shannon Airport Facilities — Parliamentary Question reply (27 June 2024)",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.shannonwatch.org/",
+        "title": "Shannonwatch — Monitoring foreign military use of Shannon Airport",
+        "publisher": "Shannonwatch",
+        "retrievedAt": "2026-05-24",
+        "confidence": "medium"
+      },
+      {
+        "url": "https://www.amnesty.ie/wp-content/uploads/2016/04/Breaking-the-Chain.pdf",
+        "title": "Breaking the Chain — Ending Ireland's Role in Renditions",
+        "publisher": "Amnesty International Ireland",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.ihrec.ie/app/uploads/download/pdf/ihrc_rendition_report_final.pdf",
+        "title": "Extraordinary Rendition — A Review",
+        "publisher": "Irish Human Rights Commission",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.icj-cij.org/sites/default/files/case-related/186/186-20240719-adv-01-00-en.pdf",
+        "title": "ICJ Advisory Opinion of 19 July 2024 — Legal Consequences arising from Israel's Policies and Practices in the OPT",
+        "publisher": "International Court of Justice",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.frontlinedefenders.org/en/case/human-rights-defenders-trial-peaceful-protest-shannon-airport-hold-pending-supreme-court-ruli-2",
+        "title": "Shannon Three — Front Line Defenders case page",
+        "publisher": "Front Line Defenders",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.irishtimes.com/crime-law/courts/2026/02/10/case-over-shannon-airport-protest-adjourned-as-clarity-on-common-law-defence-awaited/",
+        "title": "Case over Shannon Airport protest adjourned as clarity on common law defence awaited",
+        "publisher": "Irish Times",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      }
+    ],
+    "asOf": "2026-05-24",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}

@@ -1,0 +1,343 @@
+{
+  "systems": [
+    {
+      "id": "planning-permission-residential",
+      "title": "Planning permission (residential, Ireland)",
+      "description": "Statutory chain a residential planning application follows in Ireland: optional pre-planning consultation with the planning authority, submission of the application, the statutory 8-week decision period, the planning authority's decision (grant, refuse, or request further information), the appeal to An Bord Pleanala, the ABP decision, and the residual judicial-review route to the High Court. The model is the residential case; strategic infrastructure, large-scale residential development variants and substitute consent are out of scope for v0.",
+      "firstStepId": "step-pre-planning-consultation",
+      "version": "1.0.0",
+      "edgesUsed": [
+        "edge-dept-housing-regulates-bord-pleanala",
+        "edge-dept-housing-regulates-lgma"
+      ],
+      "steps": [
+        {
+          "id": "step-pre-planning-consultation",
+          "order": 1,
+          "title": "Pre-planning consultation with the planning authority",
+          "description": "Section 247 of the Planning and Development Act 2000 allows (and in practice often encourages) an applicant to consult the planning authority before lodging an application. The consultation is informal: any opinion the authority forms is non-binding and does not prejudice its later decision. The point is to surface obvious objections, scoping requirements and likely conditions early. Note: the planning authority is the relevant local authority; individual planning authorities are not first-class nodes in the static dataset, so this step references the Department of Housing (the regulator) as the closest resolvable body. See PR body for the known node gap.",
+          "actorRefs": [
+            { "kind": "body", "id": "dept-housing" }
+          ],
+          "timeframe": "Typically several weeks before application; no statutory minimum.",
+          "meadowsLevel": 6,
+          "meadowsNote": "information-flows: the structure of what an applicant learns before they commit shapes every downstream decision.",
+          "outcomes": [
+            {
+              "id": "outcome-pre-planning-proceed",
+              "outcome": "Applicant proceeds to submit an application",
+              "nextStepId": "step-submit-application"
+            },
+            {
+              "id": "outcome-pre-planning-abandon",
+              "outcome": "Applicant abandons or revises proposal without applying"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.irishstatutebook.ie/eli/2000/act/30/section/247/enacted/en/html",
+              "title": "Planning and Development Act 2000, section 247 - Consultations in relation to proposed development",
+              "publisher": "Irish Statute Book",
+              "retrievedAt": "2026-05-23",
+              "confidence": "high"
+            },
+            {
+              "url": "https://www.gov.ie/en/publication/8a8ed-development-management-guidelines-for-planning-authorities/",
+              "title": "Development Management Guidelines for Planning Authorities",
+              "publisher": "Department of Housing, Local Government and Heritage",
+              "retrievedAt": "2026-05-23",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "id": "step-submit-application",
+          "order": 2,
+          "title": "Submit application to the planning authority",
+          "description": "The applicant lodges the application with the planning authority (local authority for the area). Required documentation, application fees, and the form of site notice and newspaper notice are set by the Planning and Development Regulations 2001 (as amended). Failure on any of these formal preconditions is grounds for invalidation before the decision clock even starts.",
+          "actorRefs": [
+            { "kind": "body", "id": "dept-housing" }
+          ],
+          "timeframe": "Single-day event; validation by the planning authority within days.",
+          "meadowsLevel": 12,
+          "meadowsNote": "constants-parameters: fee amounts and notice formats are the most visible (and least powerful) lever - they change application volume at the margins.",
+          "outcomes": [
+            {
+              "id": "outcome-submit-valid",
+              "outcome": "Application validated; statutory clock starts",
+              "nextStepId": "step-statutory-decision-period"
+            },
+            {
+              "id": "outcome-submit-invalid",
+              "outcome": "Application invalidated for procedural defect; not lodged"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.irishstatutebook.ie/eli/2001/si/600/made/en/html",
+              "title": "Planning and Development Regulations 2001 (S.I. No. 600/2001)",
+              "publisher": "Irish Statute Book",
+              "retrievedAt": "2026-05-23",
+              "confidence": "high"
+            },
+            {
+              "url": "https://www.gov.ie/en/publication/8af72-planning-system/",
+              "title": "How the planning system works - gov.ie",
+              "publisher": "Government of Ireland",
+              "retrievedAt": "2026-05-23",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "id": "step-statutory-decision-period",
+          "order": 3,
+          "title": "Statutory 8-week decision period at the planning authority",
+          "description": "Section 34(8) of the Planning and Development Act 2000 sets an eight-week window from receipt of a valid application within which the planning authority must make its decision. The clock pauses if the authority issues a request for further information. The eight-week figure is set by primary legislation - changing it requires an Act.",
+          "actorRefs": [
+            { "kind": "body", "id": "dept-housing" }
+          ],
+          "timeframe": "8 weeks (paused by any RFI).",
+          "meadowsLevel": 5,
+          "meadowsNote": "rules-of-system: the 8-week clock is set by statute, not guidance - high-leverage to identify, hard to move without primary legislation.",
+          "outcomes": [
+            {
+              "id": "outcome-decision-period-complete",
+              "outcome": "Decision issued within statutory window",
+              "nextStepId": "step-planning-authority-decision"
+            },
+            {
+              "id": "outcome-decision-period-default-grant",
+              "outcome": "No decision within window: deemed grant (default permission) under s.34(8)",
+              "nextStepId": "step-appeal-to-abp"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.irishstatutebook.ie/eli/2000/act/30/section/34/enacted/en/html",
+              "title": "Planning and Development Act 2000, section 34 - Permission for development",
+              "publisher": "Irish Statute Book",
+              "retrievedAt": "2026-05-23",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "id": "step-planning-authority-decision",
+          "order": 4,
+          "title": "Planning authority decision: grant, refuse, or further information",
+          "description": "The planning authority decides to grant permission (with or without conditions), refuse it, or request further information. Conditions are imposed under s.34(4); the catalogue of conditions and the proper-planning-and-sustainable-development test combine statute, statutory instruments and the relevant Development Plan, plus ministerial guidelines that the authority is required to have regard to. Whether a particular condition is grounded in statute or only in guidance varies by condition type and is sometimes contested - see PR body.",
+          "actorRefs": [
+            { "kind": "body", "id": "dept-housing" }
+          ],
+          "timeframe": "Within the 8-week statutory window (or after the further-information loop).",
+          "meadowsLevel": 5,
+          "meadowsNote": "rules-of-system: conditions are where the rule actually bites; the statute-vs-guidance split for what triggers a condition is where reform without legislation is possible.",
+          "outcomes": [
+            {
+              "id": "outcome-grant",
+              "outcome": "Permission granted (with or without conditions)",
+              "nextStepId": "step-appeal-to-abp"
+            },
+            {
+              "id": "outcome-refuse",
+              "outcome": "Permission refused",
+              "nextStepId": "step-appeal-to-abp"
+            },
+            {
+              "id": "outcome-rfi",
+              "outcome": "Request for further information issued; statutory clock pauses",
+              "nextStepId": "step-statutory-decision-period"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.irishstatutebook.ie/eli/2000/act/30/section/34/enacted/en/html",
+              "title": "Planning and Development Act 2000, section 34 - Permission for development",
+              "publisher": "Irish Statute Book",
+              "retrievedAt": "2026-05-23",
+              "confidence": "high"
+            },
+            {
+              "url": "https://www.gov.ie/en/publication/8a8ed-development-management-guidelines-for-planning-authorities/",
+              "title": "Development Management Guidelines for Planning Authorities",
+              "publisher": "Department of Housing, Local Government and Heritage",
+              "retrievedAt": "2026-05-23",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "id": "step-appeal-to-abp",
+          "order": 5,
+          "title": "Appeal to An Bord Pleanala",
+          "description": "Either the applicant or any qualifying third party (a person who made a valid submission to the planning authority, subject to the rules in section 37) may appeal the decision to An Bord Pleanala. The appeal must be lodged within four weeks of the planning authority's decision (s.37(1)) and accompanied by the prescribed fee. ABP conducts a de novo consideration: it reopens the whole decision rather than only reviewing the planning authority's reasoning.",
+          "actorRefs": [
+            { "kind": "body", "id": "bord-pleanala" },
+            { "kind": "body", "id": "dept-housing" }
+          ],
+          "timeframe": "Appeal must be lodged within 4 weeks of the planning-authority decision.",
+          "meadowsLevel": 5,
+          "meadowsNote": "rules-of-system: the four-week appeal window is set by statute; who counts as a qualifying third party is also statutory.",
+          "outcomes": [
+            {
+              "id": "outcome-appeal-lodged",
+              "outcome": "Appeal validly lodged; ABP takes the case",
+              "nextStepId": "step-abp-decision"
+            },
+            {
+              "id": "outcome-appeal-not-lodged",
+              "outcome": "No appeal lodged within four weeks; planning-authority decision stands"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.irishstatutebook.ie/eli/2000/act/30/section/37/enacted/en/html",
+              "title": "Planning and Development Act 2000, section 37 - Appeal to the Board",
+              "publisher": "Irish Statute Book",
+              "retrievedAt": "2026-05-23",
+              "confidence": "high"
+            },
+            {
+              "url": "https://www.pleanala.ie/en-ie/making-an-appeal",
+              "title": "Making an appeal - An Bord Pleanala",
+              "publisher": "An Bord Pleanala",
+              "retrievedAt": "2026-05-23",
+              "confidence": "high"
+            }
+          ]
+        },
+        {
+          "id": "step-abp-decision",
+          "order": 6,
+          "title": "An Bord Pleanala decision",
+          "description": "ABP determines the appeal. The statutory objective is 18 weeks (s.126), but ABP's own annual reports show that this target is regularly missed by a wide margin for many case categories: the Board reported median timelines materially longer than 18 weeks across recent years, and the backlog has been a recurring public-policy issue. ABP may grant, refuse, or modify conditions; in some cases the Board can override the planning authority's decision entirely.",
+          "actorRefs": [
+            { "kind": "body", "id": "bord-pleanala" }
+          ],
+          "timeframe": "Statutory objective 18 weeks; actual median materially longer (varies by year and case type).",
+          "meadowsLevel": 9,
+          "meadowsNote": "delay-lengths: chronic ABP delay is the documented Irish planning failure mode - long delays compound uncertainty and ration housing supply more than the formal rule of refusal does.",
+          "outcomes": [
+            {
+              "id": "outcome-abp-grant",
+              "outcome": "Appeal allowed (or planning-authority grant upheld); permission granted"
+            },
+            {
+              "id": "outcome-abp-refuse",
+              "outcome": "Appeal refused (or planning-authority refusal upheld); permission refused"
+            },
+            {
+              "id": "outcome-abp-modify",
+              "outcome": "Permission granted with modified conditions"
+            },
+            {
+              "id": "outcome-abp-to-jr",
+              "outcome": "ABP decision challenged by judicial review",
+              "nextStepId": "step-judicial-review"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.irishstatutebook.ie/eli/2000/act/30/section/126/enacted/en/html",
+              "title": "Planning and Development Act 2000, section 126 - Duty and objective of the Board in relation to appeals and referrals",
+              "publisher": "Irish Statute Book",
+              "retrievedAt": "2026-05-23",
+              "confidence": "high"
+            },
+            {
+              "url": "https://www.pleanala.ie/en-ie/publications/annual-reports",
+              "title": "An Bord Pleanala - Annual Reports (performance against statutory objective)",
+              "publisher": "An Bord Pleanala",
+              "retrievedAt": "2026-05-23",
+              "confidence": "medium"
+            }
+          ]
+        },
+        {
+          "id": "step-judicial-review",
+          "order": 7,
+          "title": "Judicial review (High Court)",
+          "description": "An applicant, third party or other person with sufficient interest may seek leave to apply for judicial review of the ABP decision in the High Court under section 50 of the Planning and Development Act 2000. The review is on legal grounds (jurisdiction, fair procedures, rationality) - not a re-hearing of the planning merits. Strict time limits (eight weeks from the decision under s.50) and a leave requirement filter most challenges out. NOTE: the courts are not modelled as a node in the static dataset; this step references the courts as an actor in text only, see PR body for the known node gap.",
+          "actorRefs": [
+            { "kind": "body", "id": "bord-pleanala" }
+          ],
+          "timeframe": "Leave application within 8 weeks of the ABP decision; substantive hearing many months later.",
+          "meadowsLevel": 5,
+          "meadowsNote": "rules-of-system: the leave threshold and 8-week clock are set by statute; judicial review is the residual constitutional check on the planning system.",
+          "outcomes": [
+            {
+              "id": "outcome-jr-leave-refused",
+              "outcome": "Leave refused; ABP decision stands"
+            },
+            {
+              "id": "outcome-jr-quashed",
+              "outcome": "ABP decision quashed and remitted; case returns to ABP",
+              "nextStepId": "step-abp-decision"
+            },
+            {
+              "id": "outcome-jr-upheld",
+              "outcome": "ABP decision upheld at substantive hearing; permission stands"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.irishstatutebook.ie/eli/2000/act/30/section/50/enacted/en/html",
+              "title": "Planning and Development Act 2000, section 50 - Judicial review of appeals, referrals and other matters",
+              "publisher": "Irish Statute Book",
+              "retrievedAt": "2026-05-23",
+              "confidence": "high"
+            },
+            {
+              "url": "https://www.courts.ie/judicial-review",
+              "title": "Judicial review - Courts Service of Ireland",
+              "publisher": "Courts Service of Ireland",
+              "retrievedAt": "2026-05-23",
+              "confidence": "high"
+            }
+          ]
+        }
+      ],
+      "meadowsLeveragePoints": [
+        {
+          "stepId": "step-statutory-decision-period",
+          "level": 5,
+          "rationale": "The 8-week statutory decision clock at the planning authority is a rules-of-system lever set by primary legislation (PDA 2000, s.34(8)). It governs throughput across the entire planning system and cannot be moved without an Act."
+        },
+        {
+          "stepId": "step-abp-decision",
+          "level": 9,
+          "rationale": "Chronic delay at An Bord Pleanala against its 18-week statutory objective (s.126) is the documented Irish planning failure mode. Per Meadows, length-of-delay is a higher-leverage intervention than tightening any single rule, and is the right lever to interrogate first when reading the system for outcomes-vs-intent gaps."
+        },
+        {
+          "stepId": "step-planning-authority-decision",
+          "level": 5,
+          "rationale": "What triggers a particular planning condition is a mix of statute, statutory instrument, the relevant Development Plan, and ministerial guidance the authority is obliged to have regard to. Where a condition rests on guidance rather than statute, the rule can be changed without primary legislation - high-leverage exactly because it is changeable (docs/systems-layer.md framing on guidance-only rules)."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.irishstatutebook.ie/eli/2000/act/30/enacted/en/html",
+          "title": "Planning and Development Act 2000 (consolidated)",
+          "publisher": "Irish Statute Book",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.gov.ie/en/publication/8af72-planning-system/",
+          "title": "How the planning system works - gov.ie",
+          "publisher": "Government of Ireland",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.pleanala.ie/en-ie/publications/annual-reports",
+          "title": "An Bord Pleanala - Annual Reports",
+          "publisher": "An Bord Pleanala",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        }
+      ]
+    }
+  ]
+}

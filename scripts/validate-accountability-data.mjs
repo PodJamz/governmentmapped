@@ -72,6 +72,12 @@ try {
 }
 
 const VALID_LEVELS = ["national", "local-authority", "eu", "constitutional"];
+const VALID_CIVIL_SERVICE_GRADES = [
+  "secretary-general",
+  "assistant-secretary",
+  "principal-officer",
+  "advisor",
+];
 const VALID_STATUS = [
   "promised",
   "in-progress",
@@ -82,6 +88,18 @@ const VALID_STATUS = [
   "stalled",
 ];
 const VALID_ORIGIN = ["programme-for-government", "manifesto", "budget", "ministerial-statement"];
+// Outcome-status taxonomy; mirrors the OutcomeStatus type in
+// src/types/accountability.ts. See docs/power-and-blockers.md section
+// "Absorbed reform - outcome status separate from delivery status".
+const VALID_OUTCOME_STATUS = [
+  "not-applicable",
+  "outcome-unchanged",
+  "outcome-improved",
+  "outcome-worsened",
+  "contested",
+];
+const OUTCOME_REQUIRES_EVIDENCE = new Set(["outcome-improved", "outcome-worsened"]);
+const OUTCOME_UNCHANGED_ALLOWED_STATUS = new Set(["delivered", "partially-delivered"]);
 // Controlled policy-area taxonomy; mirrors the PolicyArea type in
 // src/types/accountability.ts. See data/accountability/README.md for definitions.
 const VALID_POLICY_AREAS = [
@@ -152,6 +170,7 @@ function validateOfficeholderSet(label, files, { optional = false } = {}) {
 
   // --- Officeholders ---
   const seenOfficeholderIds = new Set();
+  let civilServiceCount = 0;
   officeholderList.forEach((o, i) => {
     const where = `${label}.officeholders[${i}] (${o?.id ?? "?"})`;
     requireString(o, "id", where);
@@ -174,6 +193,34 @@ function validateOfficeholderSet(label, files, { optional = false } = {}) {
         requireString(t, "role", tw);
         if (!bodyIds.has(t.bodyId)) fail(`${tw}: bodyId "${t.bodyId}" not found in structural tree`);
       });
+    }
+    // Civil-service grade (optional). When present: enforce the controlled
+    // vocabulary, require national tier, and require at least one term whose
+    // role names the grade or the department clearly. See
+    // docs/power-and-blockers.md ("The permanent government").
+    if (o.civilServiceGrade !== undefined) {
+      if (!VALID_CIVIL_SERVICE_GRADES.includes(o.civilServiceGrade)) {
+        fail(`${where}: invalid civilServiceGrade "${o.civilServiceGrade}"`);
+      }
+      if (o.level !== "national") {
+        fail(`${where}: civilServiceGrade requires level "national" (got "${o.level}")`);
+      }
+      const grade = typeof o.civilServiceGrade === "string" ? o.civilServiceGrade : "";
+      const gradeWords = grade.split("-").filter((w) => w.length > 0);
+      const termsArr = Array.isArray(o.terms) ? o.terms : [];
+      const gradeNamed = termsArr.some((t) => {
+        const role = typeof t?.role === "string" ? t.role.toLowerCase() : "";
+        const body = typeof t?.bodyId === "string" ? t.bodyId.toLowerCase() : "";
+        return (
+          gradeWords.every((w) => role.includes(w)) ||
+          body.startsWith("dept-") ||
+          role.includes("department")
+        );
+      });
+      if (!gradeNamed) {
+        fail(`${where}: civilServiceGrade set but no term names the grade or department`);
+      }
+      civilServiceCount += 1;
     }
     checkSources(o.sources, where);
   });
@@ -230,6 +277,7 @@ function validateOfficeholderSet(label, files, { optional = false } = {}) {
     parties: partyList.length,
     officeholders: officeholderList.length,
     aliases: aliases === null ? null : aliases.length,
+    civilServiceGraded: civilServiceCount,
   };
 }
 
@@ -400,6 +448,36 @@ function validateCommitments(label, list, refs, { policyAreaRequired = false } =
     if (!isIsoDate(c.firstStatedAt)) fail(`${where}: firstStatedAt is not an ISO date`);
     if (!isIsoDate(c.lastUpdatedAt)) fail(`${where}: lastUpdatedAt is not an ISO date`);
     checkSources(c.evidence, `${where}.evidence`);
+    // Outcome status: optional, additive to delivery `status`. Surfaces
+    // absorbed reform per docs/power-and-blockers.md. Scorer ignores it.
+    if (c.outcomeStatus !== undefined) {
+      if (!VALID_OUTCOME_STATUS.includes(c.outcomeStatus)) {
+        fail(`${where}: invalid outcomeStatus "${c.outcomeStatus}"`);
+      } else if (OUTCOME_REQUIRES_EVIDENCE.has(c.outcomeStatus)) {
+        if (!Array.isArray(c.outcomeEvidence) || c.outcomeEvidence.length < 1) {
+          fail(
+            `commitment "${c.id}": outcomeStatus "${c.outcomeStatus}" requires outcomeEvidence with at least one source`,
+          );
+        } else {
+          checkSources(c.outcomeEvidence, `${where}.outcomeEvidence`);
+        }
+      } else if (
+        c.outcomeStatus === "outcome-unchanged" &&
+        !OUTCOME_UNCHANGED_ALLOWED_STATUS.has(c.status)
+      ) {
+        fail(
+          `commitment "${c.id}": outcomeStatus "outcome-unchanged" only valid when status is "delivered" or "partially-delivered" (got "${c.status}")`,
+        );
+      } else if (c.outcomeEvidence !== undefined) {
+        if (!Array.isArray(c.outcomeEvidence) || c.outcomeEvidence.length < 1) {
+          fail(`${where}: outcomeEvidence must be a non-empty array of sources when set`);
+        } else {
+          checkSources(c.outcomeEvidence, `${where}.outcomeEvidence`);
+        }
+      }
+    } else if (c.outcomeEvidence !== undefined) {
+      fail(`${where}: outcomeEvidence set without outcomeStatus`);
+    }
   });
   return list.length;
 }
@@ -542,6 +620,12 @@ function validateScores() {
         fail(`${bw}: value must be in [0,1]`);
       }
       if (typeof b?.counted !== "boolean") fail(`${bw}: counted must be a boolean`);
+      // delivery-2.0.0: optional outcomeStatusApplied must be a valid value.
+      if (b?.outcomeStatusApplied !== undefined) {
+        if (!VALID_OUTCOME_STATUS.includes(b.outcomeStatusApplied)) {
+          fail(`${bw}: outcomeStatusApplied "${b.outcomeStatusApplied}" is not a valid OutcomeStatus`);
+        }
+      }
     });
   }
 
@@ -561,6 +645,11 @@ function validateScores() {
 
     if (s?.dimension === "delivery") {
       if (!inRange(s?.onTrackRate)) fail(`${where}: onTrackRate must be in [0,1]`);
+      // delivery-2.0.0: both deliveryRate (pure) and outcomeAdjustedRate
+      // (outcome-aware) must be present and in [0,1].
+      if (!inRange(s?.outcomeAdjustedRate)) {
+        fail(`${where}: outcomeAdjustedRate must be in [0,1] (delivery-2.0.0)`);
+      }
       checkCommitmentBreakdown(s, where, "deliveryRate");
     } else if (s?.dimension === "mandate-fulfilment") {
       if (s?.entityType !== "body") fail(`${where}: mandate-fulfilment must be a body score`);
@@ -837,6 +926,577 @@ function validateVotingLegislation() {
 
 const votingCounts = validateVotingLegislation();
 
+// --- Edges: typed-relationship layer (optional until published) -----------
+const VALID_EDGE_TYPES = [
+  "regulates",
+  "funds",
+  "accountable-to",
+  "appoints",
+  "requires-input-from",
+  "set-by",
+  "vetoes",
+  "must-be-consulted",
+  "informal-blocker",
+  "gatekeeps-access-to",
+];
+const VALID_EDGE_SOURCES = [
+  "statute",
+  "statutory-instrument",
+  "ministerial-guidance",
+  "circular",
+  "administrative-practice",
+];
+const VALID_NODE_KINDS = ["body", "officeholder", "party", "mandate"];
+const VALID_MEADOWS_LEVELS = new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]);
+
+/**
+ * Validates one set of edges. `label` prefixes every error message; `refs`
+ * carries the node-id sets each `kind` resolves against. Returns the count.
+ */
+function validateEdges(label, list, refs) {
+  const seenIds = new Set();
+  function checkRef(ref, where) {
+    if (!ref || typeof ref !== "object") {
+      fail(`${where}: must be an object { kind, id }`);
+      return;
+    }
+    if (!VALID_NODE_KINDS.includes(ref.kind)) {
+      fail(`${where}: invalid kind "${ref.kind}"`);
+      return;
+    }
+    if (typeof ref.id !== "string" || ref.id.trim() === "") {
+      fail(`${where}: missing/empty id`);
+      return;
+    }
+    const pool = refs[ref.kind];
+    if (pool && !pool.has(ref.id)) {
+      fail(`${where}: ${ref.kind} id "${ref.id}" does not resolve in the ${ref.kind} dataset`);
+    }
+  }
+  list.forEach((e, i) => {
+    const where = `${label}[${i}] (${e?.id ?? "?"})`;
+    requireString(e, "id", where);
+    if (e && typeof e.id === "string") {
+      if (seenIds.has(e.id)) fail(`${where}: duplicate edge id "${e.id}"`);
+      seenIds.add(e.id);
+    }
+    if (!VALID_EDGE_TYPES.includes(e?.type)) {
+      fail(`${where}: invalid type "${e?.type}"`);
+    }
+    checkRef(e?.from, `${where}.from`);
+    checkRef(e?.to, `${where}.to`);
+    if (e?.type === "set-by") {
+      if (!VALID_EDGE_SOURCES.includes(e?.setBy)) {
+        fail(`${where}: setBy is required for type "set-by" and must be one of ${VALID_EDGE_SOURCES.join("|")}`);
+      }
+    } else if (e?.setBy !== undefined) {
+      fail(`${where}: setBy must be absent unless type is "set-by"`);
+    }
+    if (e?.meadowsLevel !== undefined && !VALID_MEADOWS_LEVELS.has(e.meadowsLevel)) {
+      fail(`${where}: meadowsLevel must be an integer 1..12`);
+    }
+    if (e?.description !== undefined && (typeof e.description !== "string" || e.description.trim() === "")) {
+      fail(`${where}: description must be a non-empty string when present`);
+    }
+    if (e?.notes !== undefined && (typeof e.notes !== "string" || e.notes.trim() === "")) {
+      fail(`${where}: notes must be a non-empty string when present`);
+    }
+    checkSources(e?.sources, where);
+  });
+  return list.length;
+}
+
+function validateEdgeLayer() {
+  const sample = readOptionalJson("edges.sample.json");
+  const prod = readOptionalJson("edges.json");
+  if (sample === null && prod === null) return null;
+
+  // Resolution pools, combining sample + production datasets for each kind.
+  const prodParties = readOptionalJson("parties.json");
+  const prodOfficeholders = readOptionalJson("officeholders.json");
+  const localOfficeholders = readOptionalJson("officeholders-local.json");
+  const localList = Array.isArray(localOfficeholders)
+    ? localOfficeholders
+    : Array.isArray(localOfficeholders?.officeholders)
+      ? localOfficeholders.officeholders
+      : [];
+  const prodMandatesForEdges = readOptionalJson("mandates.json");
+  const refs = {
+    body: bodyIds,
+    officeholder: new Set([
+      ...(Array.isArray(prodOfficeholders) ? prodOfficeholders : []).map((o) => o?.id),
+      ...localList.map((o) => o?.id),
+      ...sampleOfficeholders.map((o) => o?.id),
+    ]),
+    party: new Set([
+      ...(Array.isArray(prodParties) ? prodParties : []).map((p) => p?.id),
+      ...sampleParties.map((p) => p?.id),
+    ]),
+    mandate: new Set([
+      ...(Array.isArray(prodMandatesForEdges) ? prodMandatesForEdges : []).map((m) => m?.id),
+      ...mandates.map((m) => m?.id),
+    ]),
+  };
+
+  let sampleCount = null;
+  let prodCount = null;
+  if (sample !== null) {
+    if (!Array.isArray(sample)) {
+      fail("edges.sample.json: must be a JSON array");
+    } else {
+      sampleCount = validateEdges("edges.sample", sample, refs);
+    }
+  }
+  if (prod !== null) {
+    if (!Array.isArray(prod)) {
+      fail("edges.json: must be a JSON array");
+    } else {
+      prodCount = validateEdges("edges", prod, refs);
+    }
+  }
+  return { sample: sampleCount, production: prodCount };
+}
+
+const edgeCounts = validateEdgeLayer();
+
+// --- Systems: ordered process maps with Meadows leverage tagging ----------
+// See docs/systems-layer.md. Each `System` is a coherent slice of public life
+// modelled as steps, actors, outcomes and leverage-point candidates. v0 = 1
+// production system (residential planning permission); a separate sample
+// fixture documents the schema for contributors.
+
+/**
+ * Validates one `System`. `label` prefixes every error; `refs` resolves
+ * `actorRefs` exactly like edges do. `edgeIds` resolves `edgesUsed`.
+ */
+function validateSystem(label, system, refs, edgeIds) {
+  if (!system || typeof system !== "object") {
+    fail(`${label}: must be an object`);
+    return;
+  }
+  const where = `${label} (${system.id ?? "?"})`;
+  requireString(system, "id", where);
+  requireString(system, "title", where);
+  requireString(system, "description", where);
+  requireString(system, "firstStepId", where);
+  requireString(system, "version", where);
+
+  if (!Array.isArray(system.steps) || system.steps.length === 0) {
+    fail(`${where}: steps must be a non-empty array`);
+  }
+  const steps = Array.isArray(system.steps) ? system.steps : [];
+  const stepIds = new Set();
+  const orders = new Set();
+  steps.forEach((s, si) => {
+    const sw = `${where}.steps[${si}] (${s?.id ?? "?"})`;
+    requireString(s, "id", sw);
+    requireString(s, "title", sw);
+    requireString(s, "description", sw);
+    if (s && typeof s.id === "string") {
+      if (stepIds.has(s.id)) fail(`${sw}: duplicate step id "${s.id}"`);
+      stepIds.add(s.id);
+    }
+    if (!Number.isInteger(s?.order) || s.order < 1) {
+      fail(`${sw}: order must be a positive integer`);
+    } else {
+      if (orders.has(s.order)) fail(`${sw}: duplicate order ${s.order}`);
+      orders.add(s.order);
+    }
+    if (!Array.isArray(s?.actorRefs) || s.actorRefs.length === 0) {
+      fail(`${sw}: actorRefs must be a non-empty array`);
+    } else {
+      s.actorRefs.forEach((ref, ri) => {
+        const rw = `${sw}.actorRefs[${ri}]`;
+        if (!ref || typeof ref !== "object") {
+          fail(`${rw}: must be an object { kind, id }`);
+          return;
+        }
+        if (!VALID_NODE_KINDS.includes(ref.kind)) {
+          fail(`${rw}: invalid kind "${ref.kind}"`);
+          return;
+        }
+        if (typeof ref.id !== "string" || ref.id.trim() === "") {
+          fail(`${rw}: missing/empty id`);
+          return;
+        }
+        const pool = refs[ref.kind];
+        if (pool && !pool.has(ref.id)) {
+          fail(`${rw}: ${ref.kind} id "${ref.id}" does not resolve in the ${ref.kind} dataset`);
+        }
+      });
+    }
+    if (s?.timeframe !== undefined && (typeof s.timeframe !== "string" || s.timeframe.trim() === "")) {
+      fail(`${sw}: timeframe must be a non-empty string when present`);
+    }
+    if (s?.meadowsLevel !== undefined && !VALID_MEADOWS_LEVELS.has(s.meadowsLevel)) {
+      fail(`${sw}: meadowsLevel must be an integer 1..12`);
+    }
+    if (s?.meadowsNote !== undefined && (typeof s.meadowsNote !== "string" || s.meadowsNote.trim() === "")) {
+      fail(`${sw}: meadowsNote must be a non-empty string when present`);
+    }
+    if (s?.notes !== undefined && (typeof s.notes !== "string" || s.notes.trim() === "")) {
+      fail(`${sw}: notes must be a non-empty string when present`);
+    }
+    if (!Array.isArray(s?.outcomes) || s.outcomes.length === 0) {
+      fail(`${sw}: outcomes must be a non-empty array`);
+    } else {
+      const outcomeIds = new Set();
+      s.outcomes.forEach((o, oi) => {
+        const ow = `${sw}.outcomes[${oi}] (${o?.id ?? "?"})`;
+        requireString(o, "id", ow);
+        requireString(o, "outcome", ow);
+        if (o && typeof o.id === "string") {
+          if (outcomeIds.has(o.id)) fail(`${ow}: duplicate outcome id "${o.id}"`);
+          outcomeIds.add(o.id);
+        }
+        // nextStepId validation deferred to second pass once every step id is known.
+      });
+    }
+    checkSources(s?.sources, sw);
+  });
+
+  // Second pass: resolve `firstStepId` and every outcome's `nextStepId`
+  // against the full set of step ids in this system.
+  if (typeof system.firstStepId === "string" && !stepIds.has(system.firstStepId)) {
+    fail(`${where}: firstStepId "${system.firstStepId}" does not resolve to a step in this system`);
+  }
+  steps.forEach((s, si) => {
+    const sw = `${where}.steps[${si}] (${s?.id ?? "?"})`;
+    const outs = Array.isArray(s?.outcomes) ? s.outcomes : [];
+    outs.forEach((o, oi) => {
+      if (o?.nextStepId !== undefined) {
+        if (typeof o.nextStepId !== "string" || o.nextStepId.trim() === "") {
+          fail(`${sw}.outcomes[${oi}]: nextStepId must be a non-empty string when present`);
+        } else if (!stepIds.has(o.nextStepId)) {
+          fail(`${sw}.outcomes[${oi}]: nextStepId "${o.nextStepId}" does not resolve to a step in this system`);
+        }
+      }
+    });
+  });
+
+  if (!Array.isArray(system.edgesUsed)) {
+    fail(`${where}: edgesUsed must be an array`);
+  } else {
+    system.edgesUsed.forEach((id, ei) => {
+      if (typeof id !== "string" || id.trim() === "") {
+        fail(`${where}.edgesUsed[${ei}]: must be a non-empty string`);
+      } else if (edgeIds && !edgeIds.has(id)) {
+        fail(`${where}.edgesUsed[${ei}]: edge id "${id}" does not resolve in edges.json`);
+      }
+    });
+  }
+
+  if (!Array.isArray(system.meadowsLeveragePoints)) {
+    fail(`${where}: meadowsLeveragePoints must be an array`);
+  } else {
+    system.meadowsLeveragePoints.forEach((lp, li) => {
+      const lw = `${where}.meadowsLeveragePoints[${li}]`;
+      if (!lp || typeof lp !== "object") {
+        fail(`${lw}: must be an object`);
+        return;
+      }
+      if (typeof lp.stepId !== "string" || lp.stepId.trim() === "") {
+        fail(`${lw}: stepId must be a non-empty string`);
+      } else if (!stepIds.has(lp.stepId)) {
+        fail(`${lw}: stepId "${lp.stepId}" does not resolve to a step in this system`);
+      }
+      if (!VALID_MEADOWS_LEVELS.has(lp.level)) {
+        fail(`${lw}: level must be an integer 1..12`);
+      }
+      if (typeof lp.rationale !== "string" || lp.rationale.trim() === "") {
+        fail(`${lw}: rationale must be a non-empty string`);
+      }
+    });
+  }
+
+  checkSources(system.sources, where);
+}
+
+function validateSystemLayer() {
+  const sample = readOptionalJson("systems.sample.json");
+  const prod = readOptionalJson("systems.json");
+  if (sample === null && prod === null) return null;
+
+  // Resolution pools mirror the edge layer: same node-kind universe.
+  const prodParties = readOptionalJson("parties.json");
+  const prodOfficeholders = readOptionalJson("officeholders.json");
+  const localOfficeholders = readOptionalJson("officeholders-local.json");
+  const localList = Array.isArray(localOfficeholders)
+    ? localOfficeholders
+    : Array.isArray(localOfficeholders?.officeholders)
+      ? localOfficeholders.officeholders
+      : [];
+  const prodMandatesForSystems = readOptionalJson("mandates.json");
+  const refs = {
+    body: bodyIds,
+    officeholder: new Set([
+      ...(Array.isArray(prodOfficeholders) ? prodOfficeholders : []).map((o) => o?.id),
+      ...localList.map((o) => o?.id),
+      ...sampleOfficeholders.map((o) => o?.id),
+    ]),
+    party: new Set([
+      ...(Array.isArray(prodParties) ? prodParties : []).map((p) => p?.id),
+      ...sampleParties.map((p) => p?.id),
+    ]),
+    mandate: new Set([
+      ...(Array.isArray(prodMandatesForSystems) ? prodMandatesForSystems : []).map((m) => m?.id),
+      ...mandates.map((m) => m?.id),
+    ]),
+  };
+  // Edge id resolution pool: combine production edges (real) and sample edges
+  // (fixture). A system in the sample fixture may legitimately reference a
+  // sample edge id, and the production system references production edge ids.
+  const prodEdges = readOptionalJson("edges.json");
+  const sampleEdges = readOptionalJson("edges.sample.json");
+  const edgeIds = new Set([
+    ...(Array.isArray(prodEdges) ? prodEdges : []).map((e) => e?.id),
+    ...(Array.isArray(sampleEdges) ? sampleEdges : []).map((e) => e?.id),
+  ]);
+
+  function validateDataset(label, dataset) {
+    if (dataset === null) return null;
+    if (typeof dataset !== "object" || Array.isArray(dataset) || !Array.isArray(dataset.systems)) {
+      fail(`${label}: must be a JSON object { systems: [...] }`);
+      return null;
+    }
+    const seen = new Set();
+    dataset.systems.forEach((s, i) => {
+      const id = s?.id;
+      if (typeof id === "string") {
+        if (seen.has(id)) fail(`${label}.systems[${i}]: duplicate system id "${id}"`);
+        seen.add(id);
+      }
+      validateSystem(`${label}.systems[${i}]`, s, refs, edgeIds);
+    });
+    return dataset.systems.length;
+  }
+
+  return {
+    sample: validateDataset("systems.sample", sample),
+    production: validateDataset("systems", prod),
+  };
+}
+
+const systemCounts = validateSystemLayer();
+
+// --- Summaries: plain-language bullets + impact analysis ------------------
+// See data/accountability/summaries.README.md. Each EntitySummary cites only
+// URLs already present on the underlying records; this validator is the
+// anti-invention gate that enforces that rule.
+function validateSummaryLayer() {
+  const summariesDoc = readOptionalJson("summaries.json");
+  if (summariesDoc === null) return null;
+  if (typeof summariesDoc !== "object" || Array.isArray(summariesDoc)) {
+    fail("summaries.json: must be a JSON object { methodologyVersion, generatedAt, summaries }");
+    return null;
+  }
+  if (typeof summariesDoc.methodologyVersion !== "string" || summariesDoc.methodologyVersion.trim() === "") {
+    fail("summaries.json: missing methodologyVersion");
+  }
+  if (!isIsoDate(summariesDoc.generatedAt)) {
+    fail("summaries.json: generatedAt must be an ISO date");
+  }
+  if (!Array.isArray(summariesDoc.summaries)) {
+    fail("summaries.json: missing `summaries` array");
+    return null;
+  }
+
+  // Build per-kind id pools and per-entity allowed URL sets in one pass.
+  const prodParties = readOptionalJson("parties.json") ?? [];
+  const prodOfficeholders = readOptionalJson("officeholders.json") ?? [];
+  const localOfficeholdersDoc = readOptionalJson("officeholders-local.json");
+  const localOfficeholders = Array.isArray(localOfficeholdersDoc?.officeholders)
+    ? localOfficeholdersDoc.officeholders
+    : [];
+  const prodMandatesForSummaries = readOptionalJson("mandates.json") ?? [];
+  const prodCommitments = readOptionalJson("commitments.json") ?? [];
+  const manifestoCommitments = readOptionalJson("commitments-manifesto.json") ?? [];
+  const allCommitments = [...prodCommitments, ...manifestoCommitments];
+  const billsForSummaries = readOptionalJson("bills.json") ?? [];
+  const divisionsForSummaries = readOptionalJson("divisions.json") ?? [];
+  const edgesForSummaries = readOptionalJson("edges.json") ?? [];
+
+  const idPools = {
+    bill: new Set(billsForSummaries.map((b) => b.id)),
+    body: bodyIds,
+    commitment: new Set(allCommitments.map((c) => c.id)),
+    division: new Set(divisionsForSummaries.map((d) => d.id)),
+    mandate: new Set(prodMandatesForSummaries.map((m) => m.id)),
+    officeholder: new Set([
+      ...prodOfficeholders.map((o) => o.id),
+      ...localOfficeholders.map((o) => o.id),
+    ]),
+    party: new Set(prodParties.map((p) => p.id)),
+  };
+
+  const allOfficeholders = [...prodOfficeholders, ...localOfficeholders];
+  const officeholderById = new Map(allOfficeholders.map((o) => [o.id, o]));
+  const mandateById = new Map(prodMandatesForSummaries.map((m) => [m.id, m]));
+  const commitmentById = new Map(allCommitments.map((c) => [c.id, c]));
+  const divisionById = new Map(divisionsForSummaries.map((d) => [d.id, d]));
+  const billById = new Map(billsForSummaries.map((b) => [b.id, b]));
+
+  // Per-entity allowed URL set: any url that appears on the record itself or
+  // on a record that directly references it (mandates a body owns,
+  // commitments a body is responsible for, commitments referencing a party).
+  function allowedUrlsFor(kind, id) {
+    const urls = new Set();
+    const add = (s) => { if (s?.url) urls.add(s.url); };
+    switch (kind) {
+      case "bill": (billById.get(id)?.sources ?? []).forEach(add); break;
+      case "division": (divisionById.get(id)?.sources ?? []).forEach(add); break;
+      case "mandate": (mandateById.get(id)?.sources ?? []).forEach(add); break;
+      case "officeholder": (officeholderById.get(id)?.sources ?? []).forEach(add); break;
+      case "commitment": (commitmentById.get(id)?.evidence ?? []).forEach(add); break;
+      case "party": {
+        for (const c of allCommitments) if (c.partyId === id) (c.evidence ?? []).forEach(add);
+        for (const o of allOfficeholders) if (o.partyId === id) (o.sources ?? []).forEach(add);
+        break;
+      }
+      case "body": {
+        for (const m of prodMandatesForSummaries) if (m.bodyId === id) (m.sources ?? []).forEach(add);
+        for (const c of allCommitments) if (c.responsibleBodyId === id) (c.evidence ?? []).forEach(add);
+        for (const e of edgesForSummaries) {
+          if ((e.from?.kind === "body" && e.from.id === id) ||
+              (e.to?.kind === "body" && e.to.id === id)) {
+            (e.sources ?? []).forEach(add);
+          }
+        }
+        for (const o of allOfficeholders) {
+          if ((o.terms ?? []).some((t) => t.bodyId === id)) (o.sources ?? []).forEach(add);
+        }
+        break;
+      }
+    }
+    return urls;
+  }
+
+  // Build a system + step id pool from the production systems dataset.
+  const productionSystems = readOptionalJson("systems.json");
+  const systemSteps = new Map(); // systemId -> Set<stepId>
+  if (productionSystems?.systems) {
+    for (const sys of productionSystems.systems) {
+      if (!sys?.id) continue;
+      systemSteps.set(sys.id, new Set((sys.steps ?? []).map((s) => s.id)));
+    }
+  }
+
+  const VALID_KINDS = new Set(["bill", "body", "commitment", "division", "mandate", "officeholder", "party"]);
+  const VALID_SUMMARY_SOURCE = new Set(["llm", "template"]);
+
+  let bySource = { llm: 0, template: 0 };
+
+  summariesDoc.summaries.forEach((s, i) => {
+    const where = `summaries.json.summaries[${i}]`;
+    if (!s || typeof s !== "object") {
+      fail(`${where}: must be an object`);
+      return;
+    }
+    if (!s.entityRef || !VALID_KINDS.has(s.entityRef.kind) || typeof s.entityRef.id !== "string") {
+      fail(`${where}.entityRef: invalid kind or id`);
+      return;
+    }
+    const { kind, id } = s.entityRef;
+    if (!idPools[kind].has(id)) {
+      fail(`${where}.entityRef: ${kind}:${id} does not resolve against its dataset`);
+    }
+    if (!VALID_SUMMARY_SOURCE.has(s.source)) {
+      fail(`${where}.source: must be "llm" or "template"`);
+    } else {
+      bySource[s.source] = (bySource[s.source] ?? 0) + 1;
+    }
+    if (typeof s.methodologyVersion !== "string" || s.methodologyVersion.trim() === "") {
+      fail(`${where}.methodologyVersion: missing`);
+    }
+    if (!isIsoDate(s.generatedAt)) {
+      fail(`${where}.generatedAt: must be an ISO date`);
+    }
+
+    if (!Array.isArray(s.summaryBullets) || s.summaryBullets.length < 3 || s.summaryBullets.length > 7) {
+      fail(`${where}.summaryBullets: must be an array of 3..7 items`);
+    } else {
+      const allowedUrls = allowedUrlsFor(kind, id);
+      s.summaryBullets.forEach((b, j) => {
+        const bwhere = `${where}.summaryBullets[${j}]`;
+        if (typeof b?.text !== "string" || b.text.trim() === "") fail(`${bwhere}.text: empty`);
+        if (typeof b?.text === "string" && (b.text.includes("—") || b.text.includes("–"))) {
+          fail(`${bwhere}.text: contains em or en dash`);
+        }
+        if (!Array.isArray(b?.sources) || b.sources.length < 1) {
+          fail(`${bwhere}.sources: must cite at least one source`);
+        } else {
+          b.sources.forEach((src, k) => {
+            const swhere = `${bwhere}.sources[${k}]`;
+            if (!src || typeof src.url !== "string") fail(`${swhere}.url: missing`);
+            else if (!allowedUrls.has(src.url)) {
+              fail(`${swhere}.url: not present on any source record for ${kind}:${id}: ${src.url}`);
+            }
+          });
+        }
+      });
+    }
+
+    if (!Array.isArray(s.directImpact)) {
+      fail(`${where}.directImpact: must be an array`);
+    } else {
+      s.directImpact.forEach((im, j) => {
+        const iw = `${where}.directImpact[${j}]`;
+        if (im?.kind !== "direct") fail(`${iw}.kind: must be "direct"`);
+        if (!im?.target || !VALID_KINDS.has(im.target.kind) || typeof im.target.id !== "string") {
+          fail(`${iw}.target: invalid kind/id`);
+        } else if (!idPools[im.target.kind].has(im.target.id)) {
+          fail(`${iw}.target: ${im.target.kind}:${im.target.id} does not resolve`);
+        }
+        if (typeof im?.relation !== "string" || im.relation.trim() === "") fail(`${iw}.relation: missing`);
+      });
+    }
+
+    if (!Array.isArray(s.indirectImpact)) {
+      fail(`${where}.indirectImpact: must be an array`);
+    } else {
+      s.indirectImpact.forEach((im, j) => {
+        const iw = `${where}.indirectImpact[${j}]`;
+        if (im?.kind !== "indirect") fail(`${iw}.kind: must be "indirect"`);
+        if (im.via !== undefined && typeof im.via !== "string") fail(`${iw}.via: must be a string`);
+        if (!im?.target || !VALID_KINDS.has(im.target.kind) || typeof im.target.id !== "string") {
+          fail(`${iw}.target: invalid kind/id`);
+        } else if (!idPools[im.target.kind].has(im.target.id)) {
+          fail(`${iw}.target: ${im.target.kind}:${im.target.id} does not resolve`);
+        }
+        if (typeof im?.relation !== "string" || im.relation.trim() === "") fail(`${iw}.relation: missing`);
+      });
+    }
+
+    if (!Array.isArray(s.leveragePoints)) {
+      fail(`${where}.leveragePoints: must be an array`);
+    } else {
+      s.leveragePoints.forEach((lp, j) => {
+        const lpw = `${where}.leveragePoints[${j}]`;
+        if (typeof lp?.systemId !== "string" || !systemSteps.has(lp.systemId)) {
+          fail(`${lpw}.systemId: does not resolve in systems.json`);
+        }
+        if (typeof lp?.stepId !== "string" ||
+            !(systemSteps.get(lp.systemId) ?? new Set()).has(lp.stepId)) {
+          fail(`${lpw}.stepId: not a step in system ${lp.systemId}`);
+        }
+        if (!Number.isInteger(lp?.meadowsLevel) || lp.meadowsLevel < 1 || lp.meadowsLevel > 12) {
+          fail(`${lpw}.meadowsLevel: must be 1..12`);
+        }
+        if (typeof lp?.rationale !== "string" || lp.rationale.trim() === "") {
+          fail(`${lpw}.rationale: missing`);
+        }
+      });
+    }
+  });
+
+  return {
+    total: summariesDoc.summaries.length,
+    llm: bySource.llm ?? 0,
+    template: bySource.template ?? 0,
+  };
+}
+const summaryCounts = validateSummaryLayer();
+
 // --- Report ---------------------------------------------------------------
 if (errors.length > 0) {
   console.error(`Accountability data validation FAILED with ${errors.length} error(s):`);
@@ -847,7 +1507,8 @@ if (errors.length > 0) {
 console.log("Accountability data validation passed.");
 const fmt = (c) =>
   `parties: ${c.parties}, officeholders: ${c.officeholders}` +
-  (c.aliases !== null ? `, aliases: ${c.aliases}` : "");
+  (c.aliases !== null ? `, aliases: ${c.aliases}` : "") +
+  (c.civilServiceGraded ? `, civil-service-graded: ${c.civilServiceGraded}` : "");
 console.log(
   `  sample: ${fmt(sampleCounts)}, mandates: ${mandates.length}, commitments: ${commitments.length}`,
 );
@@ -879,6 +1540,23 @@ if (votingCounts !== null) {
   console.log(
     `  voting: bills: ${votingCounts.bills}, divisions: ${votingCounts.divisions}, ` +
       `member-votes: ${votingCounts.memberVotes}`,
+  );
+}
+if (edgeCounts !== null) {
+  const parts = [];
+  if (edgeCounts.sample !== null) parts.push(`sample: ${edgeCounts.sample}`);
+  if (edgeCounts.production !== null) parts.push(`production: ${edgeCounts.production}`);
+  console.log(`  edges: ${parts.join(", ")}`);
+}
+if (systemCounts !== null) {
+  const parts = [];
+  if (systemCounts.sample !== null) parts.push(`sample: ${systemCounts.sample}`);
+  if (systemCounts.production !== null) parts.push(`systems: ${systemCounts.production}`);
+  console.log(`  systems: ${parts.join(", ")}`);
+}
+if (summaryCounts !== null) {
+  console.log(
+    `  summaries: ${summaryCounts.total} entities (llm: ${summaryCounts.llm}, template: ${summaryCounts.template})`,
   );
 }
 process.exit(0);

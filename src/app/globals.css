@@ -1,7 +1,8 @@
 @import "tailwindcss";
 
 /* Manuscript / codex palette (original styling) */
-:root {
+:root,
+html[data-theme="light"] {
   --codex-parchment: #e8dcc4;
   --codex-parchment-mid: #dccfaf;
   --codex-parchment-edge: #c4b896;
@@ -15,18 +16,32 @@
   --foreground: var(--codex-ink);
 }
 
+/* The ACCESS widget sets html[data-theme] to "dark" or "light" (or removes the
+   attribute for "auto"). Bridge those onto the codex tokens so the widget's
+   theme control actually drives the page. The class .codex-page--ink remains
+   the per-page opt-in; data-theme="dark" applies the same tokens globally. */
+html[data-theme="dark"],
 .codex-page--ink {
   --codex-parchment: #1a1612;
   --codex-parchment-mid: #14110e;
   --codex-parchment-edge: #0d0b09;
-  --codex-ink: #f0e7d6;
-  --codex-ink-muted: #c4b69c;
+  --codex-ink: #f4ecd9;
+  --codex-ink-muted: #d8c9aa;
   --codex-gold: #c9a227;
   --codex-gold-bright: #e4c04a;
   --codex-crimson: #df8a93;
-  --codex-border: rgba(232, 220, 200, 0.22);
+  --codex-border: rgba(232, 220, 200, 0.28);
   --background: var(--codex-parchment);
   --foreground: var(--codex-ink);
+  background:
+    radial-gradient(
+      ellipse 120% 80% at 50% 35%,
+      var(--codex-parchment-mid) 0%,
+      var(--codex-parchment) 42%,
+      var(--codex-parchment-edge) 100%
+    ),
+    var(--codex-parchment);
+  color: var(--codex-ink);
 }
 
 @theme inline {

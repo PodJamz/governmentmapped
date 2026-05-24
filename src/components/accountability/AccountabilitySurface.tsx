@@ -57,68 +57,58 @@ export function AccountabilitySurface() {
   };
 
   return (
-    <div className="codex-page codex-page--ink min-h-dvh flex-1">
-      <div className="mx-auto max-w-6xl px-4 py-6 md:px-8 md:py-10">
-        <header className="mb-6">
-          <div className="codex-knot-rule mb-3 max-w-md" aria-hidden="true" />
-          <div className="flex flex-wrap items-end justify-between gap-3">
-            <div>
-              <h1 className="font-[family-name:var(--font-cormorant)] text-2xl font-semibold leading-tight text-[var(--codex-ink)] md:text-3xl">
-                <span className="codex-initial" aria-hidden="true">
-                  A
-                </span>
-                ccountability ledger
-              </h1>
-              <p className="codex-label mt-2">
-                Commitments, officeholders, bodies and four-dimension accountability scores
-              </p>
-            </div>
-            <div className="flex flex-wrap gap-2">
-              <Link href={methodologyHref} className="codex-btn px-3 py-1.5">
-                Scoring methodology
-              </Link>
-              <Link href="/" className="codex-btn px-3 py-1.5">
-                ← Government map
-              </Link>
-            </div>
-          </div>
-        </header>
-
-        <nav
-          className="mb-5 flex flex-wrap gap-1 border-b border-[var(--codex-border)]"
-          aria-label="Accountability sections"
+    <section aria-labelledby="dashboard-heading" className="min-w-0">
+      <div className="mb-3 flex flex-wrap items-end justify-between gap-3">
+        <h2
+          id="dashboard-heading"
+          className="codex-label"
         >
-          {TABS.map((t) => (
-            <button
-              key={t.id}
-              type="button"
-              onClick={() => switchTab(t.id)}
-              className={
-                "border-b-2 px-3 py-2 font-[family-name:var(--font-cinzel)] text-[0.7rem] font-semibold uppercase tracking-[0.12em] transition-colors " +
-                (tab === t.id
-                  ? "border-[var(--codex-gold-bright)] text-[var(--codex-ink)]"
-                  : "border-transparent text-[var(--codex-ink-muted)] hover:text-[var(--codex-ink)]")
-              }
-            >
-              {t.label}
-            </button>
-          ))}
-        </nav>
-
-        <div className="grid gap-6 lg:grid-cols-[16rem_1fr]">
-          <aside className="codex-frame h-fit rounded-none p-3">
-            <p className="codex-label mb-3">Filters</p>
-            <FilterControls filters={filters} onChange={setFilters} show={FILTER_VISIBILITY[tab]} />
-          </aside>
-
-          <main className="min-w-0">
-            {tab === "scores" && <ScorePanel filters={filters} />}
-            {tab === "commitments" && <CommitmentList filters={filters} />}
-            {tab === "officeholders" && <OfficeholderList filters={filters} />}
-            {tab === "bodies" && <BodyList filters={filters} />}
-          </main>
+          Browse by section
+        </h2>
+        <div className="flex flex-wrap gap-2">
+          <Link href={methodologyHref} className="codex-btn px-3 py-1.5">
+            Scoring methodology
+          </Link>
+          <Link href="/" className="codex-btn px-3 py-1.5">
+            Government map
+          </Link>
         </div>
       </div>
-    </div>
+
+      <nav
+        className="mb-5 flex flex-wrap gap-1 border-b border-[var(--codex-border)]"
+        aria-label="Accountability sections"
+      >
+        {TABS.map((t) => (
+          <button
+            key={t.id}
+            type="button"
+            onClick={() => switchTab(t.id)}
+            className={
+              "border-b-2 px-3 py-2 font-[family-name:var(--font-cinzel)] text-[0.7rem] font-semibold uppercase tracking-[0.12em] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)] " +
+              (tab === t.id
+                ? "border-[var(--codex-gold-bright)] text-[var(--codex-ink)]"
+                : "border-transparent text-[var(--codex-ink-muted)] hover:text-[var(--codex-ink)]")
+            }
+          >
+            {t.label}
+          </button>
+        ))}
+      </nav>
+
+      <div className="grid gap-6 lg:grid-cols-[16rem_1fr]">
+        <aside className="codex-frame h-fit rounded-none p-3">
+          <p className="codex-label mb-3">Filters</p>
+          <FilterControls filters={filters} onChange={setFilters} show={FILTER_VISIBILITY[tab]} />
+        </aside>
+
+        <div className="min-w-0">
+          {tab === "scores" && <ScorePanel filters={filters} />}
+          {tab === "commitments" && <CommitmentList filters={filters} />}
+          {tab === "officeholders" && <OfficeholderList filters={filters} />}
+          {tab === "bodies" && <BodyList filters={filters} />}
+        </div>
+      </div>
+    </section>
   );
 }

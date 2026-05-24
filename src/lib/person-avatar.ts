@@ -50,12 +50,17 @@ export function initialsFromName(name: string): string {
   return "??";
 }
 
-/** Stable hue 0–359 for avatar fill; nudges out of a purple band for calmer UI. */
+/** Stable hue 0-359 for avatar fill. The 270-350 band (purple/pink/violet) is
+   banned by 8GI brand, so any hash landing there is mapped out to warm earth
+   tones (40-90 range). The mapping is deterministic from the seed. */
 export function hueFromString(seed: string): number {
   let h = 0;
   for (let i = 0; i < seed.length; i++) h = (h * 31 + seed.charCodeAt(i)) >>> 0;
   let hue = h % 360;
-  if (hue >= 270 && hue <= 330) hue = (hue + 45) % 360;
+  if (hue >= 270 && hue <= 350) {
+    // remap [270, 350] (81 hues) into the earth band [40, 120] (81 hues)
+    hue = 40 + (hue - 270);
+  }
   return hue;
 }
 

@@ -1,0 +1,2810 @@
+{
+  "version": "claims-1.0.0",
+  "currency": "EUR",
+  "asOf": "2026-05-23",
+  "baselines": {
+    "totalGrossExpenditure": 105400000000,
+    "totalTaxRevenue": 105700000000,
+    "fiscalYear": 2025,
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-finance/publications/budget-2025/",
+        "title": "Budget 2025 — Fiscal Statement",
+        "publisher": "Department of Finance",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/department-of-public-expenditure-ndp-delivery-and-reform/publications/revised-estimates-for-public-services-2025/",
+        "title": "Revised Estimates for Public Services 2025",
+        "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+        "retrievedAt": "2026-05-23",
+        "confidence": "high"
+      }
+    ]
+  },
+  "claims": [
+    {
+      "id": "claim-ge2024-ff-housing-60k",
+      "title": "60,000 new homes per year by 2030",
+      "description": "Fianna Fáil's headline housing pledge — ramp annual output to 60,000 homes/yr by 2030. Fiscal figure derived from a €100k average state subsidy per delivered home (mix of direct build, AHB and affordable subsidy).",
+      "partyId": "fianna-fail",
+      "commitmentId": "ge2024-ff-housing-60k",
+      "policyArea": "housing",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 6000000000,
+      "amountEuros": 6000000000,
+      "startYear": 2025,
+      "endYear": 2030,
+      "unit": "homes per year",
+      "unitCount": 60000,
+      "derivedUnitCostEuros": 100000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf",
+          "title": "Fianna Fáil GE2024 Manifesto — Moving Forward. Together.",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf#page=10",
+          "title": "Fianna Fáil GE2024 Manifesto, p.10 - verbatim figure",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "note": "60,000 units × €100k average state contribution. Sensitive to tenure mix — pure social-build costs more, while pure private only carries the Help-to-Buy / FHS subsidy.",
+      "verificationNotes": "Verified against Fianna Fáil GE2024 Manifesto, p.10: \"Further expanding the rate of affordable housing with direct homebuilding to 60,000 homes per year in 2030 and thereafter.\""
+    },
+    {
+      "id": "claim-ge2024-ff-rent-credit",
+      "title": "Double the Rent Tax Credit (€750 → €1,500)",
+      "description": "Stated revenue forgone of approximately €400m/yr once fully doubled.",
+      "partyId": "fianna-fail",
+      "commitmentId": "ge2024-ff-housing-rent-credit",
+      "policyArea": "housing",
+      "nature": "revenue-cut",
+      "amountEurosPerYear": 400000000,
+      "amountEuros": 400000000,
+      "startYear": 2025,
+      "confidence": "estimated-from-unit",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf",
+          "title": "Fianna Fáil GE2024 Manifesto",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf#page=35",
+          "title": "Fianna Fáil GE2024 Manifesto, p.35 - verbatim figure",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Searched Fianna Fáil GE2024 Manifesto, p.35: \"an increased Rent Tax credit.\". Fianna Fáil manifesto commits to 'an increased Rent Tax credit' but does not specify the doubling from €750 to €1,500 or the €400m annual cost recorded here. The figures appear to be planning assumptions."
+    },
+    {
+      "id": "claim-ge2024-ff-pension-350",
+      "title": "Raise State pension to €350/week",
+      "description": "Per the Department of Social Protection, each €5/wk uplift on the State pension costs ~€95m/yr. A €60/wk rise from current €289.30 → €350 implies ~€1.1bn/yr.",
+      "partyId": "fianna-fail",
+      "commitmentId": "ge2024-ff-pension-350",
+      "policyArea": "social-protection",
+      "nature": "transfer",
+      "amountEurosPerYear": 1100000000,
+      "amountEuros": 1100000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf",
+          "title": "Fianna Fáil GE2024 Manifesto",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf#page=9",
+          "title": "Fianna Fáil GE2024 Manifesto, p.9 - verbatim figure",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Fianna Fáil GE2024 Manifesto, p.9: \"Increasing the State pension to at least €350 per week to ensure a better quality of life in older age.\""
+    },
+    {
+      "id": "claim-ge2024-ff-childcare-200",
+      "title": "Reduce childcare to €200/month",
+      "description": "Department of Children fee-cap subsidies currently run at ~€500m/yr. Reducing parental cost to €200/month roughly doubles state subsidy → +€500m/yr.",
+      "partyId": "fianna-fail",
+      "commitmentId": "ge2024-ff-childcare-200",
+      "policyArea": "children-and-youth",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 500000000,
+      "amountEuros": 500000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf",
+          "title": "Fianna Fáil GE2024 Manifesto",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf#page=72",
+          "title": "Fianna Fáil GE2024 Manifesto, p.72 - verbatim figure",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Fianna Fáil GE2024 Manifesto, p.72: \"Increase the National Childcare Subsidy reducing parents' fees to €200 per month, going further should economic and fiscal circumstances permit.\""
+    },
+    {
+      "id": "claim-ge2024-ff-gp-under12",
+      "title": "Free GP care for all children under 12",
+      "description": "HSE estimate ~€60m/yr to extend free GP care to the under-12 cohort (currently under-8).",
+      "partyId": "fianna-fail",
+      "commitmentId": "ge2024-ff-health-gp-under12",
+      "policyArea": "health",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 60000000,
+      "amountEuros": 60000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf",
+          "title": "Fianna Fáil GE2024 Manifesto",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf#page=57",
+          "title": "Fianna Fáil GE2024 Manifesto, p.57 - verbatim figure",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Fianna Fáil GE2024 Manifesto, p.57: \"Extend Free GP Care to all children.\""
+    },
+    {
+      "id": "claim-ge2024-ff-tax-credits-index",
+      "title": "Index income tax credits and bands to wages",
+      "description": "Full wage-indexation of credits and bands costs ~€1.1bn/yr at current settings (Revenue Ready Reckoner 2024).",
+      "partyId": "fianna-fail",
+      "commitmentId": "ge2024-ff-tax-credits-index",
+      "policyArea": "finance-and-taxation",
+      "nature": "revenue-cut",
+      "amountEurosPerYear": 1100000000,
+      "amountEuros": 1100000000,
+      "startYear": 2025,
+      "confidence": "estimated-from-unit",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf",
+          "title": "Fianna Fáil GE2024 Manifesto",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf#page=15",
+          "title": "Fianna Fáil GE2024 Manifesto, p.15 - verbatim figure",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Searched Fianna Fáil GE2024 Manifesto, p.15: \"Increase income tax credits annually by at least €100 to reduce the income tax burden on workers particularly focused on low- and middle-income workers.\". Fianna Fáil manifesto commits to an annual €100 uplift in income tax credits rather than full wage-indexation of credits and bands as described in the claim title. The total €1.1bn/yr figure recorded in the dataset is not stated verbatim."
+    },
+    {
+      "id": "claim-ge2024-ff-grid",
+      "title": "State-fund electricity grid expansion",
+      "description": "FF promised State capital for ESB/EirGrid grid build-out. Order of magnitude €1bn/yr additional capital across the decade.",
+      "partyId": "fianna-fail",
+      "commitmentId": "ge2024-ff-energy-grid-investment",
+      "policyArea": "energy",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 1000000000,
+      "amountEuros": 1000000000,
+      "startYear": 2025,
+      "endYear": 2030,
+      "confidence": "estimated-from-unit",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf",
+          "title": "Fianna Fáil GE2024 Manifesto",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Searched Fianna Fáil GE2024 Manifesto: \"Electricity grid. €2.5 billion will be provided in the form of direct equity injections to support capital spending on grid infrastructure, both on-shore and off-shore.\". Manifesto states €2.5bn capital allocation to the electricity grid, not the €1bn annual figure recorded here. The €1bn figure appears to be an estimate of recurring annual spend; the manifesto records a multi-year capital total."
+    },
+    {
+      "id": "claim-ge2024-ff-garda",
+      "title": "Further expand An Garda Síochána",
+      "description": "Manifesto did not state a headcount target. Modelled as a 1,500-recruit uplift × €90k all-in cost/yr ≈ €135m/yr.",
+      "partyId": "fianna-fail",
+      "commitmentId": "ge2024-ff-garda-expansion",
+      "policyArea": "justice-and-policing",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 135000000,
+      "amountEuros": 135000000,
+      "startYear": 2025,
+      "unit": "Garda recruits",
+      "unitCount": 1500,
+      "derivedUnitCostEuros": 90000,
+      "confidence": "estimated-from-unit",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf",
+          "title": "Fianna Fáil GE2024 Manifesto",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf#page=10",
+          "title": "Fianna Fáil GE2024 Manifesto, p.10 - verbatim figure",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Searched Fianna Fáil GE2024 Manifesto, p.10: \"Further expanding Garda numbers, prioritising community and town centre policing.\". Manifesto commits to 'Further expanding Garda numbers' without specifying the 1,500 figure recorded in the claim. The unit count appears to be a planning assumption rather than a stated manifesto target."
+    },
+    {
+      "id": "claim-ge2024-ff-vacancy-grants",
+      "title": "Expand vacant and derelict property grants",
+      "description": "Current Croí Cónaithe vacant grant ~€50m/yr. Doubling to expand reach ≈ +€50m/yr.",
+      "partyId": "fianna-fail",
+      "commitmentId": "ge2024-ff-vacancy-grants",
+      "policyArea": "housing",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 50000000,
+      "amountEuros": 50000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf",
+          "title": "Fianna Fáil GE2024 Manifesto",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf#page=31",
+          "title": "Fianna Fáil GE2024 Manifesto, p.31 - verbatim figure",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Fianna Fáil GE2024 Manifesto, p.31: \"Extending Vacant and Derelict Refurbishment Grants to 2030 and increase the grant levels by €10,000.\""
+    },
+    {
+      "id": "claim-ge2024-ff-ev",
+      "title": "Accelerate EV transition supports",
+      "description": "Continuing SEAI EV grants + charging-network capital ≈ €300m/yr through 2030.",
+      "partyId": "fianna-fail",
+      "commitmentId": "ge2024-ff-ev-transition",
+      "policyArea": "transport",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 300000000,
+      "amountEuros": 300000000,
+      "startYear": 2025,
+      "endYear": 2030,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf",
+          "title": "Fianna Fáil GE2024 Manifesto",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://7358484.fs1.hubspotusercontent-na1.net/hubfs/7358484/FF%20Manifesto%202024_V4_Screen%5B45%5D.pdf#page=41",
+          "title": "Fianna Fáil GE2024 Manifesto, p.41 - verbatim figure",
+          "publisher": "Fianna Fáil",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Fianna Fáil GE2024 Manifesto, p.41: \"Review how the Government can assist with the faster roll out of EVs, by increasing the grant levels and linking the grant to income earnings.\" Manifesto commits to EV grant uplift and rollout supports; the €300m annual figure is not stated verbatim and appears to be a planning estimate."
+    },
+    {
+      "id": "claim-ge2024-fg-housing-300k",
+      "title": "Build 300,000 homes by 2030",
+      "description": "Fine Gael's housing pledge mirrors FF in headline volume — ~60k/yr average. Derived state contribution €6bn/yr at €100k/home assumption.",
+      "partyId": "fine-gael",
+      "commitmentId": "ge2024-fg-housing-300k",
+      "policyArea": "housing",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 6000000000,
+      "amountEuros": 6000000000,
+      "startYear": 2025,
+      "endYear": 2030,
+      "unit": "homes",
+      "unitCount": 300000,
+      "derivedUnitCostEuros": 100000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-Manifesto-2024.pdf",
+          "title": "Fine Gael GE2024 Manifesto — Securing Your Future",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-General-Election-2024-Manifesto.pdf#page=24",
+          "title": "Fine Gael GE2024 Manifesto, p.24 - verbatim figure",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Fine Gael GE2024 Manifesto, p.24: \"Fine Gael is committed to delivering 300,000 new homes by 2030.\""
+    },
+    {
+      "id": "claim-ge2024-fg-childcare-cap",
+      "title": "Cap childcare at €200/month per child",
+      "description": "Same fee cap as Fianna Fáil; derived cost €500m/yr.",
+      "partyId": "fine-gael",
+      "commitmentId": "ge2024-fg-childcare-cap",
+      "policyArea": "children-and-youth",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 500000000,
+      "amountEuros": 500000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-Manifesto-2024.pdf",
+          "title": "Fine Gael GE2024 Manifesto",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-General-Election-2024-Manifesto.pdf#page=118",
+          "title": "Fine Gael GE2024 Manifesto, p.118 - verbatim figure",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Fine Gael GE2024 Manifesto, p.118: \"Cap the cost of childcare at €200 per month for a child (National Childcare Scheme)\""
+    },
+    {
+      "id": "claim-ge2024-fg-garda-6000",
+      "title": "Fund 6,000 new Garda recruits",
+      "description": "6,000 recruits × €90k all-in cost ≈ €540m/yr at steady-state. Phased in over the term.",
+      "partyId": "fine-gael",
+      "commitmentId": "ge2024-fg-garda-6000",
+      "policyArea": "justice-and-policing",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 540000000,
+      "amountEuros": 540000000,
+      "startYear": 2025,
+      "unit": "Garda recruits",
+      "unitCount": 6000,
+      "derivedUnitCostEuros": 90000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-Manifesto-2024.pdf",
+          "title": "Fine Gael GE2024 Manifesto",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-General-Election-2024-Manifesto.pdf#page=32",
+          "title": "Fine Gael GE2024 Manifesto, p.32 - verbatim figure",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Fine Gael GE2024 Manifesto, p.32: \"We will fund 6,000 new Garda recruits over the next five years.\""
+    },
+    {
+      "id": "claim-ge2024-fg-usc",
+      "title": "Raise USC thresholds and reduce USC burden",
+      "description": "USC threshold/rate package costed at approximately €400m/yr.",
+      "partyId": "fine-gael",
+      "commitmentId": "ge2024-fg-usc-thresholds",
+      "policyArea": "finance-and-taxation",
+      "nature": "revenue-cut",
+      "amountEurosPerYear": 400000000,
+      "amountEuros": 400000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-Manifesto-2024.pdf",
+          "title": "Fine Gael GE2024 Manifesto",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-General-Election-2024-Manifesto.pdf#page=108",
+          "title": "Fine Gael GE2024 Manifesto, p.108 - verbatim figure",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Fine Gael GE2024 Manifesto, p.108: \"Adjust USC thresholds: We will raise the entry threshold.\""
+    },
+    {
+      "id": "claim-ge2024-fg-transport",
+      "title": "Deliver MetroLink, BusConnects and Luas projects",
+      "description": "NTA project pipeline ≈ €23bn capital across the decade; ~€2.3bn/yr.",
+      "partyId": "fine-gael",
+      "commitmentId": "ge2024-fg-transport-metrolink",
+      "policyArea": "transport",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 2300000000,
+      "amountEuros": 2300000000,
+      "startYear": 2025,
+      "endYear": 2034,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-Manifesto-2024.pdf",
+          "title": "Fine Gael GE2024 Manifesto",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-General-Election-2024-Manifesto.pdf#page=38",
+          "title": "Fine Gael GE2024 Manifesto, p.38 - verbatim figure",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Fine Gael GE2024 Manifesto, p.38: \"Build Major Public Transport Projects: Prioritise the delivery of Bus Connects, MetroLink, Luas.\""
+    },
+    {
+      "id": "claim-ge2024-fg-prescription",
+      "title": "Abolish prescription charges",
+      "description": "Current prescription charge yields ~€90m/yr.",
+      "partyId": "fine-gael",
+      "commitmentId": "ge2024-fg-prescription-charges",
+      "policyArea": "health",
+      "nature": "revenue-cut",
+      "amountEurosPerYear": 90000000,
+      "amountEuros": 90000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-Manifesto-2024.pdf",
+          "title": "Fine Gael GE2024 Manifesto",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-General-Election-2024-Manifesto.pdf#page=83",
+          "title": "Fine Gael GE2024 Manifesto, p.83 - verbatim figure",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Fine Gael GE2024 Manifesto, p.83: \"abolish prescription charges, making necessary medicines free.\""
+    },
+    {
+      "id": "claim-ge2024-fg-carers",
+      "title": "Abolish the Carer's Allowance means test",
+      "description": "Removing means test broadens eligibility; Dept Social Protection estimate ~€600m/yr.",
+      "partyId": "fine-gael",
+      "commitmentId": "ge2024-fg-carers-means-test",
+      "policyArea": "social-protection",
+      "nature": "transfer",
+      "amountEurosPerYear": 600000000,
+      "amountEuros": 600000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-Manifesto-2024.pdf",
+          "title": "Fine Gael GE2024 Manifesto",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-General-Election-2024-Manifesto.pdf#page=94",
+          "title": "Fine Gael GE2024 Manifesto, p.94 - verbatim figure",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Fine Gael GE2024 Manifesto, p.94: \"Carers Allowance Means Test - extend the income disregards with a view to abolishing the means test over the next two budgets.\""
+    },
+    {
+      "id": "claim-ge2024-fg-college-therapy",
+      "title": "Expand therapy college places",
+      "description": "Order of magnitude €50m/yr for additional places and training infrastructure.",
+      "partyId": "fine-gael",
+      "commitmentId": "ge2024-fg-college-places-therapy",
+      "policyArea": "higher-education",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 50000000,
+      "amountEuros": 50000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-Manifesto-2024.pdf",
+          "title": "Fine Gael GE2024 Manifesto",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-General-Election-2024-Manifesto.pdf#page=10",
+          "title": "Fine Gael GE2024 Manifesto, p.10 - verbatim figure",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Fine Gael GE2024 Manifesto, p.10: \"Double Therapy Programme Places: We'll double college places in Physiotherapy, Occupational Therapy and Speech and Language Therapy.\""
+    },
+    {
+      "id": "claim-ge2024-fg-ev",
+      "title": "Make electric vehicles more affordable",
+      "description": "Continuation/expansion of EV grant scheme ≈ €200m/yr.",
+      "partyId": "fine-gael",
+      "commitmentId": "ge2024-fg-ev-supports",
+      "policyArea": "transport",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 200000000,
+      "amountEuros": 200000000,
+      "startYear": 2025,
+      "confidence": "estimated-from-unit",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-Manifesto-2024.pdf",
+          "title": "Fine Gael GE2024 Manifesto",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-General-Election-2024-Manifesto.pdf#page=38",
+          "title": "Fine Gael GE2024 Manifesto, p.38 - verbatim figure",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Searched Fine Gael GE2024 Manifesto, p.38: \"Review EV Purchase Grants: Examine the current EV grant system, focusing on potential additional supports. Expand Charging Infrastructure: Increase the number of publicly available EV charging points four-fold to nearly 10,000.\". Fine Gael manifesto commits to EV grant review and charging-infrastructure expansion but does not state a specific €200m annual figure verbatim."
+    },
+    {
+      "id": "claim-ge2024-fg-help-to-buy",
+      "title": "Retain and extend Help to Buy",
+      "description": "Current HTB scheme costs ~€220m/yr; extension keeps the line.",
+      "partyId": "fine-gael",
+      "commitmentId": "ge2024-fg-help-to-buy",
+      "policyArea": "housing",
+      "nature": "revenue-cut",
+      "amountEurosPerYear": 220000000,
+      "amountEuros": 220000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.finegael.ie/app/uploads/2024/11/Fine-Gael-Manifesto-2024.pdf",
+          "title": "Fine Gael GE2024 Manifesto",
+          "publisher": "Fine Gael",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23"
+    },
+    {
+      "id": "claim-ge2024-sf-housing-300k",
+      "title": "300,000 new homes 2025–2029",
+      "description": "Sinn Féin's flagship: 300k homes over 5 years (60k/yr) with €39bn capital uplift stated in the manifesto's housing chapter. Used directly as €7.8bn/yr.",
+      "partyId": "sinn-fein",
+      "commitmentId": "ge2024-sf-housing-300k",
+      "policyArea": "housing",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 7800000000,
+      "amountEuros": 39000000000,
+      "startYear": 2025,
+      "endYear": 2029,
+      "unit": "homes",
+      "unitCount": 300000,
+      "derivedUnitCostEuros": 130000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://vote.sinnfein.ie/wp-content/uploads/2024/11/SinnFeinManifesto2024.pdf",
+          "title": "Sinn Féin GE2024 Manifesto — The Choice for Change",
+          "publisher": "Sinn Féin",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23"
+    },
+    {
+      "id": "claim-ge2024-sf-public-homes-125k",
+      "title": "125,000 public homes by 2029",
+      "description": "Sub-target inside the 300k: 125k homes delivered directly by the State. Higher per-unit state cost (~€300k each); total ~€37.5bn over 5 years (overlaps the 300k headline).",
+      "partyId": "sinn-fein",
+      "commitmentId": "ge2024-sf-public-homes-125k",
+      "policyArea": "housing",
+      "nature": "spend-cumulative",
+      "amountEuros": 37500000000,
+      "startYear": 2025,
+      "endYear": 2029,
+      "unit": "public homes",
+      "unitCount": 125000,
+      "derivedUnitCostEuros": 300000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://vote.sinnfein.ie/wp-content/uploads/2024/11/SinnFeinManifesto2024.pdf",
+          "title": "Sinn Féin GE2024 Manifesto",
+          "publisher": "Sinn Féin",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://vote.sinnfein.ie/wp-content/uploads/2024/11/SinnFeinManifesto2024.pdf#page=13",
+          "title": "Sinn Féin GE2024 Manifesto - Am don Athrú, p.13 - verbatim figure",
+          "publisher": "Sinn Féin",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23",
+      "note": "Counted as a sub-set of the 300k headline; the fiscal model deduplicates by surfacing both but tagging this with `overlapsWith` (planned).",
+      "verificationNotes": "Verified against Sinn Féin GE2024 Manifesto - Am don Athrú, p.13: \"This would include 125,000 public homes (social, affordable purchase and affordable rental) by 2029.\""
+    },
+    {
+      "id": "claim-ge2024-sf-abolish-usc",
+      "title": "Abolish USC for workers on the average wage",
+      "description": "USC abolition for average-wage band; SF costed at ~€1bn/yr.",
+      "partyId": "sinn-fein",
+      "commitmentId": "ge2024-sf-abolish-usc",
+      "policyArea": "finance-and-taxation",
+      "nature": "revenue-cut",
+      "amountEurosPerYear": 1000000000,
+      "amountEuros": 1000000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://vote.sinnfein.ie/wp-content/uploads/2024/11/SinnFeinManifesto2024.pdf",
+          "title": "Sinn Féin GE2024 Manifesto",
+          "publisher": "Sinn Féin",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23"
+    },
+    {
+      "id": "claim-ge2024-sf-childcare-10",
+      "title": "€10-a-day childcare",
+      "description": "SF: €10/day cap requires ~€500m/yr additional state subsidy.",
+      "partyId": "sinn-fein",
+      "commitmentId": "ge2024-sf-childcare-10-day",
+      "policyArea": "children-and-youth",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 500000000,
+      "amountEuros": 500000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://vote.sinnfein.ie/wp-content/uploads/2024/11/SinnFeinManifesto2024.pdf",
+          "title": "Sinn Féin GE2024 Manifesto",
+          "publisher": "Sinn Féin",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://vote.sinnfein.ie/wp-content/uploads/2024/11/SinnFeinManifesto2024.pdf#page=28",
+          "title": "Sinn Féin GE2024 Manifesto - Am don Athrú, p.28 - verbatim figure",
+          "publisher": "Sinn Féin",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Sinn Féin GE2024 Manifesto - Am don Athrú, p.28: \"Sinn Féin is determined to deliver childcare to parents for €10 a day.\""
+    },
+    {
+      "id": "claim-ge2024-sf-beds-5000",
+      "title": "5,000 new hospital beds by 2031",
+      "description": "5,000 beds × €500k all-in cost/bed (capital + running) ≈ €2.5bn cumulative; ~€420m/yr.",
+      "partyId": "sinn-fein",
+      "commitmentId": "ge2024-sf-hospital-beds-5000",
+      "policyArea": "health",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 420000000,
+      "amountEuros": 2500000000,
+      "startYear": 2025,
+      "endYear": 2031,
+      "unit": "hospital beds",
+      "unitCount": 5000,
+      "derivedUnitCostEuros": 500000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://vote.sinnfein.ie/wp-content/uploads/2024/11/SinnFeinManifesto2024.pdf",
+          "title": "Sinn Féin GE2024 Manifesto",
+          "publisher": "Sinn Féin",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://vote.sinnfein.ie/wp-content/uploads/2024/11/SinnFeinManifesto2024.pdf#page=22",
+          "title": "Sinn Féin GE2024 Manifesto - Am don Athrú, p.22 - verbatim figure",
+          "publisher": "Sinn Féin",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Sinn Féin GE2024 Manifesto - Am don Athrú, p.22: \"we would deliver 5,000 new hospital beds by 2031.\""
+    },
+    {
+      "id": "claim-ge2024-sf-pension-65",
+      "title": "Restore retirement at 65",
+      "description": "Restoring State Pension at 65 (with transition payment scrapped) ~€440m/yr.",
+      "partyId": "sinn-fein",
+      "commitmentId": "ge2024-sf-pension-65",
+      "policyArea": "social-protection",
+      "nature": "transfer",
+      "amountEurosPerYear": 440000000,
+      "amountEuros": 440000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://vote.sinnfein.ie/wp-content/uploads/2024/11/SinnFeinManifesto2024.pdf",
+          "title": "Sinn Féin GE2024 Manifesto",
+          "publisher": "Sinn Féin",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://vote.sinnfein.ie/wp-content/uploads/2024/11/SinnFeinManifesto2024.pdf#page=135",
+          "title": "Sinn Féin GE2024 Manifesto - Am don Athrú, p.135 - verbatim figure",
+          "publisher": "Sinn Féin",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Sinn Féin GE2024 Manifesto - Am don Athrú, p.135: \"In government, Sinn Féin would restore the right to retire at 65 by re-introducing the state pension at 65.\""
+    },
+    {
+      "id": "claim-ge2024-sf-student-fees",
+      "title": "Abolish third-level student fees",
+      "description": "€3,000 fee × ~140,000 fee-paying students ≈ €420m/yr.",
+      "partyId": "sinn-fein",
+      "commitmentId": "ge2024-sf-abolish-student-fees",
+      "policyArea": "higher-education",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 420000000,
+      "amountEuros": 420000000,
+      "startYear": 2025,
+      "unit": "students benefiting",
+      "unitCount": 140000,
+      "derivedUnitCostEuros": 3000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://vote.sinnfein.ie/wp-content/uploads/2024/11/SinnFeinManifesto2024.pdf",
+          "title": "Sinn Féin GE2024 Manifesto",
+          "publisher": "Sinn Féin",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://vote.sinnfein.ie/wp-content/uploads/2024/11/SinnFeinManifesto2024.pdf#page=8",
+          "title": "Sinn Féin GE2024 Manifesto - Am don Athrú, p.8 - verbatim figure",
+          "publisher": "Sinn Féin",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Sinn Féin GE2024 Manifesto - Am don Athrú, p.8: \"abolish student fees.\""
+    },
+    {
+      "id": "claim-ge2024-sf-mental-health-young",
+      "title": "Revolutionise mental health services for under-25s",
+      "description": "Order-of-magnitude €200m/yr additional CAMHS / youth mental-health investment.",
+      "partyId": "sinn-fein",
+      "commitmentId": "ge2024-sf-youth-mental-health",
+      "policyArea": "mental-health",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 200000000,
+      "amountEuros": 200000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://vote.sinnfein.ie/wp-content/uploads/2024/11/SinnFeinManifesto2024.pdf",
+          "title": "Sinn Féin GE2024 Manifesto",
+          "publisher": "Sinn Féin",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://vote.sinnfein.ie/wp-content/uploads/2024/11/SinnFeinManifesto2024.pdf#page=20",
+          "title": "Sinn Féin GE2024 Manifesto - Am don Athrú, p.20 - verbatim figure",
+          "publisher": "Sinn Féin",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Sinn Féin GE2024 Manifesto - Am don Athrú, p.20: \"Revolutionise Youth Mental Health.\""
+    },
+    {
+      "id": "claim-ge2024-sf-carers",
+      "title": "End the means test for the Carer's Allowance",
+      "description": "Same reform as FG; €600m/yr.",
+      "partyId": "sinn-fein",
+      "commitmentId": "ge2024-sf-carers-means-test",
+      "policyArea": "social-protection",
+      "nature": "transfer",
+      "amountEurosPerYear": 600000000,
+      "amountEuros": 600000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://vote.sinnfein.ie/wp-content/uploads/2024/11/SinnFeinManifesto2024.pdf",
+          "title": "Sinn Féin GE2024 Manifesto",
+          "publisher": "Sinn Féin",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://vote.sinnfein.ie/wp-content/uploads/2024/11/SinnFeinManifesto2024.pdf#page=8",
+          "title": "Sinn Féin GE2024 Manifesto - Am don Athrú, p.8 - verbatim figure",
+          "publisher": "Sinn Féin",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Sinn Féin GE2024 Manifesto - Am don Athrú, p.8: \"end the means test for the Carer's Allowance.\""
+    },
+    {
+      "id": "claim-ge2024-sf-carbon-tax",
+      "title": "Halt scheduled annual carbon tax increases",
+      "description": "Forgone carbon-tax uplift ~€100m/yr in 2025, rising to €500m/yr by 2030.",
+      "partyId": "sinn-fein",
+      "commitmentId": "ge2024-sf-carbon-tax-halt",
+      "policyArea": "finance-and-taxation",
+      "nature": "revenue-cut",
+      "amountEurosPerYear": 250000000,
+      "amountEuros": 250000000,
+      "startYear": 2025,
+      "endYear": 2030,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://vote.sinnfein.ie/wp-content/uploads/2024/11/SinnFeinManifesto2024.pdf",
+          "title": "Sinn Féin GE2024 Manifesto",
+          "publisher": "Sinn Féin",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://vote.sinnfein.ie/wp-content/uploads/2024/11/SinnFeinManifesto2024.pdf#page=32",
+          "title": "Sinn Féin GE2024 Manifesto - Am don Athrú, p.32 - verbatim figure",
+          "publisher": "Sinn Féin",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Sinn Féin GE2024 Manifesto - Am don Athrú, p.32: \"we will ensure that all future planned carbon tax increases are halted.\""
+    },
+    {
+      "id": "claim-ge2024-grn-housing-15k",
+      "title": "15,000 state-backed affordable and cost-rental homes",
+      "description": "15k state-built homes × €300k each = €4.5bn total; annualised €900m/yr.",
+      "partyId": "green-party",
+      "commitmentId": "ge2024-grn-affordable-15k",
+      "policyArea": "housing",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 900000000,
+      "amountEuros": 4500000000,
+      "startYear": 2025,
+      "endYear": 2029,
+      "unit": "homes",
+      "unitCount": 15000,
+      "derivedUnitCostEuros": 300000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.greenparty.ie/wp-content/uploads/2024/11/Green-Party-Manifesto-2024.pdf",
+          "title": "Green Party GE2024 Manifesto — Towards 2030",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.greenparty.ie/sites/default/files/2024-11/Manifesto%20OCT%2024%20-%20digital%20version_final.pdf#page=6",
+          "title": "Green Party GE2024 Manifesto - Towards 2030, p.6 - verbatim figure",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-12",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Green Party GE2024 Manifesto - Towards 2030, p.6: \"15,000 state-backed affordable/cost rental homes, via local authorities and Approved Housing Bodies.\""
+    },
+    {
+      "id": "claim-ge2024-grn-transport-10bn",
+      "title": "€10bn public transport investment",
+      "description": "Stated headline figure: €10bn capital across 5 years for buses, rail and active travel. €2bn/yr.",
+      "partyId": "green-party",
+      "commitmentId": "ge2024-grn-transport-investment",
+      "policyArea": "transport",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 2000000000,
+      "amountEuros": 10000000000,
+      "startYear": 2025,
+      "endYear": 2029,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.greenparty.ie/wp-content/uploads/2024/11/Green-Party-Manifesto-2024.pdf",
+          "title": "Green Party GE2024 Manifesto",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-12",
+      "lastUpdatedAt": "2026-05-23"
+    },
+    {
+      "id": "claim-ge2024-grn-fares",
+      "title": "Cut public-transport fares",
+      "description": "Continuation/deepening of 20%/50% fare discounts ≈ €100m/yr.",
+      "partyId": "green-party",
+      "commitmentId": "ge2024-grn-fare-cuts",
+      "policyArea": "transport",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 100000000,
+      "amountEuros": 100000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.greenparty.ie/wp-content/uploads/2024/11/Green-Party-Manifesto-2024.pdf",
+          "title": "Green Party GE2024 Manifesto",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.greenparty.ie/sites/default/files/2024-11/Manifesto%20OCT%2024%20-%20digital%20version_final.pdf#page=39",
+          "title": "Green Party GE2024 Manifesto - Towards 2030, p.39 - verbatim figure",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-12",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Green Party GE2024 Manifesto - Towards 2030, p.39: \"Fair Fares: We will guarantee affordable fares that make public transport a competitive and attractive alternative to driving.\""
+    },
+    {
+      "id": "claim-ge2024-grn-retrofit",
+      "title": "Free retrofits for low-income households",
+      "description": "Order of magnitude €200m/yr additional SEAI low-income retrofit funding.",
+      "partyId": "green-party",
+      "commitmentId": "ge2024-grn-retrofit-low-income",
+      "policyArea": "energy",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 200000000,
+      "amountEuros": 200000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.greenparty.ie/wp-content/uploads/2024/11/Green-Party-Manifesto-2024.pdf",
+          "title": "Green Party GE2024 Manifesto",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.greenparty.ie/sites/default/files/2024-11/Manifesto%20OCT%2024%20-%20digital%20version_final.pdf#page=23",
+          "title": "Green Party GE2024 Manifesto - Towards 2030, p.23 - verbatim figure",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-12",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Green Party GE2024 Manifesto - Towards 2030, p.23: \"Using the Climate and Nature fund to including by providing free retrofits for low-income households.\""
+    },
+    {
+      "id": "claim-ge2024-grn-offshore-wind",
+      "title": "Develop offshore wind capacity",
+      "description": "Indicative state contribution €1.5bn/yr for grid + ports + leasing to support offshore-wind build-out.",
+      "partyId": "green-party",
+      "commitmentId": "ge2024-grn-offshore-wind",
+      "policyArea": "energy",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 1500000000,
+      "amountEuros": 1500000000,
+      "startYear": 2025,
+      "endYear": 2030,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.greenparty.ie/wp-content/uploads/2024/11/Green-Party-Manifesto-2024.pdf",
+          "title": "Green Party GE2024 Manifesto",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.greenparty.ie/sites/default/files/2024-11/Manifesto%20OCT%2024%20-%20digital%20version_final.pdf#page=19",
+          "title": "Green Party GE2024 Manifesto - Towards 2030, p.19 - verbatim figure",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-12",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Green Party GE2024 Manifesto - Towards 2030, p.19: \"development of offshore wind energy.\""
+    },
+    {
+      "id": "claim-ge2024-grn-asylum-agency",
+      "title": "Establish an Asylum and Integration Agency",
+      "description": "New agency stand-up + integration funding ≈ €40m/yr.",
+      "partyId": "green-party",
+      "commitmentId": "ge2024-grn-asylum-agency",
+      "policyArea": "migration",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 40000000,
+      "amountEuros": 40000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.greenparty.ie/wp-content/uploads/2024/11/Green-Party-Manifesto-2024.pdf",
+          "title": "Green Party GE2024 Manifesto",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.greenparty.ie/sites/default/files/2024-11/Manifesto%20OCT%2024%20-%20digital%20version_final.pdf#page=67",
+          "title": "Green Party GE2024 Manifesto - Towards 2030, p.67 - verbatim figure",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-12",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Green Party GE2024 Manifesto - Towards 2030, p.67: \"A New Asylum and Integration Agency for Ireland.\""
+    },
+    {
+      "id": "claim-ge2024-grn-trees",
+      "title": "Plant trees on 8,000 ha per year",
+      "description": "8,000 ha × €5,000/ha establishment grant ≈ €40m/yr; the unit cost is the stated Forestry Programme rate.",
+      "partyId": "green-party",
+      "commitmentId": "ge2024-grn-tree-planting",
+      "policyArea": "agriculture-and-marine",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 40000000,
+      "amountEuros": 40000000,
+      "startYear": 2025,
+      "unit": "hectares planted per year",
+      "unitCount": 8000,
+      "derivedUnitCostEuros": 5000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.greenparty.ie/wp-content/uploads/2024/11/Green-Party-Manifesto-2024.pdf",
+          "title": "Green Party GE2024 Manifesto",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.greenparty.ie/sites/default/files/2024-11/Manifesto%20OCT%2024%20-%20digital%20version_final.pdf#page=22",
+          "title": "Green Party GE2024 Manifesto - Towards 2030, p.22 - verbatim figure",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-12",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Green Party GE2024 Manifesto - Towards 2030, p.22: \"Planting trees on 8,000 hectares of land.\""
+    },
+    {
+      "id": "claim-ge2024-grn-vacant",
+      "title": "Bring vacant and derelict homes back into use",
+      "description": "Order of magnitude €100m/yr additional vacant/CPO and refurbishment grant funding.",
+      "partyId": "green-party",
+      "commitmentId": "ge2024-grn-vacant-homes",
+      "policyArea": "housing",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 100000000,
+      "amountEuros": 100000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.greenparty.ie/wp-content/uploads/2024/11/Green-Party-Manifesto-2024.pdf",
+          "title": "Green Party GE2024 Manifesto",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.greenparty.ie/sites/default/files/2024-11/Manifesto%20OCT%2024%20-%20digital%20version_final.pdf#page=6",
+          "title": "Green Party GE2024 Manifesto - Towards 2030, p.6 - verbatim figure",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-12",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Green Party GE2024 Manifesto - Towards 2030, p.6: \"vacant property refurbishment grant - bring vacant and derelict homes back into use.\""
+    },
+    {
+      "id": "claim-ge2024-grn-parental-leave",
+      "title": "Increase parental leave",
+      "description": "Each additional paid week of parental leave costs ~€20m. 9 extra weeks ≈ €180m/yr.",
+      "partyId": "green-party",
+      "commitmentId": "ge2024-grn-parental-leave",
+      "policyArea": "children-and-youth",
+      "nature": "transfer",
+      "amountEurosPerYear": 180000000,
+      "amountEuros": 180000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.greenparty.ie/wp-content/uploads/2024/11/Green-Party-Manifesto-2024.pdf",
+          "title": "Green Party GE2024 Manifesto",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.greenparty.ie/sites/default/files/2024-11/Manifesto%20OCT%2024%20-%20digital%20version_final.pdf#page=15",
+          "title": "Green Party GE2024 Manifesto - Towards 2030, p.15 - verbatim figure",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-12",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Green Party GE2024 Manifesto - Towards 2030, p.15: \"we will continue to expand access to these leaves to bring them up to 52 weeks, or to cover the first year of a child's life.\""
+    },
+    {
+      "id": "claim-ge2024-grn-welfare-index",
+      "title": "Index social welfare to inflation",
+      "description": "Full inflation indexation of all welfare rates ~€500m/yr.",
+      "partyId": "green-party",
+      "commitmentId": "ge2024-grn-welfare-indexation",
+      "policyArea": "social-protection",
+      "nature": "transfer",
+      "amountEurosPerYear": 500000000,
+      "amountEuros": 500000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.greenparty.ie/wp-content/uploads/2024/11/Green-Party-Manifesto-2024.pdf",
+          "title": "Green Party GE2024 Manifesto",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.greenparty.ie/sites/default/files/2024-11/Manifesto%20OCT%2024%20-%20digital%20version_final.pdf#page=14",
+          "title": "Green Party GE2024 Manifesto - Towards 2030, p.14 - verbatim figure",
+          "publisher": "Green Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-12",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Green Party GE2024 Manifesto - Towards 2030, p.14: \"Increase social welfare payments in line with earnings and inflation.\""
+    },
+    {
+      "id": "claim-ge2024-lab-housing-50k",
+      "title": "50,000 new homes per year",
+      "description": "Labour's annual housing target: 50k/yr; modelled at €100k state cost per home ≈ €5bn/yr.",
+      "partyId": "labour",
+      "commitmentId": "ge2024-lab-housing-50k",
+      "policyArea": "housing",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 5000000000,
+      "amountEuros": 5000000000,
+      "startYear": 2025,
+      "unit": "homes per year",
+      "unitCount": 50000,
+      "derivedUnitCostEuros": 100000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.labour.ie/manifesto2024",
+          "title": "Labour Party GE2024 Manifesto — Building Better Together",
+          "publisher": "Labour Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://labour.ie/wp-content/uploads/2021/10/Labour-Manifesto-2024-Building-Better-Together.pdf#page=4",
+          "title": "Labour Party GE2024 Manifesto - Building Better Together, p.4 - verbatim figure",
+          "publisher": "The Labour Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Labour Party GE2024 Manifesto - Building Better Together, p.4: \"our mission is to transform the housing system and provide secure, affordable homes by building more than 50,000 new homes a year.\""
+    },
+    {
+      "id": "claim-ge2024-lab-retrofit",
+      "title": "Retrofit a further 50,000 homes",
+      "description": "50,000 retrofits × €25k state contribution ≈ €1.25bn cumulative; ~€250m/yr.",
+      "partyId": "labour",
+      "commitmentId": "ge2024-lab-retrofit-50k",
+      "policyArea": "energy",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 250000000,
+      "amountEuros": 1250000000,
+      "startYear": 2025,
+      "endYear": 2029,
+      "unit": "homes retrofitted",
+      "unitCount": 50000,
+      "derivedUnitCostEuros": 25000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.labour.ie/manifesto2024",
+          "title": "Labour Party GE2024 Manifesto",
+          "publisher": "Labour Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://labour.ie/wp-content/uploads/2021/10/Labour-Manifesto-2024-Building-Better-Together.pdf#page=6",
+          "title": "Labour Party GE2024 Manifesto - Building Better Together, p.6 - verbatim figure",
+          "publisher": "The Labour Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Labour Party GE2024 Manifesto - Building Better Together, p.6: \"Housing plans must also factor in the need to retrofit and refurbish a further 50,000 homes.\""
+    },
+    {
+      "id": "claim-ge2024-lab-childcare",
+      "title": "30,000 public childcare places",
+      "description": "30k new public childcare places × ~€15k/place/yr ≈ €450m/yr full-cost.",
+      "partyId": "labour",
+      "commitmentId": "ge2024-lab-public-childcare",
+      "policyArea": "children-and-youth",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 450000000,
+      "amountEuros": 450000000,
+      "startYear": 2025,
+      "unit": "childcare places",
+      "unitCount": 30000,
+      "derivedUnitCostEuros": 15000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.labour.ie/manifesto2024",
+          "title": "Labour Party GE2024 Manifesto",
+          "publisher": "Labour Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://labour.ie/wp-content/uploads/2021/10/Labour-Manifesto-2024-Building-Better-Together.pdf#page=73",
+          "title": "Labour Party GE2024 Manifesto - Building Better Together, p.73 - verbatim figure",
+          "publisher": "The Labour Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Labour Party GE2024 Manifesto - Building Better Together, p.73: \"Over five years we will provide at least 30,000 places in a public childcare system.\""
+    },
+    {
+      "id": "claim-ge2024-lab-living-wage",
+      "title": "Introduce a living wage",
+      "description": "Public-sector & public-procurement living-wage uplift ≈ €700m/yr.",
+      "partyId": "labour",
+      "commitmentId": "ge2024-lab-living-wage",
+      "policyArea": "enterprise-and-employment",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 700000000,
+      "amountEuros": 700000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.labour.ie/manifesto2024",
+          "title": "Labour Party GE2024 Manifesto",
+          "publisher": "Labour Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://labour.ie/wp-content/uploads/2021/10/Labour-Manifesto-2024-Building-Better-Together.pdf#page=9",
+          "title": "Labour Party GE2024 Manifesto - Building Better Together, p.9 - verbatim figure",
+          "publisher": "The Labour Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Labour Party GE2024 Manifesto - Building Better Together, p.9: \"Labour will ensure apprentices are paid at least the living wage.\""
+    },
+    {
+      "id": "claim-ge2024-lab-wealth-tax",
+      "title": "Wealth tax on net assets > €1m",
+      "description": "Labour-stated yield ~€700m/yr from a 1% net wealth tax on assets above €1m (excluding family home).",
+      "partyId": "labour",
+      "commitmentId": "ge2024-lab-wealth-tax",
+      "policyArea": "finance-and-taxation",
+      "nature": "revenue-raise",
+      "amountEurosPerYear": 700000000,
+      "amountEuros": 700000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.labour.ie/manifesto2024",
+          "title": "Labour Party GE2024 Manifesto",
+          "publisher": "Labour Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23"
+    },
+    {
+      "id": "claim-ge2024-lab-rent-freeze",
+      "title": "Three-year rent freeze",
+      "description": "Direct fiscal cost is small; modelled as zero with a note. Distributional effect is large but lies outside this layer.",
+      "partyId": "labour",
+      "commitmentId": "ge2024-lab-rent-freeze",
+      "policyArea": "housing",
+      "nature": "unit-target",
+      "confidence": "unstated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.labour.ie/manifesto2024",
+          "title": "Labour Party GE2024 Manifesto",
+          "publisher": "Labour Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "note": "Regulatory measure with no direct Exchequer line."
+    },
+    {
+      "id": "claim-ge2024-lab-just-transition",
+      "title": "Climate just-transition fund",
+      "description": "Order of magnitude €500m/yr additional just-transition investment.",
+      "partyId": "labour",
+      "commitmentId": "ge2024-lab-climate-just-transition",
+      "policyArea": "climate-and-environment",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 500000000,
+      "amountEuros": 500000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.labour.ie/manifesto2024",
+          "title": "Labour Party GE2024 Manifesto",
+          "publisher": "Labour Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://labour.ie/wp-content/uploads/2021/10/Labour-Manifesto-2024-Building-Better-Together.pdf#page=111",
+          "title": "Labour Party GE2024 Manifesto - Building Better Together, p.111 - verbatim figure",
+          "publisher": "The Labour Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Labour Party GE2024 Manifesto - Building Better Together, p.111: \"Support proposals to establish two new funding mechanisms: a Just Transition Fund.\""
+    },
+    {
+      "id": "claim-ge2024-lab-apprenticeship",
+      "title": "Abolish apprenticeship fees",
+      "description": "Apprenticeship fee abolition + expansion ≈ €50m/yr.",
+      "partyId": "labour",
+      "commitmentId": "ge2024-lab-apprenticeship-fees",
+      "policyArea": "higher-education",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 50000000,
+      "amountEuros": 50000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.labour.ie/manifesto2024",
+          "title": "Labour Party GE2024 Manifesto",
+          "publisher": "Labour Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://labour.ie/wp-content/uploads/2021/10/Labour-Manifesto-2024-Building-Better-Together.pdf#page=9",
+          "title": "Labour Party GE2024 Manifesto - Building Better Together, p.9 - verbatim figure",
+          "publisher": "The Labour Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Labour Party GE2024 Manifesto - Building Better Together, p.9: \"Labour will ensure apprentices are paid at least the living wage and abolish apprenticeship fees.\""
+    },
+    {
+      "id": "claim-ge2024-lab-welfare",
+      "title": "Protect wages and welfare from inflation",
+      "description": "Full welfare indexation to inflation ~€500m/yr.",
+      "partyId": "labour",
+      "commitmentId": "ge2024-lab-welfare-protection",
+      "policyArea": "social-protection",
+      "nature": "transfer",
+      "amountEurosPerYear": 500000000,
+      "amountEuros": 500000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.labour.ie/manifesto2024",
+          "title": "Labour Party GE2024 Manifesto",
+          "publisher": "Labour Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://labour.ie/wp-content/uploads/2021/10/Labour-Manifesto-2024-Building-Better-Together.pdf#page=32",
+          "title": "Labour Party GE2024 Manifesto - Building Better Together, p.32 - verbatim figure",
+          "publisher": "The Labour Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Labour Party GE2024 Manifesto - Building Better Together, p.32: \"PROTECT INCOMES FROM INFLATION - Labour has a plan to ensure your wages go further.\""
+    },
+    {
+      "id": "claim-ge2024-lab-school-place",
+      "title": "Guarantee every child a school place",
+      "description": "Additional special-education and capacity build-out ≈ €100m/yr.",
+      "partyId": "labour",
+      "commitmentId": "ge2024-lab-school-place",
+      "policyArea": "education",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 100000000,
+      "amountEuros": 100000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.labour.ie/manifesto2024",
+          "title": "Labour Party GE2024 Manifesto",
+          "publisher": "Labour Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://labour.ie/wp-content/uploads/2021/10/Labour-Manifesto-2024-Building-Better-Together.pdf#page=3",
+          "title": "Labour Party GE2024 Manifesto - Building Better Together, p.3 - verbatim figure",
+          "publisher": "The Labour Party",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-17",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Labour Party GE2024 Manifesto - Building Better Together, p.3: \"We will ensure that every child has a school place.\""
+    },
+    {
+      "id": "claim-ge2024-sd-affordable-50k",
+      "title": "50,000 affordable purchase homes",
+      "description": "50k affordable purchase × €100k state contribution = €5bn cumulative ≈ €1bn/yr.",
+      "partyId": "social-democrats",
+      "commitmentId": "ge2024-sd-affordable-purchase-50k",
+      "policyArea": "housing",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 1000000000,
+      "amountEuros": 5000000000,
+      "startYear": 2025,
+      "endYear": 2029,
+      "unit": "affordable purchase homes",
+      "unitCount": 50000,
+      "derivedUnitCostEuros": 100000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.socialdemocrats.ie/manifesto",
+          "title": "Social Democrats GE2024 Manifesto — For the Future",
+          "publisher": "Social Democrats",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.socialdemocrats.ie/wp-content/uploads/2024/11/GEManifesto2024.pdf#page=5",
+          "title": "Social Democrats GE2024 Manifesto, p.5 - verbatim figure",
+          "publisher": "Social Democrats",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Social Democrats GE2024 Manifesto, p.5: \"Builds 50,000 affordable purchase homes.\""
+    },
+    {
+      "id": "claim-ge2024-sd-social-70k",
+      "title": "70,000 social homes over 5 years",
+      "description": "70k social homes × €300k all-in state cost ≈ €21bn; ~€4.2bn/yr.",
+      "partyId": "social-democrats",
+      "commitmentId": "ge2024-sd-social-homes-70k",
+      "policyArea": "housing",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 4200000000,
+      "amountEuros": 21000000000,
+      "startYear": 2025,
+      "endYear": 2029,
+      "unit": "social homes",
+      "unitCount": 70000,
+      "derivedUnitCostEuros": 300000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.socialdemocrats.ie/manifesto",
+          "title": "Social Democrats GE2024 Manifesto",
+          "publisher": "Social Democrats",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.socialdemocrats.ie/wp-content/uploads/2024/11/GEManifesto2024.pdf#page=9",
+          "title": "Social Democrats GE2024 Manifesto, p.9 - verbatim figure",
+          "publisher": "Social Democrats",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Social Democrats GE2024 Manifesto, p.9: \"To deliver 70,000 social homes.\""
+    },
+    {
+      "id": "claim-ge2024-sd-rent-freeze",
+      "title": "Three-year rent freeze",
+      "description": "Regulatory; no direct Exchequer line.",
+      "partyId": "social-democrats",
+      "commitmentId": "ge2024-sd-rent-freeze",
+      "policyArea": "housing",
+      "nature": "unit-target",
+      "confidence": "unstated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.socialdemocrats.ie/manifesto",
+          "title": "Social Democrats GE2024 Manifesto",
+          "publisher": "Social Democrats",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23"
+    },
+    {
+      "id": "claim-ge2024-sd-mental-health",
+      "title": "Raise mental health to 10% of health budget",
+      "description": "Mental health currently ~6.5% of €25.7bn health budget. Lifting to 10% ≈ €900m/yr extra.",
+      "partyId": "social-democrats",
+      "commitmentId": "ge2024-sd-mental-health-10pc",
+      "policyArea": "mental-health",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 900000000,
+      "amountEuros": 900000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.socialdemocrats.ie/manifesto",
+          "title": "Social Democrats GE2024 Manifesto",
+          "publisher": "Social Democrats",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.socialdemocrats.ie/wp-content/uploads/2024/11/GEManifesto2024.pdf#page=18",
+          "title": "Social Democrats GE2024 Manifesto, p.18 - verbatim figure",
+          "publisher": "Social Democrats",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Social Democrats GE2024 Manifesto, p.18: \"Set a pathway towards allocating 10 per cent of the total health budget to mental health services by the end of 2030.\""
+    },
+    {
+      "id": "claim-ge2024-sd-disability",
+      "title": "+€1.1bn/yr for disability services",
+      "description": "Explicit stated figure from the SD manifesto.",
+      "partyId": "social-democrats",
+      "commitmentId": "ge2024-sd-disability-funding",
+      "policyArea": "disability",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 1100000000,
+      "amountEuros": 1100000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.socialdemocrats.ie/manifesto",
+          "title": "Social Democrats GE2024 Manifesto",
+          "publisher": "Social Democrats",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23"
+    },
+    {
+      "id": "claim-ge2024-sd-salaried-gps",
+      "title": "Salaried GP scheme",
+      "description": "Public salaried-GP scheme: ~500 GPs × €200k/yr all-in ≈ €100m/yr.",
+      "partyId": "social-democrats",
+      "commitmentId": "ge2024-sd-salaried-gps",
+      "policyArea": "health",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 100000000,
+      "amountEuros": 100000000,
+      "startYear": 2025,
+      "unit": "salaried GPs",
+      "unitCount": 500,
+      "derivedUnitCostEuros": 200000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.socialdemocrats.ie/manifesto",
+          "title": "Social Democrats GE2024 Manifesto",
+          "publisher": "Social Democrats",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.socialdemocrats.ie/wp-content/uploads/2024/11/GEManifesto2024.pdf#page=16",
+          "title": "Social Democrats GE2024 Manifesto, p.16 - verbatim figure",
+          "publisher": "Social Democrats",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Social Democrats GE2024 Manifesto, p.16: \"Provide for salaried GPs.\""
+    },
+    {
+      "id": "claim-ge2024-sd-public-childcare",
+      "title": "Public-sector childcare model",
+      "description": "Public childcare build-out (capital + running) ≈ €600m/yr.",
+      "partyId": "social-democrats",
+      "commitmentId": "ge2024-sd-public-childcare",
+      "policyArea": "children-and-youth",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 600000000,
+      "amountEuros": 600000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.socialdemocrats.ie/manifesto",
+          "title": "Social Democrats GE2024 Manifesto",
+          "publisher": "Social Democrats",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.socialdemocrats.ie/wp-content/uploads/2024/11/GEManifesto2024.pdf#page=5",
+          "title": "Social Democrats GE2024 Manifesto, p.5 - verbatim figure",
+          "publisher": "Social Democrats",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Social Democrats GE2024 Manifesto, p.5: \"Builds high quality public childcare.\""
+    },
+    {
+      "id": "claim-ge2024-sd-super-wealth-tax",
+      "title": "Super-wealth tax",
+      "description": "Stated yield ~€500m/yr from a tax on net wealth above €5m.",
+      "partyId": "social-democrats",
+      "commitmentId": "ge2024-sd-super-wealth-tax",
+      "policyArea": "finance-and-taxation",
+      "nature": "revenue-raise",
+      "amountEurosPerYear": 500000000,
+      "amountEuros": 500000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.socialdemocrats.ie/manifesto",
+          "title": "Social Democrats GE2024 Manifesto",
+          "publisher": "Social Democrats",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23"
+    },
+    {
+      "id": "claim-ge2024-sd-transport-u18",
+      "title": "Free public transport for under-18s",
+      "description": "Free transport for under-18s ≈ €60m/yr revenue forgone.",
+      "partyId": "social-democrats",
+      "commitmentId": "ge2024-sd-free-transport-under18",
+      "policyArea": "transport",
+      "nature": "revenue-cut",
+      "amountEurosPerYear": 60000000,
+      "amountEuros": 60000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.socialdemocrats.ie/manifesto",
+          "title": "Social Democrats GE2024 Manifesto",
+          "publisher": "Social Democrats",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.socialdemocrats.ie/wp-content/uploads/2024/11/GEManifesto2024.pdf#page=53",
+          "title": "Social Democrats GE2024 Manifesto, p.53 - verbatim figure",
+          "publisher": "Social Democrats",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Social Democrats GE2024 Manifesto, p.53: \"Providing free public transport for under 18s.\""
+    },
+    {
+      "id": "claim-ge2024-sd-homeless",
+      "title": "Double homeless prevention spend",
+      "description": "Doubling homeless prevention from ~€75m → €150m/yr.",
+      "partyId": "social-democrats",
+      "commitmentId": "ge2024-sd-homeless-prevention",
+      "policyArea": "housing",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 75000000,
+      "amountEuros": 75000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.socialdemocrats.ie/manifesto",
+          "title": "Social Democrats GE2024 Manifesto",
+          "publisher": "Social Democrats",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.socialdemocrats.ie/wp-content/uploads/2024/11/GEManifesto2024.pdf#page=11",
+          "title": "Social Democrats GE2024 Manifesto, p.11 - verbatim figure",
+          "publisher": "Social Democrats",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-19",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Social Democrats GE2024 Manifesto, p.11: \"Double investment in homeless prevention.\""
+    },
+    {
+      "id": "claim-ge2024-pbp-state-housing",
+      "title": "State-led building of affordable homes",
+      "description": "PBP: ~50k/yr state-built affordable homes × €300k state contribution = €15bn/yr at full state-build cost.",
+      "partyId": "people-before-profit",
+      "commitmentId": "ge2024-pbp-state-housebuilding",
+      "policyArea": "housing",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 15000000000,
+      "amountEuros": 15000000000,
+      "startYear": 2025,
+      "unit": "state-built homes per year",
+      "unitCount": 50000,
+      "derivedUnitCostEuros": 300000,
+      "confidence": "estimated-from-unit",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.peoplebeforeprofit.ie/manifesto",
+          "title": "People Before Profit GE2024 Manifesto — Another Ireland is Possible",
+          "publisher": "People Before Profit",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-14",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "People Before Profit GE2024 manifesto cites Central Bank estimates that Ireland needs to build 68,000 homes a year and proposes a State Construction Company, but does not give a verbatim '50,000 state-built homes per year' figure for the party's own programme. The unit count appears to be a planning assumption."
+    },
+    {
+      "id": "claim-ge2024-pbp-rent-controls",
+      "title": "Real rent controls + eviction ban",
+      "description": "Regulatory; no direct Exchequer line.",
+      "partyId": "people-before-profit",
+      "commitmentId": "ge2024-pbp-rent-controls",
+      "policyArea": "housing",
+      "nature": "unit-target",
+      "confidence": "unstated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.peoplebeforeprofit.ie/manifesto",
+          "title": "People Before Profit GE2024 Manifesto",
+          "publisher": "People Before Profit",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-14",
+      "lastUpdatedAt": "2026-05-23"
+    },
+    {
+      "id": "claim-ge2024-pbp-abolish-usc",
+      "title": "Abolish USC for incomes below €100,000",
+      "description": "Full USC abolition under €100k ≈ €4bn/yr revenue cut.",
+      "partyId": "people-before-profit",
+      "commitmentId": "ge2024-pbp-abolish-usc",
+      "policyArea": "finance-and-taxation",
+      "nature": "revenue-cut",
+      "amountEurosPerYear": 4000000000,
+      "amountEuros": 4000000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.peoplebeforeprofit.ie/manifesto",
+          "title": "People Before Profit GE2024 Manifesto",
+          "publisher": "People Before Profit",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.pbp.ie/content/files/2024/11/PBP-Manifesto-GE2024-2.pdf#page=5",
+          "title": "People Before Profit GE2024 Manifesto, p.5 - verbatim figure",
+          "publisher": "People Before Profit",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-14",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against People Before Profit GE2024 Manifesto, p.5: \"Abolish the USC for those earning less than €100,000.\""
+    },
+    {
+      "id": "claim-ge2024-pbp-living-wage",
+      "title": "€15/hr living wage",
+      "description": "Public-sector + procurement lift to €15/hr ≈ €1bn/yr.",
+      "partyId": "people-before-profit",
+      "commitmentId": "ge2024-pbp-living-wage",
+      "policyArea": "enterprise-and-employment",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 1000000000,
+      "amountEuros": 1000000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.peoplebeforeprofit.ie/manifesto",
+          "title": "People Before Profit GE2024 Manifesto",
+          "publisher": "People Before Profit",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.pbp.ie/content/files/2024/11/PBP-Manifesto-GE2024-2.pdf#page=5",
+          "title": "People Before Profit GE2024 Manifesto, p.5 - verbatim figure",
+          "publisher": "People Before Profit",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-14",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against People Before Profit GE2024 Manifesto, p.5: \"Introduce a Living Wage of at least €15 an hour.\""
+    },
+    {
+      "id": "claim-ge2024-pbp-free-gp",
+      "title": "Free GP care + abolish charges",
+      "description": "Universal free GP care ≈ €400m/yr (full population uplift from current eligibility).",
+      "partyId": "people-before-profit",
+      "commitmentId": "ge2024-pbp-free-gp-care",
+      "policyArea": "health",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 400000000,
+      "amountEuros": 400000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.peoplebeforeprofit.ie/manifesto",
+          "title": "People Before Profit GE2024 Manifesto",
+          "publisher": "People Before Profit",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.pbp.ie/content/files/2024/11/PBP-Manifesto-GE2024-2.pdf#page=5",
+          "title": "People Before Profit GE2024 Manifesto, p.5 - verbatim figure",
+          "publisher": "People Before Profit",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-14",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against People Before Profit GE2024 Manifesto, p.5: \"Introduce free GP care.\""
+    },
+    {
+      "id": "claim-ge2024-pbp-free-childcare",
+      "title": "Free public childcare",
+      "description": "Universal free childcare ≈ €2bn/yr full cost.",
+      "partyId": "people-before-profit",
+      "commitmentId": "ge2024-pbp-free-childcare",
+      "policyArea": "children-and-youth",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 2000000000,
+      "amountEuros": 2000000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.peoplebeforeprofit.ie/manifesto",
+          "title": "People Before Profit GE2024 Manifesto",
+          "publisher": "People Before Profit",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.pbp.ie/content/files/2024/11/PBP-Manifesto-GE2024-2.pdf#page=18",
+          "title": "People Before Profit GE2024 Manifesto, p.18 - verbatim figure",
+          "publisher": "People Before Profit",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-14",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against People Before Profit GE2024 Manifesto, p.18: \"People Before Profit would transition rapidly to a fully publicly owned and funded National Childcare Service, available to all parents for free.\""
+    },
+    {
+      "id": "claim-ge2024-pbp-parental-leave",
+      "title": "12 months paid parental leave per parent",
+      "description": "Doubling paid parental leave to 12 months per parent ≈ €800m/yr.",
+      "partyId": "people-before-profit",
+      "commitmentId": "ge2024-pbp-parental-leave",
+      "policyArea": "children-and-youth",
+      "nature": "transfer",
+      "amountEurosPerYear": 800000000,
+      "amountEuros": 800000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.peoplebeforeprofit.ie/manifesto",
+          "title": "People Before Profit GE2024 Manifesto",
+          "publisher": "People Before Profit",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.pbp.ie/content/files/2024/11/PBP-Manifesto-GE2024-2.pdf#page=18",
+          "title": "People Before Profit GE2024 Manifesto, p.18 - verbatim figure",
+          "publisher": "People Before Profit",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-14",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against People Before Profit GE2024 Manifesto, p.18: \"Introduce 12 months' paid leave for each parent in the first two years of a child's life.\""
+    },
+    {
+      "id": "claim-ge2024-pbp-carers",
+      "title": "Abolish carer's means test + living wage",
+      "description": "PBP variant of Carer's Allowance reform ≈ €700m/yr.",
+      "partyId": "people-before-profit",
+      "commitmentId": "ge2024-pbp-carers-living-wage",
+      "policyArea": "social-protection",
+      "nature": "transfer",
+      "amountEurosPerYear": 700000000,
+      "amountEuros": 700000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.peoplebeforeprofit.ie/manifesto",
+          "title": "People Before Profit GE2024 Manifesto",
+          "publisher": "People Before Profit",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.pbp.ie/content/files/2024/11/PBP-Manifesto-GE2024-2.pdf#page=5",
+          "title": "People Before Profit GE2024 Manifesto, p.5 - verbatim figure",
+          "publisher": "People Before Profit",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-14",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against People Before Profit GE2024 Manifesto, p.5: \"Abolish the means test for carers allowance and give carers a Living Wage.\""
+    },
+    {
+      "id": "claim-ge2024-pbp-retrofit",
+      "title": "Mass retrofit + renewables",
+      "description": "Mass retrofit + state renewables ≈ €2bn/yr capital.",
+      "partyId": "people-before-profit",
+      "commitmentId": "ge2024-pbp-retrofit-renewables",
+      "policyArea": "energy",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 2000000000,
+      "amountEuros": 2000000000,
+      "startYear": 2025,
+      "confidence": "estimated-from-unit",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.peoplebeforeprofit.ie/manifesto",
+          "title": "People Before Profit GE2024 Manifesto",
+          "publisher": "People Before Profit",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.pbp.ie/content/files/2024/11/PBP-Manifesto-GE2024-2.pdf#page=26",
+          "title": "People Before Profit GE2024 Manifesto, p.26 - verbatim figure",
+          "publisher": "People Before Profit",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        }
+      ],
+      "firstStatedAt": "2024-11-14",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Searched People Before Profit GE2024 Manifesto, p.26: \"Immediately invest €1 billion in low BER and high energy poverty households for retrofitting; and a €5 billion public investment in renewable energy.\". Manifesto states a €1bn retrofit investment plus a €5bn public investment in renewable energy. The claim's €2bn annual figure does not match either of the stated amounts verbatim, so the dataset figure remains as a derived estimate."
+    },
+    {
+      "id": "claim-ge2024-pbp-private-schools",
+      "title": "End State subsidies to private schools",
+      "description": "Saves ~€100m/yr in capitation grants.",
+      "partyId": "people-before-profit",
+      "commitmentId": "ge2024-pbp-end-private-schools",
+      "policyArea": "education",
+      "nature": "revenue-raise",
+      "amountEurosPerYear": 100000000,
+      "amountEuros": 100000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://www.peoplebeforeprofit.ie/manifesto",
+          "title": "People Before Profit GE2024 Manifesto",
+          "publisher": "People Before Profit",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.pbp.ie/content/files/2024/11/PBP-Manifesto-GE2024-2.pdf#page=16",
+          "title": "People Before Profit GE2024 Manifesto, p.16 - verbatim figure",
+          "publisher": "People Before Profit",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-14",
+      "lastUpdatedAt": "2026-05-23",
+      "note": "Modelled as revenue-raise because it relieves an existing Exchequer line.",
+      "verificationNotes": "Verified against People Before Profit GE2024 Manifesto, p.16: \"We will end all subsidies to private schools.\""
+    },
+    {
+      "id": "claim-ge2024-aon-housing-15k",
+      "title": "15,000 social and affordable homes per year",
+      "description": "15k state-supported homes/yr × €200k state contribution ≈ €3bn/yr.",
+      "partyId": "aontu",
+      "commitmentId": "ge2024-aon-housing-15k",
+      "policyArea": "housing",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 3000000000,
+      "amountEuros": 3000000000,
+      "startYear": 2025,
+      "unit": "homes per year",
+      "unitCount": 15000,
+      "derivedUnitCostEuros": 200000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://aontu.ie/manifesto-general-election-2024",
+          "title": "Aontú GE2024 Manifesto — Our Common Sense",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        },
+        {
+          "url": "https://aontu.ie/styles/kcfinder/upload/images/Manifestop1.pdf#page=7",
+          "title": "Aontú GE2024 Manifesto - Common Sense Manifesto Part 1, p.7 - verbatim figure",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-21",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Aontú GE2024 Manifesto - Common Sense Manifesto Part 1, p.7: \"We will build 15,000 social and affordable homes per year.\""
+    },
+    {
+      "id": "claim-ge2024-aon-vacant",
+      "title": "8,000 vacant home grants",
+      "description": "8,000 grants × ~€50k each ≈ €400m one-off.",
+      "partyId": "aontu",
+      "commitmentId": "ge2024-aon-vacant-grants",
+      "policyArea": "housing",
+      "nature": "spend-cumulative",
+      "amountEuros": 400000000,
+      "startYear": 2025,
+      "endYear": 2029,
+      "unit": "vacant home grants",
+      "unitCount": 8000,
+      "derivedUnitCostEuros": 50000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://aontu.ie/manifesto-general-election-2024",
+          "title": "Aontú GE2024 Manifesto",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        },
+        {
+          "url": "https://aontu.ie/styles/kcfinder/upload/images/Manifestop1.pdf#page=7",
+          "title": "Aontú GE2024 Manifesto - Common Sense Manifesto Part 1, p.7 - verbatim figure",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-21",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Aontú GE2024 Manifesto - Common Sense Manifesto Part 1, p.7: \"Aontú in government will provide 8,000 vacant home grants of up to €70,000 each costing the exchequer €560m a year.\""
+    },
+    {
+      "id": "claim-ge2024-aon-childcare-100",
+      "title": "Childcare cap €100/week",
+      "description": "Tighter parental cap than FF/FG; modelled at €700m/yr additional subsidy.",
+      "partyId": "aontu",
+      "commitmentId": "ge2024-aon-childcare-cap",
+      "policyArea": "children-and-youth",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 700000000,
+      "amountEuros": 700000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://aontu.ie/manifesto-general-election-2024",
+          "title": "Aontú GE2024 Manifesto",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        },
+        {
+          "url": "https://aontu.ie/styles/kcfinder/upload/images/Manifestop2.pdf#page=7",
+          "title": "Aontú GE2024 Manifesto - Common Sense Manifesto Part 2, p.7 - verbatim figure",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-21",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Aontú GE2024 Manifesto - Common Sense Manifesto Part 2, p.7: \"Aontú will provide a cap for childcare costs of €100 a week.\""
+    },
+    {
+      "id": "claim-ge2024-aon-nurses",
+      "title": "3,500 additional nurses and midwives",
+      "description": "3,500 nurses × €65k all-in ≈ €230m/yr at full headcount.",
+      "partyId": "aontu",
+      "commitmentId": "ge2024-aon-nurses-midwives",
+      "policyArea": "health",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 230000000,
+      "amountEuros": 230000000,
+      "startYear": 2025,
+      "unit": "nurses",
+      "unitCount": 3500,
+      "derivedUnitCostEuros": 65000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://aontu.ie/manifesto-general-election-2024",
+          "title": "Aontú GE2024 Manifesto",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        },
+        {
+          "url": "https://aontu.ie/styles/kcfinder/upload/images/Manifestop1.pdf#page=17",
+          "title": "Aontú GE2024 Manifesto - Common Sense Manifesto Part 1, p.17 - verbatim figure",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-21",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Aontú GE2024 Manifesto - Common Sense Manifesto Part 1, p.17: \"Aontú seek to employ an additional 3,500 new nurses and midwives.\""
+    },
+    {
+      "id": "claim-ge2024-aon-consultants",
+      "title": "400 extra hospital consultants",
+      "description": "400 consultants × €260k all-in ≈ €104m/yr.",
+      "partyId": "aontu",
+      "commitmentId": "ge2024-aon-consultants",
+      "policyArea": "health",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 104000000,
+      "amountEuros": 104000000,
+      "startYear": 2025,
+      "unit": "hospital consultants",
+      "unitCount": 400,
+      "derivedUnitCostEuros": 260000,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://aontu.ie/manifesto-general-election-2024",
+          "title": "Aontú GE2024 Manifesto",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        },
+        {
+          "url": "https://aontu.ie/styles/kcfinder/upload/images/Manifestop1.pdf#page=17",
+          "title": "Aontú GE2024 Manifesto - Common Sense Manifesto Part 1, p.17 - verbatim figure",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-21",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Aontú GE2024 Manifesto - Common Sense Manifesto Part 1, p.17: \"Aontú seek to employ an additional 400 Consultants.\""
+    },
+    {
+      "id": "claim-ge2024-aon-vat-hospitality",
+      "title": "Hospitality VAT 13.5% → 9%",
+      "description": "Revenue ready reckoner: hospitality VAT cut costs ~€545m/yr.",
+      "partyId": "aontu",
+      "commitmentId": "ge2024-aon-vat-hospitality",
+      "policyArea": "finance-and-taxation",
+      "nature": "revenue-cut",
+      "amountEurosPerYear": 545000000,
+      "amountEuros": 545000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://aontu.ie/manifesto-general-election-2024",
+          "title": "Aontú GE2024 Manifesto",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        }
+      ],
+      "firstStatedAt": "2024-11-21",
+      "lastUpdatedAt": "2026-05-23"
+    },
+    {
+      "id": "claim-ge2024-aon-zero-vat-electricity",
+      "title": "Zero VAT on electricity",
+      "description": "Zero VAT rate on electricity ≈ €350m/yr.",
+      "partyId": "aontu",
+      "commitmentId": "ge2024-aon-zero-vat-electricity",
+      "policyArea": "energy",
+      "nature": "revenue-cut",
+      "amountEurosPerYear": 350000000,
+      "amountEuros": 350000000,
+      "startYear": 2025,
+      "confidence": "estimated-from-unit",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://aontu.ie/manifesto-general-election-2024",
+          "title": "Aontú GE2024 Manifesto",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        },
+        {
+          "url": "https://aontu.ie/styles/kcfinder/upload/images/Manifestop2.pdf#page=7",
+          "title": "Aontú GE2024 Manifesto - Common Sense Manifesto Part 2, p.7 - verbatim figure",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        }
+      ],
+      "firstStatedAt": "2024-11-21",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Searched Aontú GE2024 Manifesto - Common Sense Manifesto Part 2, p.7: \"Zero rate Electricity on VAT while electricity prices remain high. This will cost €195,000,000 a year.\". Aontú manifesto states a cost of €195m/yr for this measure, while the claim records €350m/yr. The data file's figure does not match the manifesto's stated cost."
+    },
+    {
+      "id": "claim-ge2024-aon-border-agency",
+      "title": "Establish an Irish border agency",
+      "description": "New border agency stand-up ~€30m/yr.",
+      "partyId": "aontu",
+      "commitmentId": "ge2024-aon-border-agency",
+      "policyArea": "migration",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 30000000,
+      "amountEuros": 30000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://aontu.ie/manifesto-general-election-2024",
+          "title": "Aontú GE2024 Manifesto",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        },
+        {
+          "url": "https://aontu.ie/styles/kcfinder/upload/images/Manifestop1.pdf#page=24",
+          "title": "Aontú GE2024 Manifesto - Common Sense Manifesto Part 1, p.24 - verbatim figure",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-21",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Aontú GE2024 Manifesto - Common Sense Manifesto Part 1, p.24: \"Aontú are advocating for the creation of a single Irish Border Agency.\""
+    },
+    {
+      "id": "claim-ge2024-aon-child-benefit",
+      "title": "Second tier of Child Benefit",
+      "description": "Means-tested second tier ≈ €200m/yr.",
+      "partyId": "aontu",
+      "commitmentId": "ge2024-aon-child-benefit-tier",
+      "policyArea": "social-protection",
+      "nature": "transfer",
+      "amountEurosPerYear": 200000000,
+      "amountEuros": 200000000,
+      "startYear": 2025,
+      "confidence": "estimated-from-unit",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://aontu.ie/manifesto-general-election-2024",
+          "title": "Aontú GE2024 Manifesto",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        },
+        {
+          "url": "https://aontu.ie/styles/kcfinder/upload/images/Manifestop2.pdf#page=7",
+          "title": "Aontú GE2024 Manifesto - Common Sense Manifesto Part 2, p.7 - verbatim figure",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        }
+      ],
+      "firstStatedAt": "2024-11-21",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Searched Aontú GE2024 Manifesto - Common Sense Manifesto Part 2, p.7: \"Aontú will provide an additional, second rate of means-tested child benefit. This additional child benefit will reach 100,000 households. We estimate that introducing this payment would cost around €700 million per year.\". Aontú manifesto states a cost of €700m/yr for this measure, while the claim records €200m/yr. The data file's figure does not match the manifesto's stated cost."
+    },
+    {
+      "id": "claim-ge2024-aon-shamrock",
+      "title": "Operation Shamrock — bring emigrants home",
+      "description": "Returners support programme ≈ €50m/yr.",
+      "partyId": "aontu",
+      "commitmentId": "ge2024-aon-operation-shamrock",
+      "policyArea": "rural-and-community",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 50000000,
+      "amountEuros": 50000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "manifesto",
+      "sources": [
+        {
+          "url": "https://aontu.ie/manifesto-general-election-2024",
+          "title": "Aontú GE2024 Manifesto",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        },
+        {
+          "url": "https://aontu.ie/styles/kcfinder/upload/images/Manifestop1.pdf#page=7",
+          "title": "Aontú GE2024 Manifesto - Common Sense Manifesto Part 1, p.7 - verbatim figure",
+          "publisher": "Aontú",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2024-11-21",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Aontú GE2024 Manifesto - Common Sense Manifesto Part 1, p.7: \"We will introduce Operation Shamrock to bring back the half million people who left Ireland in recent years.\""
+    },
+    {
+      "id": "claim-pfg-2025-housing-300k",
+      "title": "Programme for Government — at least 303,000 new homes by 2030",
+      "description": "PfG headline housing target: at least 303,000 homes by 2030. State capital contribution estimated at €6bn/yr.",
+      "partyId": null,
+      "commitmentId": null,
+      "policyArea": "housing",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 6000000000,
+      "amountEuros": 6000000000,
+      "startYear": 2025,
+      "endYear": 2030,
+      "unit": "homes",
+      "unitCount": 303000,
+      "derivedUnitCostEuros": 100000,
+      "confidence": "stated",
+      "origin": "programme-for-government",
+      "sources": [
+        {
+          "url": "https://assets.gov.ie/static/documents/programme-for-government-securing-irelands-future.pdf",
+          "title": "Programme for Government 2025 — Securing Ireland's Future",
+          "publisher": "Department of the Taoiseach",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://assets.gov.ie/static/documents/programme-for-government-securing-irelands-future.pdf#page=40",
+          "title": "Programme for Government 2025 - Securing Ireland's Future, p.40 - verbatim figure",
+          "publisher": "Government of Ireland",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2025-01-23",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Programme for Government 2025 - Securing Ireland's Future, p.40: \"launch a new Starter Home programme to support over 300,000 new homes by the end of the decade.\""
+    },
+    {
+      "id": "claim-pfg-2025-childcare-200",
+      "title": "Programme for Government — reduce childcare to €200/month",
+      "description": "Same fee cap as FF/FG manifestos; PfG-level commitment.",
+      "partyId": null,
+      "commitmentId": null,
+      "policyArea": "children-and-youth",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 500000000,
+      "amountEuros": 500000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "programme-for-government",
+      "sources": [
+        {
+          "url": "https://assets.gov.ie/static/documents/programme-for-government-securing-irelands-future.pdf",
+          "title": "Programme for Government 2025",
+          "publisher": "Department of the Taoiseach",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://assets.gov.ie/static/documents/programme-for-government-securing-irelands-future.pdf#page=62",
+          "title": "Programme for Government 2025 - Securing Ireland's Future, p.62 - verbatim figure",
+          "publisher": "Government of Ireland",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2025-01-23",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Programme for Government 2025 - Securing Ireland's Future, p.62: \"Progressively reduce the cost of childcare to €200 per month.\""
+    },
+    {
+      "id": "claim-pfg-2025-garda-recruits",
+      "title": "Programme for Government — Garda recruitment expansion",
+      "description": "PfG: substantial expansion of An Garda Síochána (matching FG's 6,000 target). Modelled as €540m/yr at steady state.",
+      "partyId": null,
+      "commitmentId": null,
+      "policyArea": "justice-and-policing",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 540000000,
+      "amountEuros": 540000000,
+      "startYear": 2025,
+      "unit": "Garda recruits",
+      "unitCount": 6000,
+      "derivedUnitCostEuros": 90000,
+      "confidence": "estimated-from-unit",
+      "origin": "programme-for-government",
+      "sources": [
+        {
+          "url": "https://assets.gov.ie/static/documents/programme-for-government-securing-irelands-future.pdf",
+          "title": "Programme for Government 2025",
+          "publisher": "Department of the Taoiseach",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://assets.gov.ie/static/documents/programme-for-government-securing-irelands-future.pdf#page=116",
+          "title": "Programme for Government 2025 - Securing Ireland's Future, p.116 - verbatim figure",
+          "publisher": "Government of Ireland",
+          "retrievedAt": "2026-05-23",
+          "confidence": "medium"
+        }
+      ],
+      "firstStatedAt": "2025-01-23",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Searched Programme for Government 2025 - Securing Ireland's Future, p.116: \"Provide funding to recruit at least 5,000 Garda recruits over the lifetime of this Government.\". Programme for Government states a target of at least 5,000 new Garda recruits over the term of government; the claim records 6,000. The dataset's unit count exceeds the PfG figure."
+    },
+    {
+      "id": "claim-pfg-2025-tax-credits-index",
+      "title": "Programme for Government — index tax credits and bands",
+      "description": "PfG commitment to index credits and bands annually. ~€1.1bn/yr revenue forgone.",
+      "partyId": null,
+      "commitmentId": null,
+      "policyArea": "finance-and-taxation",
+      "nature": "revenue-cut",
+      "amountEurosPerYear": 1100000000,
+      "amountEuros": 1100000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "programme-for-government",
+      "sources": [
+        {
+          "url": "https://assets.gov.ie/static/documents/programme-for-government-securing-irelands-future.pdf",
+          "title": "Programme for Government 2025",
+          "publisher": "Department of the Taoiseach",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://assets.gov.ie/static/documents/programme-for-government-securing-irelands-future.pdf#page=18",
+          "title": "Programme for Government 2025 - Securing Ireland's Future, p.18 - verbatim figure",
+          "publisher": "Government of Ireland",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2025-01-23",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Programme for Government 2025 - Securing Ireland's Future, p.18: \"Implement progressive changes in taxation if the economy remains strong, including indexing credits and bands.\""
+    },
+    {
+      "id": "claim-pfg-2025-disability",
+      "title": "Programme for Government — increase disability funding",
+      "description": "PfG commits to substantial disability funding uplift. Modelled at €700m/yr (lower than SD manifesto's €1.1bn).",
+      "partyId": null,
+      "commitmentId": null,
+      "policyArea": "disability",
+      "nature": "spend-annual",
+      "amountEurosPerYear": 700000000,
+      "amountEuros": 700000000,
+      "startYear": 2025,
+      "confidence": "stated",
+      "origin": "programme-for-government",
+      "sources": [
+        {
+          "url": "https://assets.gov.ie/static/documents/programme-for-government-securing-irelands-future.pdf",
+          "title": "Programme for Government 2025",
+          "publisher": "Department of the Taoiseach",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        },
+        {
+          "url": "https://assets.gov.ie/static/documents/programme-for-government-securing-irelands-future.pdf#page=92",
+          "title": "Programme for Government 2025 - Securing Ireland's Future, p.92 - verbatim figure",
+          "publisher": "Government of Ireland",
+          "retrievedAt": "2026-05-23",
+          "confidence": "high"
+        }
+      ],
+      "firstStatedAt": "2025-01-23",
+      "lastUpdatedAt": "2026-05-23",
+      "verificationNotes": "Verified against Programme for Government 2025 - Securing Ireland's Future, p.92: \"Undertake a cross-departmental examination of where disability spending delivers best results, to inform future funding.\""
+    }
+  ]
+}

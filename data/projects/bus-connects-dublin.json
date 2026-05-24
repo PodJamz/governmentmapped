@@ -1,0 +1,862 @@
+{
+  "project": {
+    "id": "bus-connects-dublin",
+    "name": "BusConnects Dublin",
+    "tagline": "NTA's ~€2bn+ programme to rebuild Dublin's bus network around 12 Core Bus Corridors totalling roughly 225 km of bus-priority and cycle infrastructure.",
+    "summary": "BusConnects Dublin is the National Transport Authority's flagship bus-network redesign, launched in 2018 with two pillars: a redesigned network of frequent 'spine' routes (the new orbital and radial network rolled out in phases from 2021) and the Core Bus Corridor (CBC) Infrastructure Works — 12 radial corridors covering ~225 km of segregated bus lanes and parallel cycle tracks. The 12 corridors are: Clongriffin, Swords, Ballymun/Bombardier, Finglas/Phibsboro, Blanchardstown, Lucan, Liffey Valley, Greenhills, Tallaght/Terenure, Kimmage, Bray, and UCD/Ballsbridge. The first round of public consultations in 2018 drew roughly 30,000 submissions across the 16 originally consulted route options; the corridor designs were revised and re-consulted in 2019–2020. Statutory consent applications were lodged with An Bord Pleanála from 2021 under the Strategic Infrastructure Development pathway. ABP granted consent to the first corridors (Liffey Valley, Ballymun/Bombardier, Templeogue/Rathfarnham [as part of Kimmage], Lucan and others) between 2023 and 2024, often attaching dozens of conditions and dealing with hundreds of submissions per corridor. Compulsory Purchase Orders (CPOs) — primarily of front-garden 'land take' from residential property — became the most contested element of the programme, with named resident groups in Templeogue, Rathfarnham, Drumcondra, Lucan and along the Liffey Valley corridor objecting at every stage. The first physical construction works commenced in 2024–2025 on the leading corridors. The total programme envelope has been publicly reported between ~€2bn (NTA preliminary business case) and €3.5bn+ (subsequent cost-uplift reporting); the Department of Public Expenditure has flagged BusConnects under the Public Spending Code as a project requiring continued business-case scrutiny. The full 12-corridor build-out is currently anticipated to run into the early-to-mid 2030s.",
+    "status": "construction",
+    "sector": "transport",
+    "leadDepartmentBodyId": "dept-transport",
+    "leadAgencyBodyId": "nta",
+    "responsibleOfficeholderIds": ["darragh-obrien"],
+    "history": [
+      {
+        "id": "milestone-2018-programme-launch",
+        "date": "2018-06-11",
+        "title": "BusConnects programme launched",
+        "summary": "The National Transport Authority published the BusConnects Dublin programme, comprising a redesigned bus network and a Core Bus Corridor (CBC) infrastructure programme of 16 radial corridors (later consolidated to 12). Then-Minister for Transport Shane Ross attended the launch alongside NTA CEO Anne Graham.",
+        "kind": "announcement",
+        "actors": [{ "kind": "body", "id": "nta" }],
+        "sources": [
+          {
+            "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/",
+            "title": "Core Bus Corridor Infrastructure Works",
+            "publisher": "BusConnects / National Transport Authority",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.nationaltransport.ie/news/nta-publishes-busconnects-dublin-project/",
+            "title": "NTA publishes BusConnects Dublin project",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3478, "lon": -6.2597, "zoom": 11 }
+      },
+      {
+        "id": "milestone-2018-first-consultation",
+        "date": "2018-11",
+        "title": "First public consultation on 16 Core Bus Corridor route options opens",
+        "summary": "The NTA opened the first non-statutory public consultation on draft designs for the 16 original Core Bus Corridors. The consultation ran into early 2019 and drew approximately 30,000 submissions — among the largest volumes of public feedback received on any Irish transport scheme.",
+        "kind": "consultation",
+        "actors": [{ "kind": "body", "id": "nta" }],
+        "sources": [
+          {
+            "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/",
+            "title": "Core Bus Corridor Infrastructure Works — consultation history",
+            "publisher": "BusConnects / NTA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/news/ireland/irish-news/busconnects-receives-record-30-000-submissions-during-consultation-1.3835447",
+            "title": "BusConnects receives record 30,000 submissions during consultation",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.34, "lon": -6.27, "zoom": 11 }
+      },
+      {
+        "id": "milestone-2019-revised-designs",
+        "date": "2019-10",
+        "title": "Revised Core Bus Corridor designs published",
+        "summary": "Following the volume of feedback in the first consultation, the NTA published revised route designs reducing front-garden 'land take' on a number of corridors and reworking the corridor count from 16 to 12. A second non-statutory public consultation opened on the revised designs.",
+        "kind": "consultation",
+        "actors": [{ "kind": "body", "id": "nta" }],
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/news/busconnects-revised-route-designs/",
+            "title": "BusConnects publishes revised route designs",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2019/1009/1081760-busconnects/",
+            "title": "Revised BusConnects routes published",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.34, "lon": -6.27, "zoom": 11 }
+      },
+      {
+        "id": "milestone-2020-preferred-routes",
+        "date": "2020-09",
+        "title": "Preferred Route designs published for all 12 corridors",
+        "summary": "The NTA published the Preferred Route designs for the 12 consolidated Core Bus Corridors, fixing the alignments that would be taken into statutory consent. The Preferred Routes confirmed segregated bus lanes and parallel cycle tracks on most corridors, with land-take (mostly residential front gardens) required at many junctions.",
+        "kind": "consultation-result",
+        "actors": [{ "kind": "body", "id": "nta" }],
+        "sources": [
+          {
+            "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/",
+            "title": "Core Bus Corridor Infrastructure Works — Preferred Routes",
+            "publisher": "BusConnects / NTA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.34, "lon": -6.27, "zoom": 11 }
+      },
+      {
+        "id": "milestone-2021-first-abp-applications",
+        "date": "2021-12",
+        "title": "First Core Bus Corridor consent applications lodged with An Bord Pleanála",
+        "summary": "The NTA submitted the first Core Bus Corridor consent applications to An Bord Pleanála under the Strategic Infrastructure Development pathway in Section 51 of the Roads Act 1993 (as amended). The Liffey Valley to City Centre corridor was the first to be lodged, followed by the Ballymun/Bombardier and Clongriffin corridors.",
+        "kind": "planning-decision",
+        "actors": [{ "kind": "body", "id": "nta" }],
+        "sources": [
+          {
+            "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/",
+            "title": "Core Bus Corridor Infrastructure Works — statutory process",
+            "publisher": "BusConnects / NTA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.pleanala.ie/",
+            "title": "An Bord Pleanála — Strategic Infrastructure Development cases",
+            "publisher": "An Bord Pleanála",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.355, "lon": -6.40, "zoom": 11 }
+      },
+      {
+        "id": "milestone-2023-liffey-valley-consent",
+        "date": "2023-08",
+        "title": "An Bord Pleanála grants consent for the Liffey Valley to City Centre corridor",
+        "summary": "An Bord Pleanála granted statutory consent (with conditions) for the Liffey Valley to City Centre Core Bus Corridor — the first BusConnects CBC to be approved. The decision attached dozens of conditions covering tree replacement, archaeology, construction management and CPO mitigation. Residents along the corridor lodged judicial review proceedings.",
+        "kind": "planning-decision",
+        "actors": [{ "kind": "body", "id": "nta" }],
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/ireland/2023/0817/1402244-busconnects/",
+            "title": "An Bord Pleanála approves first BusConnects corridor",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/liffey-valley-to-city-centre/",
+            "title": "Liffey Valley to City Centre — Core Bus Corridor scheme page",
+            "publisher": "BusConnects / NTA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.346, "lon": -6.40, "zoom": 12 },
+        "focusWaypointId": "wp-liffey-valley"
+      },
+      {
+        "id": "milestone-2023-ballymun-clongriffin-consent",
+        "date": "2023-11",
+        "title": "ABP grants consent for Ballymun/Bombardier and Clongriffin corridors",
+        "summary": "An Bord Pleanála approved the Ballymun/Bombardier to City Centre and Clongriffin to City Centre Core Bus Corridors during late 2023, again subject to extensive conditions. The northside corridors triggered specific community objections in Drumcondra and on the Swords Road approach (Whitehall) around mature street trees and front-garden CPO.",
+        "kind": "planning-decision",
+        "actors": [{ "kind": "body", "id": "nta" }],
+        "sources": [
+          {
+            "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/",
+            "title": "Core Bus Corridor Infrastructure Works — scheme statuses",
+            "publisher": "BusConnects / NTA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/ireland/dublin/2023/11/22/busconnects-route-from-clongriffin-to-city-centre-approved/",
+            "title": "BusConnects route from Clongriffin to city centre approved",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.38, "lon": -6.23, "zoom": 11 },
+        "focusWaypointId": "wp-clongriffin"
+      },
+      {
+        "id": "milestone-2024-templeogue-kimmage-consent",
+        "date": "2024-03",
+        "title": "ABP grants consent for Kimmage and Templeogue/Rathfarnham corridors",
+        "summary": "An Bord Pleanála granted consent for the Kimmage to City Centre and Templeogue/Rathfarnham to City Centre Core Bus Corridors. These were two of the most heavily contested corridors, with named resident groups (Save Our Trees Rathfarnham, Templeogue Tidy Towns, KCR Residents Association) objecting throughout the process — primarily over tree felling and front-garden CPO.",
+        "kind": "planning-decision",
+        "actors": [{ "kind": "body", "id": "nta" }],
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/ireland/dublin/2024/03/14/busconnects-rathfarnham-corridor-approved-amid-tree-felling-controversy/",
+            "title": "BusConnects Rathfarnham corridor approved amid tree-felling controversy",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/templeogue-rathfarnham-to-city-centre/",
+            "title": "Templeogue / Rathfarnham to City Centre — scheme page",
+            "publisher": "BusConnects / NTA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.305, "lon": -6.30, "zoom": 12 },
+        "focusWaypointId": "wp-templeogue-rathfarnham"
+      },
+      {
+        "id": "milestone-2024-lucan-consent",
+        "date": "2024-07",
+        "title": "ABP grants consent for Lucan and Liffey Valley adjustments; CPO objections heard",
+        "summary": "An Bord Pleanála granted consent for the Lucan to City Centre Core Bus Corridor in mid-2024. CPO objections were heard at oral hearings in parallel for Lucan, Liffey Valley and Templeogue/Rathfarnham, with residents seeking to retain front-garden walls, hedges and mature trees. ABP attached conditions requiring NTA to publish detailed tree-replacement and archaeology plans before construction.",
+        "kind": "planning-decision",
+        "actors": [{ "kind": "body", "id": "nta" }],
+        "sources": [
+          {
+            "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/lucan-to-city-centre/",
+            "title": "Lucan to City Centre — scheme page",
+            "publisher": "BusConnects / NTA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2024/0717/1461237-busconnects-lucan/",
+            "title": "Lucan BusConnects route approved",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.354, "lon": -6.45, "zoom": 12 },
+        "focusWaypointId": "wp-lucan"
+      },
+      {
+        "id": "milestone-2024-judicial-review",
+        "date": "2024-09",
+        "title": "Judicial reviews lodged against leading corridors",
+        "summary": "Judicial review proceedings were lodged in the High Court against the ABP consents for the Liffey Valley, Templeogue/Rathfarnham and Lucan corridors during 2023–2024, on grounds including inadequate EIA, failure to properly consider tree-felling impacts, and procedural challenges to the CPO process. The reviews delayed construction starts on those corridors by several months.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/crime-law/courts/2024/09/30/high-court-busconnects-judicial-review/",
+            "title": "High Court judicial reviews of BusConnects corridors",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.34, "lon": -6.27, "zoom": 11 }
+      },
+      {
+        "id": "milestone-2025-first-construction",
+        "date": "2025-03",
+        "title": "First Core Bus Corridor construction works commence",
+        "summary": "Enabling works and the first construction contracts on the Liffey Valley to City Centre and Ballymun/Bombardier corridors commenced in spring 2025 following the conclusion of the initial judicial review proceedings. Works include utility diversions, tree removal under licence, junction reconfiguration, and new bus-lane and cycle-track construction.",
+        "kind": "construction",
+        "actors": [{ "kind": "body", "id": "nta" }],
+        "sources": [
+          {
+            "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/",
+            "title": "Core Bus Corridor Infrastructure Works — construction updates",
+            "publisher": "BusConnects / NTA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2025/0311/1500300-busconnects-construction/",
+            "title": "First BusConnects corridor construction begins",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.346, "lon": -6.40, "zoom": 12, "pitch": 30 },
+        "focusWaypointId": "wp-liffey-valley"
+      },
+      {
+        "id": "milestone-2025-cost-uplift",
+        "date": "2025-10",
+        "title": "Programme cost envelope reported at €3.5bn+",
+        "summary": "Updated cost reporting in late 2025 placed the BusConnects Core Bus Corridor programme envelope at approximately €3.5bn, well above the ~€2bn figure used in the preliminary business case at programme launch. The Department of Public Expenditure flagged BusConnects under the Public Spending Code as requiring continued business-case scrutiny as costs rose.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/ireland/2025/10/15/busconnects-cost-rises-to-35bn/",
+            "title": "BusConnects cost rises to €3.5bn",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.gov.ie/en/publication/public-spending-code/",
+            "title": "Public Spending Code",
+            "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.34, "lon": -6.27, "zoom": 11 }
+      },
+      {
+        "id": "milestone-2026-multiple-corridors-construction",
+        "date": "2026-04",
+        "title": "Construction underway on multiple corridors; remaining corridors in planning",
+        "summary": "By spring 2026 construction was underway on the Liffey Valley, Ballymun/Bombardier and Lucan corridors with enabling works having started on Templeogue/Rathfarnham. The Bray, UCD/Ballsbridge and Greenhills corridors remained in the statutory consent stage. Full programme completion is currently anticipated into the early-to-mid 2030s.",
+        "kind": "construction",
+        "actors": [{ "kind": "body", "id": "nta" }],
+        "sources": [
+          {
+            "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/",
+            "title": "Core Bus Corridor Infrastructure Works — programme status",
+            "publisher": "BusConnects / NTA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.34, "lon": -6.27, "zoom": 11 }
+      }
+    ],
+    "alignments": [
+      {
+        "id": "alignment-cbc-12-corridors",
+        "label": "12 Core Bus Corridors (current programme)",
+        "variant": "current",
+        "totalLengthKm": 225,
+        "waypoints": [
+          {
+            "id": "wp-city-centre",
+            "name": "Dublin City Centre (College Green / O'Connell Street)",
+            "kind": "terminus",
+            "lat": 53.347,
+            "lon": -6.26,
+            "served": true,
+            "note": "Common inner-city terminus for the radial corridors."
+          },
+          {
+            "id": "wp-clongriffin",
+            "name": "Clongriffin",
+            "kind": "terminus",
+            "lat": 53.405,
+            "lon": -6.165,
+            "served": true,
+            "note": "Northeast suburban terminus of the Clongriffin to City Centre corridor."
+          },
+          {
+            "id": "wp-swords",
+            "name": "Swords",
+            "kind": "terminus",
+            "lat": 53.4597,
+            "lon": -6.2181,
+            "served": true,
+            "note": "Northern terminus of the Swords to City Centre corridor; runs via Drumcondra and Whitehall."
+          },
+          {
+            "id": "wp-ballymun",
+            "name": "Ballymun / Bombardier",
+            "kind": "terminus",
+            "lat": 53.397,
+            "lon": -6.265,
+            "served": true,
+            "note": "Northside terminus; corridor approved by ABP in late 2023."
+          },
+          {
+            "id": "wp-finglas",
+            "name": "Finglas / Phibsboro",
+            "kind": "terminus",
+            "lat": 53.39,
+            "lon": -6.30,
+            "served": true,
+            "note": "Northwest corridor terminating at Phibsboro on approach to the city."
+          },
+          {
+            "id": "wp-blanchardstown",
+            "name": "Blanchardstown",
+            "kind": "terminus",
+            "lat": 53.387,
+            "lon": -6.377,
+            "served": true,
+            "note": "Northwest suburban terminus."
+          },
+          {
+            "id": "wp-lucan",
+            "name": "Lucan",
+            "kind": "terminus",
+            "lat": 53.358,
+            "lon": -6.45,
+            "served": true,
+            "note": "West suburban terminus; ABP consent granted July 2024."
+          },
+          {
+            "id": "wp-liffey-valley",
+            "name": "Liffey Valley",
+            "kind": "terminus",
+            "lat": 53.346,
+            "lon": -6.40,
+            "served": true,
+            "note": "West corridor; first BusConnects CBC to receive ABP consent (August 2023) and first to enter construction."
+          },
+          {
+            "id": "wp-greenhills",
+            "name": "Greenhills",
+            "kind": "terminus",
+            "lat": 53.305,
+            "lon": -6.34,
+            "served": true,
+            "note": "Southwest suburban terminus."
+          },
+          {
+            "id": "wp-tallaght-terenure",
+            "name": "Tallaght / Terenure",
+            "kind": "terminus",
+            "lat": 53.288,
+            "lon": -6.373,
+            "served": true,
+            "note": "Tallaght to Terenure corridor — distinctive non-radial element of the network linking two suburban centres."
+          },
+          {
+            "id": "wp-templeogue-rathfarnham",
+            "name": "Templeogue / Rathfarnham (Kimmage corridor)",
+            "kind": "waypoint",
+            "lat": 53.305,
+            "lon": -6.30,
+            "served": true,
+            "note": "Heavily contested southside corridor over tree-felling and front-garden CPO; ABP consent granted March 2024."
+          },
+          {
+            "id": "wp-kimmage",
+            "name": "Kimmage",
+            "kind": "terminus",
+            "lat": 53.32,
+            "lon": -6.30,
+            "served": true,
+            "note": "South-central terminus of the Kimmage to City Centre corridor."
+          },
+          {
+            "id": "wp-bray",
+            "name": "Bray",
+            "kind": "terminus",
+            "lat": 53.20,
+            "lon": -6.10,
+            "served": true,
+            "note": "Southeast suburban terminus; corridor extends along the N11."
+          },
+          {
+            "id": "wp-ucd-ballsbridge",
+            "name": "UCD / Ballsbridge",
+            "kind": "terminus",
+            "lat": 53.308,
+            "lon": -6.226,
+            "served": true,
+            "note": "Southeast corridor serving UCD Belfield campus via Ballsbridge."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/",
+            "title": "Core Bus Corridor Infrastructure Works — 12 corridors overview",
+            "publisher": "BusConnects / National Transport Authority",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.nationaltransport.ie/projects-and-initiatives/busconnects/",
+            "title": "BusConnects — projects and initiatives",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "impacts": [
+      {
+        "id": "impact-transport-modal-shift",
+        "category": "transport-modal",
+        "severity": "major",
+        "title": "Programme-level modal shift to bus and active travel",
+        "description": "The 12-corridor build-out is designed to deliver continuous bus-priority and segregated cycle infrastructure on each of Dublin's main radial routes. The NTA's published business case projects significant modal shift from private car to bus and cycle, with corresponding reductions in journey times, emissions and road congestion. Modal shift is the core positive impact justifying the programme cost envelope.",
+        "assessmentPublished": true,
+        "sources": [
+          {
+            "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/",
+            "title": "Core Bus Corridor Infrastructure Works — modal shift case",
+            "publisher": "BusConnects / NTA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.nationaltransport.ie/projects-and-initiatives/busconnects/",
+            "title": "BusConnects programme benefits",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-community-cpo",
+        "category": "community",
+        "severity": "major",
+        "title": "Compulsory purchase of residential front gardens, walls and gates",
+        "description": "Most Core Bus Corridors require a strip of 'land take' along stretches of road, typically taken from residential front gardens through Compulsory Purchase Order. Affected residents lose front walls, gates, hedges, mature shrubs and in many cases driveway depth. The CPO process has been the single most-contested element of the programme across multiple corridors — see Templeogue/Rathfarnham, Liffey Valley, Lucan and Drumcondra/Whitehall objections.",
+        "assessmentPublished": true,
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/ireland/dublin/2023/05/15/busconnects-cpo-front-garden-objections/",
+            "title": "BusConnects CPO process and front-garden objections",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.pleanala.ie/",
+            "title": "An Bord Pleanála — CBC oral hearing transcripts",
+            "publisher": "An Bord Pleanála",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-displacement-small-business",
+        "category": "displacement",
+        "severity": "moderate",
+        "title": "Impact on small-business frontages and parking provision",
+        "description": "Several corridors take strips from small-business frontages and remove on-street parking on shopping streets (notably Rathfarnham village, Drumcondra Road, Terenure Cross and stretches of the N11 in Bray). Business associations along the affected stretches lodged ABP submissions warning of reduced footfall and access during construction and trading-loss risk on completion.",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/ireland/dublin/2024/02/20/busconnects-small-business-objections/",
+            "title": "Small-business objections to BusConnects corridor designs",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-heritage-trees-walls",
+        "category": "heritage",
+        "severity": "moderate",
+        "title": "Loss of historic boundary walls, gate piers and streetscape character",
+        "description": "Several corridors pass through 19th- and early-20th-century suburban streetscapes where the historic boundary walls, cast-iron railings and gate piers form a recognised element of the conservation character (notably in Rathmines, Drumcondra, Rathgar and along the N11 approach). ABP attached conditions to several consents requiring recording and reinstatement where feasible.",
+        "sources": [
+          {
+            "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/",
+            "title": "Core Bus Corridor — heritage and conservation conditions",
+            "publisher": "BusConnects / NTA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-biodiversity-tree-canopy",
+        "category": "biodiversity",
+        "severity": "major",
+        "title": "Loss of mature urban tree canopy",
+        "description": "The programme requires felling of an estimated several thousand mature street trees across the 12 corridors. Mature urban trees are functionally irreplaceable on a 30–50 year horizon and provide ecosystem services (cooling, stormwater attenuation, biodiversity, air quality) that the replacement-planting ratios committed by NTA cannot fully match in the medium term. Templeogue/Rathfarnham is the most-cited corridor for this impact.",
+        "mitigation": "NTA committed to replacement-planting ratios of at least 1:1 (typically higher), tree-protection plans during construction, and species selection geared to long-lived canopy trees where space allows. Resident groups dispute the adequacy of this mitigation.",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/ireland/dublin/2024/03/14/busconnects-rathfarnham-corridor-approved-amid-tree-felling-controversy/",
+            "title": "BusConnects Rathfarnham corridor approved amid tree-felling controversy",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2024/0314/1450200-busconnects-trees/",
+            "title": "BusConnects tree-felling controversy",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-eia-directive",
+        "source": "eu-directive",
+        "instrument": "EIA Directive 2011/92/EU (as amended by 2014/52/EU)",
+        "obligation": "Each Core Bus Corridor, as a major urban transport project, is subject to Environmental Impact Assessment under the EIA Directive. An Environmental Impact Assessment Report (EIAR) must be prepared and considered by An Bord Pleanála before consent can be granted. The assessment must cover biodiversity, air, noise, water, soil, climate, landscape, material assets and cultural heritage, plus cumulative effects across the 12-corridor programme.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32011L0092",
+        "consequenceIfBreached": "Consent decisions can be quashed by judicial review; the High Court has previously remitted Irish transport consents to ABP for re-determination where the EIA was found deficient. CJEU infringement proceedings against Ireland remain a residual risk.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32011L0092",
+            "title": "Directive 2011/92/EU on the assessment of the effects of certain public and private projects on the environment",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-public-spending-code",
+        "source": "irish-statute",
+        "instrument": "Public Spending Code / Infrastructure Guidelines for the Public Service",
+        "obligation": "Capital projects above the major-project threshold must complete the full Public Spending Code lifecycle: Strategic Assessment Report, Preliminary Business Case, Final Business Case, and post-implementation review. BusConnects, as a multi-billion-euro programme, is required to maintain a live business case, justify cost changes, and receive Government / Cabinet approval at each Decision Gate.",
+        "url": "https://www.gov.ie/en/publication/public-spending-code/",
+        "consequenceIfBreached": "Department of Public Expenditure can withhold sanction for further project drawdown; C&AG can flag in annual reports; Public Accounts Committee scrutiny.",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/public-spending-code/",
+            "title": "Public Spending Code / Infrastructure Guidelines",
+            "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-sid-consent",
+        "source": "irish-statute",
+        "instrument": "Planning and Development Act 2000 (Strategic Infrastructure) Act 2006 and Roads Act 1993 s.51",
+        "obligation": "Core Bus Corridors are determined by An Bord Pleanála (now An Coimisiún Pleanála) under the Strategic Infrastructure Development pathway. ABP holds an oral hearing in most cases, considers the EIAR and submissions, and grants or refuses consent. The consent typically incorporates the CPO and any Protected Structure / Architectural Conservation Area derogations required.",
+        "url": "https://www.irishstatutebook.ie/eli/2006/act/27/enacted/en/html",
+        "consequenceIfBreached": "Decisions can be challenged by judicial review in the High Court; consents quashed for procedural defects must be re-determined.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2006/act/27/enacted/en/html",
+            "title": "Planning and Development (Strategic Infrastructure) Act 2006",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-echr-protocol-1",
+        "source": "international-treaty",
+        "instrument": "European Convention on Human Rights, Article 1 of Protocol 1 (Protection of Property)",
+        "obligation": "Compulsory purchase of private property must (a) be in the public interest, (b) follow procedures provided for by law, and (c) strike a fair balance — including adequate compensation. The CPO elements of each BusConnects corridor are subject to Article 1 P1 scrutiny via the Irish CPO statutes and ECHR Act 2003.",
+        "url": "https://www.echr.coe.int/documents/d/echr/convention_eng",
+        "consequenceIfBreached": "Affected owners can seek judicial review in domestic courts and ultimately petition the European Court of Human Rights; inadequate compensation can result in damages awards against the State.",
+        "sources": [
+          {
+            "url": "https://www.echr.coe.int/documents/d/echr/convention_eng",
+            "title": "European Convention on Human Rights (consolidated text)",
+            "publisher": "Council of Europe",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2003/act/20/enacted/en/html",
+            "title": "European Convention on Human Rights Act 2003",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-templeogue-rathfarnham-trees",
+        "raisedBy": "Save Our Trees Rathfarnham / Templeogue Tidy Towns / KCR Residents",
+        "raisedAt": "2022",
+        "forum": "public-consultation",
+        "summary": "Resident groups along the Templeogue / Rathfarnham corridor objected at every stage of the consent process to the planned felling of mature street trees and to the front-garden CPO. The objections focused on the irreplaceability of mature urban canopy on a 30–50 year horizon, the heritage character of the existing streetscape, and the proportionality of the land-take. ABP attached tree-replacement and protection conditions when granting consent in March 2024; the groups subsequently supported judicial review proceedings.",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/ireland/dublin/2024/03/14/busconnects-rathfarnham-corridor-approved-amid-tree-felling-controversy/",
+            "title": "BusConnects Rathfarnham corridor approved amid tree-felling controversy",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2024/0314/1450200-busconnects-trees/",
+            "title": "BusConnects tree-felling controversy",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-liffey-valley-homeowners",
+        "raisedBy": "Chapelizod / Palmerstown / Ballyfermot residents along the Liffey Valley corridor",
+        "raisedAt": "2022",
+        "forum": "public-consultation",
+        "summary": "Homeowners along the Liffey Valley to City Centre corridor — the first BusConnects CBC to reach ABP — objected primarily to the front-garden CPO and to junction reconfigurations affecting residential access. Submissions also raised concerns about flood-risk and Liffey-corridor biodiversity. ABP granted consent in August 2023 with conditions; affected homeowners supported the subsequent judicial review.",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/ireland/2023/0817/1402244-busconnects/",
+            "title": "An Bord Pleanála approves first BusConnects corridor",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/liffey-valley-to-city-centre/",
+            "title": "Liffey Valley to City Centre — scheme page",
+            "publisher": "BusConnects / NTA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-drumcondra-whitehall-swords",
+        "raisedBy": "Drumcondra and Whitehall residents along the Swords corridor",
+        "raisedAt": "2022",
+        "forum": "public-consultation",
+        "summary": "Residents on the Swords corridor's inner-city sections — particularly through Drumcondra and Whitehall — objected to the proposed widening at Swords Road and Drumcondra Road Lower, citing mature trees, historic walls outside Holy Cross / Clonliffe College and front-garden CPO. Local public representatives raised the issue in the Oireachtas and on Dublin City Council.",
+        "sources": [
+          {
+            "url": "https://www.dublinpeople.com/news/northside/articles/2022/11/15/drumcondra-busconnects-objections/",
+            "title": "Drumcondra residents object to BusConnects Swords corridor",
+            "publisher": "Dublin People",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          },
+          {
+            "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/swords-to-city-centre/",
+            "title": "Swords to City Centre — scheme page",
+            "publisher": "BusConnects / NTA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-lucan-residents",
+        "raisedBy": "Lucan and Ballyfermot residents along the Lucan corridor",
+        "raisedAt": "2023",
+        "forum": "public-consultation",
+        "summary": "Residents along the Lucan corridor objected primarily to front-garden CPO on Ballyfermot Road and Lucan Road, to the removal of mature trees at Chapelizod / Phoenix Park boundary, and to junction reconfiguration affecting estate access. ABP granted consent in July 2024 with conditions including detailed tree-protection and reinstatement plans.",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/ireland/2024/0717/1461237-busconnects-lucan/",
+            "title": "Lucan BusConnects route approved",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/lucan-to-city-centre/",
+            "title": "Lucan to City Centre — scheme page",
+            "publisher": "BusConnects / NTA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-busconnects-cork",
+        "name": "BusConnects Cork",
+        "delayYears": 3,
+        "note": "The NTA's Cork equivalent (12 Sustainable Transport Corridors) lagged the Dublin programme by several years: launched 2020, first preferred routes 2022, statutory applications from 2024. The Cork programme faced parallel objections over front-garden CPO and tree felling but on a smaller scale.",
+        "sources": [
+          {
+            "url": "https://www.busconnects.ie/initiatives/cork/",
+            "title": "BusConnects Cork — Sustainable Transport Corridors",
+            "publisher": "BusConnects / NTA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-busconnects-galway",
+        "name": "BusConnects Galway",
+        "delayYears": 4,
+        "note": "The Galway equivalent (Cross-City Link and feeder routes) has progressed more slowly than Dublin, with consultation iterating into the mid-2020s and statutory consent not yet achieved on most corridors. Used here as a benchmark for the political and consent friction faced by urban bus-priority programmes outside the capital.",
+        "sources": [
+          {
+            "url": "https://www.busconnects.ie/initiatives/galway/",
+            "title": "BusConnects Galway",
+            "publisher": "BusConnects / NTA",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-edinburgh-tram",
+        "name": "Edinburgh Trams Phase 1 (UK)",
+        "delayYears": 5,
+        "costOverrunEuros": 400000000,
+        "note": "An international comparator: the Edinburgh Trams Phase 1 project (opened 2014, plus the 2023 York Place to Newhaven extension) experienced major delays and cost overruns related to utility diversion, CPO disputes and contractor failure. The pattern is broadly comparable to the cost-uplift trajectory now being seen on BusConnects.",
+        "sources": [
+          {
+            "url": "https://www.audit-scotland.gov.uk/uploads/docs/report/2011/nr_110630_edinburgh_trams.pdf",
+            "title": "Edinburgh Trams — interim report",
+            "publisher": "Audit Scotland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "cost": {
+      "centralEuros": 3500000000,
+      "lowEuros": 2000000000,
+      "highEuros": 3500000000,
+      "priceBaseYear": 2025,
+      "sources": [
+        {
+          "url": "https://www.irishtimes.com/ireland/2025/10/15/busconnects-cost-rises-to-35bn/",
+          "title": "BusConnects cost rises to €3.5bn",
+          "publisher": "Irish Times",
+          "retrievedAt": "2026-05-24",
+          "confidence": "medium"
+        },
+        {
+          "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/",
+          "title": "Core Bus Corridor Infrastructure Works — programme envelope",
+          "publisher": "BusConnects / NTA",
+          "retrievedAt": "2026-05-24",
+          "confidence": "high"
+        }
+      ]
+    },
+    "schedule": {
+      "projectedOpeningYear": 2032,
+      "delayRiskYearsLow": 2,
+      "delayRiskYearsHigh": 6,
+      "delayRationale": "Range derived from observed slippage on the leading corridors against the original 2018 programme: roughly 2 years to consent, plus 1–2 years per judicial review where lodged, plus typical construction-phase slippage on linear urban schemes. The first corridors (Liffey Valley, Ballymun) are targeting completion 2026–2027; the remaining corridors are likely to extend the full programme into the early-to-mid 2030s.",
+      "sources": [
+        {
+          "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/",
+          "title": "Core Bus Corridor Infrastructure Works — programme schedule",
+          "publisher": "BusConnects / NTA",
+          "retrievedAt": "2026-05-24",
+          "confidence": "high"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.busconnects.ie/initiatives/core-bus-corridor-infrastructure-works/",
+        "title": "Core Bus Corridor Infrastructure Works — official programme page",
+        "publisher": "BusConnects / National Transport Authority",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.nationaltransport.ie/projects-and-initiatives/busconnects/",
+        "title": "BusConnects — NTA projects and initiatives",
+        "publisher": "National Transport Authority",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.pleanala.ie/",
+        "title": "An Bord Pleanála — Strategic Infrastructure Development cases register",
+        "publisher": "An Bord Pleanála",
+        "retrievedAt": "2026-05-24",
+        "confidence": "medium"
+      }
+    ],
+    "asOf": "2026-05-24",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}

@@ -2,6 +2,9 @@
   "name": "eire",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "20.x"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -10,25 +13,37 @@
     "data:graph": "node scripts/generate-irish-public-sector-json.mjs",
     "data:validate": "node scripts/validate-accountability-data.mjs",
     "data:scores": "node scripts/compute-scores.mjs",
+    "data:summaries": "node scripts/generate-summaries.mjs",
     "data:reconcile": "node scripts/reconcile-entities.mjs",
     "data:fetch:members": "node scripts/fetchers/oireachtas-members.mjs",
     "data:fetch:spending": "node scripts/fetchers/public-expenditure.mjs",
     "data:fetch:divisions": "node scripts/fetchers/oireachtas-divisions.mjs",
-    "data:build:national": "node scripts/build-national-officeholders.mjs"
+    "data:build:national": "node scripts/build-national-officeholders.mjs",
+    "voiceover": "node scripts/generate-voiceover.mjs",
+    "test:ask": "node scripts/test-ask-intents.mjs"
   },
   "dependencies": {
+    "@clerk/nextjs": "^7.4.1",
+    "@deck.gl/layers": "^9.3.2",
+    "@deck.gl/mapbox": "^9.3.2",
+    "@openrouter/ai-sdk-provider": "^2.9.0",
     "@visx/event": "^3.12.0",
     "@visx/group": "^3.12.0",
     "@visx/hierarchy": "^3.12.0",
     "@visx/responsive": "^3.12.0",
     "@visx/shape": "^3.12.0",
     "@visx/zoom": "^3.12.0",
+    "ai": "^6.0.191",
     "d3": "^7.9.0",
+    "deck.gl": "^9.3.2",
     "leaflet": "^1.9.4",
+    "maplibre-gl": "^5.24.0",
     "next": "16.2.2",
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "react-leaflet": "^5.0.0"
+    "react-leaflet": "^5.0.0",
+    "react-map-gl": "^8.1.1",
+    "zod": "^4.4.3"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
@@ -41,6 +56,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.2.2",
     "tailwindcss": "^4",
+    "tsx": "^4.22.3",
     "typescript": "^5"
   }
 }

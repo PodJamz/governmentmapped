@@ -10,6 +10,10 @@ import { SourceCitations } from "@/components/SourceCitations";
 import { EntityPage, FactRow, Section } from "@/components/accountability/entity/EntityPage";
 import { BodyLink, CommitmentCards } from "@/components/accountability/entity/LinkCards";
 import { JsonLd } from "@/components/accountability/entity/JsonLd";
+import { EdgesPanel } from "@/components/accountability/EdgesPanel";
+import { SummaryPanel } from "@/components/accountability/SummaryPanel";
+import { EgoGraph } from "@/components/accountability/EgoGraph";
+import { getEntitySummary } from "@/lib/summaries-data";
 
 type Params = Promise<{ id: string }>;
 
@@ -29,6 +33,7 @@ export default async function MandatePage({ params }: { params: Params }) {
   if (!m) notFound();
 
   const commitments = commitmentsForMandate(m.id);
+  const summary = getEntitySummary("mandate", m.id);
 
   return (
     <EntityPage
@@ -52,6 +57,11 @@ export default async function MandatePage({ params }: { params: Params }) {
       />
 
       <div className="space-y-4">
+        <SummaryPanel summary={summary} />
+        {summary && summary.directImpact.length > 0 && (
+          <EgoGraph center={{ kind: "mandate", id: m.id }} directImpact={summary.directImpact} />
+        )}
+
         <Section label="Duty" framed>
           <p className="leading-relaxed text-[var(--codex-ink)]">{m.description}</p>
           <dl className="mt-3 grid gap-1.5">
@@ -82,6 +92,8 @@ export default async function MandatePage({ params }: { params: Params }) {
             <p className="text-sm text-[var(--codex-ink-muted)]">No sources recorded.</p>
           )}
         </Section>
+
+        <EdgesPanel nodeRef={{ kind: "mandate", id: m.id }} />
       </div>
     </EntityPage>
   );

@@ -19,6 +19,9 @@ import { EntityPage, FactRow, Section } from "@/components/accountability/entity
 import { BodyLink } from "@/components/accountability/entity/LinkCards";
 import { JsonLd } from "@/components/accountability/entity/JsonLd";
 import { StatusLifecycle } from "@/components/accountability/StatusBadge";
+import { SummaryPanel } from "@/components/accountability/SummaryPanel";
+import { EgoGraph } from "@/components/accountability/EgoGraph";
+import { getEntitySummary } from "@/lib/summaries-data";
 
 type Params = Promise<{ id: string }>;
 
@@ -43,6 +46,7 @@ export default async function CommitmentPage({ params }: { params: Params }) {
   const party = getParty(c.partyId);
   const officeholder = getOfficeholder(c.responsibleOfficeholderId);
   const mandate = getMandate(c.mandateId);
+  const summary = getEntitySummary("commitment", c.id);
 
   return (
     <EntityPage
@@ -68,6 +72,11 @@ export default async function CommitmentPage({ params }: { params: Params }) {
       />
 
       <div className="space-y-4">
+        <SummaryPanel summary={summary} />
+        {summary && summary.directImpact.length > 0 && (
+          <EgoGraph center={{ kind: "commitment", id: c.id }} directImpact={summary.directImpact} />
+        )}
+
         <Section label="Status" framed>
           <StatusLifecycle status={c.status} />
           <p className="mt-3 leading-relaxed text-[var(--codex-ink)]">{c.description}</p>

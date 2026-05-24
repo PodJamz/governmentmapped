@@ -1,0 +1,1447 @@
+{
+  "project": {
+    "id": "occupied-territories-bill",
+    "name": "Occupied Territories Bill 2018",
+    "tagline": "Frances Black's 2018 private member's bill to prohibit trade in goods and services from territories illegally occupied under international law; passed Seanad and Dáil Second Stage but blocked at committee under successive FG/FF governments citing EU exclusive competence.",
+    "summary": "The Control of Economic Activity (Occupied Territories) Bill 2018 is a private member's bill introduced by Senator Frances Black (Independent, Industrial and Commercial Panel) that would make it an offence for a person to import or sell goods or services originating in territories declared illegally occupied under international law by a competent international tribunal (referencing ICJ jurisprudence including the 2004 Advisory Opinion on the Wall and the 2024 Advisory Opinion on the Legal Consequences arising from the Policies and Practices of Israel in the Occupied Palestinian Territory). The Bill passed Seanad Second Stage on 11 July 2018 by 25 votes to 20, completed Seanad Report and Final Stages in December 2018, and passed Dáil Second Stage on 23 January 2019 by 78 votes to 45. Progression has been blocked by the Government's refusal to issue a Money Message under Dáil Standing Order 179, with the Attorney General citing exclusive EU competence over the Common Commercial Policy under Article 3(1)(e) TFEU. The Bill was re-introduced in the 33rd Dáil by Sinn Féin in 2020 with the same result. The 2020 and 2025 Programmes for Government contained commitments referencing the Bill; in 2025 the Government published its own variant — the Israeli Settlements (Prohibition of Importation of Goods) Bill 2025 — restricted to goods (not services) originating in territories occupied since 1967. The case study sits under sector \"other\" because OTB is a foreign-policy and trade-regulation instrument rather than a capital project. It documents the legislative trajectory, the Government's EU-competence position, bill proponents' counter-arguments citing Norway/Spain precedents and ICJ obligations, and the commercial context including IDA Ireland's Israeli-headquartered company portfolio.",
+    "status": "stalled",
+    "sector": "other",
+    "leadDepartmentBodyId": "dept-foreign",
+    "leadAgencyBodyId": null,
+    "responsibleOfficeholderIds": ["simon-harris"],
+    "history": [
+      {
+        "id": "milestone-2018-05-bill-introduced",
+        "date": "2018-05-22",
+        "title": "Bill introduced in Seanad by Senator Frances Black",
+        "summary": "Senator Frances Black (Independent, Industrial and Commercial Panel) presented the Control of Economic Activity (Occupied Territories) Bill 2018 in Seanad Éireann on 22 May 2018. The Bill creates offences under the Customs Act 2015 and the Criminal Justice (Money Laundering and Terrorist Financing) Act 2010 for importing or selling goods or services originating in 'occupied territories' as defined by reference to a decision of an international court or tribunal. Co-sponsored by Senators Alice-Mary Higgins, Lynn Ruane, Grace O'Sullivan, Colette Kelleher, David Norris and others.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "frances-black" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/bills/bill/2018/53/",
+            "title": "Control of Economic Activity (Occupied Territories) Bill 2018 (Bill 53 of 2018)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.francesblack.ie/occupied_territories_bill",
+            "title": "Occupied Territories Bill — explainer",
+            "publisher": "Office of Senator Frances Black",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2018-07-seanad-second-stage",
+        "date": "2018-07-11",
+        "title": "Seanad Second Stage division — Bill passes 25–20",
+        "summary": "Seanad Éireann voted on the Government's amendment to defer the Second Reading by 12 months. The amendment was defeated and the Bill passed Second Stage. Government parties (Fine Gael) and Fianna Fáil's Senator Mark Daly voted with the Government; Fianna Fáil's whip lifted in practice with most FF Senators supporting the Bill alongside Sinn Féin, Labour, Independents and Civil Engagement Group. Tánaiste and Minister for Foreign Affairs Simon Coveney spoke in opposition, citing EU exclusive competence over the Common Commercial Policy.",
+        "kind": "vote",
+        "actors": [
+          { "kind": "officeholder", "id": "frances-black" }
+        ],
+        "voteRecord": {
+          "chamber": "seanad",
+          "motion": "Control of Economic Activity (Occupied Territories) Bill 2018 — Second Stage (Government amendment to defer 12 months defeated; Bill read a Second Time)",
+          "stage": "second-stage",
+          "result": "passed",
+          "taCount": 25,
+          "nilCount": 20,
+          "partyBreakdown": [
+            { "partyId": "fianna-fail", "partyLabel": "Fianna Fáil", "ta": 11, "nil": 1 },
+            { "partyId": "fine-gael", "partyLabel": "Fine Gael", "ta": 0, "nil": 14 },
+            { "partyId": "sinn-fein", "partyLabel": "Sinn Féin", "ta": 3, "nil": 0 },
+            { "partyId": "labour", "partyLabel": "Labour", "ta": 4, "nil": 0 },
+            { "partyId": "independent-ireland", "partyLabel": "Independents (incl. Civil Engagement Group)", "ta": 7, "nil": 5 }
+          ],
+          "divisionUrl": "https://www.oireachtas.ie/en/debates/debate/seanad/2018-07-11/12/",
+          "votedAt": "2018-07-11"
+        },
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/seanad/2018-07-11/12/",
+            "title": "Seanad Éireann debate — 11 July 2018 — Control of Economic Activity (Occupied Territories) Bill 2018 — Second Stage",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/news/politics/oireachtas/seanad-passes-bill-banning-trade-with-illegal-israeli-settlements-1.3562797",
+            "title": "Seanad passes Bill banning trade with illegal Israeli settlements",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 17 }
+      },
+      {
+        "id": "milestone-2018-12-seanad-report-final",
+        "date": "2018-12-05",
+        "title": "Seanad Report and Final Stages passed",
+        "summary": "Seanad Éireann passed the Bill at Report and Final Stages on 5 December 2018 without a formal division on Fifth Stage, having taken Government amendments through Committee. The Bill thereby completed all Seanad stages and was sent to the Dáil. Frances Black acknowledged Fianna Fáil cross-party support.",
+        "kind": "vote",
+        "voteRecord": {
+          "chamber": "seanad",
+          "motion": "Control of Economic Activity (Occupied Territories) Bill 2018 — Report and Final Stages",
+          "stage": "fifth-stage",
+          "result": "passed",
+          "taCount": 0,
+          "nilCount": 0,
+          "divisionUrl": "https://www.oireachtas.ie/en/debates/debate/seanad/2018-12-05/",
+          "votedAt": "2018-12-05"
+        },
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/bills/bill/2018/53/",
+            "title": "Control of Economic Activity (Occupied Territories) Bill 2018 — stage history",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/politics/2018/1205/1014945-occupied-territories/",
+            "title": "Seanad passes Bill on illegally occupied territories",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2019-01-dail-second-stage",
+        "date": "2019-01-23",
+        "title": "Dáil Second Stage division — Bill passes 78–45",
+        "summary": "Dáil Éireann passed the Bill at Second Stage on 23 January 2019. The Government (Fine Gael minority + Independents) opposed; Fianna Fáil (under the Confidence and Supply arrangement), Sinn Féin, Labour, Social Democrats, Solidarity-People Before Profit, Green Party and most Independents supported. Tánaiste Simon Coveney spoke against the Bill on EU-competence grounds and warned of likely EU infringement proceedings. Niall Collins (FF) led for Fianna Fáil in favour.",
+        "kind": "vote",
+        "voteRecord": {
+          "chamber": "dail",
+          "motion": "Control of Economic Activity (Occupied Territories) Bill 2018 [Seanad] — Second Stage",
+          "stage": "second-stage",
+          "result": "passed",
+          "taCount": 78,
+          "nilCount": 45,
+          "partyBreakdown": [
+            { "partyId": "fianna-fail", "partyLabel": "Fianna Fáil", "ta": 38, "nil": 0 },
+            { "partyId": "fine-gael", "partyLabel": "Fine Gael", "ta": 0, "nil": 38 },
+            { "partyId": "sinn-fein", "partyLabel": "Sinn Féin", "ta": 19, "nil": 0 },
+            { "partyId": "labour", "partyLabel": "Labour", "ta": 6, "nil": 0 },
+            { "partyId": "social-democrats", "partyLabel": "Social Democrats", "ta": 2, "nil": 0 },
+            { "partyId": "people-before-profit-solidarity", "partyLabel": "Solidarity–People Before Profit", "ta": 5, "nil": 0 },
+            { "partyId": "green-party", "partyLabel": "Green Party", "ta": 2, "nil": 0 },
+            { "partyId": "independent-ireland", "partyLabel": "Independents (Rural / Independents 4 Change / other)", "ta": 6, "nil": 7 }
+          ],
+          "divisionUrl": "https://www.oireachtas.ie/en/debates/debate/dail/2019-01-23/",
+          "votedAt": "2019-01-23"
+        },
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2019-01-23/",
+            "title": "Dáil Éireann debate — 23 January 2019 — Control of Economic Activity (Occupied Territories) Bill 2018 [Seanad] — Second Stage",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/news/politics/oireachtas/d%C3%A1il-passes-bill-banning-trade-with-illegal-israeli-settlements-1.3768880",
+            "title": "Dáil passes Bill banning trade with illegal Israeli settlements",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 17 }
+      },
+      {
+        "id": "milestone-2019-money-message",
+        "date": "2019-07",
+        "title": "Government refuses Money Message, blocking Committee Stage",
+        "summary": "Under Article 17 of the Constitution and Dáil Standing Order 179, a Bill that involves an appropriation of public revenue requires a 'Money Message' from the Government before it can proceed past Second Stage. The Fine Gael minority Government (Taoiseach Leo Varadkar, Tánaiste Simon Coveney) declined to issue the Money Message, on the basis that enforcement of the Bill would create new offences and require resourcing of the Revenue Commissioners and the Director of Public Prosecutions. The Attorney General's stated legal view, summarised in ministerial statements, was that the substance of the Bill (trade in goods) falls within exclusive EU competence over the Common Commercial Policy under Article 3(1)(e) TFEU, and so Ireland would be exposed to EU infringement proceedings if it commenced.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "simon-harris" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2019-07-10/16/",
+            "title": "Dáil debate — Money Message and Occupied Territories Bill (10 July 2019)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/news/politics/government-defends-refusal-to-allow-occupied-territories-bill-progress-1.3955306",
+            "title": "Government defends refusal to allow Occupied Territories Bill progress",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/how-parliament-is-run/houses-of-the-oireachtas/standing-orders/",
+            "title": "Dáil Standing Order 179 — Money Message procedure",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3398, "lon": -6.2575, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2020-33rd-dail-reintroduction",
+        "date": "2020-10",
+        "title": "Bill re-introduced in 33rd Dáil by Sinn Féin",
+        "summary": "Following the February 2020 general election and the formation of the Fianna Fáil / Fine Gael / Green Party Government, the Bill was reintroduced. The Government (now including Fianna Fáil, which had previously voted for the Bill in opposition) again declined to support the Bill on EU-competence grounds. Sinn Féin's John Brady (Wicklow) led the renewed push; Pearse Doherty and Mary Lou McDonald spoke in favour. The new Programme for Government contained a softer commitment to 'work for a sustainable peace in the Middle East' but did not commit to commencing the Bill.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "john-brady" },
+          { "kind": "party", "id": "sinn-fein" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/bills/bill/2018/53/",
+            "title": "Bill stage history — Control of Economic Activity (Occupied Territories) Bill 2018",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.thejournal.ie/occupied-territories-bill-sinn-fein-5212547-Sep2020/",
+            "title": "Sinn Féin to bring forward Occupied Territories Bill",
+            "publisher": "The Journal",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2020-pfg",
+        "date": "2020-06-15",
+        "title": "Programme for Government 2020 — soft Middle East commitment",
+        "summary": "The 2020 Programme for Government 'Our Shared Future' between Fianna Fáil, Fine Gael and the Green Party committed to 'use our position on the UN Security Council to seek to advance international peace, particularly in the Middle East' but stopped short of any commitment to enact the Occupied Territories Bill. Bill proponents criticised the omission given Fianna Fáil's prior support in opposition.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/7e05d-programme-for-government-our-shared-future/",
+            "title": "Programme for Government — Our Shared Future (June 2020)",
+            "publisher": "Department of the Taoiseach",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3398, "lon": -6.2575, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2022-settlements-policy",
+        "date": "2022-05-26",
+        "title": "Dáil motion declaring de facto annexation of Palestinian territory",
+        "summary": "On 26 May 2021 (and reaffirmed via parliamentary statements in 2022) Dáil Éireann unanimously passed a Sinn Féin motion, amended by Government, declaring that Israeli settlement expansion in the Occupied Palestinian Territory amounts to 'de facto annexation' — making Ireland the first EU member state to do so. The motion did not change Government opposition to the OTB but is repeatedly cited by Bill proponents as inconsistent with the refusal to commence the Bill.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2021-05-26/27/",
+            "title": "Dáil debate — Israel-Palestine motion (26 May 2021)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/politics/2021/0526/1224793-dail-vote-annexation/",
+            "title": "Dáil unanimously condemns 'de facto annexation' of Palestinian land",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2023-12-icj-south-africa-case",
+        "date": "2023-12-29",
+        "title": "South Africa institutes ICJ proceedings against Israel under Genocide Convention",
+        "summary": "South Africa filed an Application instituting proceedings against Israel at the International Court of Justice on 29 December 2023, alleging breaches of the Genocide Convention in respect of Israel's military operations in Gaza. Ireland subsequently declared its intention to intervene under Article 63 of the ICJ Statute (announced by Tánaiste Micheál Martin in March 2024 and formally lodged 6 January 2025). The ICJ proceedings substantially altered the international-law backdrop against which the Government's EU-competence position is debated.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.icj-cij.org/case/192",
+            "title": "Application of the Convention on the Prevention and Punishment of the Crime of Genocide in the Gaza Strip (South Africa v. Israel)",
+            "publisher": "International Court of Justice",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/news/c5b27-statement-by-the-tanaiste-on-irelands-intervention-in-south-africa-v-israel-case-at-the-international-court-of-justice/",
+            "title": "Statement by the Tánaiste on Ireland's intervention in South Africa v. Israel case at the ICJ",
+            "publisher": "Department of Foreign Affairs",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 52.0865, "lon": 4.2954, "zoom": 12 }
+      },
+      {
+        "id": "milestone-2024-01-icj-provisional-measures",
+        "date": "2024-01-26",
+        "title": "ICJ Order on provisional measures — plausible risk of genocide",
+        "summary": "On 26 January 2024 the International Court of Justice indicated provisional measures in South Africa v. Israel, finding by a large majority that at least some of the acts and omissions complained of were capable of falling within the provisions of the Genocide Convention and ordering Israel to take all measures within its power to prevent commission of genocidal acts. The Order is cited by Bill proponents as triggering third-state obligations under Article I of the Genocide Convention to prevent and not to assist.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.icj-cij.org/sites/default/files/case-related/192/192-20240126-ord-01-00-en.pdf",
+            "title": "Order on the Request for the Indication of Provisional Measures (26 January 2024) — South Africa v. Israel",
+            "publisher": "International Court of Justice",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 52.0865, "lon": 4.2954, "zoom": 12 }
+      },
+      {
+        "id": "milestone-2024-05-ireland-recognises-palestine",
+        "date": "2024-05-22",
+        "title": "Ireland formally recognises the State of Palestine",
+        "summary": "On 22 May 2024 Taoiseach Simon Harris, Tánaiste Micheál Martin and Minister Eamon Ryan announced Ireland's formal recognition of the State of Palestine, taking effect 28 May 2024, in coordination with Norway and Spain. Israel responded by recalling its Ambassador for consultations and subsequently announcing the closure of its Embassy in Dublin (December 2024). The recognition increases political pressure to commence the OTB.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "simon-harris" },
+          { "kind": "officeholder", "id": "micheal-martin" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/news/4a402-statement-by-the-taoiseach-tanaiste-and-minister-ryan-on-irelands-recognition-of-the-state-of-palestine/",
+            "title": "Statement by the Taoiseach, Tánaiste and Minister Ryan on Ireland's recognition of the State of Palestine",
+            "publisher": "Department of the Taoiseach",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/2024/0522/1450873-ireland-palestine-recognition/",
+            "title": "Ireland to recognise State of Palestine on 28 May",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3398, "lon": -6.2575, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2024-07-icj-advisory-opinion",
+        "date": "2024-07-19",
+        "title": "ICJ Advisory Opinion on Legal Consequences arising from Israel's policies and practices in the Occupied Palestinian Territory",
+        "summary": "The ICJ delivered its Advisory Opinion (UN General Assembly Resolution 77/247) on 19 July 2024, finding that Israel's continued presence in the Occupied Palestinian Territory is unlawful and must end as rapidly as possible (operative paragraph 285(3)). The Court held at paragraph 279 that all States are under an obligation 'not to render aid or assistance in maintaining the situation created by Israel's illegal presence' and (para 280) 'to take steps to prevent trade or investment relations that assist in the maintenance of the illegal situation'. The Opinion is the most heavily cited authority by OTB proponents from 2024 onward; it is directly invoked in the long title of the Government's 2025 variant Bill.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.icj-cij.org/case/186",
+            "title": "Legal Consequences arising from the Policies and Practices of Israel in the Occupied Palestinian Territory, including East Jerusalem — Advisory Opinion of 19 July 2024",
+            "publisher": "International Court of Justice",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.icj-cij.org/sites/default/files/case-related/186/186-20240719-adv-01-00-en.pdf",
+            "title": "Advisory Opinion (full text PDF, 19 July 2024)",
+            "publisher": "International Court of Justice",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 52.0865, "lon": 4.2954, "zoom": 12 }
+      },
+      {
+        "id": "milestone-2024-11-icc-warrants",
+        "date": "2024-11-21",
+        "title": "ICC issues arrest warrants for Netanyahu and Gallant",
+        "summary": "Pre-Trial Chamber I of the International Criminal Court issued arrest warrants on 21 November 2024 for Prime Minister Benjamin Netanyahu and former Defence Minister Yoav Gallant for alleged war crimes and crimes against humanity in Gaza. Tánaiste Micheál Martin confirmed Ireland, as an ICC State Party, would meet its obligations to execute the warrants. Bill proponents argued the warrants reinforce the urgency of commencing the OTB.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.icc-cpi.int/news/situation-state-palestine-icc-pre-trial-chamber-i-rejects-state-israels-challenges",
+            "title": "Situation in the State of Palestine: ICC Pre-Trial Chamber I issues warrants of arrest",
+            "publisher": "International Criminal Court",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/news/26d31-statement-by-the-tanaiste-following-issuance-of-icc-arrest-warrants/",
+            "title": "Statement by the Tánaiste following issuance of ICC arrest warrants",
+            "publisher": "Department of Foreign Affairs",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 52.0865, "lon": 4.2954, "zoom": 12 }
+      },
+      {
+        "id": "milestone-2025-01-pfg",
+        "date": "2025-01-15",
+        "title": "Programme for Government 2025 commits to advance legislation on trade with OPT",
+        "summary": "The 2025 Programme for Government between Fianna Fáil, Fine Gael and Regional Independents committed to 'advance legislation prohibiting the import of goods from Occupied Palestinian Territories, having regard to the ICJ Advisory Opinion of 19 July 2024 and EU legal frameworks'. The commitment is narrower than the OTB: it covers goods only (not services) and only the OPT (not all territories declared illegally occupied by a competent international tribunal). Bill proponents welcomed the commitment in principle but criticised the narrowing.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "simon-harris" },
+          { "kind": "officeholder", "id": "micheal-martin" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/cabinet-handbook-and-programme-for-government/",
+            "title": "Programme for Government 2025 — Securing Ireland's Future",
+            "publisher": "Department of the Taoiseach",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/politics/2025/01/15/programme-for-government-published/",
+            "title": "Programme for Government 2025 — text and analysis",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3398, "lon": -6.2575, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2025-05-tanaiste-bill-announcement",
+        "date": "2025-05-27",
+        "title": "Tánaiste Simon Harris announces Government's own variant Bill",
+        "summary": "Tánaiste and Minister for Foreign Affairs Simon Harris announced that the Government would publish its own legislation — the Israeli Settlements (Prohibition of Importation of Goods) Bill — to give effect to the ICJ Advisory Opinion. The Government Bill is restricted to goods (excluding services) originating in territories occupied since June 1967, and relies on the public-morality exception in Article 36 TFEU rather than challenging exclusive EU competence over the Common Commercial Policy. Senator Frances Black welcomed the move in principle but called for services to be included; opposition parties tabled a Dáil motion calling for the original Black Bill to be commenced.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "simon-harris" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/news/22d2e-tanaiste-announces-israeli-settlements-prohibition-of-importation-of-goods-bill/",
+            "title": "Tánaiste announces Israeli Settlements (Prohibition of Importation of Goods) Bill",
+            "publisher": "Department of Foreign Affairs",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/politics/2025/0527/1517901-occupied-territories-bill/",
+            "title": "Government publishes its own Bill on settlement goods",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3361, "lon": -6.2603, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2025-government-bill-published",
+        "date": "2025-07",
+        "title": "Israeli Settlements (Prohibition of Importation of Goods) Bill 2025 published",
+        "summary": "The Government published the Israeli Settlements (Prohibition of Importation of Goods) Bill 2025 and referred it to the Oireachtas Committee on Foreign Affairs and Trade for pre-legislative scrutiny. Pre-legislative scrutiny attracted submissions from Sadaka, IPSC, Trócaire, Christian Aid Ireland, ICCL, the Irish Human Rights and Equality Commission, the Irish Exporters Association and others; recurring criticisms were the exclusion of services and the narrow geographic scope.",
+        "kind": "announcement",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/committees/33/foreign-affairs-and-trade/",
+            "title": "Oireachtas Joint Committee on Foreign Affairs and Trade — pre-legislative scrutiny",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2024-05-connolly-dual-use-pq",
+        "date": "2024-05-23",
+        "title": "Catherine Connolly PQ surfaces €52m of post-7 October dual-use exports to Israel",
+        "summary": "In a written reply on 23 May 2024 to a parliamentary question by Independent TD Catherine Connolly (Galway West), Minister of State for Trade Promotion Dara Calleary disclosed that the value of dual-use export licences issued by the Department of Enterprise to Israel in the seven months from 7 October 2023 totalled €52 million, dominated by ICT hardware and software (networking, data storage, cybersecurity, encryption-bearing products). The figure was subsequently set in context by the DETE 2023 annual report (32 licences, €70.4m total to Israel) and is cited by bill proponents alongside the ICJ Advisory Opinion as direct factual basis for commencing the OTB and/or restricting export licensing under the Article 36 TFEU public-morality exception.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "catherine-connolly" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-05-23/56/",
+            "title": "Export Controls — Written Answer 23 May 2024 (Dara Calleary to Catherine Connolly)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishexaminer.com/business/economy/arid-41404601.html",
+            "title": "Ireland issued 14 more licences for military exports to Israel since October 7 attacks",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 17 }
+      },
+      {
+        "id": "milestone-2024-08-defence-forces-israel-ban",
+        "date": "2024-08-30",
+        "title": "Tánaiste Micheál Martin halts Defence Forces procurement from Israeli vendors",
+        "summary": "Tánaiste and Minister for Defence Micheál Martin announced on 29–30 August 2024 that no new contracts would be awarded by the Department of Defence to Israeli arms vendors and instructed officials to review existing procurement packages. The decision was framed by the Minister with reference to the ICJ Advisory Opinion of 19 July 2024 (\"it is not appropriate that Ireland should procure military equipment or material from Israel\"). The decision applies to direct Defence Forces procurement and includes a then-pending ~€600,000 drone contract; it does not extend to An Garda Síochána (whose Cellebrite licensing continued) and the Department of Defence subsequently confirmed that Elbit-manufactured sub-components within Airbus-supplied H145M helicopters (Helionix avionics) and Airbus CASA C-295 maritime patrol aircraft (Israeli-manufactured radar) remain part of contracted Irish platforms.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "micheal-martin" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/politics/2024/08/30/ireland-will-cease-purchases-of-israeli-military-equipment-says-tanaiste/",
+            "title": "Ireland will cease purchases of Israeli military equipment, says Tánaiste",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.thejournal.ie/new-helicopters-will-have-israeli-tech-despite-govt-aim-to-avoid-kit-from-the-country-6601446-Jan2025/",
+            "title": "New helicopters will have Israeli tech despite Govt aim to avoid kit from the country",
+            "publisher": "The Journal",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3398, "lon": -6.2575, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2025-03-cellebrite-commissioner",
+        "date": "2025-03-07",
+        "title": "Garda Commissioner Drew Harris defends Cellebrite use; opposition calls for cessation",
+        "summary": "Garda Commissioner Drew Harris stated publicly on 7 March 2025 that An Garda Síochána would be \"very reluctant\" to discontinue use of Israeli-origin digital-forensics tooling supplied by Cellebrite (used among other cases in the 2023 Anna Mooney murder investigation). FOI-derived figures reported by the Irish Times put Garda spend on Cellebrite at approximately €500,000 in 2024; the technology has been in use by the force since at least 2015. Sinn Féin justice spokesman Matt Carthy and Social Democrats justice spokesman Gary Gannon called for replacement with non-Israeli vendors. Minister for Justice Jim O'Callaghan asked the Commissioner to examine alternatives but stated the procurement decision was a matter for An Garda Síochána; the August 2024 Defence Forces cessation does not extend to AGS.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/crime-law/courts/2025/03/07/garda-chief-very-reluctant-to-stop-force-using-israeli-made-cellebrite-tech/",
+            "title": "Garda chief 'very reluctant' to stop force using Israeli-made Cellebrite tech",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishtimes.com/crime-law/2025/03/04/opposition-calls-for-gardai-to-stop-buying-israeli-made-decryption-technology/",
+            "title": "Opposition calls for gardaí to stop buying Israeli-made decryption technology",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2025/0307/1500788-legislation-gardai/",
+            "title": "Minister to introduce new legislation to free up gardaí",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3387, "lon": -6.2729, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2026-current-status",
+        "date": "2026-05",
+        "title": "Current status — original Bill remains stalled at Committee Stage",
+        "summary": "As of May 2026 the original Control of Economic Activity (Occupied Territories) Bill 2018 (Seanad, Bill 53 of 2018) remains formally on the Dáil Order Paper at Committee Stage but cannot proceed without a Money Message. The Government's variant Bill (Israeli Settlements (Prohibition of Importation of Goods) Bill 2025) is progressing through the Houses on its own track. Senator Frances Black continues to call for the original Bill to be commenced in parallel.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/bills/bill/2018/53/",
+            "title": "Control of Economic Activity (Occupied Territories) Bill 2018 — current stage",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
+      }
+    ],
+    "alignments": [
+      {
+        "id": "alignment-current",
+        "label": "Legislative trajectory + commercial network",
+        "variant": "current",
+        "waypoints": [
+          { "id": "leinster-house-dail", "name": "Dáil Éireann chamber, Leinster House", "kind": "waypoint", "lat": 53.3401, "lon": -6.2538, "served": true, "note": "Bill referred to Dáil 2019; Second Stage passed 78–45; stalled at Committee Stage." },
+          { "id": "leinster-house-seanad", "name": "Seanad Éireann chamber, Leinster House", "kind": "waypoint", "lat": 53.3401, "lon": -6.2538, "served": true, "note": "Bill introduced by Senator Frances Black 2018; Second Stage passed 25–20; completed all Seanad stages." },
+          { "id": "government-buildings", "name": "Government Buildings, Merrion Street", "kind": "waypoint", "lat": 53.3398, "lon": -6.2575, "served": true, "note": "Site of Cabinet decisions to refuse Money Message; Tánaiste's office." },
+          { "id": "attorney-general-office", "name": "Attorney General's Office, Government Buildings", "kind": "waypoint", "lat": 53.3400, "lon": -6.2536, "served": true, "note": "Source of legal advice cited by successive Governments on EU exclusive competence under Art 3(1)(e) TFEU." },
+          { "id": "dfa-iveagh-house", "name": "Department of Foreign Affairs, Iveagh House", "kind": "waypoint", "lat": 53.3361, "lon": -6.2603, "served": true, "note": "Lead department; Tánaiste / Minister for Foreign Affairs is the politically responsible officeholder." },
+          { "id": "icj-the-hague", "name": "International Court of Justice, Peace Palace", "kind": "waypoint", "lat": 52.0865, "lon": 4.2954, "served": true, "note": "Out of country — included for the 2004 Advisory Opinion on the Wall, the 2024 Advisory Opinion on OPT, and the South Africa v. Israel case (provisional measures Jan 2024). The 2024 Advisory Opinion is the principal post-2024 legal authority cited by Bill proponents." },
+          { "id": "israeli-embassy-dublin", "name": "Embassy of Israel in Ireland (closed Dec 2024)", "kind": "waypoint", "lat": 53.3296, "lon": -6.2333, "served": true, "note": "Located at 122 Pembroke Road, Ballsbridge. Closed in December 2024 following Ireland's recognition of Palestine and intervention in the ICJ Genocide Convention case." },
+          { "id": "icc-the-hague", "name": "International Criminal Court, The Hague", "kind": "waypoint", "lat": 52.0843, "lon": 4.3473, "served": true, "note": "Out of country — included for the November 2024 arrest warrants issued for Netanyahu and Gallant." }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/bills/bill/2018/53/",
+            "title": "Bill 53 of 2018 — Control of Economic Activity (Occupied Territories) Bill 2018",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "impacts": [
+      {
+        "id": "impact-community-mobilisation",
+        "category": "community",
+        "severity": "major",
+        "title": "Documented citizen mobilisation and advocacy campaigns",
+        "description": "The OTB has been the subject of one of the most sustained civil-society advocacy campaigns in Ireland since 2018, with named organisations including Sadaka (Ireland-Palestine Alliance), Ireland-Palestine Solidarity Campaign (IPSC), Christian Aid Ireland, Trócaire, Amnesty International Ireland, the Irish Council for Civil Liberties (ICCL), Irish Anti-War Movement, Mothers Against Genocide, and trade unions including Mandate, Fórsa and SIPTU. Large public marches in Dublin (notably from May 2021 and recurring through 2024–2025) drew tens of thousands; the National March for Palestine on 18 May 2024 was estimated by Gardaí at the higher end of recent demonstrations. Mobilisation intensified after the October 2023 escalation in Gaza and the ICJ provisional measures order of January 2024.",
+        "sources": [
+          {
+            "url": "https://www.sadaka.ie/occupied-territories-bill/",
+            "title": "Occupied Territories Bill — campaign page",
+            "publisher": "Sadaka — the Ireland Palestine Alliance",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.ipsc.ie/",
+            "title": "Ireland-Palestine Solidarity Campaign",
+            "publisher": "IPSC",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/2024/0518/1450124-palestine-march-dublin/",
+            "title": "Thousands attend pro-Palestinian march in Dublin",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-foreign-policy-standing",
+        "category": "other",
+        "severity": "major",
+        "title": "Foreign-policy posture and bilateral relations",
+        "description": "The OTB sits inside a broader cluster of Irish positions on the Occupied Palestinian Territory — including the 2021 Dáil 'de facto annexation' motion, the May 2024 formal recognition of the State of Palestine, the March 2024 announcement and January 2025 lodging of Ireland's intervention in South Africa v. Israel under Article 63 of the ICJ Statute, and supportive statements at UN General Assembly and EU Foreign Affairs Council. Israel recalled its Ambassador to Ireland in May 2024 following the recognition decision and announced the closure of its Embassy in Dublin in December 2024, citing the cumulative Irish position. Bill proponents argue commencement of the OTB would align Ireland's commercial policy with its declared foreign-policy positions; the Government argues bilateral and EU forum work is more effective.",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/news/4a402-statement-by-the-taoiseach-tanaiste-and-minister-ryan-on-irelands-recognition-of-the-state-of-palestine/",
+            "title": "Statement on Ireland's recognition of the State of Palestine (22 May 2024)",
+            "publisher": "Department of the Taoiseach",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.il/en/departments/news/spoke-statement151224",
+            "title": "Statement on the closure of Israel's Embassy in Dublin",
+            "publisher": "Government of Israel — Ministry of Foreign Affairs",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-fiscal-commercial",
+        "category": "fiscal",
+        "severity": "moderate",
+        "title": "Potential exposure to bilateral commercial relationships",
+        "description": "Two-way merchandise trade between Ireland and Israel is published by the CSO; services trade (particularly digital services routed through Ireland by Israeli-headquartered technology companies) is materially larger but not separately disaggregated in the standard CSO tables. IDA Ireland maintains a portfolio of Israeli-headquartered foreign direct investment in Ireland including Check Point Software, Wix, Plarium and others; Intel Ireland (Leixlip) is Intel's largest non-US manufacturing site while Intel also maintains R&D operations in Israel. The fiscal impact of the original OTB is contested: the Government has cited general counterfactual difficulty without publishing a full Regulatory Impact Analysis on the Bill itself; bill proponents cite the small share of bilateral trade in settlement-origin goods specifically.",
+        "assessmentPublished": false,
+        "sources": [
+          {
+            "url": "https://www.cso.ie/en/statistics/externaltrade/",
+            "title": "CSO External Trade statistics",
+            "publisher": "Central Statistics Office",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.idaireland.com/explore-your-sector",
+            "title": "IDA Ireland — sectors and client portfolio",
+            "publisher": "IDA Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-legal-enforcement",
+        "category": "other",
+        "severity": "moderate",
+        "title": "Legal and enforcement complexity",
+        "description": "Both the original Black Bill and the 2025 Government variant create new criminal offences (the Black Bill by amending the Customs Act 2015 and the Criminal Justice (Money Laundering and Terrorist Financing) Act 2010; the Government Bill by stand-alone provisions). Enforcement would fall on the Revenue Commissioners and the Director of Public Prosecutions. The Revenue Commissioners would be required to operate a country-of-origin determination including identification of settlement-origin goods at the point of customs entry; existing EU-level guidance (Interpretative Notice 2019/C 375/04 on indication of origin of goods from territories occupied by Israel) provides a partial framework. The Black Bill's coverage of services raises additional enforcement questions not present in the Government variant.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52019XC1112%2801%29",
+            "title": "Interpretative Notice 2019/C 375/04 — Indication of origin of goods from territories occupied by Israel",
+            "publisher": "Official Journal of the European Union",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.francesblack.ie/occupied_territories_bill",
+            "title": "Occupied Territories Bill — explainer",
+            "publisher": "Office of Senator Frances Black",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-icj-advisory-2024",
+        "source": "case-law",
+        "instrument": "ICJ Advisory Opinion 19 July 2024 — Legal Consequences of Israel's policies and practices in the OPT",
+        "obligation": "All States are under an obligation not to recognise as legal the situation arising from Israel's unlawful presence in the OPT, and not to render aid or assistance in maintaining the situation (para 279). The Court further called on all States to take steps to prevent trade or investment relations that assist in the maintenance of the illegal situation (para 280). The Opinion is the principal post-2024 authority cited by bill proponents.",
+        "url": "https://www.icj-cij.org/case/186",
+        "consequenceIfBreached": "Advisory opinions are non-binding in form but authoritative as statements of international law; sustained non-compliance exposes States to reputational and forum consequences including treatment in UN General Assembly resolutions.",
+        "sources": [
+          {
+            "url": "https://www.icj-cij.org/sites/default/files/case-related/186/186-20240719-adv-01-00-en.pdf",
+            "title": "Advisory Opinion (full text, 19 July 2024)",
+            "publisher": "International Court of Justice",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-fourth-geneva",
+        "source": "international-treaty",
+        "instrument": "Fourth Geneva Convention 1949, Article 49(6)",
+        "obligation": "The Occupying Power shall not deport or transfer parts of its own civilian population into the territory it occupies. This provision underpins the international-law characterisation of Israeli settlements in the OPT as unlawful, on which the OTB's definitional architecture relies.",
+        "url": "https://ihl-databases.icrc.org/en/ihl-treaties/gciv-1949/article-49",
+        "consequenceIfBreached": "State responsibility under customary international law; potential individual criminal responsibility under Article 8(2)(b)(viii) of the Rome Statute of the International Criminal Court.",
+        "sources": [
+          {
+            "url": "https://ihl-databases.icrc.org/en/ihl-treaties/gciv-1949",
+            "title": "Geneva Convention (IV) relative to the Protection of Civilian Persons in Time of War",
+            "publisher": "International Committee of the Red Cross",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-hague-1907",
+        "source": "international-treaty",
+        "instrument": "Hague Regulations 1907, Articles 42–56 (laws of belligerent occupation)",
+        "obligation": "The laws of belligerent occupation, codified in the Hague Regulations 1907 and now accepted as reflecting customary international law, govern the powers and duties of an occupying power. They form the substantive backdrop to characterisation of any territory as 'occupied' for the purposes of the OTB's definitional clause.",
+        "url": "https://ihl-databases.icrc.org/en/ihl-treaties/hague-conv-iv-1907",
+        "consequenceIfBreached": "State responsibility; potential individual criminal responsibility under the laws of armed conflict.",
+        "sources": [
+          {
+            "url": "https://ihl-databases.icrc.org/en/ihl-treaties/hague-conv-iv-1907",
+            "title": "Convention (IV) respecting the Laws and Customs of War on Land",
+            "publisher": "International Committee of the Red Cross",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-eu-ccp",
+        "source": "eu-regulation",
+        "instrument": "Treaty on the Functioning of the European Union, Article 3(1)(e) — exclusive EU competence over the Common Commercial Policy",
+        "obligation": "The European Union has exclusive competence in the area of the Common Commercial Policy, including measures regulating trade in goods with third countries. Under Article 2(1) TFEU, only the Union may legislate and adopt legally binding acts in areas of exclusive competence; Member States may do so only if empowered by the Union or for the implementation of Union acts. This is the principal legal basis on which successive Irish Governments have refused to commence the OTB.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12012E/TXT",
+        "consequenceIfBreached": "Infringement proceedings against Ireland under Articles 258–260 TFEU, potentially leading to lump-sum and periodic penalty payments. Bill proponents counter that Article 36 TFEU (justified restrictions on grounds of public morality, public policy or public security) and WTO GATT Article XX/XXI exceptions provide a lawful basis for national measures; this analysis is contested.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12012E/TXT",
+            "title": "Consolidated version of the Treaty on the Functioning of the European Union",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.francesblack.ie/occupied_territories_bill",
+            "title": "Occupied Territories Bill — EU law analysis (proponents' position)",
+            "publisher": "Office of Senator Frances Black",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "obligation-genocide-convention",
+        "source": "international-treaty",
+        "instrument": "Convention on the Prevention and Punishment of the Crime of Genocide 1948, Article I",
+        "obligation": "The Contracting Parties confirm that genocide, whether committed in time of peace or in time of war, is a crime under international law which they undertake to prevent and to punish. Following the ICJ provisional-measures order of 26 January 2024 finding plausible risk of genocide in Gaza, bill proponents argue Article I obligations on third States include not assisting commercially in the situation under review.",
+        "url": "https://www.un.org/en/genocideprevention/genocide-convention.shtml",
+        "consequenceIfBreached": "State responsibility under customary international law (ICJ judgment in Bosnia v. Serbia, 2007).",
+        "sources": [
+          {
+            "url": "https://www.un.org/en/genocideprevention/documents/atrocity-crimes/Doc.1_Convention%20on%20the%20Prevention%20and%20Punishment%20of%20the%20Crime%20of%20Genocide.pdf",
+            "title": "Convention on the Prevention and Punishment of the Crime of Genocide",
+            "publisher": "United Nations",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-icc-rome-statute",
+        "source": "international-treaty",
+        "instrument": "Rome Statute of the International Criminal Court, Article 86 (general obligation to cooperate)",
+        "obligation": "States Parties shall, in accordance with the provisions of the Statute, cooperate fully with the Court in its investigation and prosecution of crimes within the jurisdiction of the Court. Following the November 2024 arrest warrants against Netanyahu and Gallant, Ireland (as a State Party) is under a Part 9 cooperation obligation including the obligation to arrest and surrender persons subject to ICC warrants found on its territory.",
+        "url": "https://www.icc-cpi.int/sites/default/files/RS-Eng.pdf",
+        "consequenceIfBreached": "Referral by the Court to the Assembly of States Parties or the UN Security Council under Article 87(7).",
+        "sources": [
+          {
+            "url": "https://www.icc-cpi.int/sites/default/files/RS-Eng.pdf",
+            "title": "Rome Statute of the International Criminal Court",
+            "publisher": "International Criminal Court",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-frances-black-bill-author",
+        "raisedBy": "Senator Frances Black (Independent — Industrial and Commercial Panel)",
+        "raisedByRef": { "kind": "officeholder", "id": "frances-black" },
+        "raisedAt": "2018-07-11",
+        "forum": "oireachtas-statement",
+        "summary": "The Bill's author has consistently argued the OTB is a narrow, targeted measure that gives effect to Ireland's existing obligations under international humanitarian law, that it does not boycott any State, and that the EU exclusive-competence argument is overstated given the availability of the Article 36 TFEU public-morality exception and the Norwegian precedent of differentiation between Israel proper and settlements. Re-stated in successive Seanad and Dáil interventions through 2025.",
+        "sources": [
+          {
+            "url": "https://www.francesblack.ie/occupied_territories_bill",
+            "title": "Occupied Territories Bill — explainer and FAQ",
+            "publisher": "Office of Senator Frances Black",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/seanad/2018-07-11/12/",
+            "title": "Seanad Second Stage debate — Frances Black opening statement",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-sinn-fein",
+        "raisedBy": "Sinn Féin (Mary Lou McDonald TD, Pearse Doherty TD, John Brady TD)",
+        "raisedByRef": { "kind": "party", "id": "sinn-fein" },
+        "raisedAt": "2020-10",
+        "forum": "oireachtas-statement",
+        "summary": "Sinn Féin re-introduced the Bill in the 33rd Dáil after the 2020 change of Government and has repeatedly called for the original Black Bill to be commenced in parallel to any Government variant. Speakers have drawn parallels between Irish historical experience of colonisation and contemporary occupation — a framing attributed to named Sinn Féin TDs in Dáil debate, included here as their position rather than as platform editorial.",
+        "sources": [
+          {
+            "url": "https://www.thejournal.ie/occupied-territories-bill-sinn-fein-5212547-Sep2020/",
+            "title": "Sinn Féin to bring forward Occupied Territories Bill",
+            "publisher": "The Journal",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.sinnfein.ie/contents/68112",
+            "title": "Sinn Féin statement on Occupied Territories Bill",
+            "publisher": "Sinn Féin",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-sadaka",
+        "raisedBy": "Sadaka — the Ireland Palestine Alliance",
+        "raisedAt": "2018-05",
+        "forum": "public-statement",
+        "summary": "Sadaka has run the principal civil-society campaign in support of the OTB since its introduction in 2018, publishing briefings, legal analyses (commissioned from Prof. James Crawford SC and others), and parliamentary submissions. Sadaka's core argument is that the Bill is a proportionate, targeted measure required by Ireland's third-state obligations following ICJ rulings.",
+        "sources": [
+          {
+            "url": "https://www.sadaka.ie/occupied-territories-bill/",
+            "title": "Occupied Territories Bill — Sadaka campaign briefings",
+            "publisher": "Sadaka — the Ireland Palestine Alliance",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-ipsc",
+        "raisedBy": "Ireland-Palestine Solidarity Campaign (IPSC)",
+        "raisedAt": "2018-07",
+        "forum": "public-statement",
+        "summary": "IPSC has campaigned for the Bill since its introduction, organising marches and lobbying TDs and Senators. IPSC's stated position is that commencement of the Bill is the minimum action required to align Ireland's trade policy with its declared foreign-policy position on settlements.",
+        "sources": [
+          {
+            "url": "https://www.ipsc.ie/campaigns/occupied-territories-bill",
+            "title": "Occupied Territories Bill — IPSC campaign",
+            "publisher": "Ireland-Palestine Solidarity Campaign",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-christian-aid-trocaire",
+        "raisedBy": "Christian Aid Ireland and Trócaire (joint statements)",
+        "raisedAt": "2019-01",
+        "forum": "public-statement",
+        "summary": "Christian Aid Ireland and Trócaire have issued joint and separate statements supporting the OTB, drawing on their on-the-ground programme experience in the OPT. Both organisations cite EU Council Conclusions and UN Security Council Resolution 2334 (2016) as authoritative on the unlawful character of settlements.",
+        "sources": [
+          {
+            "url": "https://www.christianaid.ie/news-and-views/ireland-must-pass-occupied-territories-bill",
+            "title": "Ireland must pass the Occupied Territories Bill",
+            "publisher": "Christian Aid Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.trocaire.org/news/occupied-territories-bill/",
+            "title": "Trócaire calls for passage of the Occupied Territories Bill",
+            "publisher": "Trócaire",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-iccl",
+        "raisedBy": "Irish Council for Civil Liberties (ICCL)",
+        "raisedAt": "2018",
+        "forum": "public-statement",
+        "summary": "The ICCL published legal analysis arguing that the Bill is compatible with EU law via the public-morality exception in Article 36 TFEU, and that Ireland's obligations under international humanitarian law provide a clear basis for the measure. The ICCL also intervened in pre-legislative scrutiny on the 2025 Government variant.",
+        "sources": [
+          {
+            "url": "https://www.iccl.ie/news/occupied-territories-bill-legal-briefing/",
+            "title": "Occupied Territories Bill — ICCL legal briefing",
+            "publisher": "Irish Council for Civil Liberties",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-opposition-leaders",
+        "raisedBy": "Labour (Ivana Bacik TD), Social Democrats (Holly Cairns TD), People Before Profit (Richard Boyd Barrett TD)",
+        "raisedAt": "2023",
+        "forum": "oireachtas-statement",
+        "summary": "Opposition party leaders have repeatedly called for the original Bill to be commenced. Ivana Bacik (Labour) and Holly Cairns (Social Democrats) tabled Dáil questions to successive Tánaistí on the Money Message; Richard Boyd Barrett (PBP) tabled Private Members' motions calling for commencement. All cite the ICJ Advisory Opinion of July 2024 as removing any residual legal-policy basis for refusing to commence.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/members/member/Ivana-Bacik.D.2021-07-20/",
+            "title": "Ivana Bacik TD — Oireachtas profile and parliamentary questions",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.socialdemocrats.ie/news/",
+            "title": "Social Democrats — Occupied Territories Bill statements",
+            "publisher": "Social Democrats",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-government-position",
+        "raisedBy": "Government position (Tánaiste statements — Simon Coveney, Micheál Martin, Simon Harris)",
+        "raisedAt": "2018-07",
+        "forum": "oireachtas-statement",
+        "summary": "Included for balance and at the prompting of the case-study methodology: the Government's stated position from 2018 to 2024 was that the substance of the Bill falls within exclusive EU competence over the Common Commercial Policy under Article 3(1)(e) TFEU, that the criminal-enforcement architecture would expose Ireland to EU infringement proceedings, and that Ireland's interests are better served by collective EU action (notably the 2015 Interpretative Notice on indication of origin of settlement goods). From May 2025, Tánaiste Simon Harris has stated that the 2024 ICJ Advisory Opinion provides the legal basis for a narrower measure based on the Article 36 TFEU public-morality exception, leading to the Government's own variant Bill.",
+        "raisedByRef": { "kind": "officeholder", "id": "simon-harris" },
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2019-07-10/16/",
+            "title": "Dáil debate — Tánaiste Simon Coveney on Money Message and Occupied Territories Bill (10 July 2019)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/news/22d2e-tanaiste-announces-israeli-settlements-prohibition-of-importation-of-goods-bill/",
+            "title": "Tánaiste announces Israeli Settlements (Prohibition of Importation of Goods) Bill",
+            "publisher": "Department of Foreign Affairs",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-norway-divestment",
+        "name": "Norway sovereign wealth fund (KLP and Norges Bank) divestment from settlement-linked companies",
+        "note": "Norway's largest pension fund KLP divested from Caterpillar and others over alleged contribution to violations of international humanitarian law in the OPT (2021); Norges Bank Investment Management (the Government Pension Fund Global) has applied its Council on Ethics exclusion framework to settlement-linked companies since 2010 (Elbit Systems, Africa-Israel Investments and others). Cited by OTB proponents as a precedent for State-level differentiation that has not triggered EU infringement (Norway is in EEA not EU, an important distinction).",
+        "sources": [
+          {
+            "url": "https://www.klp.no/en/about-klp/responsible-investments/exclusions-and-observations",
+            "title": "KLP — exclusions and observations list",
+            "publisher": "KLP",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.nbim.no/en/responsible-investment/exclusion-of-companies/",
+            "title": "Norges Bank Investment Management — exclusion of companies",
+            "publisher": "Norges Bank Investment Management",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-spain-arms",
+        "name": "Spain — suspension and refusal of arms exports to Israel",
+        "note": "Spain announced suspension of arms-export licences to Israel from October 2023, formalised through Ministry of Defence and Ministry of Industry decisions in 2024. Cited as a parallel example of an EU Member State acting on the basis of public-morality and ICJ considerations notwithstanding the Common Commercial Policy framework.",
+        "sources": [
+          {
+            "url": "https://www.reuters.com/world/europe/spain-says-it-stopped-selling-weapons-israel-2023-10-2024-05-29/",
+            "title": "Spain confirms suspension of arms sales to Israel",
+            "publisher": "Reuters",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "comparable-south-africa-icj",
+        "name": "South Africa v. Israel — ICJ Genocide Convention case",
+        "note": "South Africa instituted proceedings under the Genocide Convention in December 2023; the ICJ ordered provisional measures in January 2024. Ireland lodged a Declaration of Intervention under Article 63 of the ICJ Statute in January 2025. Comparable as the leading contemporary international-law action that supplies the substantive obligations on third States invoked by OTB proponents.",
+        "sources": [
+          {
+            "url": "https://www.icj-cij.org/case/192",
+            "title": "South Africa v. Israel — ICJ case file",
+            "publisher": "International Court of Justice",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-belgium-wallonia",
+        "name": "Belgium — Wallonia regional measures on settlement goods",
+        "note": "The Walloon Region adopted resolutions and procurement guidance restricting public procurement of goods originating in Israeli settlements from 2020 onward, citing the EU Interpretative Notice 2015/C 375/05 on origin labelling. Cited as an EU sub-national precedent for differentiation between Israel and settlements within the EU legal order.",
+        "sources": [
+          {
+            "url": "https://www.parlement-wallonie.be/",
+            "title": "Parlement de Wallonie — resolutions on settlement goods",
+            "publisher": "Parlement de Wallonie",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      },
+      {
+        "id": "comparable-eu-labelling",
+        "name": "EU Interpretative Notice 2015/C 375/05 on settlement-origin labelling",
+        "note": "The European Commission's 2015 Interpretative Notice (upheld by the CJEU in Case C-363/18 Organisation juive européenne and Vignoble Psagot, 12 November 2019) requires that foodstuffs originating in territories occupied by Israel since 1967 be labelled as such (e.g. 'product from the West Bank (Israeli settlement)'). Cited by both the Government (as the appropriate EU-level approach) and by bill proponents (as a demonstration that EU law accommodates differentiation).",
+        "sources": [
+          {
+            "url": "https://curia.europa.eu/juris/document/document.jsf?docid=220534",
+            "title": "CJEU Case C-363/18 — Organisation juive européenne and Vignoble Psagot",
+            "publisher": "Court of Justice of the European Union",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C:2015:375:TOC",
+            "title": "Interpretative Notice 2015/C 375/05 — Indication of origin of goods from territories occupied by Israel",
+            "publisher": "Official Journal of the European Union",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "commercialNetwork": [
+      {
+        "id": "intel-leixlip",
+        "name": "Intel Ireland — Leixlip campus (Fab 24 and Fab 34)",
+        "kind": "company-presence",
+        "description": "Intel's Leixlip campus in County Kildare is Intel Corporation's largest manufacturing site outside the United States; Intel announced a cumulative investment of approximately USD 34 billion across the Fab 24 and Fab 34 (originally Fab 34, formerly known as Fab 24-2) projects through 2023. Intel separately maintains R&D and design operations in Israel (Haifa, Jerusalem, Petah Tikva). The Leixlip / Israel relationship is sometimes cited in commentary on Ireland-Israel commercial ties but Intel is a US corporation and the Leixlip site does not directly produce settlement-origin goods within the meaning of the OTB.",
+        "lat": 53.3658,
+        "lon": -6.5044,
+        "valueEuros": 32000000000,
+        "valueAsOfYear": 2023,
+        "sources": [
+          {
+            "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-completes-fab-34-leixlip-ireland.html",
+            "title": "Intel completes Fab 34 in Leixlip, Ireland",
+            "publisher": "Intel Corporation",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.idaireland.com/latest-news/press-release/intel-fab-34",
+            "title": "Intel Fab 34 — IDA Ireland press release",
+            "publisher": "IDA Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "ida-israeli-portfolio",
+        "name": "IDA Ireland — Israeli-headquartered FDI portfolio",
+        "kind": "company-presence",
+        "description": "IDA Ireland maintains a portfolio of Israeli-headquartered companies operating in Ireland, including (per IDA press releases and company announcements) Check Point Software (Dublin operations), Wix.com (Dublin EMEA hub), Plarium Games (Dublin and Galway), Mobileye, Verint, and others. IDA does not publish a single consolidated 'Israeli FDI' figure; the portfolio is referenced in the IDA Annual Report sector and origin breakdowns. The portfolio is included here for accountability transparency, without implication that any individual company has settlement links.",
+        "lat": 53.3380,
+        "lon": -6.2390,
+        "sources": [
+          {
+            "url": "https://www.idaireland.com/latest-news/press-release",
+            "title": "IDA Ireland press release archive",
+            "publisher": "IDA Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.idaireland.com/about-ida/annual-reports",
+            "title": "IDA Ireland Annual Report",
+            "publisher": "IDA Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "trade-merchandise",
+        "name": "Ireland–Israel merchandise trade",
+        "kind": "trade-relationship",
+        "description": "CSO External Trade statistics record two-way merchandise trade between Ireland and Israel: Irish goods exports to Israel were of the order of €0.7–1.2 billion per annum across 2020–2023 (driven largely by pharmaceuticals and chemicals); Irish goods imports from Israel were of the order of €0.2–0.4 billion per annum (driven largely by electronics components and chemicals). Services trade is materially larger but is not separately disaggregated in standard CSO tables. Figures should be re-verified against the most recent CSO release; included with medium confidence as approximate orders of magnitude.",
+        "valueEuros": 1000000000,
+        "valueAsOfYear": 2023,
+        "sources": [
+          {
+            "url": "https://www.cso.ie/en/statistics/externaltrade/",
+            "title": "CSO External Trade statistics — country tables",
+            "publisher": "Central Statistics Office",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "isif-divestment",
+        "name": "Ireland Strategic Investment Fund — divestment from settlement-linked companies",
+        "kind": "outward-investment",
+        "description": "Following a 2018 reporting and Oireachtas focus on the Ireland Strategic Investment Fund (ISIF) portfolio, the ISIF (managed by the National Treasury Management Agency) confirmed it does not hold investments in companies on the UN Human Rights Council database of companies involved in activities related to Israeli settlements (UN A/HRC/43/71, published 12 February 2020). The NTMA approach is referenced in successive Oireachtas Joint Committee on Finance, Public Expenditure and Reform exchanges.",
+        "sources": [
+          {
+            "url": "https://www.ntma.ie/business-areas/ireland-strategic-investment-fund",
+            "title": "Ireland Strategic Investment Fund — investment principles",
+            "publisher": "National Treasury Management Agency",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.ohchr.org/en/hr-bodies/hrc/regular-sessions/session43/list-reports",
+            "title": "UN Human Rights Council database of business enterprises (A/HRC/43/71)",
+            "publisher": "UN Office of the High Commissioner for Human Rights",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "trade-ireland-israel-goods-imports-2024",
+        "name": "Ireland–Israel goods imports 2024 — CSO External Trade",
+        "kind": "trade-relationship",
+        "description": "Per CSO External Trade provisional estimates cited by the Minister for Enterprise, Tourism and Employment Peter Burke in reply to PQ 17 of 19 June 2025 (Donna McGettigan TD, Sinn Féin), Ireland imported approximately €3.8 billion of goods from Israel in 2024 (Irish Times reporting on the same CSO release gives €3.83bn). Over 95% of the value (€3.65bn) fell under SITC division \"Electrical Machinery, Apparatus and Appliances\" — concentrated in HS-8542 electronic integrated circuits and microassemblies, consistent with intra-firm flows between Intel Leixlip and Intel's Kiryat Gat fabrication site. CSO does not publish a sub-national or settlement-origin breakdown of imports from Israel; this is a documented data gap repeatedly flagged in OTB-related pre-legislative scrutiny submissions.",
+        "valueEuros": 3830000000,
+        "valueAsOfYear": 2024,
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2025-06-19/17/",
+            "title": "Trade Data — Written Answer, 19 June 2025 (Peter Burke, Minister for Enterprise, Tourism and Employment, to Donna McGettigan TD)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.cso.ie/en/statistics/externaltrade/goodsexportsandimports/",
+            "title": "CSO Goods Exports and Imports — partner country tables",
+            "publisher": "Central Statistics Office",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/business/economy/2025/06/08/despite-the-politics-ireland-is-israels-second-biggest-export-market-for-goods/",
+            "title": "Despite the politics, Ireland is Israel's second-biggest export market for goods",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "trade-ireland-israel-goods-exports-2024",
+        "name": "Ireland–Israel goods exports 2024 — CSO External Trade",
+        "kind": "trade-relationship",
+        "description": "Ireland's merchandise goods exports to Israel in 2024 were valued at approximately €2.89 billion per UN Comtrade data cited in PQ 17 of 19 June 2025 (Sinn Féin TD Donna McGettigan), making Ireland Israel's second-largest goods export destination globally after the United States and its largest in Europe (ahead of the Netherlands, Germany, the UK, Belgium and France). The Minister for Enterprise noted in his reply that figures derived from UN Comtrade and from CSO can diverge by methodology. Exports are dominated by pharmaceuticals and medical / scientific instruments. As with imports, no settlement-destination breakdown is published.",
+        "valueEuros": 2890000000,
+        "valueAsOfYear": 2024,
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2025-06-19/17/",
+            "title": "Trade Data — Written Answer, 19 June 2025",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/business/economy/2025/06/08/despite-the-politics-ireland-is-israels-second-biggest-export-market-for-goods/",
+            "title": "Despite the politics, Ireland is Israel's second-biggest export market for goods (CSO + UN Comtrade analysis)",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "dual-use-exports-ireland-israel-2023",
+        "name": "Dual-use export licences Ireland → Israel 2023 — DETE Annual Report",
+        "kind": "trade-relationship",
+        "description": "Per Annex II of the DETE \"Report under the Control of Exports Act 2008\" for 2023 (signed by Minister for Enterprise, Trade and Employment Peter Burke), 32 individual dual-use export licences were issued in respect of Israel in 2023 with a combined value of €70,376,677. The breakdown by Annex I category of EU Regulation 2021/821: Category 0 (Nuclear materials, facilities and equipment / specialist medicines as applied) 1 licence — €173,371; Category 2 (Materials processing) 4 licences — €30,187; Category 5 (Telecommunications and Information Security) 27 licences — €70,173,119. The Minister has stated in PQ replies (Dara Calleary, Minister of State, 23 May 2024) that the bulk of Cat 5 exports comprise \"mainstream business ICT products, both hardware and software — networking, data storage, cybersecurity\" containing strong encryption and therefore subject to controls. This case study records the regime as a \"trade-relationship\" tie because no more specific enum exists in the schema; the underlying activity is licensed export.",
+        "valueEuros": 70376677,
+        "valueAsOfYear": 2023,
+        "sources": [
+          {
+            "url": "https://enterprise.gov.ie/en/publications/publication-files/report-under-the-control-of-exports-act-2008-1-january-31-december-2023.pdf",
+            "title": "Report under the Control of Exports Act 2008 — 1 January to 31 December 2023 (Annex II, country breakdown)",
+            "publisher": "Department of Enterprise, Trade and Employment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-05-23/56/",
+            "title": "Export Controls — Written Answer 23 May 2024 (Dara Calleary, Minister of State, to Catherine Connolly TD)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/ireland/2024/05/28/sharp-increase-in-export-of-irish-goods-to-israel-that-could-be-used-for-military-purposes-report-shows/",
+            "title": "Sharp increase in export of Irish goods to Israel that could be used for military purposes",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "dual-use-exports-ireland-israel-2024",
+        "name": "Dual-use export licences Ireland → Israel 2024 — PQ-disclosed",
+        "kind": "trade-relationship",
+        "description": "Per the written reply of Minister of State Niamh Smyth on 20 February 2025 (PQ 9, 34th Dáil — Cathy Bennett TD, Sinn Féin; Catherine Connolly TD, Independent), 29 individual dual-use export licences were issued in respect of Israel in 2024 with a combined value of €64.27 million, broken down by quarter as: Q1 7 licences €1.18m; Q2 10 licences €20.59m; Q3 6 licences €8.57m; Q4 6 licences €33.93m. The Minister stated the items were mainstream business ICT products, both hardware and software — networking, data-storage and cyber-security. The DETE \"Control of Exports Annual Report 2024\" (published 2025) reports aggregate dual-use licence values but does not include a country-by-country annex in the same form as the 2023 report; the PQ disclosure is the primary source for the 2024 Israel-specific figure. Dual-use exports represented an outlier share of total Irish exports to Israel — Catherine Connolly cited a comparison of ~13% of bilateral exports versus an average of 0–1% across Ireland's other trading partners.",
+        "valueEuros": 64270000,
+        "valueAsOfYear": 2024,
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2025-02-20/9/",
+            "title": "Military Exports — Written Answer 20 February 2025 (Niamh Smyth, Minister of State)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/politics/2025/0220/1497931-ireland-exports-israel/",
+            "title": "Ireland exported €64m worth of dual-use products to Israel in 2024",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://enterprise.gov.ie/en/publications/publication-files/control-of-exports-annual-report-2024.pdf",
+            "title": "Control of Exports Annual Report 2024",
+            "publisher": "Department of Enterprise, Tourism and Employment",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "contract-cellebrite-ags-2024",
+        "name": "Cellebrite digital-forensics licensing — An Garda Síochána (2024 spend)",
+        "kind": "procurement-contract",
+        "description": "An Garda Síochána paid approximately €500,000 to Cellebrite in 2024 for digital-forensics tooling used to extract data from seized phones and computers in criminal investigations (figure reported by the Irish Times in March 2025, derived from FOI request FOI/000439/2024). Cellebrite is headquartered in Petah Tikva, Israel and listed on Nasdaq; majority ownership has rested with Japanese conglomerate Sun Corporation since 2007. Garda Commissioner Drew Harris stated publicly on 7 March 2025 that the force would be \"very reluctant\" to discontinue use, citing the technology's role in (among others) the 2023 Anna Mooney murder investigation. Minister for Justice Jim O'Callaghan asked the Commissioner to examine whether equivalent capability could be sourced from non-Israeli vendors; the Government's August 2024 cessation of Israeli military procurement does not apply to An Garda Síochána. The Garda has used Cellebrite tooling since at least 2015; cumulative multi-year spend has not been published.",
+        "lat": 53.3387,
+        "lon": -6.2729,
+        "valueEuros": 500000,
+        "valueAsOfYear": 2024,
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/crime-law/2025/03/04/opposition-calls-for-gardai-to-stop-buying-israeli-made-decryption-technology/",
+            "title": "Opposition calls for gardaí to stop buying Israeli-made decryption technology",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishtimes.com/crime-law/courts/2025/03/07/garda-chief-very-reluctant-to-stop-force-using-israeli-made-cellebrite-tech/",
+            "title": "Garda chief 'very reluctant' to stop force using Israeli-made Cellebrite tech",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.garda.ie/en/information-centre/freedom-of-information/decision-log/finance-general/finance-general-decision-logs-2024.html",
+            "title": "An Garda Síochána — Finance General FOI decision log 2024 (includes FOI/000439/2024 on Cellebrite)",
+            "publisher": "An Garda Síochána",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2025/0307/1500788-legislation-gardai/",
+            "title": "Minister to introduce new legislation to free up gardaí; comments on Cellebrite",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "contract-aeronautics-defence-forces",
+        "name": "Aeronautics Defence Industries — Defence Forces UAV / surveillance contracts (cumulative 2014–2023)",
+        "kind": "procurement-contract",
+        "description": "Defence Forces procurement data released to People Before Profit TD Paul Murphy under FOI / PQ and reported by the Irish Times on 22 February 2024 shows the Department of Defence paid at least €4,503,444 (ex-VAT) to Aeronautics Defence Industries Ltd (Yavne, Israel) between 2014 and 2023, principally for Orbiter unmanned aerial vehicles (UAVs) operated by the Defence Forces for reconnaissance, surveillance and artillery spotting. The reported figure captures payments above €20,000 only and excludes classified security expenses, so the true cumulative spend is likely higher. The procurement stream was effectively closed by Tánaiste and Minister for Defence Micheál Martin's August 2024 cessation of Israeli military procurement.",
+        "valueEuros": 4503444,
+        "valueAsOfYear": 2023,
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/politics/2024/02/22/ireland-spends-85m-on-israeli-surveillance-drones-and-military-equipment/",
+            "title": "Ireland spends €8.5m on Israeli surveillance drones and military equipment",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.ipsc.ie/noarmstrade",
+            "title": "End the Irish Arms Trade with Israel — campaign briefing collating PQ replies",
+            "publisher": "Ireland-Palestine Solidarity Campaign",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      },
+      {
+        "id": "contract-elbit-defence-forces",
+        "name": "Elbit Systems — Defence Forces contracts (cumulative 2014–2023)",
+        "kind": "procurement-contract",
+        "description": "Defence Forces procurement data released to People Before Profit TD Paul Murphy and reported by the Irish Times on 22 February 2024 shows the Department of Defence paid approximately €2.6 million to Elbit Systems Ltd (Haifa, Israel) over the decade to 2023, with more than €4 million in the five years to 2023 inclusive — covering advanced targeting equipment, ground radar, communications systems, maintenance and training. Elbit is the largest Israeli defence company and is repeatedly named in the Norwegian Government Pension Fund Global exclusion list and in pension-fund divestment decisions (KLP 2021) cited in the comparableProjects section. Direct Defence Forces procurement from Elbit was halted by the Tánaiste's August 2024 decision; however, Elbit-manufactured sub-components (notably the Helionix avionics suite co-developed with Airbus for the H145M helicopters on order for the Air Corps and Israeli-manufactured radar on the CASA C-295 maritime patrol aircraft contracted in December 2019) remain part of contracted Irish defence platforms — a fact confirmed to The Journal in January 2025 by a Department of Defence spokesperson.",
+        "valueEuros": 4000000,
+        "valueAsOfYear": 2023,
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/politics/2024/02/22/ireland-spends-85m-on-israeli-surveillance-drones-and-military-equipment/",
+            "title": "Ireland spends €8.5m on Israeli surveillance drones and military equipment",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.thejournal.ie/new-helicopters-will-have-israeli-tech-despite-govt-aim-to-avoid-kit-from-the-country-6601446-Jan2025/",
+            "title": "New helicopters will have Israeli tech despite Govt aim to avoid kit from the country (H145M Helionix; CASA-295 radar)",
+            "publisher": "The Journal",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "fdi-wix-dublin",
+        "name": "Wix.com — Dublin customer-support hub (IDA-supported Israeli FDI)",
+        "kind": "company-presence",
+        "description": "Wix.com Ltd (headquartered Tel Aviv) opened its Dublin customer-support centre in September 2018 with initial staffing of nine, scaling to approximately 100 employees by mid-2019 per IDA Ireland press release and Irish Times reporting at the time. The Dublin centre supports Wix users globally in English, French, Spanish, Portuguese, German, Italian and Russian. Listed here for transparency on the Israeli-headquartered FDI portfolio referenced in the existing 'ida-israeli-portfolio' tie; no specific commercial connection to settlement activity is documented.",
+        "lat": 53.3445,
+        "lon": -6.2674,
+        "sources": [
+          {
+            "url": "https://www.idaireland.com/latest-news/press-release/wix-com-opens-dublin-customer-support-centre",
+            "title": "Wix.com Opens Dublin Customer Support Centre",
+            "publisher": "IDA Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/business/technology/wix-com-opens-customer-support-centre-in-dublin-1.3923323",
+            "title": "Wix.com opens customer support centre in Dublin",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "procurement-data-gap",
+        "name": "Documented data gap — comprehensive State procurement from Israeli-headquartered vendors",
+        "kind": "other",
+        "description": "There is no consolidated public dataset of all Irish State procurement from Israeli-headquartered companies. eTenders contract-award notices are published per-contracting-authority and do not carry a vendor-nationality field; many lower-value contracts (under EU OJEU thresholds) and security-sensitive contracts (e.g. parts of Garda and Defence Forces procurement) are not required to be published in full. The figures captured above for Cellebrite (Garda 2024), Aeronautics (Defence Forces cumulative) and Elbit (Defence Forces cumulative) are surfaced via Freedom of Information requests, parliamentary questions and quality-press reporting rather than via direct eTenders extraction. This entry is recorded as 'kind: other' specifically to flag the gap; bill proponents have repeatedly called for a sectoral procurement audit and any future audit should be linked here.",
+        "sources": [
+          {
+            "url": "https://www.etenders.gov.ie/",
+            "title": "eTenders — Office of Government Procurement public portal",
+            "publisher": "Office of Government Procurement",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-05-23/56/",
+            "title": "Export Controls — Written Answer 23 May 2024 (illustrative of PQ-driven disclosure pattern)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/bills/bill/2018/53/",
+        "title": "Control of Economic Activity (Occupied Territories) Bill 2018 (Bill 53 of 2018) — Bill page",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.francesblack.ie/occupied_territories_bill",
+        "title": "Occupied Territories Bill — Senator Frances Black explainer",
+        "publisher": "Office of Senator Frances Black",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.icj-cij.org/case/186",
+        "title": "ICJ Advisory Opinion of 19 July 2024 — Legal Consequences of Israel's Policies and Practices in the OPT",
+        "publisher": "International Court of Justice",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.icj-cij.org/case/192",
+        "title": "South Africa v. Israel — ICJ case file (Genocide Convention)",
+        "publisher": "International Court of Justice",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/publication/cabinet-handbook-and-programme-for-government/",
+        "title": "Programme for Government 2025 — Securing Ireland's Future",
+        "publisher": "Department of the Taoiseach",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12012E/TXT",
+        "title": "Consolidated TFEU — Article 3(1)(e) on exclusive EU competence over the Common Commercial Policy",
+        "publisher": "EUR-Lex",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.sadaka.ie/occupied-territories-bill/",
+        "title": "Occupied Territories Bill — Sadaka campaign hub",
+        "publisher": "Sadaka — the Ireland Palestine Alliance",
+        "retrievedAt": "2026-05-24",
+        "confidence": "medium"
+      }
+    ],
+    "asOf": "2026-05-24",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}
