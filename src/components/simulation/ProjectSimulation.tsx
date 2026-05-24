@@ -1,13 +1,24 @@
 'use client';
 
 /**
- * ProjectSimulation — Wave C1
+ * ProjectSimulation — Wave C1 + Wave E1 choreography
  *
  * Top-level simulation overlay. Mounts a full-viewport interactive view over
  * the project page: map, timeline scrubber, caption strip, and ledger card.
  *
  * GeoJSON is fetched client-side from /public/geodata/ so the static export
  * can serve it without bundling 10 MB+ into the JS chunk.
+ *
+ * Wave E1 — choreography wiring:
+ *   - When `currentMilestoneId` changes, fly the camera to the milestone's
+ *     `cameraTarget` (default 2500ms; honours `useReducedMotion` via MapBase).
+ *   - When the milestone defines `focusWaypointId`, propagate it to the
+ *     shared simulation context so the waypoint pulses crimson.
+ *   - When the milestone defines `focusAssetIds`, pass them down to
+ *     `BiodiversityLayer` so the matching polygons widen their outline.
+ *   - Hover state for all pickable layers feeds a single `MapTooltip`.
+ *   - Clicking a waypoint that is named by some milestone's `focusWaypointId`
+ *     also seeks the scrubber to that milestone.
  *
  * Props:
  *   project  — the Project being simulated
@@ -17,17 +28,21 @@
 import React, {
   useCallback,
   useEffect,
+  useMemo,
   useRef,
   useState,
 } from 'react';
 import dynamic from 'next/dynamic';
 import type { GeoJSON } from 'geojson';
+import type { PickingInfo } from 'deck.gl';
 import type { Project } from '@/types/projects';
+import type { MapBaseHandle } from '@/components/simulation/basemap/MapBase';
 import { SimulationProvider, useSimulation } from './SimulationProvider';
 import { MilestoneScrubber } from './controls/MilestoneScrubber';
 import { CaptionTrack } from './CaptionTrack';
 import { LedgerCard } from './ledger/LedgerCard';
 import { FocusTrap } from './a11y/FocusTrap';
+import { MapTooltip } from './MapTooltip';
 
 // Dynamic import — deck.gl / MapLibre must NOT be SSR'd
 const SimulationMap = dynamic(
@@ -47,6 +62,69 @@ async function fetchGeoJson(url: string): Promise<GeoJSON.FeatureCollection | nu
   } catch {
     return null;
   }
+}
+
+// ---------------------------------------------------------------------------
+// Tooltip helper — derive a sensible title + subtitle from any deck.gl object
+// ---------------------------------------------------------------------------
+
+type TooltipState = {
+  x: number;
+  y: number;
+  title: string;
+  subtitle?: string;
+};
+
+interface FeatureLike {
+  id?: string;
+  name?: string;
+  kind?: string;
+  note?: string;
+  served?: boolean;
+  properties?: Record<string, unknown>;
+}
+
+function pickingInfoToTooltip(info: PickingInfo): TooltipState | null {
+  const obj = info.object as FeatureLike | undefined;
+  if (!obj) return null;
+
+  // GeoJSON polygons / lines arrive with their `properties` bag.
+  const props = (obj.properties ?? {}) as Record<string, unknown>;
+  const propStr = (key: string): string | undefined => {
+    const v = props[key];
+    return typeof v === 'string' ? v : undefined;
+  };
+
+  // Try the most specific identifier first.
+  const title =
+    obj.name ??
+    propStr('name') ??
+    propStr('title') ??
+    propStr('designationRef') ??
+    'Unnamed feature';
+
+  // Subtitle prefers a human-readable note, falling back to designation /
+  // kind so the tooltip is always informative.
+  const subtitleParts: string[] = [];
+  if (obj.kind) subtitleParts.push(obj.kind);
+  if (obj.note) subtitleParts.push(obj.note);
+  const designation = propStr('designation');
+  const designationRef = propStr('designationRef');
+  if (designation && designationRef) {
+    subtitleParts.push(`${designation} ${designationRef}`);
+  } else if (designation) {
+    subtitleParts.push(designation);
+  } else if (designationRef) {
+    subtitleParts.push(designationRef);
+  }
+  if (obj.served === false) subtitleParts.push('bypassed by this alignment');
+
+  return {
+    x: info.x,
+    y: info.y,
+    title,
+    subtitle: subtitleParts.length > 0 ? subtitleParts.join(' · ') : undefined,
+  };
 }
 
 // ---------------------------------------------------------------------------
@@ -86,6 +164,131 @@ function SimulationInner({
   } = useSimulation();
 
   const [showBiodiversity, setShowBiodiversity] = useState(true);
+  const [tooltip, setTooltip] = useState<TooltipState | null>(null);
+  const [highlightedAssetIds, setHighlightedAssetIds] = useState<string[]>([]);
+
+  // Imperative handle on the underlying MapBase so we can flyTo on each
+  // milestone change.
+  const mapRef = useRef<MapBaseHandle>(null);
+
+  // -------------------------------------------------------------------------
+  // Choreography — react to the active milestone changing.
+  //
+  // Camera, focused waypoint, and highlighted assets are all derived from the
+  // current milestone's optional E1 fields. When a field is absent the
+  // corresponding state is cleared (highlighted assets) or left as-is
+  // (camera + waypoint) so the previous emphasis doesn't linger inappropriately.
+  // -------------------------------------------------------------------------
+  useEffect(() => {
+    if (!currentMilestone) return;
+
+    // 1. Camera fly-to.
+    if (currentMilestone.cameraTarget && mapRef.current) {
+      const { lat, lon, zoom, pitch, bearing } = currentMilestone.cameraTarget;
+      mapRef.current.flyTo({
+        center: [lon, lat],
+        zoom,
+        pitch: pitch ?? 0,
+        bearing: bearing ?? 0,
+        duration: 2500,
+        essential: true,
+      });
+    }
+
+    // 2. Focused waypoint.
+    if (currentMilestone.focusWaypointId) {
+      setActiveWaypointId(currentMilestone.focusWaypointId);
+    }
+
+    // 3. Highlighted biodiversity assets — clear when the milestone doesn't
+    // name any so we don't strand a polygon highlight on an unrelated slide.
+    // Intentional setState in effect: we're synchronising local UI state with
+    // a prop-derived value computed from the *current milestone object*, not
+    // from any state we own. Disabling the rule locally with rationale.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setHighlightedAssetIds(currentMilestone.focusAssetIds ?? []);
+  }, [currentMilestone, setActiveWaypointId]);
+
+  // -------------------------------------------------------------------------
+  // Initial mount — if the first milestone has a camera target, fly there
+  // once the map is ready. Otherwise MapBase falls back to fitBounds the
+  // project extent (which it does automatically via `initialViewState`).
+  //
+  // We poll `mapRef.current` a couple of times because deck.gl / react-map-gl
+  // doesn't fire onLoad through our current MapBase plumbing for this dynamic
+  // import path, and the imperative handle is established after the first
+  // paint. A short retry loop is simpler and more reliable than threading an
+  // onLoad prop through the dynamic boundary.
+  // -------------------------------------------------------------------------
+  const initialFlyDoneRef = useRef(false);
+  useEffect(() => {
+    if (initialFlyDoneRef.current) return;
+    const first = milestones[0];
+    if (!first?.cameraTarget) {
+      // No camera target — nothing to do.
+      initialFlyDoneRef.current = true;
+      return;
+    }
+    let attempts = 0;
+    const tryFly = () => {
+      attempts += 1;
+      if (mapRef.current) {
+        const { lat, lon, zoom, pitch, bearing } = first.cameraTarget!;
+        mapRef.current.flyTo({
+          center: [lon, lat],
+          zoom,
+          pitch: pitch ?? 0,
+          bearing: bearing ?? 0,
+          duration: 0, // first frame — snap, don't animate
+          essential: true,
+        });
+        initialFlyDoneRef.current = true;
+      } else if (attempts < 20) {
+        window.setTimeout(tryFly, 150);
+      }
+    };
+    tryFly();
+  }, [milestones]);
+
+  // -------------------------------------------------------------------------
+  // Pre-compute which waypoint ids are "milestone homes" so a click on one
+  // also seeks the scrubber.
+  // -------------------------------------------------------------------------
+  const waypointToMilestoneIndex = useMemo<Map<string, number>>(() => {
+    const m = new Map<string, number>();
+    milestones.forEach((milestone, idx) => {
+      if (milestone.focusWaypointId && !m.has(milestone.focusWaypointId)) {
+        m.set(milestone.focusWaypointId, idx);
+      }
+    });
+    return m;
+  }, [milestones]);
+
+  // -------------------------------------------------------------------------
+  // Waypoint click — set active + (if it homes a milestone) seek the scrubber.
+  // -------------------------------------------------------------------------
+  const handleWaypointClick = useCallback(
+    (id: string) => {
+      setActiveWaypointId(id);
+      const targetIndex = waypointToMilestoneIndex.get(id);
+      if (targetIndex !== undefined && targetIndex !== currentIndex) {
+        seekTo(targetIndex);
+      }
+    },
+    [setActiveWaypointId, waypointToMilestoneIndex, currentIndex, seekTo],
+  );
+
+  // -------------------------------------------------------------------------
+  // Hover — translate deck.gl PickingInfo into a tooltip payload.
+  // -------------------------------------------------------------------------
+  const handleFeatureHover = useCallback((info: PickingInfo | null) => {
+    if (!info) {
+      setTooltip(null);
+      return;
+    }
+    const next = pickingInfoToTooltip(info);
+    setTooltip(next);
+  }, []);
 
   // Close on Escape
   useEffect(() => {
@@ -176,7 +379,7 @@ function SimulationInner({
         </button>
 
         {/* ---------------------------------------------------------------- */}
-        {/* Full-viewport map                                                 */}
+        {/* Full-viewport map + tooltip                                       */}
         {/* ---------------------------------------------------------------- */}
         <div
           style={{
@@ -187,6 +390,7 @@ function SimulationInner({
           }}
         >
           <SimulationMap
+            mapRef={mapRef}
             alignmentGeojson={alignmentGeoJson}
             historicGeojson={historicGeoJson}
             waypoints={project.alignments[0]?.waypoints ?? []}
@@ -195,8 +399,20 @@ function SimulationInner({
             sacGeojson={sacGeoJson}
             spaGeojson={spaGeoJson}
             nhaGeojson={nhaGeoJson}
-            onWaypointClick={setActiveWaypointId}
+            onWaypointClick={handleWaypointClick}
+            alignmentPulseTrigger={currentIndex}
+            highlightedAssetIds={highlightedAssetIds}
+            onFeatureHover={handleFeatureHover}
             className="w-full h-full"
+          />
+          {/* Tooltip lives inside the map's positioned wrapper so (x, y) are
+              relative to the canvas origin. */}
+          <MapTooltip
+            visible={!!tooltip}
+            x={tooltip?.x ?? 0}
+            y={tooltip?.y ?? 0}
+            title={tooltip?.title ?? ''}
+            subtitle={tooltip?.subtitle}
           />
         </div>
 

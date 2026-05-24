@@ -9,6 +9,9 @@
  *   - NPWS biodiversity designation polygons (SAC / SPA / NHA)
  *
  * Wave B1 — map layers.
+ * Wave E1 — choreography: forwards hover callbacks, biodiversity highlight
+ *   ids, and an alignment pulse trigger so the parent can drive viewport,
+ *   tooltip, and emphasis state in lockstep with the narration.
  *
  * NOTE: This component is `'use client'`. Pages should load it via
  * `next/dynamic` with `ssr: false` to avoid server-side rendering issues
@@ -23,6 +26,7 @@
  */
 
 import type { Ref } from 'react';
+import type { PickingInfo } from 'deck.gl';
 import MapBase, { type MapBaseHandle, type Extent } from '@/components/simulation/basemap/MapBase';
 import { AlignmentLayer } from './layers/AlignmentLayer';
 import { WaypointLayer } from './layers/WaypointLayer';
@@ -67,6 +71,24 @@ export interface SimulationMapProps {
   mapRef?: Ref<MapBaseHandle>;
   /** CSS class applied to the outer container. */
   className?: string;
+  /**
+   * Counter that triggers a brief alignment pulse — increment whenever the
+   * active milestone changes. (Wave E1 — choreography.)
+   */
+  alignmentPulseTrigger?: number;
+  /**
+   * Asset ids to visually emphasise in the BiodiversityLayer (matched against
+   * `properties.designationRef`, `properties.id`, or `properties.name`).
+   * (Wave E1 — choreography.)
+   */
+  highlightedAssetIds?: string[];
+  /**
+   * Called with deck.gl picking info when the cursor hovers any pickable
+   * layer (alignment line, waypoint dot, biodiversity polygon), or with
+   * `null` when the cursor leaves. The parent uses this to position a
+   * shared MapTooltip. (Wave E1 — choreography.)
+   */
+  onFeatureHover?: (info: PickingInfo | null) => void;
 }
 
 // ---------------------------------------------------------------------------
@@ -88,6 +110,9 @@ export interface SimulationMapProps {
  *   spaGeojson={spaData}
  *   nhaGeojson={nhaData}
  *   onWaypointClick={(id) => setActiveWaypoint(id)}
+ *   alignmentPulseTrigger={currentMilestoneIndex}
+ *   highlightedAssetIds={['002299']}
+ *   onFeatureHover={(info) => setTooltip(info)}
  * />
  */
 export function SimulationMap({
@@ -102,6 +127,9 @@ export function SimulationMap({
   onWaypointClick,
   mapRef,
   className,
+  alignmentPulseTrigger,
+  highlightedAssetIds,
+  onFeatureHover,
 }: SimulationMapProps) {
   return (
     <div className={className} style={{ width: '100%', height: '100%' }}>
@@ -115,25 +143,32 @@ export function SimulationMap({
         spa={spaGeojson}
         nha={nhaGeojson}
         visible={showBiodiversity}
+        highlightedAssetIds={highlightedAssetIds}
+        onHover={onFeatureHover}
       />
 
       {/* Historic alignment — rendered below current in gold with lower opacity */}
       {historicGeojson && (
         <AlignmentLayer
+          id="alignment-layer-historic"
           geojson={historicGeojson}
           color={[166, 124, 42]}
           width={3}
           opacity={0.5}
+          onHover={onFeatureHover}
         />
       )}
 
       {/* Current / proposed alignment — bold gold on top */}
       {alignmentGeojson && (
         <AlignmentLayer
+          id="alignment-layer-current"
           geojson={alignmentGeojson}
           color={[166, 124, 42]}
           width={4}
           opacity={1}
+          pulseTrigger={alignmentPulseTrigger}
+          onHover={onFeatureHover}
         />
       )}
 
@@ -143,6 +178,7 @@ export function SimulationMap({
           waypoints={waypoints}
           activeWaypointId={activeWaypointId}
           onWaypointClick={onWaypointClick}
+          onHover={onFeatureHover}
         />
       )}
     </MapBase>

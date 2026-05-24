@@ -12,7 +12,7 @@
 import { useControl } from 'react-map-gl/maplibre';
 import { MapboxOverlay, type MapboxOverlayProps } from '@deck.gl/mapbox';
 import { ScatterplotLayer } from '@deck.gl/layers';
-import type { Layer } from 'deck.gl';
+import type { Layer, PickingInfo } from 'deck.gl';
 import type { ProjectWaypoint } from '@/types/projects';
 
 // ---------------------------------------------------------------------------
@@ -47,6 +47,12 @@ export interface WaypointLayerProps {
   activeWaypointId?: string;
   /** Called with the waypoint id when the user clicks a dot. */
   onWaypointClick?: (id: string) => void;
+  /**
+   * Called with deck.gl picking info on hover, or `null` when the cursor
+   * leaves the layer. Used by ProjectSimulation to position a MapTooltip.
+   * (Wave E1 — choreography.)
+   */
+  onHover?: (info: PickingInfo | null) => void;
 }
 
 // ---------------------------------------------------------------------------
@@ -81,7 +87,19 @@ export function WaypointLayer({
   waypoints,
   activeWaypointId,
   onWaypointClick,
+  onHover,
 }: WaypointLayerProps) {
+  // Shared deck.gl hover handler — forwards picking info (or null when the
+  // cursor exits the layer) to the parent component.
+  const handleHover = onHover
+    ? (info: PickingInfo) => {
+        if (info && info.object) {
+          onHover(info);
+        } else {
+          onHover(null);
+        }
+      }
+    : undefined;
   // Filter to waypoints that have coordinates
   const positioned: PositionedWaypoint[] = waypoints.filter(
     (w): w is PositionedWaypoint =>
@@ -95,6 +113,8 @@ export function WaypointLayer({
     id: 'waypoint-filled-layer',
     data: positioned,
     pickable: true,
+    autoHighlight: true,
+    highlightColor: [255, 215, 0, 120],
     stroked: true,
     filled: true,
     radiusUnits: 'pixels',
@@ -119,6 +139,7 @@ export function WaypointLayer({
           if (object) onWaypointClick(object.id);
         }
       : undefined,
+    onHover: handleHover,
     updateTriggers: {
       getRadius: [activeWaypointId],
       getFillColor: [activeWaypointId],
@@ -131,6 +152,8 @@ export function WaypointLayer({
     id: 'waypoint-outline-layer',
     data: positioned.filter((w) => !w.served && w.id !== activeWaypointId),
     pickable: true,
+    autoHighlight: true,
+    highlightColor: [255, 215, 0, 120],
     stroked: true,
     filled: false,
     radiusUnits: 'pixels',
@@ -146,6 +169,7 @@ export function WaypointLayer({
           if (object) onWaypointClick(object.id);
         }
       : undefined,
+    onHover: handleHover,
   });
 
   const layers: Layer[] = [filledLayer, outlineLayer];

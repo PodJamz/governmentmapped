@@ -47,6 +47,24 @@ export type ProjectSector =
   | "heritage"
   | "other";
 
+/**
+ * Camera position for the map to fly to when this milestone becomes active.
+ * Wave E1 — choreography. Used by ProjectSimulation to drive `flyTo` on the
+ * underlying MapLibre map so that narration and viewport stay in sync.
+ */
+export type CameraTarget = {
+  /** Latitude WGS-84. */
+  lat: number;
+  /** Longitude WGS-84. */
+  lon: number;
+  /** Zoom level (MapLibre scale). */
+  zoom: number;
+  /** Map pitch in degrees (0 = top-down, 60 = oblique). Defaults to 0. */
+  pitch?: number;
+  /** Map bearing in degrees (0 = north). Defaults to 0. */
+  bearing?: number;
+};
+
 /** A single dated event in the project's history. */
 export type ProjectMilestone = {
   /** Stable slug within the project. */
@@ -75,6 +93,24 @@ export type ProjectMilestone = {
   actors?: EntityRef[];
   /** Citations backing this milestone. At least one required. */
   sources: Source[];
+  /**
+   * Optional camera target the map flies to when this milestone becomes
+   * active. When omitted, the map keeps its current viewport.
+   * (Wave E1 — choreography.)
+   */
+  cameraTarget?: CameraTarget;
+  /**
+   * Optional waypoint id to focus/pulse when this milestone is active. When
+   * set, the simulation context updates `activeWaypointId` to this value.
+   * (Wave E1 — choreography.)
+   */
+  focusWaypointId?: string;
+  /**
+   * Optional asset ids (matching `AffectedAsset.id` or
+   * `AffectedAsset.designationRef`) to highlight on the biodiversity layer
+   * when this milestone is active. (Wave E1 — choreography.)
+   */
+  focusAssetIds?: string[];
 };
 
 /** One waypoint (stop, junction, terminus) along a project's alignment. */
