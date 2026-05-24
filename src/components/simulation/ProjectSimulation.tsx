@@ -405,11 +405,17 @@ function SimulationInner({
         >
           {/* ACCESS widget proxy — clicks the real trigger in the navbar.
               The a11y-menu panel is position:fixed z-index:9999 so it renders
-              above this overlay after the click. */}
+              above this overlay after the click.
+              We stopPropagation + stopImmediatePropagation on the native event
+              so the click doesn't bubble to the a11y-menu's document-level
+              outside-click handler (which would otherwise close the menu
+              immediately after the trigger.click() opens it). */}
           <button
             type="button"
             aria-label="Accessibility and personalisation"
-            onClick={() => {
+            onClick={(e) => {
+              e.stopPropagation();
+              e.nativeEvent.stopImmediatePropagation();
               const trigger = document.querySelector('.a11y-trigger') as HTMLElement | null;
               trigger?.click();
             }}
