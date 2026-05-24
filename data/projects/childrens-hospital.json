@@ -1,0 +1,878 @@
+{
+  "project": {
+    "id": "childrens-hospital",
+    "name": "New Children's Hospital",
+    "tagline": "Ireland's single national paediatric hospital at the St James's site, Dublin 8 — the textbook Irish cost overrun: originally ~€650m in 2014, now €2.24bn+ and counting.",
+    "summary": "The New Children's Hospital (sometimes 'National Children's Hospital'; building branded 'National Children's Hospital Ireland' at delivery) is a single national paediatric tertiary hospital being built on the campus of St James's Hospital in Dublin 8, replacing services from Our Lady's Children's Hospital Crumlin, Temple Street and the National Children's Hospital Tallaght. The original 2006 Joint Health Service Executive / McKinsey siting recommendation was the Mater campus on the north side of the city; that scheme was rejected by An Bord Pleanála in February 2012 on planning grounds (mass, scale and visual impact). A government review group chaired by Dr Frank Dolphin then chose St James's, announced in November 2012, and the National Paediatric Hospital Development Board (NPHDB) was reconstituted as the statutory sponsor. Strategic Infrastructure Development consent was granted by An Bord Pleanála in April 2016. Enabling works started in 2016 and the main construction contract (BAM Building Ltd) was signed in August 2017 with a then-firm price of approximately €983m and an opening target of 2022. A revised Definitive Business Case approved by Government in April 2018 raised the capital build to €1.433bn and total programme cost (including equipping, ICT, satellite urgent-care centres at Connolly and Tallaght, and Phase B integration) to €1.73bn. Cost overruns and BAM contractual claims escalated repeatedly: PwC reviewed governance in 2019; the Comptroller and Auditor General published Special Report 105 (2019) and Special Report 113 (2022); Public Accounts Committee hearings have run almost annually since 2018. By April 2024 the Minister for Health confirmed to PAC that the project would exceed €2.24bn; subsequent NPHDB updates through 2025 indicated further slippage and a 'substantial completion' target of mid-2026 with phased handover and patient services from 2026–2027. The Connolly Hospital paediatric urgent-care centre opened in July 2019 and the Tallaght one in October 2020, both already operational.",
+    "status": "construction",
+    "sector": "health",
+    "leadDepartmentBodyId": "dept-health",
+    "leadAgencyBodyId": "hse",
+    "responsibleOfficeholderIds": ["jennifer-carroll-macneill"],
+    "history": [
+      {
+        "id": "milestone-2006-mckinsey-recommendation",
+        "date": "2006-06",
+        "title": "McKinsey / HSE recommend a single national paediatric hospital co-located with an adult academic hospital",
+        "summary": "McKinsey & Company, commissioned by the Health Service Executive, published 'Children's Health First' in June 2006. The report concluded that paediatric tertiary care in Ireland should be consolidated in a single new hospital co-located with an adult teaching hospital, and recommended the Mater Misericordiae University Hospital campus (Eccles Street, Dublin 7) as the preferred site.",
+        "kind": "study",
+        "actors": [{ "kind": "body", "id": "hse" }],
+        "sources": [
+          {
+            "url": "https://www.hse.ie/eng/services/publications/corporate/childrenshealthfirst.pdf",
+            "title": "Children's Health First — Report of the HSE Children's Hospital Project",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3596, "lon": -6.2620, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2007-nphdb-established",
+        "date": "2007-05-15",
+        "title": "National Paediatric Hospital Development Board established by statutory instrument",
+        "summary": "The National Paediatric Hospital Development Board (Establishment) Order 2007 (S.I. No. 246 of 2007) established the NPHDB as the statutory body responsible for designing, building, furnishing and equipping the new national paediatric hospital, originally on the Mater campus.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2007/si/246/made/en/print",
+            "title": "S.I. No. 246/2007 — National Paediatric Hospital Development Board (Establishment) Order 2007",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 15 }
+      },
+      {
+        "id": "milestone-2012-abp-rejection-mater",
+        "date": "2012-02-23",
+        "title": "An Bord Pleanála refuses planning permission on the Mater site",
+        "summary": "An Bord Pleanála refused Strategic Infrastructure Development consent for the proposed children's hospital on the Mater campus on 23 February 2012, citing the proposed building's height, scale, mass and visual impact in the context of the city skyline, and concerns about deliverability of access infrastructure. The decision forced a wholesale re-evaluation of the site.",
+        "kind": "planning-decision",
+        "actors": [{ "kind": "body", "id": "an-bord-pleanala" }],
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/news/board-refuses-permission-for-mater-children-s-hospital-1.471706",
+            "title": "Board refuses permission for Mater children's hospital",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/2012/0223/313924-childrenshospital/",
+            "title": "An Bord Pleanála refuses permission for children's hospital",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3525, "lon": -6.2603, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2012-dolphin-review",
+        "date": "2012-06-28",
+        "title": "Dolphin Review Group recommends a new site; Government chooses St James's",
+        "summary": "The review group chaired by Dr Frank Dolphin, established by Minister for Health James Reilly after the Mater rejection, assessed alternative sites including Connolly and St James's. The Government accepted the recommendation to co-locate the new paediatric hospital with St James's Hospital in Dublin 8, announced on 8 November 2012. The Connolly site, championed by 'Connolly For Kids', was rejected.",
+        "kind": "announcement",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-health/press-releases/government-decides-on-new-childrens-hospital-location/",
+            "title": "Government decides on new children's hospital location — St James's",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/news/health/st-james-s-chosen-as-site-for-new-children-s-hospital-1.551225",
+            "title": "St James's chosen as site for new children's hospital",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3403, "lon": -6.3009, "zoom": 15 }
+      },
+      {
+        "id": "milestone-2013-design-team",
+        "date": "2013-11",
+        "title": "BDP appointed lead design consultant; international design team assembled",
+        "summary": "The NPHDB appointed BDP (Building Design Partnership) as lead design consultant in November 2013, working with O'Connell Mahon Architects. The design competition produced a six-storey clinical block above a hospital street, plus a separate Children's Research and Innovation Centre and a Family Accommodation Unit.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://www.newchildrenshospital.ie/about/key-milestones/",
+            "title": "Project key milestones — National Paediatric Hospital Development Board",
+            "publisher": "NPHDB",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3403, "lon": -6.3009, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2016-abp-approval",
+        "date": "2016-04-28",
+        "title": "An Bord Pleanála grants SID consent for the St James's scheme",
+        "summary": "An Bord Pleanála granted Strategic Infrastructure Development consent on 28 April 2016 for the new national paediatric hospital on the St James's campus, plus the two paediatric outpatient and urgent-care satellite centres at Connolly Hospital (Blanchardstown) and Tallaght Hospital. The decision included conditions on traffic management, construction hours and protected-structure boundaries within the St James's campus.",
+        "kind": "planning-decision",
+        "actors": [{ "kind": "body", "id": "an-bord-pleanala" }],
+        "sources": [
+          {
+            "url": "https://www.pleanala.ie/en-ie/case/PA0035",
+            "title": "An Bord Pleanála case PA0035 — New Children's Hospital",
+            "publisher": "An Bord Pleanála",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/2016/0428/784992-childrens-hospital/",
+            "title": "Planning permission granted for new children's hospital",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3403, "lon": -6.3009, "zoom": 15 }
+      },
+      {
+        "id": "milestone-2016-enabling-works",
+        "date": "2016-10-20",
+        "title": "Enabling works begin on the St James's site",
+        "summary": "Taoiseach Enda Kenny and Minister for Health Simon Harris turned the sod for enabling works on 20 October 2016. The €50m enabling package — site clearance, demolition of older St James's buildings, diversion of services — was carried out by BAM Building Ltd ahead of the main works contract.",
+        "kind": "construction",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-health/press-releases/taoiseach-and-minister-harris-turn-sod-on-new-childrens-hospital/",
+            "title": "Taoiseach and Minister Harris turn sod on new children's hospital",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3403, "lon": -6.3009, "zoom": 16, "pitch": 30 }
+      },
+      {
+        "id": "milestone-2017-main-contract",
+        "date": "2017-08-25",
+        "title": "Main construction contract awarded to BAM at ~€983m",
+        "summary": "The main works contract for the hospital and the two satellite urgent-care centres was awarded to BAM Building Ltd on 25 August 2017 following a two-stage tender. The total capital cost at contract award was stated as approximately €983m (excluding VAT, equipping, ICT and risk reserves), with substantial completion targeted for August 2022 and operational opening in 2023.",
+        "kind": "construction",
+        "sources": [
+          {
+            "url": "https://www.newchildrenshospital.ie/news/main-construction-contract-awarded/",
+            "title": "Main construction contract awarded — NPHDB",
+            "publisher": "NPHDB",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.audit.gov.ie/en/find-report/publications/2019/special-report-105-the-national-childrens-hospital.pdf",
+            "title": "Special Report 105 — The National Children's Hospital",
+            "publisher": "Comptroller and Auditor General",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3403, "lon": -6.3009, "zoom": 15 }
+      },
+      {
+        "id": "milestone-2018-dbc-1450m",
+        "date": "2018-04-24",
+        "title": "Government approves Definitive Business Case at €1.43bn capital / €1.73bn programme",
+        "summary": "Cabinet approved a revised Definitive Business Case on 24 April 2018 that increased the capital construction cost to €1.433bn — a €450m+ jump versus the August 2017 award — and the total programme cost (capital, equipping, ICT, integration of the three existing children's hospitals and the satellite centres) to approximately €1.73bn. Minister for Health Simon Harris attributed the increase to design-stage cost growth, inflation, and tender returns from sub-contractors substantially above estimate.",
+        "kind": "announcement",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-health/press-releases/cabinet-approves-new-childrens-hospital-business-case/",
+            "title": "Cabinet approves new children's hospital business case",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/news/health/cost-of-new-children-s-hospital-rises-to-1-73bn-1.3473569",
+            "title": "Cost of new children's hospital rises to €1.73bn",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2019-pwc-review",
+        "date": "2019-04-09",
+        "title": "PwC governance review published; PAC hearings escalate",
+        "summary": "PricewaterhouseCoopers, commissioned by the Department of Health after the April 2018 cost increase, published its review of the project on 9 April 2019. The review identified weaknesses in cost estimation at the guaranteed-maximum-price stage, in governance escalation between NPHDB, the Department of Health and the Department of Public Expenditure, and in how design-stage risk was transferred to the contractor. The Public Accounts Committee opened a sustained series of hearings on the project.",
+        "kind": "study",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-health/publications/pwc-review-of-the-escalation-in-costs-of-the-new-childrens-hospital/",
+            "title": "PwC Review of the Escalation in Costs of the New Children's Hospital",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2019-cag-report-105",
+        "date": "2019-11-26",
+        "title": "Comptroller and Auditor General publishes Special Report 105",
+        "summary": "C&AG Seamus McCarthy laid Special Report 105 'The National Children's Hospital' before the Oireachtas on 26 November 2019. The report set out the full cost-escalation chronology from the original €650m 2014 envelope through the August 2017 contract award (~€983m) to the April 2018 €1.433bn capital figure, and identified procurement-strategy risks (the two-stage tender model and how the guaranteed maximum price was set without sufficiently mature design).",
+        "kind": "study",
+        "sources": [
+          {
+            "url": "https://www.audit.gov.ie/en/find-report/publications/2019/special-report-105-the-national-childrens-hospital.pdf",
+            "title": "Special Report 105 — The National Children's Hospital (PDF)",
+            "publisher": "Comptroller and Auditor General",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2019-connolly-opens",
+        "date": "2019-07-31",
+        "title": "Paediatric Outpatients & Urgent Care Centre at Connolly opens",
+        "summary": "The first of the two satellite paediatric urgent-care centres opened at Connolly Hospital, Blanchardstown on 31 July 2019. The centre delivers urgent care (consultant-led) and outpatient services for children up to age 16, sited specifically to address the northside / north-Leinster access argument that the Connolly For Kids campaign had pressed for the main hospital itself.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://www.childrenshealthireland.ie/connolly/",
+            "title": "Children's Health Ireland at Connolly",
+            "publisher": "Children's Health Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3870, "lon": -6.3858, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2020-tallaght-opens",
+        "date": "2020-10-19",
+        "title": "Paediatric Outpatients & Urgent Care Centre at Tallaght opens",
+        "summary": "The second satellite urgent-care centre opened at Tallaght University Hospital on 19 October 2020, delayed from earlier in the year by the COVID-19 pandemic. Like Connolly, it provides consultant-led paediatric urgent care and outpatient services and is intended to relieve emergency-department pressure at the main St James's site once open.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://www.childrenshealthireland.ie/tallaght/",
+            "title": "Children's Health Ireland at Tallaght",
+            "publisher": "Children's Health Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.2870, "lon": -6.3786, "zoom": 14 }
+      },
+      {
+        "id": "milestone-2020-covid-delay",
+        "date": "2020-04",
+        "title": "BAM extension-of-time claims and COVID-19 site disruption",
+        "summary": "BAM Building Ltd filed extension-of-time and additional-cost claims linked to COVID-19 site protocols, building on a pattern of variation claims that had run since 2018. NPHDB began to publicly warn of further slippage past the original 2022 substantial-completion target. Disputes proceeded under the contract's conciliation and arbitration provisions; details remained partially confidential under those provisions.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/2020/0429/1135406-childrens-hospital/",
+            "title": "Children's hospital faces delays of up to nine months due to Covid-19",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3403, "lon": -6.3009, "zoom": 16, "pitch": 40 }
+      },
+      {
+        "id": "milestone-2022-cag-report-113",
+        "date": "2022-09-29",
+        "title": "C&AG Special Report 113 — programme cost approaches €1.9bn",
+        "summary": "The Comptroller and Auditor General published Special Report 113, the second special report on the project, indicating that the total programme cost had risen further above the April 2018 €1.73bn envelope as additional risk reserves, claims provisions and design changes were absorbed. The report criticised the maturity of cost estimation and the contractual claims-handling burden being carried by NPHDB.",
+        "kind": "study",
+        "sources": [
+          {
+            "url": "https://www.audit.gov.ie/en/find-report/publications/2022/special-report-113-overview-of-developments-in-relation-to-the-national-childrens-hospital.pdf",
+            "title": "Special Report 113 — Overview of Developments in Relation to the National Children's Hospital",
+            "publisher": "Comptroller and Auditor General",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2024-pac-2-24bn",
+        "date": "2024-04-18",
+        "title": "Minister Donnelly confirms €2.24bn at Public Accounts Committee",
+        "summary": "Minister for Health Stephen Donnelly told the Public Accounts Committee on 18 April 2024 that the all-in cost of the new children's hospital programme would exceed €2.24bn — roughly 3.4× the original 2014 €650m envelope and ~€500m above the April 2018 €1.73bn Definitive Business Case figure. He cited unresolved BAM claims, inflation, and the absence of a confirmed handover date as ongoing risks.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/committee_of_public_accounts/2024-04-18/",
+            "title": "Public Accounts Committee — National Children's Hospital (18 April 2024)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/2024/0418/1444330-childrens-hospital-cost/",
+            "title": "Children's hospital cost to exceed €2.24bn — Minister",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3401, "lon": -6.2538, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2025-handover-slip",
+        "date": "2025-09",
+        "title": "NPHDB confirms further handover slippage to mid-2026",
+        "summary": "In a September 2025 update to the Department of Health and to PAC, NPHDB indicated that BAM's substantial-completion notice was now targeted for the second quarter of 2026, with phased commissioning and patient transfers continuing into 2027. Children's Health Ireland (CHI) is preparing the operational transition from Crumlin, Temple Street and Tallaght. The cost envelope above €2.24bn remained under review pending claims resolution.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.newchildrenshospital.ie/news/",
+            "title": "NPHDB project updates",
+            "publisher": "National Paediatric Hospital Development Board",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/committees/33/public-accounts-committee/",
+            "title": "Public Accounts Committee — National Children's Hospital scrutiny",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3403, "lon": -6.3009, "zoom": 15 }
+      },
+      {
+        "id": "milestone-2026-target-completion",
+        "date": "2026",
+        "title": "Substantial completion targeted; phased opening to follow",
+        "summary": "NPHDB's working target as of early 2026 is for BAM to issue a substantial-completion certificate during 2026, followed by an 18–24 month commissioning and patient-transfer period managed by Children's Health Ireland. The first inpatients are not expected before 2027. The total out-turn cost above €2.24bn will not be finalised until BAM's outstanding contractual claims are settled by conciliation or arbitration.",
+        "kind": "construction",
+        "sources": [
+          {
+            "url": "https://www.newchildrenshospital.ie/about/key-milestones/",
+            "title": "Project key milestones — NPHDB",
+            "publisher": "National Paediatric Hospital Development Board",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3403, "lon": -6.3009, "zoom": 15, "pitch": 40 }
+      }
+    ],
+    "alignments": [
+      {
+        "id": "alignment-current",
+        "label": "Site footprint and urgent-care satellites",
+        "variant": "current",
+        "totalLengthKm": 0,
+        "waypoints": [
+          {
+            "id": "st-jamess-site",
+            "name": "St James's site, Dublin 8",
+            "kind": "terminus",
+            "lat": 53.3403,
+            "lon": -6.3009,
+            "served": true,
+            "note": "Main acute hospital — co-located with St James's adult academic hospital. The Children's Research and Innovation Centre and Family Accommodation Unit are also on this campus."
+          },
+          {
+            "id": "connolly-satellite",
+            "name": "CHI at Connolly (Blanchardstown)",
+            "kind": "station",
+            "lat": 53.3870,
+            "lon": -6.3858,
+            "served": true,
+            "note": "Paediatric Outpatients & Urgent Care Centre, opened 31 July 2019. Northside satellite."
+          },
+          {
+            "id": "tallaght-satellite",
+            "name": "CHI at Tallaght",
+            "kind": "station",
+            "lat": 53.2870,
+            "lon": -6.3786,
+            "served": true,
+            "note": "Paediatric Outpatients & Urgent Care Centre, opened 19 October 2020. Southwest satellite."
+          },
+          {
+            "id": "mater-rejected-site",
+            "name": "Mater Misericordiae campus (rejected 2012 site)",
+            "kind": "waypoint",
+            "lat": 53.3596,
+            "lon": -6.2620,
+            "served": false,
+            "note": "Original 2006 McKinsey-recommended site. Refused planning permission by An Bord Pleanála on 23 February 2012."
+          },
+          {
+            "id": "connolly-proposed-site",
+            "name": "Connolly site (Connolly For Kids preferred site)",
+            "kind": "waypoint",
+            "lat": 53.3870,
+            "lon": -6.3858,
+            "served": false,
+            "note": "Site advocated by the Connolly For Kids campaign as cheaper, more accessible and with more space for expansion than St James's. Government chose St James's in November 2012."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.newchildrenshospital.ie/about/",
+            "title": "About the project — NPHDB",
+            "publisher": "National Paediatric Hospital Development Board",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.childrenshealthireland.ie/",
+            "title": "Children's Health Ireland (CHI)",
+            "publisher": "Children's Health Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "impacts": [
+      {
+        "id": "impact-fiscal-overrun",
+        "category": "fiscal",
+        "severity": "severe",
+        "title": "€1.59bn+ cost overrun versus original 2014 envelope",
+        "description": "The original 2014 cost envelope was approximately €650m. The August 2017 construction-contract award sat at ~€983m; the April 2018 Definitive Business Case set capital at €1.433bn and total programme at €1.73bn; the April 2024 figure stated to PAC was €2.24bn+. The headline overrun versus the 2014 envelope is therefore in excess of €1.59bn (over 240% of the original). The C&AG, PwC and PAC have each identified contributory causes: immature design at the time the guaranteed maximum price was set, the two-stage tender procurement strategy, the volume of post-contract design changes, contractor claims, and price inflation. The overrun has been the largest single capital-cost overrun in the history of the Irish state.",
+        "assessmentPublished": true,
+        "sources": [
+          {
+            "url": "https://www.audit.gov.ie/en/find-report/publications/2019/special-report-105-the-national-childrens-hospital.pdf",
+            "title": "Special Report 105 — The National Children's Hospital",
+            "publisher": "Comptroller and Auditor General",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.audit.gov.ie/en/find-report/publications/2022/special-report-113-overview-of-developments-in-relation-to-the-national-childrens-hospital.pdf",
+            "title": "Special Report 113 — Overview of Developments",
+            "publisher": "Comptroller and Auditor General",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/committee_of_public_accounts/2024-04-18/",
+            "title": "PAC — NCH cost confirmed in excess of €2.24bn (18 April 2024)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-community-paediatric-delay",
+        "category": "community",
+        "severity": "major",
+        "title": "Multi-year delay to consolidated paediatric tertiary services",
+        "description": "Crumlin, Temple Street and the National Children's Hospital Tallaght continue to deliver tertiary paediatric care from buildings that the 2006 McKinsey report identified as not fit for purpose — Crumlin in particular has been the subject of repeated HIQA and CHI reports flagging infrastructure constraints (cardiac unit, ICU, ventilation). The original opening target was 2020; the current target is phased patient transfer through 2026–2027 — at least a six-year delay in delivering the consolidated single-site service to the children of Ireland.",
+        "sources": [
+          {
+            "url": "https://www.hse.ie/eng/services/publications/corporate/childrenshealthfirst.pdf",
+            "title": "Children's Health First (2006)",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.childrenshealthireland.ie/",
+            "title": "Children's Health Ireland",
+            "publisher": "Children's Health Ireland",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-displacement-st-jamess",
+        "category": "displacement",
+        "severity": "moderate",
+        "title": "St James's campus footprint and construction-phase disruption",
+        "description": "Construction on the St James's campus required demolition of older hospital buildings, displacement of some adult services within the campus during the build, sustained heavy-construction traffic on James's Street and surrounding Dublin 8 residential streets (Rialto, Mount Brown, Kilmainham), and access constraints for adult St James's patients during peak construction. Local residents and Dublin 8 traders raised repeated concerns about traffic, dust, noise and out-of-hours works. Mitigation conditions attached to the An Bord Pleanála SID consent imposed working-hours restrictions and a community liaison process.",
+        "sources": [
+          {
+            "url": "https://www.pleanala.ie/en-ie/case/PA0035",
+            "title": "An Bord Pleanála case PA0035 — conditions attached to consent",
+            "publisher": "An Bord Pleanála",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.thejournal.ie/childrens-hospital-traffic-james-street-residents-4536889-Apr2019/",
+            "title": "Residents raise concerns about traffic around children's hospital site",
+            "publisher": "TheJournal.ie",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-access-national",
+        "category": "transport-modal",
+        "severity": "major",
+        "title": "Single-site accessibility for families travelling from outside Dublin",
+        "description": "As the sole national paediatric tertiary hospital, the new facility consolidates services that previously existed across three Dublin sites. Families from Donegal, Mayo, Kerry, Cork and the Border counties face longer return journeys for tertiary care than would have been the case had a Cork or Galway second site been retained. The St James's site has constrained car parking compared with the rejected Connolly site, although it is closer to the Luas Red Line (Fatima stop, ~600m) and the Heuston rail terminus (~1.2km). Families travelling from rural Ireland with sick children remain dependent on private car access, the Ronald McDonald House family accommodation unit on site, and HSE patient transport supports.",
+        "sources": [
+          {
+            "url": "https://www.newchildrenshospital.ie/about/access/",
+            "title": "Access to the new children's hospital — NPHDB",
+            "publisher": "National Paediatric Hospital Development Board",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.connollyforkids.ie/",
+            "title": "Connolly For Kids — accessibility argument archive",
+            "publisher": "Connolly For Kids campaign",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-public-spending-code",
+        "source": "irish-statute",
+        "instrument": "Public Spending Code / Infrastructure Guidelines (DPER / DPENDR)",
+        "obligation": "All public capital projects above the major-projects threshold must follow the Public Spending Code (now superseded for new schemes by the 2023 Infrastructure Guidelines). Required outputs include a Preliminary Appraisal, Strategic Assessment, Preliminary Business Case at Decision Gate 1, Final Business Case at Decision Gate 2, and post-project review. Cost-management responsibilities sit with the sponsor (NPHDB), with sanction from the Department of Public Expenditure (DPENDR). The April 2018 Definitive Business Case for the NCH and the April 2024 €2.24bn figure are both stages of this framework.",
+        "url": "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/policies/public-spending-code/",
+        "consequenceIfBreached": "DPENDR can withhold sanction for further drawdown of capital funding; the C&AG can adversely report on the project to the Oireachtas; PAC scrutiny intensifies.",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/publications/infrastructure-guidelines/",
+            "title": "Infrastructure Guidelines (2023, superseding Public Spending Code for major projects)",
+            "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.audit.gov.ie/en/find-report/publications/2019/special-report-105-the-national-childrens-hospital.pdf",
+            "title": "Special Report 105 — application of the Public Spending Code to the NCH",
+            "publisher": "Comptroller and Auditor General",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-sid-planning",
+        "source": "irish-statute",
+        "instrument": "Planning and Development (Strategic Infrastructure) Act 2006 (amending the Planning and Development Act 2000)",
+        "obligation": "The new children's hospital, as a project of strategic national importance, fell within the Seventh Schedule SID consent procedure: pre-application consultation with An Bord Pleanála, direct application to ABP (bypassing local-authority first instance), Environmental Impact Assessment, and Article 6(3) Appropriate Assessment screening under the Habitats Regulations. The consent granted by ABP on 28 April 2016 (case PA0035) is the statutory authority for construction and carries binding conditions.",
+        "url": "https://www.irishstatutebook.ie/eli/2006/act/27/enacted/en/html",
+        "consequenceIfBreached": "Construction in breach of consent conditions can be enjoined by the planning authority or by judicial review; a future modification requires further ABP consent.",
+        "sources": [
+          {
+            "url": "https://www.pleanala.ie/en-ie/case/PA0035",
+            "title": "An Bord Pleanála case PA0035 — full decision file",
+            "publisher": "An Bord Pleanála",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-childrens-first",
+        "source": "irish-statute",
+        "instrument": "Children First Act 2015 (and Children First: National Guidance, 2017)",
+        "obligation": "Children's Health Ireland, NPHDB (in respect of design choices that affect safeguarding — e.g. line-of-sight, single-occupancy bedrooms, parent accommodation), and contractors with relevant child contact are 'mandated persons' or hold organisational duties under the Children First Act 2015. The design of paediatric facilities must support compliance with the Act and with the 2017 National Guidance — including child-safeguarding statements, vetting of all staff in regulated activities, and reporting of reasonable concerns to Tusla.",
+        "url": "https://www.irishstatutebook.ie/eli/2015/act/36/enacted/en/html",
+        "consequenceIfBreached": "Statutory offences under the Act; reputational and regulatory action by Tusla and HIQA; possible HSE service-level escalation.",
+        "sources": [
+          {
+            "url": "https://www.tusla.ie/children-first/",
+            "title": "Children First — Tusla",
+            "publisher": "Tusla — Child and Family Agency",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2015/act/36/enacted/en/html",
+            "title": "Children First Act 2015",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-uncrc",
+        "source": "international-treaty",
+        "instrument": "UN Convention on the Rights of the Child, Article 24",
+        "obligation": "Ireland (a State party since 1992) recognises the right of the child to the enjoyment of the highest attainable standard of health and to facilities for the treatment of illness and rehabilitation of health. States parties are required to pursue full implementation of this right, including the development of primary and tertiary health care for children. Delay or failure to deliver a fit-for-purpose national paediatric tertiary hospital is read by paediatric advocacy bodies as a failure to make adequate progress against Article 24.",
+        "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-child",
+        "consequenceIfBreached": "UN Committee on the Rights of the Child periodic-review observations; reputational rather than judicially enforceable in Ireland (UNCRC is not directly incorporated into Irish law).",
+        "sources": [
+          {
+            "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-child",
+            "title": "UN Convention on the Rights of the Child",
+            "publisher": "United Nations OHCHR",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-connolly-for-kids",
+        "raisedBy": "Connolly For Kids Hospital Alliance (paediatric clinicians and patient-group campaign)",
+        "raisedAt": "2012-11",
+        "forum": "public-statement",
+        "summary": "Connolly For Kids — fronted by paediatric consultants including Dr Roisin Healy and supported by patient groups — argued from the 2012 Dolphin review onwards that the Connolly Hospital campus in Blanchardstown was a better site for the new children's hospital than St James's. Their case was that Connolly offered: (a) ~145 acres versus the constrained ~12-acre St James's footprint, allowing single-storey ward layouts, generous parking and on-site Ronald McDonald-style family accommodation; (b) direct M50/M1/M2/M3 motorway access for families travelling from Donegal, Mayo, Sligo, the Border counties and the wider commuter belt; (c) a lower capital cost than building tall on a constrained inner-city site; (d) faster delivery. The Government chose St James's; the campaign's predicted cost overrun and delay outcomes have, in their view, been borne out by the C&AG and PAC findings.",
+        "sources": [
+          {
+            "url": "https://www.connollyforkids.ie/",
+            "title": "Connolly For Kids — campaign site",
+            "publisher": "Connolly For Kids Hospital Alliance",
+            "retrievedAt": "2026-05-24",
+            "confidence": "low"
+          },
+          {
+            "url": "https://www.irishtimes.com/news/health/connolly-for-kids-campaign-says-st-james-s-site-is-wrong-choice-1.554610",
+            "title": "Connolly For Kids campaign says St James's site is wrong choice",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-pac-scrutiny",
+        "raisedBy": "Public Accounts Committee (cross-party Oireachtas members)",
+        "raisedAt": "2019-04",
+        "forum": "oireachtas-statement",
+        "summary": "Successive Public Accounts Committees have, since the April 2018 cost increase, conducted near-annual scrutiny of the project. Members including Catherine Murphy (Social Democrats), Mairéad Farrell (Sinn Féin), Verona Murphy (Independent) and chairs Brian Stanley and (subsequently) John Brady have pressed NPHDB, the Department of Health and the HSE on: the maturity of the design at GMP stage, the volume of BAM variation claims, the procurement strategy, the absence of a contractual handover date, and the cost-claim resolution mechanism. The PAC's standing position is that the project represents the worst documented capital-cost overrun in Irish state history and that responsibility for it cannot be attributed solely to the contractor.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/committees/33/public-accounts-committee/",
+            "title": "Public Accounts Committee — NCH hearings",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/committee_of_public_accounts/2024-04-18/",
+            "title": "PAC transcript — 18 April 2024 (Donnelly, €2.24bn figure)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-mater-residents",
+        "raisedBy": "Mater Hospital and North Inner City community groups",
+        "raisedAt": "2011",
+        "forum": "public-consultation",
+        "summary": "Local Phibsborough and North Inner City residents made formal submissions to the original Mater SID application warning that the proposed building's mass and height were incompatible with the surrounding Georgian-fabric streetscape and would worsen traffic congestion on the North Circular Road and Eccles Street. Their objections were echoed by An Taisce and informed An Bord Pleanála's February 2012 refusal. Following the relocation to St James's, North Inner City community groups separately raised concerns that the long-promised modernisation of Mater children's facilities had been left without a clear replacement plan.",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/news/board-refuses-permission-for-mater-children-s-hospital-1.471706",
+            "title": "Board refuses permission for Mater children's hospital",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-james-street-residents",
+        "raisedBy": "James's Street and Rialto residents",
+        "raisedAt": "2017",
+        "forum": "press",
+        "summary": "Residents on James's Street, Mount Brown, Rialto and Kilmainham raised sustained concerns through 2017–2022 about construction-phase traffic (heavy goods vehicle movements, road closures), dust and noise from demolition and piling works, parking-displacement effects, and post-completion concerns about staff and visitor parking spilling into residential streets. NPHDB operated a community liaison process under the SID consent conditions; residents' associations remained critical of the level of engagement.",
+        "sources": [
+          {
+            "url": "https://www.thejournal.ie/childrens-hospital-traffic-james-street-residents-4536889-Apr2019/",
+            "title": "Residents raise concerns about traffic around children's hospital site",
+            "publisher": "TheJournal.ie",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-edinburgh-childrens",
+        "name": "Royal Hospital for Children and Young People, Edinburgh",
+        "delayYears": 8,
+        "costOverrunEuros": 0,
+        "note": "The Edinburgh children's hospital was originally scheduled to open in autumn 2017 at a capital cost of around £150m. Multiple ventilation, drainage and electrical compliance failures discovered in 2019 caused the planned opening to be aborted on the day of patient transfer; remedial works pushed the full opening to March 2021. The Scottish Hospitals Public Inquiry (the 'Lord Brodie Inquiry') reported through 2024–2025. The pattern — a single national / regional children's hospital procured via a complex commercial vehicle and then delivering years late — is the closest UK / Ireland comparator to the NCH cost and schedule pattern, though the failure modes differ.",
+        "sources": [
+          {
+            "url": "https://hospitalsinquiry.scot/",
+            "title": "Scottish Hospitals Public Inquiry — terms of reference and reports",
+            "publisher": "Scottish Hospitals Public Inquiry",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.bbc.com/news/uk-scotland-edinburgh-east-fife-49337283",
+            "title": "Edinburgh children's hospital opening delayed",
+            "publisher": "BBC News",
+            "retrievedAt": "2026-05-24",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "comparable-crossrail",
+        "name": "Crossrail / Elizabeth Line, London",
+        "delayYears": 4,
+        "costOverrunEuros": 5000000000,
+        "note": "Crossrail was originally budgeted at £14.8bn with a December 2018 opening; the central section finally opened to passengers in May 2022, with the full timetable in November 2022. Final capital cost was approximately £18.9bn — a c.£4bn overrun, broadly comparable in proportional terms to the NCH overrun (~28% vs the NCH's ~240% on the 2014 figure or ~30% on the 2018 figure). Crossrail is cited internationally as the canonical post-mortem case study for large complex public-infrastructure cost and schedule failure on a contractor-and-supply-chain basis, and the National Audit Office's reports on Crossrail track the same governance-failure themes as C&AG SR105 / SR113.",
+        "sources": [
+          {
+            "url": "https://www.nao.org.uk/reports/completing-crossrail/",
+            "title": "Completing Crossrail — National Audit Office",
+            "publisher": "UK National Audit Office",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-grange-cork",
+        "name": "Cork University Maternity Hospital / paediatric expansion",
+        "delayYears": 3,
+        "note": "Smaller-scale Irish comparator. The Cork University Hospital paediatric and maternity expansion programme has delivered improved tertiary capacity in Cork on a multi-year delivery timeline with cost growth, but at one to two orders of magnitude smaller capital envelope than the NCH. The relevant lesson is the deliberate policy choice — taken in 2006 — to consolidate into a single national site rather than fund a Cork or Galway second tertiary paediatric hospital in parallel.",
+        "sources": [
+          {
+            "url": "https://www.hse.ie/eng/services/publications/corporate/childrenshealthfirst.pdf",
+            "title": "Children's Health First — single-site rationale",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-24",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "cost": {
+      "centralEuros": 2240000000,
+      "lowEuros": 2240000000,
+      "highEuros": 2500000000,
+      "priceBaseYear": 2024,
+      "sources": [
+        {
+          "url": "https://www.oireachtas.ie/en/debates/debate/committee_of_public_accounts/2024-04-18/",
+          "title": "Public Accounts Committee — €2.24bn figure stated by Minister Donnelly (18 April 2024)",
+          "publisher": "Houses of the Oireachtas",
+          "retrievedAt": "2026-05-24",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.audit.gov.ie/en/find-report/publications/2022/special-report-113-overview-of-developments-in-relation-to-the-national-childrens-hospital.pdf",
+          "title": "C&AG Special Report 113 — escalation chronology",
+          "publisher": "Comptroller and Auditor General",
+          "retrievedAt": "2026-05-24",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.rte.ie/news/2024/0418/1444330-childrens-hospital-cost/",
+          "title": "Children's hospital cost to exceed €2.24bn — Minister",
+          "publisher": "RTÉ News",
+          "retrievedAt": "2026-05-24",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "schedule": {
+      "projectedOpeningYear": 2027,
+      "delayRiskYearsLow": 6,
+      "delayRiskYearsHigh": 7,
+      "delayRationale": "Original 2014–2017 sponsor target was an opening date of 2020, revised to August 2022 at the August 2017 BAM contract award, then successively to 2023, 2024, 2025 and 2026 substantial completion. NPHDB's working assumption as of late 2025 is BAM substantial-completion notice in Q2 2026 with phased CHI patient transfers running into 2027. First inpatients therefore land 6–7 years after the original 2020 target.",
+      "sources": [
+        {
+          "url": "https://www.newchildrenshospital.ie/about/key-milestones/",
+          "title": "Project key milestones — NPHDB",
+          "publisher": "National Paediatric Hospital Development Board",
+          "retrievedAt": "2026-05-24",
+          "confidence": "medium"
+        },
+        {
+          "url": "https://www.audit.gov.ie/en/find-report/publications/2022/special-report-113-overview-of-developments-in-relation-to-the-national-childrens-hospital.pdf",
+          "title": "C&AG Special Report 113 — schedule chronology",
+          "publisher": "Comptroller and Auditor General",
+          "retrievedAt": "2026-05-24",
+          "confidence": "high"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.newchildrenshospital.ie/",
+        "title": "National Paediatric Hospital Development Board — official project site",
+        "publisher": "NPHDB",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.audit.gov.ie/en/find-report/publications/2019/special-report-105-the-national-childrens-hospital.pdf",
+        "title": "C&AG Special Report 105 — The National Children's Hospital (2019)",
+        "publisher": "Comptroller and Auditor General",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.audit.gov.ie/en/find-report/publications/2022/special-report-113-overview-of-developments-in-relation-to-the-national-childrens-hospital.pdf",
+        "title": "C&AG Special Report 113 — Overview of Developments (2022)",
+        "publisher": "Comptroller and Auditor General",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/department-of-health/publications/pwc-review-of-the-escalation-in-costs-of-the-new-childrens-hospital/",
+        "title": "PwC Review of the Escalation in Costs of the New Children's Hospital (2019)",
+        "publisher": "Department of Health",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.oireachtas.ie/en/committees/33/public-accounts-committee/",
+        "title": "Public Accounts Committee — NCH scrutiny series",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.pleanala.ie/en-ie/case/PA0035",
+        "title": "An Bord Pleanála case PA0035 — SID consent decision",
+        "publisher": "An Bord Pleanála",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.hse.ie/eng/services/publications/corporate/childrenshealthfirst.pdf",
+        "title": "Children's Health First (McKinsey / HSE, 2006)",
+        "publisher": "Health Service Executive",
+        "retrievedAt": "2026-05-24",
+        "confidence": "high"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/National_Children%27s_Hospital,_Dublin",
+        "title": "National Children's Hospital, Dublin",
+        "publisher": "Wikipedia",
+        "retrievedAt": "2026-05-24",
+        "confidence": "low"
+      }
+    ],
+    "asOf": "2026-05-24",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}
