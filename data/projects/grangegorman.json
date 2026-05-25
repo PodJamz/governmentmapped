@@ -1,0 +1,990 @@
+{
+  "project": {
+    "id": "grangegorman",
+    "name": "Grangegorman Development",
+    "tagline": "The 30-hectare regeneration of the former St Brendan's Hospital site in Dublin 7: TU Dublin's consolidated city campus, the relocated National Forensic Mental Health Service, the HSE Phoenix Care Centre, and a long, contested set of public-amenity commitments — library, primary school and public realm — that have arrived years after the academic buildings.",
+    "summary": "Grangegorman is the largest urban-regeneration project ever undertaken in central Dublin: a c.30-hectare site bounded by the North Circular Road, Grangegorman Lower, Prussia Street and Rathdown Road. The land has been in continuous institutional use since the Richmond Lunatic Asylum opened on it in 1814–15, becoming the Grangegorman District Mental Hospital in 1925 and St Brendan's Psychiatric Hospital in 1960 — for most of the 19th and 20th centuries the largest public psychiatric hospital in Ireland. The Grangegorman Development Agency (GDA) was established as a statutory body by the Grangegorman Development Agency Act 2005 to plan and deliver a new mixed-use quarter on the site: a consolidated city campus for Dublin Institute of Technology (now Technological University Dublin) replacing more than thirty scattered city-centre locations, modernised HSE mental-health and primary-care facilities, a primary school, a public library, sports facilities and ~16 acres of new public realm. The spatial masterplan was prepared in 2008 by Moore Ruble Yudell with DMOD Architects following an international design competition. The Grangegorman Strategic Development Zone (SDZ) Planning Scheme was made by Dublin City Council on 25 July 2011 and approved by An Bord Pleanála on 2 May 2012; all subsequent development consents are granted by Dublin City Council under that scheme. The HSE Phoenix Care Centre (54 beds) opened in 2013, absorbing the last in-patients of St Brendan's; the first DIT schools (Creative Arts, Photography, Social Sciences) moved to the campus in September 2014; the €220m PPP-funded Central Quad and East Quad were completed in 2020–21 and officially opened by Minister Donohoe in 2023. The National Forensic Mental Health Service hospital — the replacement for the 172-year-old Central Mental Hospital in Dundrum — was opened at Portrane on 4 November 2022 at a capital cost above €200m; that service is part of the wider Grangegorman mental-health story but the physical hospital is at Portrane, not on the Grangegorman campus. The Dublin 7 Educate Together National School building, designed by Grafton Architects, only began on-site construction in January 2021 and was formally opened on Bloomsday 2023 — roughly fifteen years after the 2008 masterplan promised a primary school. The promised public library and the full public-realm programme (including the Park Avenue / Ivy Avenue route through the site that local residents have repeatedly argued was scoped down from earlier commitments) had not all been delivered as of late 2025, with Dublin City Council and the GDA agreeing a revised plan in November 2025 and works targeted to start in summer 2026. A separate 2024 controversy concerned the use of the State-owned Aungier Street site as developer 'primary consideration' for the next phase of Grangegorman — exempted by ministerial order from the Land Development Agency Act's 100% social-and-affordable requirement — which Sinn Féin leader and Dublin Central TD Mary Lou McDonald said amounted to transferring state land to commercial developers to fund the campus.",
+    "status": "construction",
+    "sector": "education",
+    "leadDepartmentBodyId": "dept-further",
+    "leadAgencyBodyId": null,
+    "responsibleOfficeholderIds": [],
+    "history": [
+      {
+        "id": "milestone-1815-richmond-asylum",
+        "date": "1815",
+        "title": "Richmond Lunatic Asylum opens on the Grangegorman site",
+        "summary": "The Richmond Lunatic Asylum — designed by Francis Johnston and named after Charles Lennox, 4th Duke of Richmond, then Lord Lieutenant of Ireland — opened on a site adjacent to the House of Industry on Brunswick Street North in 1815, having received its first patients from the lunatic wards of the House of Industry the previous year. It was established as a national asylum for 'curable lunatics' from across the island of Ireland and was modelled on London's Bethlem Hospital. The building that opened in 1814–15, today known as Lower House, is the architectural anchor of the present Grangegorman site and the reason the GDA describes Grangegorman as a continuously-institutional psychiatric site for more than two centuries.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://ggda.ie/our-neighbourhood/history-of-the-site/",
+            "title": "History of the Site — Grangegorman Development Agency",
+            "publisher": "Grangegorman Development Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/St._Brendan%27s_Hospital,_Dublin",
+            "title": "St Brendan's Hospital, Dublin",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-25",
+            "confidence": "low"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3550, "lon": -6.2810, "zoom": 15 }
+      },
+      {
+        "id": "milestone-1960-st-brendans-rename",
+        "date": "1960",
+        "title": "Site renamed St Brendan's Psychiatric Hospital",
+        "summary": "After successive 19th- and 20th-century expansions and the 1925 renaming as the Grangegorman District Mental Hospital, the institution was renamed St Brendan's Psychiatric Hospital in 1960. At its peak in 1896 the site housed 2,375 patients; by 1965 the population had fallen to 1,628, and on closure of the historic buildings the resident population was under 60. St Brendan's status as the oldest public psychiatric hospital in Ireland is foundational context for the heritage and mental-health components of the present scheme.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://ggda.ie/our-neighbourhood/history-of-the-site/",
+            "title": "History of the Site — Grangegorman Development Agency",
+            "publisher": "Grangegorman Development Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3550, "lon": -6.2810, "zoom": 15 }
+      },
+      {
+        "id": "milestone-2005-gda-act",
+        "date": "2005-07-21",
+        "title": "Grangegorman Development Agency Act 2005 enacted",
+        "summary": "The Oireachtas enacted the Grangegorman Development Agency Act 2005 (Act No. 21 of 2005), establishing the Grangegorman Development Agency as the statutory body responsible for planning and delivering the redevelopment of the Grangegorman site. The Act's functions include preparing a strategic plan, securing the orderly transition of HSE mental-health services off the historic buildings, and providing accommodation for the Dublin Institute of Technology (now Technological University Dublin). Section 2 vested the relevant lands in the Agency; Schedule 3 lists the cohort of properties transferred.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2005/act/21/enacted/en/html",
+            "title": "Grangegorman Development Agency Act 2005",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://revisedacts.lawreform.ie/eli/2005/act/21/revised/en/html",
+            "title": "Grangegorman Development Agency Act 2005 — Revised Acts (Law Reform Commission)",
+            "publisher": "Law Reform Commission of Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3550, "lon": -6.2810, "zoom": 15 }
+      },
+      {
+        "id": "milestone-2008-masterplan",
+        "date": "2008",
+        "title": "Grangegorman Masterplan adopted (Moore Ruble Yudell / DMOD)",
+        "summary": "Following an international design competition, the GDA appointed the US firm Moore Ruble Yudell with Irish partners DMOD Architects to prepare the spatial masterplan. The Masterplan and Masterplan Design Guidelines were completed in 2008 and have since won six international design awards. The Masterplan defines streets, squares and open spaces; sets building height, bulk and massing; identifies movement patterns; and sets out the basis for utilities and infrastructure. Its principles were subsequently incorporated as Chapter 4 of the GDA Strategic Plan and underpin all subsequent planning applications on the site.",
+        "kind": "announcement",
+        "sources": [
+          {
+            "url": "https://ggda.ie/what-we-do/planning/masterplan/",
+            "title": "Masterplan — Grangegorman Development Agency",
+            "publisher": "Grangegorman Development Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://arrow.tudublin.ie/ggdes/1/",
+            "title": "Masterplan and Masterplan Design Guidelines: 2008 — Grangegorman Development Agency",
+            "publisher": "TU Dublin ARROW research repository",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3550, "lon": -6.2810, "zoom": 15 }
+      },
+      {
+        "id": "milestone-2008-ndfa-prescription",
+        "date": "2008-04-22",
+        "title": "GDA prescribed as a public authority under the NDFA Act (eligible to use the NDFA for PPP procurement)",
+        "summary": "S.I. No. 114 of 2008 — the National Development Finance Agency Act 2002 (Prescription of Public Authority) (Grangegorman Development Agency) Order 2008 — formally prescribed the GDA as a public authority for the purposes of the National Development Finance Agency Act 2002. This was the procurement-vehicle prerequisite for the later use of the Public-Private Partnership model to fund and build the Central Quad and East Quad through the NDFA.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "http://www.irishstatutebook.ie/eli/2008/si/114/made/en/print",
+            "title": "S.I. No. 114/2008 — NDFA Act 2002 (Prescription of Public Authority) (GDA) Order 2008",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3550, "lon": -6.2810, "zoom": 15 }
+      },
+      {
+        "id": "milestone-2011-sdz-made",
+        "date": "2011-07-25",
+        "title": "Dublin City Council makes the Grangegorman SDZ Planning Scheme",
+        "summary": "At its meeting of 25 July 2011, Dublin City Council resolved to make the Grangegorman Planning Scheme under the Strategic Development Zone (SDZ) provisions of the Planning and Development Act 2000. SDZ status — used elsewhere for the Docklands and Adamstown — fast-tracks development on the designated lands by binding subsequent planning applications to the scheme rather than the wider development plan.",
+        "kind": "planning-decision",
+        "sources": [
+          {
+            "url": "https://www.dublincity.ie/residential/planning/strategic-planning/strategic-development-zones/grangegorman-sdz",
+            "title": "Grangegorman Strategic Development Zone — Dublin City Council",
+            "publisher": "Dublin City Council",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3550, "lon": -6.2810, "zoom": 15 }
+      },
+      {
+        "id": "milestone-2012-abp-sdz-approval",
+        "date": "2012-05-02",
+        "title": "An Bord Pleanála approves the Grangegorman SDZ Planning Scheme",
+        "summary": "An Bord Pleanála approved the making of the Grangegorman SDZ Planning Scheme on 2 May 2012. From that point, individual planning applications within the SDZ are lodged with and determined by Dublin City Council under the SDZ scheme; ABP has no first-instance role and there is no third-party appeal to ABP for compliant proposals. This is the statutory consent framework under which every subsequent Grangegorman building has been built.",
+        "kind": "planning-decision",
+        "sources": [
+          {
+            "url": "https://www.dublincity.ie/residential/planning/strategic-planning/strategic-development-zones/grangegorman-sdz",
+            "title": "Grangegorman SDZ — DCC (records the 2 May 2012 ABP approval)",
+            "publisher": "Dublin City Council",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://ggda.ie/planning",
+            "title": "Planning — Grangegorman Development Agency",
+            "publisher": "Grangegorman Development Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3550, "lon": -6.2810, "zoom": 15 }
+      },
+      {
+        "id": "milestone-2013-phoenix-care-centre",
+        "date": "2013-05",
+        "title": "HSE Phoenix Care Centre opens; last St Brendan's in-patients transferred",
+        "summary": "The 54-bed HSE Phoenix Care Centre, developed by the GDA and operated by the HSE Dublin North-West Mental Health Service, opened in 2013 at the North Circular Road entrance to the campus. The three-storey building is organised with an Intensive Care Unit on the ground floor, Continuing Care on the first floor and a Respite/Rehabilitation Unit on the second floor. The transfer of the final patients out of the historic St Brendan's buildings into the Phoenix Care Centre in May 2013 marked the end of psychiatric in-patient use of the Lower House complex and freed those buildings for the GDA's wider regeneration scheme.",
+        "kind": "construction",
+        "actors": [{ "kind": "body", "id": "hse" }],
+        "sources": [
+          {
+            "url": "https://ggda.ie/what-we-do/projects/phoenix-care-centre/",
+            "title": "Phoenix Care Centre — GDA",
+            "publisher": "Grangegorman Development Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.hse.ie/eng/services/list/1/lho/dublinnw/mental-health-services/phoenix-care-centre/about/",
+            "title": "Phoenix Care Centre — About",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.imt.ie/news/phoenix-centre-rises-from-the-ashes-of-st-brendans-08-03-2013/",
+            "title": "Phoenix Centre rises from the ashes of St Brendan's",
+            "publisher": "Irish Medical Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3560, "lon": -6.2790, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2014-dit-first-move",
+        "date": "2014-09-08",
+        "title": "First DIT schools move to Grangegorman",
+        "summary": "On 8 September 2014, the Dublin School of Creative Arts together with the schools of Photography and Social Sciences became the first DIT cohorts to relocate to Grangegorman — around 1,200 students and 200 staff occupying refurbished 19th-century buildings on the site. This was the start of the consolidation of DIT's previously dispersed presence in some 39 city-centre locations into a single campus, the most significant capital project in Irish higher education for a century.",
+        "kind": "other",
+        "sources": [
+          {
+            "url": "https://www.tudublin.ie/explore/our-campuses/grangegorman/",
+            "title": "Grangegorman Campus — TU Dublin",
+            "publisher": "Technological University Dublin",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3550, "lon": -6.2810, "zoom": 15 }
+      },
+      {
+        "id": "milestone-2018-ppp-sod",
+        "date": "2018-04-30",
+        "title": "Sod turned on €220m PPP for Central Quad and East Quad",
+        "summary": "Ministers Paschal Donohoe (Public Expenditure and Reform, and TD for Dublin Central) and Mary Mitchell O'Connor (Higher Education) turned the sod on the €220m Public-Private Partnership project to deliver the Central Quad and East Quad. The PPP is procured through the National Development Finance Agency; the Eriugena consortium, 100% owned by Macquarie Capital Group, was awarded the contract with a construction joint venture of Sisk & FCC and facilities management by Sodexo; construction-phase senior debt was provided by the European Investment Bank, MUFG, Sun Life Investment Managers and Talanx Asset Management.",
+        "kind": "construction",
+        "sources": [
+          {
+            "url": "https://paschaldonohoe.ie/ministers-turn-sod-on-e220m-building-project-in-dit-grangegorman/",
+            "title": "Ministers turn sod on €220m building project in DIT Grangegorman",
+            "publisher": "Paschal Donohoe TD (constituency office)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.ndfa.ie/project/dit-campus-at-grangegorman",
+            "title": "DIT Campus at Grangegorman — NDFA project page",
+            "publisher": "National Development Finance Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.eib.org/en/projects/pipelines/all/20130257",
+            "title": "Grangegorman PPP — European Investment Bank project record",
+            "publisher": "European Investment Bank",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3550, "lon": -6.2810, "zoom": 15 }
+      },
+      {
+        "id": "milestone-2021-central-east-quad",
+        "date": "2021",
+        "title": "Central Quad and East Quad completed and occupied",
+        "summary": "The two major PPP-funded academic buildings — the Central Quad (the largest building on the campus, housing Arts and Humanities and STEM disciplines and a new library) and the East Quad (Creative and Cultural Industries) — were handed over and substantially occupied across 2020–21. Together they accommodate over 10,000 students and 1,200 staff and house the consolidated TU Dublin city campus. They were formally opened by Minister Donohoe in 2023.",
+        "kind": "construction",
+        "sources": [
+          {
+            "url": "https://www.tudublin.ie/explore/news/archive-2023/minister-donohoe-opens-220m-tu-dublin-campus-development-in-grangegorman.html",
+            "title": "Minister Donohoe Opens €220m TU Dublin Campus Development in Grangegorman",
+            "publisher": "Technological University Dublin",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.tudublin.ie/explore/our-campuses/grangegorman/facilities-on-campus/",
+            "title": "Grangegorman — Facilities on Campus",
+            "publisher": "Technological University Dublin",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3552, "lon": -6.2805, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2022-nfmhs-portrane",
+        "date": "2022-11-04",
+        "title": "National Forensic Mental Health Service opens at Portrane (CMH Dundrum relocated)",
+        "summary": "Ministers Stephen Donnelly, Mary Butler and Frank Feighan officially opened the new National Forensic Mental Health Service on 4 November 2022. The €200m+ purpose-built campus at Portrane in north County Dublin replaces the 172-year-old Central Mental Hospital in Dundrum and comprises a 130-bed Central Mental Hospital, a 30-bed Intensive Care Rehabilitation Unit and a 10-bed Forensic Child and Adolescent Mental Health Service. Although the new forensic hospital is at Portrane rather than on the Grangegorman campus itself, its delivery is a core part of the national mental-health-service transition that the Grangegorman scheme was meant to enable, and the planning of the Phoenix Care Centre and the wider Grangegorman programme assumed the eventual closure of the historic Dundrum forensic site.",
+        "kind": "construction",
+        "actors": [
+          { "kind": "body", "id": "dept-health" },
+          { "kind": "body", "id": "hse" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-health/press-releases/health-ministers-donnelly-butler-and-feighan-officially-open-new-national-forensic-mental-health-service/",
+            "title": "Health Ministers Donnelly, Butler and Feighan officially open new National Forensic Mental Health Service",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.hse.ie/eng/national-forensic-mental-health-service-portrane/about-the-national-forensic-mental-health-service/",
+            "title": "About the National Forensic Mental Health Service",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/dublin/2022/1104/1333092-central-mental-hospital-dublin/",
+            "title": "New €200m Central Mental Hospital opens in north Dublin",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.4894, "lon": -6.1080, "zoom": 13 }
+      },
+      {
+        "id": "milestone-2023-d7-etns-open",
+        "date": "2023-06-16",
+        "title": "Dublin 7 Educate Together National School opens (Bloomsday 2023)",
+        "summary": "The Dublin 7 Educate Together National School, designed by Grafton Architects, was formally opened by the Lord Mayor of Dublin on Bloomsday, 16 June 2023. On-site construction had only begun in the week of 4 January 2021 — roughly thirteen years after the 2008 masterplan committed to a primary school for the new community and the wider Grangegorman / Stoneybatter / Cabra catchment. The school's pre-opening years were spent in temporary accommodation at Fitzwilliam Place North, a recurring source of complaint in local political fora.",
+        "kind": "construction",
+        "sources": [
+          {
+            "url": "https://www.educatetogether.ie/news/mayor-opens-dublin-7-educate-together-on-bloomsday/",
+            "title": "Mayor Opens Dublin 7 Educate Together On Bloomsday",
+            "publisher": "Educate Together",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://ggda.ie/construction-work-on-the-new-dublin-7-educate-together-national-school",
+            "title": "Construction work on the new Dublin 7 Educate Together National School (Jan 2021)",
+            "publisher": "Grangegorman Development Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.graftonarchitects.ie/Dublin-7-Educate-Together-School",
+            "title": "Dublin 7 Educate Together School — Grafton Architects",
+            "publisher": "Grafton Architects",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3563, "lon": -6.2808, "zoom": 16 }
+      },
+      {
+        "id": "milestone-2024-aungier-st-exemption",
+        "date": "2024-07-02",
+        "title": "Aungier Street site exempted from LDA Act 100% social/affordable rule to fund next Grangegorman phase",
+        "summary": "Taoiseach Simon Harris signed an exemption order, at the request of Minister for Housing Darragh O'Brien, removing the State-owned former DIT site at Aungier Street from the scope of Section 183A of the Land Development Agency Act 2021 — the provision that requires relevant Dublin State lands to be developed for 100% social and affordable housing. The exemption was a precondition for using the Aungier Street site as 'primary consideration' (a developer payment-in-kind) for the next phase of the Grangegorman PPP. Sinn Féin leader and Dublin Central TD Mary Lou McDonald told the Dáil the deal amounted to 'transferring State land to commercial developers' and was 'a disaster for housing affordability'.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/ireland/housing-planning/2024/07/02/harris-criticised-for-exempting-tu-dublin-land-from-law-requiring-social-housing/",
+            "title": "Harris criticised for exempting TU Dublin land from law requiring 'social' housing",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2021/act/26/enacted/en/html",
+            "title": "Land Development Agency Act 2021",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3380, "lon": -6.2640, "zoom": 15 }
+      },
+      {
+        "id": "milestone-2025-public-realm-plan",
+        "date": "2025-11",
+        "title": "Dublin City Council and GDA agree revised public-realm plan; Ivy Avenue works targeted for summer 2026",
+        "summary": "Dublin City Council agreed in November 2025 a revised public-realm and circulation plan for the Grangegorman campus put forward by the GDA, structured around 'Ivy Avenue' — a new low-traffic route for delivery vehicles, primary-care patients and disabled parking — and an accessible 'Green Finger' play area linking the campus to the North Circular Road. Construction is targeted to begin in summer 2026. The revised plan responds to long-running complaints from the Stoneybatter, Rathdown Road and Grangegorman residents' associations that the public-realm and amenity commitments of the 2008 Masterplan had slipped behind the academic buildings, and that the original 'Park Avenue'-style green spine through the site had been progressively scoped down.",
+        "kind": "planning-decision",
+        "sources": [
+          {
+            "url": "https://www.theliberty.ie/2025/11/25/new-plans-agreed-for-grangegorman-area/",
+            "title": "New plans agreed for Grangegorman area",
+            "publisher": "The Liberty (DCU School of Communications)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 53.3555, "lon": -6.2800, "zoom": 16 }
+      }
+    ],
+    "alignments": [
+      {
+        "id": "alignment-current",
+        "label": "Grangegorman campus boundary and principal buildings",
+        "variant": "current",
+        "totalLengthKm": 0,
+        "waypoints": [
+          {
+            "id": "lower-house",
+            "name": "Lower House (former Richmond Asylum, 1814)",
+            "kind": "waypoint",
+            "lat": 53.3552,
+            "lon": -6.2818,
+            "served": true,
+            "note": "Original Francis Johnston asylum building; protected structure and the architectural anchor of the campus. Now part of the TU Dublin estate after refurbishment."
+          },
+          {
+            "id": "central-quad",
+            "name": "TU Dublin Central Quad",
+            "kind": "station",
+            "lat": 53.3550,
+            "lon": -6.2810,
+            "served": true,
+            "note": "Largest building on the campus; Arts & Humanities and STEM disciplines, plus the main academic library. Completed under the €220m PPP and occupied 2020–21."
+          },
+          {
+            "id": "east-quad",
+            "name": "TU Dublin East Quad",
+            "kind": "station",
+            "lat": 53.3548,
+            "lon": -6.2795,
+            "served": true,
+            "note": "Creative and Cultural Industries building. Completed under the €220m PPP and occupied 2020–21."
+          },
+          {
+            "id": "phoenix-care-centre",
+            "name": "HSE Phoenix Care Centre",
+            "kind": "station",
+            "lat": 53.3563,
+            "lon": -6.2792,
+            "served": true,
+            "note": "54-bed HSE mental-health in-patient unit at the North Circular Road entrance. Opened 2013; absorbed the last in-patients of St Brendan's."
+          },
+          {
+            "id": "primary-care-centre",
+            "name": "HSE Grangegorman Primary Care Centre",
+            "kind": "station",
+            "lat": 53.3559,
+            "lon": -6.2802,
+            "served": true,
+            "note": "HSE community primary-care centre on the campus; complements rather than replaces the Phoenix Care Centre."
+          },
+          {
+            "id": "d7-etns",
+            "name": "Dublin 7 Educate Together National School",
+            "kind": "station",
+            "lat": 53.3563,
+            "lon": -6.2808,
+            "served": true,
+            "note": "Grafton Architects-designed primary school. Construction began January 2021; formally opened 16 June 2023 (Bloomsday)."
+          },
+          {
+            "id": "ivy-avenue",
+            "name": "Ivy Avenue / revised public-realm route",
+            "kind": "waypoint",
+            "lat": 53.3556,
+            "lon": -6.2800,
+            "served": false,
+            "note": "Revised public-realm spine agreed by DCC and GDA in November 2025; construction targeted for summer 2026. Residents' associations argue this is the scoped-down successor to an earlier, larger 'Park Avenue' green-spine commitment in the 2008 masterplan."
+          },
+          {
+            "id": "nfmhs-portrane",
+            "name": "National Forensic Mental Health Service (Portrane)",
+            "kind": "terminus",
+            "lat": 53.4894,
+            "lon": -6.1080,
+            "served": true,
+            "note": "€200m+ replacement for the Central Mental Hospital in Dundrum. Officially opened 4 November 2022. Off-site from Grangegorman itself but part of the same mental-health transition programme."
+          },
+          {
+            "id": "cmh-dundrum",
+            "name": "Central Mental Hospital — Dundrum (decommissioned)",
+            "kind": "waypoint",
+            "lat": 53.2900,
+            "lon": -6.2480,
+            "served": false,
+            "note": "172-year-old facility replaced by the NFMHS at Portrane in November 2022."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://ggda.ie/",
+            "title": "Grangegorman Development Agency — campus overview",
+            "publisher": "Grangegorman Development Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.tudublin.ie/explore/our-campuses/grangegorman/facilities-on-campus/",
+            "title": "Grangegorman — Facilities on Campus",
+            "publisher": "Technological University Dublin",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "impacts": [
+      {
+        "id": "impact-heritage-stbrendans",
+        "category": "heritage",
+        "severity": "major",
+        "title": "Continuous psychiatric use 1815–2013 — Ireland's oldest public psychiatric site",
+        "description": "Grangegorman is the oldest public psychiatric hospital site in Ireland: the Richmond Lunatic Asylum opened on the site in 1815, was renamed the Grangegorman District Mental Hospital in 1925, became St Brendan's Psychiatric Hospital in 1960, and was finally vacated as an in-patient facility in 2013 when the last patients were transferred to the new HSE Phoenix Care Centre. At its 1896 peak the site held 2,375 patients. The redevelopment retains and refurbishes Francis Johnston's 1814 Lower House and several of the other 19th-century buildings as protected structures within the SDZ scheme. Honest acknowledgement of the site's two-century history of institutional psychiatric care — including the disabling conditions of 19th- and early 20th-century asylum life — is part of the GDA's own published Grangegorman Histories programme rather than an external imposition.",
+        "assessmentPublished": true,
+        "sources": [
+          {
+            "url": "https://ggda.ie/our-neighbourhood/history-of-the-site/",
+            "title": "History of the Site — GDA",
+            "publisher": "Grangegorman Development Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://ggda.ie/our-neighbourhood/grangegorman-histories/",
+            "title": "Grangegorman Histories — GDA",
+            "publisher": "Grangegorman Development Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.ria.ie/assets/uploads/2024/08/Grangegorman-resources-for-futher-study-AMENDED-May-2023-1.pdf",
+            "title": "Grangegorman Histories — Resources for further study (PDF)",
+            "publisher": "Royal Irish Academy",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-community-amenity-slippage",
+        "category": "community",
+        "severity": "moderate",
+        "title": "Public amenities delivered years after the academic buildings",
+        "description": "The 2008 masterplan promised a broadly contemporaneous delivery of academic buildings, public realm, a primary school and a public library serving the resident Grangegorman, Stoneybatter, Cabra and inner-city population. In practice the Central Quad and East Quad were occupied in 2020–21, well ahead of the primary school (on-site construction not started until January 2021, opened June 2023) and the full public-realm programme — for which a revised plan was only agreed by DCC in November 2025 with works targeted for summer 2026. Local residents' associations characterise the difference as a substantive slippage of the community-amenity dividend.",
+        "sources": [
+          {
+            "url": "https://www.theliberty.ie/2025/11/25/new-plans-agreed-for-grangegorman-area/",
+            "title": "New plans agreed for Grangegorman area",
+            "publisher": "The Liberty (DCU)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://ggda.ie/construction-work-on-the-new-dublin-7-educate-together-national-school",
+            "title": "Construction work on the new Dublin 7 Educate Together National School",
+            "publisher": "Grangegorman Development Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.educatetogether.ie/news/mayor-opens-dublin-7-educate-together-on-bloomsday/",
+            "title": "Mayor Opens Dublin 7 Educate Together On Bloomsday",
+            "publisher": "Educate Together",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-fiscal-ppp-aungier",
+        "category": "fiscal",
+        "severity": "moderate",
+        "title": "€220m PPP for Quads and use of Aungier Street State land as developer consideration",
+        "description": "The Central Quad and East Quad were delivered under a €220m availability-based PPP procured through the National Development Finance Agency, with the Eriugena consortium (Macquarie Capital) holding the concession and a Sisk/FCC construction joint venture. The next phase of the campus is being structured around the transfer of the State-owned Aungier Street site as 'primary consideration' to the developer — an arrangement that required a 2024 ministerial exemption order removing Aungier Street from the Land Development Agency Act 2021 100% social-and-affordable requirement. Whether this is an efficient use of State land or a transfer of public asset value to private developers, away from the social-housing system, is contested.",
+        "sources": [
+          {
+            "url": "https://www.ndfa.ie/project/dit-campus-at-grangegorman",
+            "title": "DIT Campus at Grangegorman — NDFA",
+            "publisher": "National Development Finance Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.eib.org/en/projects/pipelines/all/20130257",
+            "title": "Grangegorman PPP — EIB project record",
+            "publisher": "European Investment Bank",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/ireland/housing-planning/2024/07/02/harris-criticised-for-exempting-tu-dublin-land-from-law-requiring-social-housing/",
+            "title": "Harris criticised for exempting TU Dublin land from law requiring 'social' housing",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-education-access",
+        "category": "community",
+        "severity": "major",
+        "title": "Consolidated TU Dublin city campus serving 10,000+ students",
+        "description": "The Grangegorman campus has consolidated DIT/TU Dublin services that were previously distributed across some 39 city-centre locations into a single estate accommodating over 10,000 students and 1,200 staff in the Arts, Humanities and STEM disciplines. The Higher Education Authority describes the project as the most significant capital investment in Irish higher education in roughly a century. The consolidation has tangible benefits for student cross-disciplinary access and staff scale, and trade-offs for the previous local economies around the closed legacy sites (Bolton Street, Kevin Street, Aungier Street, Cathal Brugha Street).",
+        "sources": [
+          {
+            "url": "https://www.tudublin.ie/explore/news/archive-2023/minister-donohoe-opens-220m-tu-dublin-campus-development-in-grangegorman.html",
+            "title": "Minister Donohoe Opens €220m TU Dublin Campus Development in Grangegorman",
+            "publisher": "Technological University Dublin",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://hea.ie/assets/uploads/2018/04/DIT-Denis-Murphy.pdf",
+            "title": "DIT Campus at Grangegorman — HEA briefing",
+            "publisher": "Higher Education Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-mental-health-modernisation",
+        "category": "community",
+        "severity": "major",
+        "title": "Modernisation of in-patient mental-health estate (Phoenix Care Centre + NFMHS Portrane)",
+        "description": "The Grangegorman programme has been the practical delivery vehicle for two of the three biggest modernisations of the in-patient mental-health estate envisaged by 'A Vision for Change' (2006): the closure of the Victorian-era St Brendan's wards and their replacement with the purpose-built 54-bed Phoenix Care Centre on-site (2013), and (indirectly, by freeing capital programme bandwidth and clinical staff transition) the replacement of the 172-year-old Central Mental Hospital in Dundrum with the €200m+ NFMHS at Portrane (2022). Both moves are widely accepted as substantial improvements in physical environment over the buildings they replaced; both have also been criticised — Portrane in particular — for capacity ceilings that were already near 'full' on opening.",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-health/press-releases/health-ministers-donnelly-butler-and-feighan-officially-open-new-national-forensic-mental-health-service/",
+            "title": "Health Ministers officially open new NFMHS",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.hse.ie/eng/services/list/1/lho/dublinnw/mental-health-services/phoenix-care-centre/about/",
+            "title": "Phoenix Care Centre — About",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishexaminer.com/news/arid-40984010.html",
+            "title": "New Central Mental Hospital will be 'full' for men just months after it opens",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-gda-act-2005",
+        "source": "irish-statute",
+        "instrument": "Grangegorman Development Agency Act 2005 (Act No. 21 of 2005)",
+        "obligation": "Establishes the Grangegorman Development Agency as a statutory body, vests the Grangegorman lands in the Agency (Section 2 and Schedule 3), requires it to prepare and review a Strategic Plan for the site, secure accommodation for the Health Service Executive's mental-health services on the site, secure accommodation for the Dublin Institute of Technology (now TU Dublin), and report annually to the Minister. All disposal of GDA lands and material variations of the Strategic Plan require ministerial consent.",
+        "url": "https://www.irishstatutebook.ie/eli/2005/act/21/enacted/en/html",
+        "consequenceIfBreached": "Failure to comply with the Act's functions is justiciable; the Minister can give directions to the Agency; disposal of land without consent can be set aside.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2005/act/21/enacted/en/html",
+            "title": "Grangegorman Development Agency Act 2005",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://revisedacts.lawreform.ie/eli/2005/act/21/revised/en/html",
+            "title": "Grangegorman Development Agency Act 2005 — Revised Acts",
+            "publisher": "Law Reform Commission of Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-sdz-planning-scheme",
+        "source": "irish-statute",
+        "instrument": "Planning and Development Act 2000, Part IX (Strategic Development Zones) — Grangegorman SDZ Planning Scheme (adopted by DCC 25 July 2011, approved by ABP 2 May 2012)",
+        "obligation": "All development on the c.30-hectare Grangegorman SDZ lands must be in compliance with the Grangegorman SDZ Planning Scheme. Planning applications consistent with the Scheme are determined by Dublin City Council; there is no third-party appeal to An Bord Pleanála for compliant applications. The Scheme binds height, mass, land-use mix, public-realm and movement design across the site.",
+        "url": "https://www.dublincity.ie/residential/planning/strategic-planning/strategic-development-zones/grangegorman-sdz",
+        "consequenceIfBreached": "Non-compliant proposals must follow the standard planning route (with ABP appeal); planning permission for development inconsistent with the Scheme can be refused or set aside on judicial review.",
+        "sources": [
+          {
+            "url": "https://www.dublincity.ie/residential/planning/strategic-planning/strategic-development-zones/grangegorman-sdz",
+            "title": "Grangegorman Strategic Development Zone — DCC",
+            "publisher": "Dublin City Council",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://ggda.ie/planning",
+            "title": "Planning — Grangegorman Development Agency",
+            "publisher": "Grangegorman Development Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-mental-health-act-2001",
+        "source": "irish-statute",
+        "instrument": "Mental Health Act 2001 and Criminal Law (Insanity) Act 2006",
+        "obligation": "The Phoenix Care Centre and the NFMHS at Portrane are 'approved centres' for the purposes of the Mental Health Act 2001 and are regulated and inspected by the Mental Health Commission. Forensic in-patients (CMH/NFMHS) are also subject to the Criminal Law (Insanity) Act 2006, which governs not-guilty-by-reason-of-insanity, unfit-to-be-tried and the role of the Mental Health (Criminal Law) Review Board. Both Acts impose conditions on physical environment, single-room provision, seclusion, restraint and individual care planning.",
+        "url": "https://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html",
+        "consequenceIfBreached": "Mental Health Commission can attach conditions to or refuse renewal of approved-centre registration; statutory tribunals review involuntary detention; the Review Board orders conditional/unconditional discharge of forensic patients.",
+        "sources": [
+          {
+            "url": "https://www.mhcirl.ie/what-we-do/regulatory/approved-centres/%20phoenix-care-centre",
+            "title": "Phoenix Care Centre — Mental Health Commission approved-centre record",
+            "publisher": "Mental Health Commission",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2006/act/11/enacted/en/html",
+            "title": "Criminal Law (Insanity) Act 2006",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-eu-procurement",
+        "source": "eu-directive",
+        "instrument": "EU Public Procurement Directive 2014/24/EU (transposed by S.I. No. 284 of 2016)",
+        "obligation": "The €220m Central Quad / East Quad PPP and subsequent Grangegorman procurements above the relevant works threshold must comply with the EU public-procurement regime: contract notices in the OJEU, competitive procedure, equal treatment of bidders, and reviewable award decisions. The PPP was procured through the National Development Finance Agency under the availability-payment model and ultimately awarded to the Eriugena consortium.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0024",
+        "consequenceIfBreached": "Contract notices and award decisions can be challenged under the Remedies Directive (89/665/EEC as amended); the Court of Justice can impose pecuniary penalties on Member States for serious breaches.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0024",
+            "title": "Directive 2014/24/EU on public procurement",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.ndfa.ie/project/dit-campus-at-grangegorman",
+            "title": "DIT Campus at Grangegorman — NDFA",
+            "publisher": "National Development Finance Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-lda-act-section-183a",
+        "source": "irish-statute",
+        "instrument": "Land Development Agency Act 2021, Section 183A (and Ministerial exemption order, 2024)",
+        "obligation": "Relevant Dublin State lands must, on disposal, be developed for 100% social and affordable housing under Section 183A of the LDA Act 2021. The Aungier Street site — earmarked as developer 'primary consideration' for the next phase of Grangegorman — was exempted from that requirement by ministerial order signed by Taoiseach Simon Harris on 2 July 2024, at the request of the Minister for Housing, citing LDA viability findings. The exemption is itself an exercise of statutory powers under the Act and is therefore reviewable.",
+        "url": "https://www.irishstatutebook.ie/eli/2021/act/26/enacted/en/html",
+        "consequenceIfBreached": "Disposal of relevant land in breach of Section 183A or of the conditions of an exemption order is subject to judicial review; political accountability runs through the Oireachtas Housing Committee and parliamentary questions.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2021/act/26/enacted/en/html",
+            "title": "Land Development Agency Act 2021",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/ireland/housing-planning/2024/07/02/harris-criticised-for-exempting-tu-dublin-land-from-law-requiring-social-housing/",
+            "title": "Harris criticised for exempting TU Dublin land from law requiring 'social' housing",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-overconcentration-students",
+        "raisedBy": "Stoneybatter & Rathdown Road and District Residents' Associations (with Blend)",
+        "raisedAt": "2017-02-13",
+        "forum": "press",
+        "summary": "In February 2017 the Stoneybatter / Rathdown Road and District Residents' Associations, together with the local community group Blend, warned that pending purpose-built student-accommodation applications around the new DIT campus would bring nearly 8,000 student beds within a half-kilometre of the site. They calculated that, on the existing local population of about 2,600 people within 500m of the campus, students would account for around 60% of the residents of the Grangegorman area if all schemes were approved. Their objection was to the absence of any overall planning view across applications — 'they just treat each application on a case-by-case basis' (resident Marianne Lee) — and to the lack of mixed-use components (social housing, older-persons' housing) in the student-accommodation pipeline. They asked Dublin City Council to halt further approvals pending a strategic review.",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/news/social-affairs/grangegorman-residents-fear-overconcentration-of-students-1.2972558",
+            "title": "Grangegorman residents fear 'overconcentration' of students",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-park-avenue-public-realm",
+        "raisedBy": "Grangegorman / Stoneybatter local residents (via DCC submissions and local media)",
+        "raisedAt": "2025-11",
+        "forum": "public-consultation",
+        "summary": "Residents and community groups have long argued that the 2008 masterplan's commitment to a major green spine running through the site — informally referred to in local debate as the 'Park Avenue' route — has been progressively scoped down into the narrower 'Ivy Avenue' delivery-and-access route ultimately agreed by DCC and the GDA in November 2025. The revised plan does deliver a public-realm spine, an accessible 'Green Finger' play area to the North Circular Road, and biodiversity improvements, but on a markedly smaller footprint and on a delivery timeline that runs years behind the academic buildings. Construction is targeted to begin in summer 2026.",
+        "sources": [
+          {
+            "url": "https://www.theliberty.ie/2025/11/25/new-plans-agreed-for-grangegorman-area/",
+            "title": "New plans agreed for Grangegorman area",
+            "publisher": "The Liberty (DCU)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://ggda.ie/our-neighbourhood/community-engagement/",
+            "title": "Community Engagement — GDA",
+            "publisher": "Grangegorman Development Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-primary-school-delay",
+        "raisedBy": "Dublin 7 Educate Together parents and the wider Dublin 7 school-place campaign",
+        "raisedAt": "2021-01",
+        "forum": "press",
+        "summary": "Parents of the Dublin 7 Educate Together National School community (the school had been operating from temporary accommodation at Fitzwilliam Place North since its founding) repeatedly raised the slow pace of delivery of the permanent school building on the Grangegorman site. The 2008 masterplan committed to a primary school as a core public-amenity component of the new quarter; on-site construction of the Grafton Architects-designed building did not begin until the week of 4 January 2021, with formal opening on 16 June 2023 — roughly fifteen years after the masterplan commitment. The campaign treated the gap between the academic-buildings programme and the primary-school programme as the clearest single example of public-amenity slippage on the site.",
+        "sources": [
+          {
+            "url": "https://ggda.ie/construction-work-on-the-new-dublin-7-educate-together-national-school",
+            "title": "Construction work on the new Dublin 7 Educate Together National School",
+            "publisher": "Grangegorman Development Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.educatetogether.ie/news/mayor-opens-dublin-7-educate-together-on-bloomsday/",
+            "title": "Mayor Opens Dublin 7 Educate Together On Bloomsday",
+            "publisher": "Educate Together",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://gov.ie/en/department-of-education/school-inspection-reports/educate-together-ns-fitzwilliam-place-north-grangegorman-lower-dublin/",
+            "title": "Educate Together NS Fitzwilliam Place North / Grangegorman Lower — Inspection Reports",
+            "publisher": "Department of Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-aungier-street-mcdonald",
+        "raisedBy": "Mary Lou McDonald TD (Sinn Féin, Dublin Central)",
+        "raisedAt": "2024-07-02",
+        "forum": "oireachtas-statement",
+        "summary": "Sinn Féin leader and Dublin Central TD Mary Lou McDonald criticised the Government's decision to exempt the State-owned Aungier Street site from the Land Development Agency Act 2021's 100% social-and-affordable requirement so that the site could be transferred as 'primary consideration' to the developer of the next phase of Grangegorman. McDonald said the arrangement amounted to 'transferring State land to commercial developers' and was 'a disaster for housing affordability'. Taoiseach Simon Harris responded that the GDA-led arrangement had been established by previous legislation and accused McDonald of misrepresenting the Government's position.",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/ireland/housing-planning/2024/07/02/harris-criticised-for-exempting-tu-dublin-land-from-law-requiring-social-housing/",
+            "title": "Harris criticised for exempting TU Dublin land from law requiring 'social' housing",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-docklands-sdz",
+        "name": "Dublin Docklands North Lotts & Grand Canal Dock SDZ",
+        "delayYears": 0,
+        "note": "Dublin's other large central-city SDZ. Like Grangegorman, the Docklands SDZ replaces a sequence of single-application planning decisions with a single binding scheme that allocates land use, height and public-realm obligations across a c.30-hectare site. The Docklands precedent is the operating model for the use of the SDZ procedure on Grangegorman, although Docklands prioritises commercial offices and apartments over education/health uses.",
+        "sources": [
+          {
+            "url": "https://www.dublincity.ie/residential/planning/strategic-planning/strategic-development-zones/north-lotts-grand-canal-dock-sdz",
+            "title": "North Lotts and Grand Canal Dock SDZ — Dublin City Council",
+            "publisher": "Dublin City Council",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-sandyford",
+        "name": "Sandyford Urban Framework Plan / Dún Laoghaire–Rathdown",
+        "note": "Sandyford is the closest Dublin parallel of a mixed-use urban quarter built around a third-level education anchor (in Sandyford's case, the Beacon and Central Park commercial cluster; in Grangegorman's case, the TU Dublin campus). The comparable lesson is the importance of public-realm and amenity delivery alongside, rather than after, the anchor buildings — a lesson Sandyford was widely criticised for not learning early enough, and that Grangegorman has been criticised for repeating.",
+        "sources": [
+          {
+            "url": "https://www.dlrcoco.ie/planning/planning-policy/sandyford-urban-framework-plan",
+            "title": "Sandyford Urban Framework Plan — DLR County Council",
+            "publisher": "Dún Laoghaire–Rathdown County Council",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-cork-docklands",
+        "name": "Cork Docklands regeneration",
+        "note": "Cork City Council's docklands regeneration is the principal non-Dublin comparator: a multi-decade public-led regeneration of a large central brownfield site requiring statutory infrastructure investment (the Marina Park, Marina Quarter, and the planned Cork commuter rail upgrades). Like Grangegorman, the headline question is whether the public-realm and amenity components are delivered in line with the anchor land-use changes or slip behind them.",
+        "sources": [
+          {
+            "url": "https://www.corkcity.ie/en/cork-city-development-plan/docklands/",
+            "title": "Cork Docklands — Cork City Council",
+            "publisher": "Cork City Council",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "cost": {
+      "centralEuros": 220000000,
+      "priceBaseYear": 2018,
+      "sources": [
+        {
+          "url": "https://www.ndfa.ie/project/dit-campus-at-grangegorman",
+          "title": "DIT Campus at Grangegorman — NDFA (€220m PPP for Central Quad and East Quad)",
+          "publisher": "National Development Finance Agency",
+          "retrievedAt": "2026-05-25",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.tudublin.ie/explore/news/archive-2023/minister-donohoe-opens-220m-tu-dublin-campus-development-in-grangegorman.html",
+          "title": "Minister Donohoe Opens €220m TU Dublin Campus Development in Grangegorman",
+          "publisher": "Technological University Dublin",
+          "retrievedAt": "2026-05-25",
+          "confidence": "high"
+        }
+      ]
+    },
+    "schedule": {
+      "projectedOpeningYear": 2027,
+      "delayRiskYearsLow": 2,
+      "delayRiskYearsHigh": 4,
+      "delayRationale": "The 2008 masterplan implied a substantively complete quarter — academic buildings, school, library, public realm — within roughly a decade. The academic buildings were delivered 2014–21; the primary school in 2023; the Phoenix Care Centre in 2013; the public-realm Ivy Avenue programme is now targeted for summer 2026 commencement and the next development phase (using Aungier Street as developer consideration) is mid-decade at the earliest. Full delivery of the masterplan's amenity envelope is therefore tracking ~10 years behind the originally implied 2018 horizon.",
+      "sources": [
+        {
+          "url": "https://ggda.ie/what-we-do/planning/masterplan/",
+          "title": "Masterplan — GDA",
+          "publisher": "Grangegorman Development Agency",
+          "retrievedAt": "2026-05-25",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.theliberty.ie/2025/11/25/new-plans-agreed-for-grangegorman-area/",
+          "title": "New plans agreed for Grangegorman area (Ivy Avenue construction targeted summer 2026)",
+          "publisher": "The Liberty (DCU)",
+          "retrievedAt": "2026-05-25",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://ggda.ie/",
+        "title": "Grangegorman Development Agency — official site",
+        "publisher": "Grangegorman Development Agency",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2005/act/21/enacted/en/html",
+        "title": "Grangegorman Development Agency Act 2005",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.dublincity.ie/residential/planning/strategic-planning/strategic-development-zones/grangegorman-sdz",
+        "title": "Grangegorman Strategic Development Zone — Dublin City Council",
+        "publisher": "Dublin City Council",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.tudublin.ie/explore/our-campuses/grangegorman/",
+        "title": "Grangegorman Campus — TU Dublin",
+        "publisher": "Technological University Dublin",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/department-of-health/press-releases/health-ministers-donnelly-butler-and-feighan-officially-open-new-national-forensic-mental-health-service/",
+        "title": "Health Ministers officially open new NFMHS (4 November 2022)",
+        "publisher": "Department of Health",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.hse.ie/eng/national-forensic-mental-health-service-portrane/",
+        "title": "National Forensic Mental Health Service — HSE",
+        "publisher": "Health Service Executive",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.ndfa.ie/project/dit-campus-at-grangegorman",
+        "title": "DIT Campus at Grangegorman — NDFA",
+        "publisher": "National Development Finance Agency",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.eib.org/en/projects/pipelines/all/20130257",
+        "title": "Grangegorman PPP — EIB project record",
+        "publisher": "European Investment Bank",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Grangegorman_Development_Agency",
+        "title": "Grangegorman Development Agency — Wikipedia (orientation only)",
+        "publisher": "Wikipedia",
+        "retrievedAt": "2026-05-25",
+        "confidence": "low"
+      }
+    ],
+    "asOf": "2026-05-25",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}

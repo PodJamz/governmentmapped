@@ -1,0 +1,1206 @@
+{
+  "project": {
+    "id": "m20-cork-limerick",
+    "name": "M20 Cork–Limerick Motorway",
+    "tagline": "An 80 km tolled motorway upgrade of the N20 between Cork and Limerick — Ireland's largest road project, on a corridor with collisions four times more likely to be fatal than the national average and where the rail alternative was rejected in 2024.",
+    "summary": "The N/M20 Cork to Limerick Project is an 80 km dual-carriageway / full-motorway upgrade of the existing N20 between Cork City and Patrickswell (Limerick), bypassing Mallow, New Twopothouse, Buttevant, Charleville and Banogue, reusing 30–40% of the existing N20 alignment, and delivered together with approximately 93 km of shared walking/cycling infrastructure and seven Transport Hubs. The current preferred road-based option, announced by Minister for Transport Eamon Ryan and Minister of State Hildegarde Naughton on 30 March 2022, broadly follows the 2010 M20 scheme cancelled in the post-2010 troika programme and reactivated under Project Ireland 2040. In June 2024 the project team confirmed the road will be developed as a full tolled motorway with distance-based barrier-free tolling, at a central estimate of near €2 billion. TII project coordinator Jari Howard told the Oireachtas correspondent in June 2025 that the business case will go to Government in 2025, a planning application to An Bord Pleanála / An Coimisiún Pleanála will follow in 2026, enabling works are targeted for 2028, and the road would open in 2035. The All-Island Strategic Rail Review, published July 2024, did not recommend reopening the historic Cork–Limerick direct rail line through Charleville; instead it recommends frequency upgrades on the existing Limerick Junction route, leaving the M20 as the principal inter-city capacity intervention on the corridor. The Climate Change Advisory Council has separately warned that the transport sector is on a trajectory to substantially exceed its sectoral emissions ceilings for both Carbon Budget 1 (2021–2025) and Carbon Budget 2 (2026–2030).",
+    "status": "design",
+    "sector": "transport",
+    "leadDepartmentBodyId": "dept-transport",
+    "leadAgencyBodyId": "tii",
+    "responsibleOfficeholderIds": [
+      "darragh-obrien",
+      "sean-canney",
+      "kieran-odonnell"
+    ],
+    "history": [
+      {
+        "id": "milestone-2010-original-scheme-cancelled",
+        "date": "2011",
+        "title": "Original 2010 M20 scheme paused under post-troika capital cuts",
+        "summary": "An earlier M20 motorway scheme had reached preferred-route stage in 2010 under the National Roads Authority. Following the November 2010 EU/IMF programme and the 2011 capital review, the project was paused. The 2022 preferred road-based option broadly follows the same corridor as the 2010 scheme.",
+        "kind": "pause",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/N20_road_(Ireland)",
+            "title": "N20 road (Ireland) — project history",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-25",
+            "confidence": "low"
+          },
+          {
+            "url": "https://www.tii.ie/en/news/press-releases/n-m20-cork-to-limerick-announce/",
+            "title": "Preferred Transport Solution For N/M20 Cork To Limerick Announced (30 March 2022)",
+            "publisher": "Transport Infrastructure Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": {
+          "lat": 52.3,
+          "lon": -8.6,
+          "zoom": 8
+        }
+      },
+      {
+        "id": "milestone-2017-reactivation",
+        "date": "2017-10",
+        "title": "Taoiseach Varadkar restates motorway as a 'priority'",
+        "summary": "Then-Taoiseach Leo Varadkar publicly restated that the M20 Cork–Limerick motorway would be built and was a Government priority, reactivating the project after its post-2010 pause. The project was subsequently included as a priority investment in the National Development Plan and Project Ireland 2040.",
+        "kind": "announcement",
+        "sources": [
+          {
+            "url": "https://www.thejournal.ie/m20-motorway-cork-limerick-3644173-Oct2017/",
+            "title": "The new M20 road linking Cork and Limerick will be built, says Taoiseach",
+            "publisher": "TheJournal.ie",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": {
+          "lat": 52.3,
+          "lon": -8.6,
+          "zoom": 8
+        }
+      },
+      {
+        "id": "milestone-2020-public-consultation-1",
+        "date": "2020-11-19",
+        "title": "First non-statutory public consultation opens on route options",
+        "summary": "The N/M20 project team — led by Limerick City and County Council in partnership with Cork City and County Councils and supported by Transport Infrastructure Ireland — opened the first non-statutory public consultation on route options at 12 noon on 19 November 2020. The consultation included rail-based options (use of the existing Charleville–Limerick Junction–Limerick City line at 30-minute frequency; a new line Charleville–Limerick City via part of the Limerick–Foynes line; or a new line Charleville–Killonan Junction via part of the Limerick Junction line) alongside road options.",
+        "kind": "consultation",
+        "actors": [
+          {
+            "kind": "body",
+            "id": "tii"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://corklimerick.ie/wp-content/uploads/2021/01/NM20-Cork-to-Limerick-Public-Consultation-Information-Brochure.pdf",
+            "title": "November 2020 N/M20 Cork to Limerick Improvement Scheme — Public Consultation Information Brochure",
+            "publisher": "N/M20 Project Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.limerickpost.ie/2020/11/19/public-consultation-begins-on-n-m20-cork-to-limerick-scheme/",
+            "title": "Public Consultation begins on N/M20 Cork to Limerick Scheme",
+            "publisher": "Limerick Post",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": {
+          "lat": 52.35,
+          "lon": -8.65,
+          "zoom": 8
+        }
+      },
+      {
+        "id": "milestone-2021-collision-analysis",
+        "date": "2021-05",
+        "title": "Collision analysis confirms N20 fatality rate four times national average",
+        "summary": "Project team analysis of TII collision data for 2016–2018 found 87 personal-injury collisions on the N20, of which 7 (8%) were fatal — four times the national fatal proportion of 2%. 13 collisions (15%) caused serious injury and 67 (77%) minor injury. 63% of collisions occurred on rural sections of the N20, compared to a 39% national average for comparable routes. Provisional TII data showed 3 fatal collisions in 2019 and 4 in 2020, above the 2.33/year average for 2016–2018. The corridor has more than 600 access points (private dwellings, farm entrances, side junctions).",
+        "kind": "study",
+        "actors": [
+          {
+            "kind": "body",
+            "id": "tii"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/news/ireland/irish-news/traffic-accidents-four-times-more-likely-to-be-fatal-on-n20-cork-limerick-road-1.4573929",
+            "title": "Traffic accidents four times more likely to be fatal on N20 Cork–Limerick road",
+            "publisher": "The Irish Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://corklimerick.ie/wp-content/uploads/2021/05/NM20-Cork-to-Limerick-Collision-Analysis-Media-Release.pdf",
+            "title": "Collision Analysis Confirms Major Safety Issues on N20 Cork to Limerick Road — Media Release (May 2021)",
+            "publisher": "N/M20 Project Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": {
+          "lat": 52.35,
+          "lon": -8.65,
+          "zoom": 8
+        }
+      },
+      {
+        "id": "milestone-2022-preferred-route",
+        "date": "2022-03-30",
+        "title": "Preferred Transport Solution announced by Ministers Ryan and Naughton",
+        "summary": "Minister for Transport Eamon Ryan TD and Minister of State for Transport Hildegarde Naughton TD announced the Preferred Transport Solution for the N/M20: an 80 km dual carriageway between Cork City and Patrickswell (broadly following the 2010 corridor, reusing 30–40% of the existing N20), bypasses of Mallow, New Twopothouse, Buttevant, Charleville and Banogue, 80 km of new active travel infrastructure, an express bus service with up to 30-minute journey-time savings, and a recommended hourly Cork–Limerick rail service via Limerick Junction with rail-time savings of over 20 minutes. The 500 m wide preferred road corridor was published; final road type (Protected Road vs. Motorway) was deferred to subsequent design.",
+        "kind": "announcement",
+        "actors": [
+          {
+            "kind": "body",
+            "id": "tii"
+          },
+          {
+            "kind": "officeholder",
+            "id": "hildegarde-naughton"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.tii.ie/en/news/press-releases/n-m20-cork-to-limerick-announce/",
+            "title": "Preferred Transport Solution For N/M20 Cork To Limerick Announced",
+            "publisher": "Transport Infrastructure Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishexaminer.com/news/munster/arid-41278087.html",
+            "title": "Further details on M20 Cork to Limerick road revealed as engineers hone route design",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": {
+          "lat": 52.35,
+          "lon": -8.65,
+          "zoom": 8,
+          "pitch": 20
+        },
+        "overlayActions": [
+          {
+            "layer": "motorways",
+            "action": "show"
+          },
+          {
+            "layer": "rail-network",
+            "action": "show"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2022-ifa-concerns",
+        "date": "2022-04-21",
+        "title": "North Cork IFA hears farmer concerns at first project briefing",
+        "summary": "North Cork IFA held a meeting in Mallow at which farmers raised concerns over the proposed motorway corridor and an associated greenway scheme — severance of land holdings, loss of dairy paddocks, compensation under the IFA/TII roads agreement. This is the first publicly reported IFA-led objection on land take after the 2022 preferred-route announcement.",
+        "kind": "consultation",
+        "sources": [
+          {
+            "url": "https://www.farmersjournal.ie/news/news/north-cork-ifa-hears-farmer-concerns-on-motorway-and-greenway-693364",
+            "title": "North Cork IFA hears farmer concerns on motorway and greenway",
+            "publisher": "Irish Farmers Journal",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": {
+          "lat": 52.1306,
+          "lon": -8.6394,
+          "zoom": 11
+        },
+        "focusWaypointId": "wp-mallow"
+      },
+      {
+        "id": "milestone-2024-tolled-motorway-decision",
+        "date": "2024-06-24",
+        "title": "Project confirmed as full tolled motorway at €2 billion central estimate",
+        "summary": "The N/M20 project team announced that the route will be developed as an 80 km tolled motorway using distance-based barrier-free tolling, with a cost estimate of €2 billion and a stated safety benefit of approximately 70 lives saved over the first 30 years of operation through removal of access points and the introduction of a 120 km/h motorway standard. The project team is led by Limerick City and County Council in partnership with Cork County Council, Cork City Council, TII and the Department of Transport. Letters were issued to affected landowners on 24 June 2024.",
+        "kind": "announcement",
+        "actors": [
+          {
+            "kind": "body",
+            "id": "tii"
+          },
+          {
+            "kind": "body",
+            "id": "dept-transport"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.tii.ie/en/news/press-releases/nm20-cork-to-limerick-project-update/",
+            "title": "N/M20 Cork to Limerick Project Development Update (24 June 2024)",
+            "publisher": "Transport Infrastructure Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/munster/2024/0624/1456442-cork-limerick-nm20/",
+            "title": "Proposed new Cork to Limerick route to be tolled motorway",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/transport/2024/06/24/n20-cork-limerick-road-to-be-upgraded-to-full-motorway-at-estimated-cost-of-2bn/",
+            "title": "Cork-Limerick road to be upgraded to full tolled motorway at estimated cost of €2bn",
+            "publisher": "The Irish Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": {
+          "lat": 52.35,
+          "lon": -8.65,
+          "zoom": 8
+        }
+      },
+      {
+        "id": "milestone-2024-1600-farmers",
+        "date": "2024-07-03",
+        "title": "Project coordinator confirms over 1,600 farmers in CPO universe",
+        "summary": "Jari Howard, M20 project coordinator, told the Irish Farmers Journal that more than 1,600 farmers in Limerick and Cork will fall within the compulsory purchase universe for the project; letters had been issued on 24 June 2024 with in-person meetings to follow in Limerick and Mallow. IFA Limerick Chair Seán Lavery responded that 'these Limerick and Cork farmers have had a quarter of a century of persecution because of the stop-go process', dating the first M20 proposals to 1998. A subsequent 2026 update by the project team refined the figure to between 210 and 220 landowners with 'very substantial' property impacts.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.farmersjournal.ie/news/news/over-1-600-farmers-to-lose-land-to-limerick-cork-motorway-825157",
+            "title": "Over 1,600 farmers to lose land to Limerick–Cork motorway",
+            "publisher": "Irish Farmers Journal",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.thecork.ie/2026/05/21/ifa-meet-project-team-for-cork-limerick-motorway/",
+            "title": "IFA Meet Project Team for Cork-Limerick Motorway",
+            "publisher": "TheCork.ie",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": {
+          "lat": 52.35,
+          "lon": -8.65,
+          "zoom": 9
+        }
+      },
+      {
+        "id": "milestone-2024-all-island-rail-review",
+        "date": "2024-07-30",
+        "title": "All-Island Strategic Rail Review: no direct Cork–Limerick line",
+        "summary": "The Department of Transport and the Department for Infrastructure (NI) published the final All-Island Strategic Rail Review on 30 July 2024. The review made 30 recommendations including doubling current passenger services and high-speed running at up to 200 km/h on the inter-city network, but it did not recommend reopening the historic Cork–Limerick direct line through the Charleville–Limerick gap. Instead it recommends frequency increases on the existing Limerick–Limerick Junction–Cork route, and a chord at Limerick Junction to enable direct Cork–Waterford services. The Limerick–Foynes freight line (separately) is being reinstated under a €151.5 m contract, with track laying complete in May 2024 and commissioning targeted for late 2026.",
+        "kind": "study",
+        "actors": [
+          {
+            "kind": "body",
+            "id": "dept-transport"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://assets.gov.ie/301092/e716ec64-4732-48ed-97cf-4395af2fb1f7.pdf",
+            "title": "All-Island Strategic Rail Review — Final Report",
+            "publisher": "Department of Transport (Ireland) / Department for Infrastructure (Northern Ireland)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.railwaygazette.com/infrastructure/all-island-strategic-rail-review-makes-30-proposals-to-develop-railways-in-ireland/64592.article",
+            "title": "All-Island Strategic Rail Review makes 30 proposals to develop railways in Ireland",
+            "publisher": "Railway Gazette International",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishrail.ie/en-ie/news/limerick-foynes-freight-line",
+            "title": "Track laying complete and next phase of works commence on Limerick to Foynes Freight line",
+            "publisher": "Iarnród Éireann",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": {
+          "lat": 52.5,
+          "lon": -8.6,
+          "zoom": 8
+        },
+        "overlayActions": [
+          {
+            "layer": "rail-network",
+            "action": "show"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-cap-2024",
+        "date": "2024-04-09",
+        "title": "Climate Action Plan 2024 published; transport ceilings projected to overshoot",
+        "summary": "The Government published Climate Action Plan 2024 on 9 April 2024. The plan retains the statutory transport target of a 50% reduction in transport emissions by 2030 vs 2018 baseline. The Climate Change Advisory Council and the EPA have both published projections showing that almost every sector, including transport, is on a trajectory to exceed its sectoral emissions ceilings for both Carbon Budget 1 (2021–2025) and Carbon Budget 2 (2026–2030); under section 6C(7) of the Climate Action and Low Carbon Development (Amendment) Act 2021, any overshoot in a budget period is carried into the next. This is the live statutory framework against which any new motorway will be assessed.",
+        "kind": "statement",
+        "actors": [
+          {
+            "kind": "body",
+            "id": "dept-transport"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://assets.gov.ie/296414/7a06bae1-4c1c-4cdc-ac36-978e3119362e.pdf",
+            "title": "Climate Action Plan 2024",
+            "publisher": "Department of the Environment, Climate and Communications",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.epa.ie/news-releases/news-releases-2024/ireland-is-projected-to-exceed-its-national-and-eu-climate-targets.php",
+            "title": "Ireland is projected to exceed its National and EU climate targets",
+            "publisher": "Environmental Protection Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.climatecouncil.ie/carbonbudgets/",
+            "title": "Carbon Budgets — Climate Change Advisory Council",
+            "publisher": "Climate Change Advisory Council",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": {
+          "lat": 52.5,
+          "lon": -8.6,
+          "zoom": 7
+        }
+      },
+      {
+        "id": "milestone-2025-business-case",
+        "date": "2025-06-17",
+        "title": "TII targets 2026 planning application; business case to Government end-2025",
+        "summary": "In a June 2025 update, project coordinator Jari Howard confirmed to The Irish Times that the project business case would be submitted to the Department of Transport for departmental and external review by end-2025, planning permission would be applied for in 2026 (taking approximately a year), enabling works (service diversions) would begin in 2028, and construction would take seven years for full completion in 2035. Howard: 'We plan to begin enabling works in 2028, things like service diversions, and then construction takes seven years, so that gives us a completion date of 2035.' Project remains in Phase 3 (design development) on the TII project framework.",
+        "kind": "planning-decision",
+        "actors": [
+          {
+            "kind": "body",
+            "id": "tii"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/ireland/2025/06/17/tii-expects-to-seek-planning-permission-for-2bn-m20-cork-limerick-motorway-next-year/",
+            "title": "TII expects to seek planning permission for €2bn M20 Cork-Limerick motorway next year",
+            "publisher": "The Irish Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://corklimerick.ie/june-2025-update/",
+            "title": "June 2025 Update — N/M20 Cork to Limerick",
+            "publisher": "N/M20 Project Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": {
+          "lat": 52.35,
+          "lon": -8.65,
+          "zoom": 8,
+          "pitch": 20
+        }
+      },
+      {
+        "id": "milestone-2026-ifa-meeting",
+        "date": "2026-05-21",
+        "title": "IFA infrastructure team meets project engineers; landowner figure refined to 210–220",
+        "summary": "An IFA delegation led by Paul O'Brien (Chair, IFA Infrastructure Project Team), Conor O'Leary (Munster Regional Chair), Louise Crowley (Limerick IFA Chair), Noel Hurley (North Cork IFA Chair), Matt Hurley (Cork Central IFA Chair), Joe Kelly (Munster Regional Executive) and Kevin Kinsella (Infrastructure Adviser) met the M20 project engineering team. The project team reaffirmed the timeline (design 2026, planning 2027, expected approval 2029, construction start 2030, completion 2035) and confirmed that between 210 and 220 landowners would be 'very substantially impacted' — many with severance of farm holdings. O'Brien: 'It is essential that all of the concerns and issues of landowners are fully taken on board.'",
+        "kind": "consultation",
+        "sources": [
+          {
+            "url": "https://www.thecork.ie/2026/05/21/ifa-meet-project-team-for-cork-limerick-motorway/",
+            "title": "IFA Meet Project Team for Cork-Limerick Motorway",
+            "publisher": "TheCork.ie",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": {
+          "lat": 52.35,
+          "lon": -8.65,
+          "zoom": 9
+        }
+      },
+      {
+        "id": "milestone-2026-galway-precedent",
+        "date": "2026-04-07",
+        "title": "N6 Galway City Ring Road approved — climate-grounds precedent",
+        "summary": "An Coimisiún Pleanála granted planning approval (with conditions) for the N6 Galway City Ring Road on 7 April 2026 — roughly 15 years after the first CJEU finding against an earlier iteration of the scheme. The N6 had been initially approved in 2021 only for permission to be quashed after it emerged the climate impact had not been considered against the Climate Action Plan; Friends of the Irish Environment argued the road 'facilitates continued growth in private car use and urban sprawl, locking in long-term carbon emissions'. The Galway pattern is the substantive precedent for any climate-grounds judicial review of the M20.",
+        "kind": "planning-decision",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/2026/0409/1567346-galway-ring-road/",
+            "title": "Galway City Ring Road approved after decades of delays",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishtimes.com/ireland/2026/04/09/n6-galway-ring-road-is-granted-planning-approval-after-years-of-delays/",
+            "title": "N6 Galway ring road gets planning approval after years of delays and despite environmental concerns",
+            "publisher": "The Irish Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": {
+          "lat": 53.27,
+          "lon": -9.05,
+          "zoom": 10
+        }
+      }
+    ],
+    "alignments": [
+      {
+        "id": "alignment-2022-preferred",
+        "label": "2022 Preferred Road-Based Option (500 m corridor; broadly the 2010 line)",
+        "variant": "current",
+        "totalLengthKm": 80,
+        "waypoints": [
+          {
+            "id": "wp-cork-city",
+            "name": "Cork City (Dunkettle / N20 origin)",
+            "kind": "terminus",
+            "lat": 51.9,
+            "lon": -8.4756,
+            "served": true,
+            "note": "Project origin in Cork; ties into existing N20 dual carriageway."
+          },
+          {
+            "id": "wp-blarney",
+            "name": "Blarney",
+            "kind": "waypoint",
+            "lat": 51.9297,
+            "lon": -8.5722,
+            "served": true,
+            "note": "Online section reusing existing N20 dual carriageway between Cork and Blarney."
+          },
+          {
+            "id": "wp-rathduff",
+            "name": "Rathduff",
+            "kind": "junction",
+            "lat": 51.997,
+            "lon": -8.6394,
+            "served": true,
+            "note": "Transport Hub (park-and-ride, EV charging, bike parking) location."
+          },
+          {
+            "id": "wp-mourneabbey",
+            "name": "Mourneabbey",
+            "kind": "junction",
+            "lat": 52.07,
+            "lon": -8.65,
+            "served": true,
+            "note": "Transport Hub. End of online section before offline bypass east of Mallow."
+          },
+          {
+            "id": "wp-mallow",
+            "name": "Mallow (bypass east)",
+            "kind": "waypoint",
+            "lat": 52.1306,
+            "lon": -8.6394,
+            "served": true,
+            "note": "Bypassed on a new line east of the town; Transport Hub planned. Mallow is North Cork's principal market town."
+          },
+          {
+            "id": "wp-new-twopothouse",
+            "name": "New Twopothouse (bypass)",
+            "kind": "waypoint",
+            "lat": 52.17,
+            "lon": -8.65,
+            "served": true,
+            "note": "Bypassed on the new offline section."
+          },
+          {
+            "id": "wp-buttevant",
+            "name": "Buttevant (bypass)",
+            "kind": "waypoint",
+            "lat": 52.2294,
+            "lon": -8.6772,
+            "served": true,
+            "note": "Bypassed on the new offline section; Transport Hub planned."
+          },
+          {
+            "id": "wp-ballyhea",
+            "name": "Ballyhea",
+            "kind": "waypoint",
+            "lat": 52.3133,
+            "lon": -8.6889,
+            "served": true,
+            "note": "Bypassed west of the village on the new line."
+          },
+          {
+            "id": "wp-charleville",
+            "name": "Charleville (bypass west)",
+            "kind": "waypoint",
+            "lat": 52.3506,
+            "lon": -8.6839,
+            "served": true,
+            "note": "Bypassed west of the town; Transport Hub planned. Closest point on alignment to the Charleville–Limerick Junction railway, the rail alternative the project team did not progress."
+          },
+          {
+            "id": "wp-bruree",
+            "name": "Bruree",
+            "kind": "junction",
+            "lat": 52.4239,
+            "lon": -8.6553,
+            "served": true,
+            "note": "Transport Hub planned."
+          },
+          {
+            "id": "wp-banogue",
+            "name": "Banogue (bypass west)",
+            "kind": "waypoint",
+            "lat": 52.4575,
+            "lon": -8.6589,
+            "served": true,
+            "note": "Bypassed west of the village; alignment enters County Limerick south of Croom."
+          },
+          {
+            "id": "wp-croom",
+            "name": "Croom (Croom Bypass tie-in)",
+            "kind": "waypoint",
+            "lat": 52.5158,
+            "lon": -8.7203,
+            "served": true,
+            "note": "Tie-in to the existing Croom Bypass."
+          },
+          {
+            "id": "wp-patrickswell",
+            "name": "Patrickswell (project terminus / M20/N21 tie-in)",
+            "kind": "terminus",
+            "lat": 52.5872,
+            "lon": -8.7028,
+            "served": true,
+            "note": "Northern terminus; ties into existing M20 / N21 / Foynes-to-Limerick road network at Attyflin."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.tii.ie/en/news/press-releases/n-m20-cork-to-limerick-announce/",
+            "title": "Preferred Transport Solution For N/M20 Cork To Limerick Announced",
+            "publisher": "Transport Infrastructure Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://corklimerick.ie/june-2025-update/",
+            "title": "June 2025 Update — N/M20 Cork to Limerick",
+            "publisher": "N/M20 Project Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "alignment-rail-alternative",
+        "label": "Rail alternative considered in 2020/2021 (reinstated Cork–Charleville–Limerick)",
+        "variant": "alternative",
+        "waypoints": [
+          {
+            "id": "wpr-cork-kent",
+            "name": "Cork (Kent) Station",
+            "kind": "terminus",
+            "lat": 51.9,
+            "lon": -8.461,
+            "served": true,
+            "note": "Existing terminus on the Dublin–Cork main line."
+          },
+          {
+            "id": "wpr-mallow-junction",
+            "name": "Mallow Junction",
+            "kind": "junction",
+            "lat": 52.1336,
+            "lon": -8.6442,
+            "served": true,
+            "note": "Existing junction; the Cork–Limerick rail option diverges from the Dublin–Cork main line here."
+          },
+          {
+            "id": "wpr-charleville-station",
+            "name": "Charleville Station",
+            "kind": "station",
+            "lat": 52.3517,
+            "lon": -8.6814,
+            "served": true,
+            "note": "Existing station. The 40 km Charleville–Limerick direct line was closed in the 1960s; the All-Island Strategic Rail Review 2024 did not recommend reopening it."
+          },
+          {
+            "id": "wpr-limerick-junction",
+            "name": "Limerick Junction",
+            "kind": "junction",
+            "lat": 52.5,
+            "lon": -8.2244,
+            "served": true,
+            "note": "Existing junction on the Dublin–Cork main line; the recommended rail solution routes Cork–Limerick via this junction with frequency improvements."
+          },
+          {
+            "id": "wpr-limerick-colbert",
+            "name": "Limerick (Colbert) Station",
+            "kind": "terminus",
+            "lat": 52.6606,
+            "lon": -8.6244,
+            "served": true,
+            "note": "Existing terminus."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://corklimerick.ie/wp-content/uploads/2021/01/NM20-Cork-to-Limerick-Public-Consultation-Information-Brochure.pdf",
+            "title": "N/M20 Cork to Limerick — Public Consultation Information Brochure (Nov 2020)",
+            "publisher": "N/M20 Project Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://assets.gov.ie/301092/e716ec64-4732-48ed-97cf-4395af2fb1f7.pdf",
+            "title": "All-Island Strategic Rail Review — Final Report",
+            "publisher": "Department of Transport / Department for Infrastructure (NI)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "impacts": [
+      {
+        "id": "impact-climate-induced-demand",
+        "category": "climate",
+        "severity": "major",
+        "title": "Motorway capacity vs. statutory transport carbon budget",
+        "description": "Ireland's Climate Action and Low Carbon Development (Amendment) Act 2021 sets a 51% economy-wide reduction in greenhouse gases by 2030 and statutory five-year carbon budgets, with sectoral emissions ceilings under section 6C. The transport sector ceiling for Carbon Budget 1 (2021–2025) is 54 MtCO2eq and for Carbon Budget 2 (2026–2030) is 37 MtCO2eq, implementing the 50% transport-emissions reduction target in Climate Action Plan 2024. EPA projections (2024) and the Climate Change Advisory Council's Annual Review 2025 both find transport is on a trajectory to exceed its ceilings 'in almost all scenarios'. The N6 Galway City Ring Road's 2021 ABP approval was quashed in part because the climate impact had not been assessed against the Climate Action Plan; the M20 EIAR will be assessed under the same statutory framework. The project team has proposed distance-based barrier-free tolling and seven Transport Hubs as demand-management measures.",
+        "assessmentPublished": false,
+        "sources": [
+          {
+            "url": "https://assets.gov.ie/296414/7a06bae1-4c1c-4cdc-ac36-978e3119362e.pdf",
+            "title": "Climate Action Plan 2024",
+            "publisher": "Department of the Environment, Climate and Communications",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.epa.ie/news-releases/news-releases-2024/ireland-is-projected-to-exceed-its-national-and-eu-climate-targets.php",
+            "title": "Ireland is projected to exceed its National and EU climate targets",
+            "publisher": "Environmental Protection Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.climatecouncil.ie/councilpublications/annualreviewandreport/CCAC-AR2025-Transport-final.pdf",
+            "title": "Annual Review 2025 — Transport (Climate Change Advisory Council)",
+            "publisher": "Climate Change Advisory Council",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.tii.ie/en/news/press-releases/nm20-cork-to-limerick-project-update/",
+            "title": "N/M20 Cork to Limerick Project Development Update (24 June 2024) — distance-based barrier-free tolling",
+            "publisher": "Transport Infrastructure Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-agricultural-cpo",
+        "category": "agricultural",
+        "severity": "severe",
+        "title": "Compulsory acquisition of farmland — 1,600 farmers in CPO universe, 210–220 'very substantial' impacts",
+        "description": "TII project coordinator Jari Howard told the Irish Farmers Journal in July 2024 that more than 1,600 farmers in Cork and Limerick would fall within the project's compulsory purchase universe; letters to affected landowners issued on 24 June 2024. A May 2026 update by the project team refined the figure to between 210 and 220 landowners with 'very substantial' impacts, many of whom face severance of farm holdings — dairy paddocks bisected by the new line. Compensation is governed by the IFA/TII national roads agreement; in December 2023 the additional fixed payment per acre for early cooperation was increased from €3,500 to €6,500. The Roads Act 1993 (sections 49–52) governs CPO procedure: the scheme is submitted to An Bord Pleanála / An Coimisiún Pleanála for confirmation with or without modification.",
+        "mitigation": "Underpasses and overpasses to maintain farm connectivity for bisected holdings; IFA/TII roads agreement on land take, injurious affection, severance and disturbance.",
+        "sources": [
+          {
+            "url": "https://www.farmersjournal.ie/news/news/over-1-600-farmers-to-lose-land-to-limerick-cork-motorway-825157",
+            "title": "Over 1,600 farmers to lose land to Limerick–Cork motorway",
+            "publisher": "Irish Farmers Journal",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.thecork.ie/2026/05/21/ifa-meet-project-team-for-cork-limerick-motorway/",
+            "title": "IFA Meet Project Team for Cork-Limerick Motorway",
+            "publisher": "TheCork.ie",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishtimes.com/ireland/2023/12/22/farmers-to-get-increased-money-for-lands-lost-to-road-development/",
+            "title": "Farmers to get increased money for lands lost to road development",
+            "publisher": "The Irish Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-safety",
+        "category": "community",
+        "severity": "major",
+        "title": "Existing N20 safety case — fatal-collision rate four times the national average",
+        "description": "TII collision data for 2016–2018 records 87 personal-injury collisions on the N20: 7 fatal (8%), 13 serious injury (15%), 67 minor injury (77%). The fatal-collision proportion of 8% is four times the national figure of 2%. 63% of collisions occur on rural sections, versus a 39% national average. The corridor has more than 600 access points (private dwellings, farm/field entrances, side junctions). The project team's safety case is that grade-separation and access-point removal would save approximately 70 lives over the first 30 years of the new motorway's operation. Provisional 2019 (3 fatal) and 2020 (4 fatal) figures exceeded the 2016–2018 annual average.",
+        "sources": [
+          {
+            "url": "https://www.irishtimes.com/news/ireland/irish-news/traffic-accidents-four-times-more-likely-to-be-fatal-on-n20-cork-limerick-road-1.4573929",
+            "title": "Traffic accidents four times more likely to be fatal on N20 Cork–Limerick road",
+            "publisher": "The Irish Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/transport/2024/06/24/n20-cork-limerick-road-to-be-upgraded-to-full-motorway-at-estimated-cost-of-2bn/",
+            "title": "Cork-Limerick road to be upgraded to full tolled motorway at estimated cost of €2bn — '70 lives saved'",
+            "publisher": "The Irish Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.limerick.ie/council/newsroom/news/collision-analysis-confirms-major-safety-issues-n20-cork-limerick-road",
+            "title": "Collision Analysis Confirms Major Safety Issues on N20 Cork to Limerick Road",
+            "publisher": "Limerick City and County Council",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-modal-rail-alternative-not-progressed",
+        "category": "transport-modal",
+        "severity": "major",
+        "title": "Rail alternative considered, then not progressed at strategic level",
+        "description": "The 2020 first non-statutory consultation included rail-based options: increased frequency on the existing Charleville–Limerick Junction–Limerick City line at 30-minute frequency; a new Charleville–Limerick City line using part of the existing Limerick–Foynes line; or a new line Charleville–Killonan Junction using part of the Limerick/Limerick Junction line. The Preferred Transport Solution announced in March 2022 retained only the road plus an 'hourly Cork–Limerick rail service via Limerick Junction' as a complementary recommendation. The All-Island Strategic Rail Review (July 2024) confirmed at strategic level that the historic Cork–Limerick direct line via Charleville will not be reopened; instead frequency upgrades and line-speed improvements on the existing Limerick Junction route are recommended. The corridor's principal inter-city capacity intervention is therefore the M20, not rail.",
+        "sources": [
+          {
+            "url": "https://corklimerick.ie/wp-content/uploads/2021/01/NM20-Cork-to-Limerick-Public-Consultation-Information-Brochure.pdf",
+            "title": "N/M20 Cork to Limerick — Public Consultation Information Brochure (Nov 2020)",
+            "publisher": "N/M20 Project Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.tii.ie/en/news/press-releases/n-m20-cork-to-limerick-announce/",
+            "title": "Preferred Transport Solution announced — recommended hourly rail via Limerick Junction",
+            "publisher": "Transport Infrastructure Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://assets.gov.ie/301092/e716ec64-4732-48ed-97cf-4395af2fb1f7.pdf",
+            "title": "All-Island Strategic Rail Review — Final Report",
+            "publisher": "Department of Transport / Department for Infrastructure (NI)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-biodiversity-aquatic",
+        "category": "biodiversity",
+        "severity": "moderate",
+        "title": "Aquatic ecology — watercourse crossings on the new offline sections",
+        "description": "The 2022 corridor crosses or runs adjacent to multiple watercourses including the River Blackwater (Munster) catchment near Mallow and tributaries of the Maigue. The project team has assembled a multidisciplinary biodiversity / aquatic-ecology team but the Environmental Impact Assessment Report (EIAR) and Natura Impact Statement have not yet been published; they will accompany the 2026 planning application to An Coimisiún Pleanála. Until the EIAR is published the specific SAC/SPA / Annex IV species impacts are not in the public domain, though TII has stated 'thousands of acres' of native planting will form part of the biodiversity mitigation package.",
+        "assessmentPublished": false,
+        "sources": [
+          {
+            "url": "https://corklimerick.ie/june-2025-update/",
+            "title": "June 2025 Update — N/M20 Cork to Limerick (biodiversity team)",
+            "publisher": "N/M20 Project Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.tii.ie/en/news/press-releases/nm20-cork-to-limerick-project-update/",
+            "title": "N/M20 Cork to Limerick Project Development Update (24 June 2024)",
+            "publisher": "Transport Infrastructure Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-fiscal-2bn-toll-revenue",
+        "category": "fiscal",
+        "severity": "major",
+        "title": "Capital cost €2 billion; distance-based barrier-free tolling to fund O&M",
+        "description": "The June 2024 project update gave a central capital cost estimate of approximately €2 billion (price base not formally stated; project team and Irish Times reporting use 'near €2 billion'). The road will be a full motorway with distance-based barrier-free tolling — users pay only for the section travelled — with project coordinator Jari Howard stating that 'the revenue generated by the tolling will help cover the maintenance and renewal of that asset into the future.' Construction funding beyond the design phase has not been formally committed. A 2017 study commissioned by Cork and Limerick Chambers of Commerce estimated the project could support 4,000–5,400 jobs and contribute €128 million to the exchequer.",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/munster/2024/0624/1456442-cork-limerick-nm20/",
+            "title": "Proposed new Cork to Limerick route to be tolled motorway",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/transport/2024/06/24/n20-cork-limerick-road-to-be-upgraded-to-full-motorway-at-estimated-cost-of-2bn/",
+            "title": "Cork-Limerick road to be upgraded to full tolled motorway at estimated cost of €2bn",
+            "publisher": "The Irish Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/business/transport-and-tourism/cork-limerick-motorway-could-create-5-400-jobs-report-says-1.3151238",
+            "title": "Cork-Limerick motorway could create 5,400 jobs, report says",
+            "publisher": "The Irish Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-climate-act-2021",
+        "source": "irish-statute",
+        "instrument": "Climate Action and Low Carbon Development (Amendment) Act 2021, sections 6A–6C",
+        "obligation": "Establishes a statutory 51% reduction in greenhouse gas emissions by 2030 (vs 2018), a net-zero target by 2050, five-year carbon budgets, and sectoral emissions ceilings under section 6C. Climate Action Plan 2024 implements a 50% reduction target for the transport sector by 2030. Where a budget period is exceeded, section 6C(7) requires the excess to be carried into the next budget — making future ceilings tighter.",
+        "url": "https://www.irishstatutebook.ie/eli/2021/act/32/enacted/en/html",
+        "consequenceIfBreached": "Any new road project EIAR must consider compatibility with the Climate Action Plan; failure to do so was the principal ground on which the High Court quashed the N6 Galway City Ring Road's 2021 ABP approval. Climate-grounds judicial review remains live in 2026.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2021/act/32/enacted/en/html",
+            "title": "Climate Action and Low Carbon Development (Amendment) Act 2021",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://assets.gov.ie/296414/7a06bae1-4c1c-4cdc-ac36-978e3119362e.pdf",
+            "title": "Climate Action Plan 2024",
+            "publisher": "Department of the Environment, Climate and Communications",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-eia-directive",
+        "source": "eu-directive",
+        "instrument": "Environmental Impact Assessment Directive 2011/92/EU (as amended by 2014/52/EU)",
+        "obligation": "Any motorway construction is an Annex I project requiring a mandatory Environmental Impact Assessment. The Environmental Impact Assessment Report (EIAR) must describe likely significant effects on population, biodiversity, land, soil, water, air, climate, material assets, cultural heritage and landscape, and the interaction between these factors. Public consultation rights apply throughout.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014L0052",
+        "consequenceIfBreached": "Planning consent can be quashed by judicial review; CJEU infringement proceedings against the Member State. Failure to assess climate effects is now a routine ground of challenge after the Galway Ring Road precedent.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014L0052",
+            "title": "Directive 2014/52/EU amending the EIA Directive",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-habitats-art-6",
+        "source": "eu-directive",
+        "instrument": "Habitats Directive 92/43/EEC, Article 6(3) and 6(4)",
+        "obligation": "Any plan or project not directly connected with the management of a Natura 2000 site, but likely to have a significant effect on it, must be subject to an 'appropriate assessment' of its implications for the site's conservation objectives (Art 6(3)). Where mitigation cannot avoid adverse effects, the project may only proceed under Imperative Reasons of Overriding Public Interest (IROPI), with compensatory measures (Art 6(4)). CJEU Case C-323/17 People Over Wind and Sweetman v Coillte (2018) confirmed mitigation cannot be considered at the screening stage.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A31992L0043",
+        "consequenceIfBreached": "Consent quashed by judicial review; CJEU infringement; the N6 Galway pattern shows ~15 years between initial CJEU finding and final planning approval.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A31992L0043",
+            "title": "Council Directive 92/43/EEC on the conservation of natural habitats and of wild fauna and flora",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-roads-act-1993",
+        "source": "irish-statute",
+        "instrument": "Roads Act 1993 (as amended), sections 47, 49, 50, 51 and 52",
+        "obligation": "A road authority making a motorway scheme must submit the scheme to An Bord Pleanála (now An Coimisiún Pleanála) for approval (s.49). Compulsory acquisition of land for the scheme is incorporated in the same approval application (s.52). Notice must be served on every owner of affected land; objections and a public oral hearing follow before the Commission confirms (with or without modification) the scheme.",
+        "url": "https://www.irishstatutebook.ie/eli/1993/act/14/enacted/en/html",
+        "consequenceIfBreached": "Failure to follow CPO procedure is a quashable defect; affected landowners retain reference to the Property Arbitrator on compensation.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/1993/act/14/enacted/en/html",
+            "title": "Roads Act, 1993",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.pleanala.ie/en-ie/functions-of-the-board/functions-of-the-board-compulsory-acquisition-of-l",
+            "title": "Functions of the Commission — Compulsory Acquisition of Land",
+            "publisher": "An Coimisiún Pleanála",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-aarhus",
+        "source": "international-treaty",
+        "instrument": "Aarhus Convention (1998); Directive 2003/35/EC",
+        "obligation": "Public access to information, public participation in decision-making and access to justice in environmental matters. NGOs and members of the public have standing to challenge planning consents for motorway projects on procedural and substantive environmental grounds. Costs protection applies under Article 9(4).",
+        "url": "https://unece.org/environment-policy/public-participation/aarhus-convention/text",
+        "consequenceIfBreached": "Aarhus Compliance Committee findings against Ireland (e.g. ACCC/C/2010/54) have driven domestic costs-rule reforms; consent quashable on access-to-justice grounds.",
+        "sources": [
+          {
+            "url": "https://unece.org/environment-policy/public-participation/aarhus-convention/text",
+            "title": "Aarhus Convention — Text",
+            "publisher": "UN Economic Commission for Europe",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-ifa-lavery-2024",
+        "raisedBy": "Seán Lavery, Chair, IFA Limerick",
+        "raisedAt": "2024-07",
+        "forum": "press",
+        "summary": "Following the project team's confirmation that more than 1,600 farmers were in the CPO universe and that letters had issued on 24 June 2024, IFA Limerick Chair Seán Lavery told the Irish Farmers Journal that 'these Limerick and Cork farmers have had a quarter of a century of persecution because of the stop-go process' since the project was first mooted in 1998, and that 'even now there is no guarantee this project will be completed by 2031 as planned'. The IFA position is not opposition to the road in principle but a demand for fair compensation under the IFA/TII roads agreement and predictability of process.",
+        "sources": [
+          {
+            "url": "https://www.farmersjournal.ie/news/news/over-1-600-farmers-to-lose-land-to-limerick-cork-motorway-825157",
+            "title": "Over 1,600 farmers to lose land to Limerick–Cork motorway",
+            "publisher": "Irish Farmers Journal",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-ifa-obrien-2026",
+        "raisedBy": "Paul O'Brien, Chair, IFA Infrastructure Project Team",
+        "raisedAt": "2026-05",
+        "forum": "press",
+        "summary": "On the IFA's May 2026 meeting with the M20 project engineering team, O'Brien stated: 'It is essential that all of the concerns and issues of landowners are fully taken on board.' The IFA delegation focused on the 210–220 'very substantially impacted' landowners — particularly dairy holdings facing severance — and on the implementation of the December 2023 increase in the additional fixed cooperation payment from €3,500 to €6,500 per acre.",
+        "sources": [
+          {
+            "url": "https://www.thecork.ie/2026/05/21/ifa-meet-project-team-for-cork-limerick-motorway/",
+            "title": "IFA Meet Project Team for Cork-Limerick Motorway",
+            "publisher": "TheCork.ie",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishtimes.com/ireland/2023/12/22/farmers-to-get-increased-money-for-lands-lost-to-road-development/",
+            "title": "Farmers to get increased money for lands lost to road development",
+            "publisher": "The Irish Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-green-party-ryan-2021",
+        "raisedBy": "Eamon Ryan TD, Leader of the Green Party (then Minister for Transport)",
+        "raisedAt": "2021-10",
+        "forum": "press",
+        "summary": "Eamon Ryan, while Minister for Transport, told The Irish Examiner in October 2021 that the cost of the Cork–Limerick M20 needed 'careful' scrutiny and previously stated that future governments should look at options for the motorway; the Green Party's preferred 2017 alternative routed inter-city traffic via an upgraded N24 to the M8 at Cahir rather than building a new motorway through North Cork. Ryan also told The Irish Times the Green Party was 'committed to improving safety on the Cork–Limerick N20' but declined to commit to motorway upgrade. By March 2022 Ryan jointly announced the preferred road-based option as Minister for Transport in the FF/FG/Green coalition.",
+        "sources": [
+          {
+            "url": "https://www.irishexaminer.com/news/arid-40712819.html",
+            "title": "Cost of Cork-Limerick M20 motorway needs 'careful' scrutiny, says Eamon Ryan",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishtimes.com/news/ireland/irish-news/green-party-committed-to-improving-safety-on-n20-says-eamon-ryan-1.4690672",
+            "title": "Green Party committed to improving safety on N20, says Eamon Ryan",
+            "publisher": "The Irish Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-rail-alternative-cork-commuter",
+        "raisedBy": "Rail-alternative campaigners (Cork Commuter Coalition; commentators on All-Island Rail Review)",
+        "raisedAt": "2023-07",
+        "forum": "public-statement",
+        "summary": "Rail-alternative campaigners welcomed the All-Island Strategic Rail Review's broader Cork connectivity proposals but criticised the omission of any reopening of the historic Cork–Charleville–Limerick direct line — a 40 km gap whose restoration would enable direct Cork–Galway services and reduce the modal-shift case for the M20. The argument is that the rail review and the M20 process advance in parallel without ever forcing a genuine choice between road and rail capacity on the corridor; that the project team in 2022 retained rail only as a complementary 'hourly via Limerick Junction' service; and that this leaves road as the only inter-city capacity intervention.",
+        "sources": [
+          {
+            "url": "https://corkcommuter.wordpress.com/2023/07/26/the-all-island-rail-review-promises-a-well-connected-cork-city/",
+            "title": "The All Island Rail Review promises a well-connected Cork City",
+            "publisher": "Cork Commuter Coalition",
+            "retrievedAt": "2026-05-25",
+            "confidence": "low"
+          },
+          {
+            "url": "https://assets.gov.ie/301092/e716ec64-4732-48ed-97cf-4395af2fb1f7.pdf",
+            "title": "All-Island Strategic Rail Review — Final Report",
+            "publisher": "Department of Transport / Department for Infrastructure (NI)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-n6-galway",
+        "name": "N6 Galway City Ring Road",
+        "delayYears": 15,
+        "note": "The N6 Galway City Ring Road's 2021 ABP approval was quashed by the High Court after a successful judicial review found the climate impact had not been assessed against the Climate Action Plan. An Coimisiún Pleanála granted re-determined approval on 7 April 2026 — roughly 15 years after the first CJEU finding against an earlier iteration. The Galway pattern is the substantive precedent for climate-grounds challenges to large road projects in the post-2021 Climate Act era and the most relevant comparator for the M20's planning risk.",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/2026/0409/1567346-galway-ring-road/",
+            "title": "Galway City Ring Road approved after decades of delays",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishtimes.com/ireland/2026/04/09/n6-galway-ring-road-is-granted-planning-approval-after-years-of-delays/",
+            "title": "N6 Galway ring road gets planning approval after years of delays and despite environmental concerns",
+            "publisher": "The Irish Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "comparable-n69-foynes",
+        "name": "N69 Foynes to Limerick Road (incl. Adare Bypass)",
+        "delayYears": 2,
+        "costOverrunEuros": 0,
+        "note": "Approved by An Bord Pleanála on 30 August 2022; construction contract awarded to Sisk/Sorensen JV in December 2024 at €455 million; works started on site January 2025; completion targeted 2027. A neighbouring TII motorway-grade project in County Limerick that achieved planning consent without a successful judicial review and is now in delivery. Demonstrates that motorway-grade roads can move from preferred-route to construction in roughly three years where the climate-and-CPO risk pattern is contained.",
+        "sources": [
+          {
+            "url": "https://limerickchamber.ie/project/n69-foynes-to-limerick-road-including-adare-bypass/",
+            "title": "N69 — Foynes to Limerick Road",
+            "publisher": "Limerick Chamber",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.foyneslimerick.ie/",
+            "title": "Foynes to Limerick Road — Public Information",
+            "publisher": "Limerick City and County Council",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-limerick-foynes-rail",
+        "name": "Limerick to Foynes Freight Line Reinstatement",
+        "note": "€151.5 million reinstatement of the 42 km mothballed Limerick–Foynes line. Track laying completed in 2024, line commissioning targeted October 2026 with freight services from early 2027. Comparable as the direct rail-corridor counterfactual in the same county: it demonstrates that a sub-€200m rail reinstatement can be delivered in the same timeframe as the M20's design phase alone. The All-Island Strategic Rail Review treated Foynes as the priority rail-freight intervention, not a new Cork–Limerick passenger line.",
+        "sources": [
+          {
+            "url": "https://www.irishrail.ie/en-ie/news/limerick-foynes-freight-line",
+            "title": "Track laying complete and next phase of works commence on Limerick to Foynes Freight line",
+            "publisher": "Iarnród Éireann",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://sfpc.ie/limerick-to-foynes-rail-reinstatement/",
+            "title": "Limerick to Foynes Rail Reinstatement",
+            "publisher": "Shannon Foynes Port Company",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "cost": {
+      "centralEuros": 2000000000,
+      "priceBaseYear": 2024,
+      "sources": [
+        {
+          "url": "https://www.irishtimes.com/transport/2024/06/24/n20-cork-limerick-road-to-be-upgraded-to-full-motorway-at-estimated-cost-of-2bn/",
+          "title": "Cork-Limerick road to be upgraded to full tolled motorway at estimated cost of €2bn",
+          "publisher": "The Irish Times",
+          "retrievedAt": "2026-05-25",
+          "confidence": "high"
+        },
+        {
+          "url": "https://www.irishtimes.com/ireland/2025/06/17/tii-expects-to-seek-planning-permission-for-2bn-m20-cork-limerick-motorway-next-year/",
+          "title": "TII expects to seek planning permission for €2bn M20 Cork-Limerick motorway next year",
+          "publisher": "The Irish Times",
+          "retrievedAt": "2026-05-25",
+          "confidence": "high"
+        }
+      ]
+    },
+    "schedule": {
+      "projectedOpeningYear": 2035,
+      "delayRiskYearsLow": 2,
+      "delayRiskYearsHigh": 10,
+      "delayRationale": "Project coordinator Jari Howard (June 2025): planning application 2026, planning approval 2027, enabling works 2028, seven-year construction, opening 2035. Low end of delay risk reflects the project being further advanced than the Galway Ring Road was at the same lifecycle stage, and the IFA/TII roads agreement reducing CPO challenge risk; high end (~10 years) reflects the N6 Galway precedent — a climate-grounds judicial review under the Climate Act 2021 plus a Habitats Directive challenge could add a decade if either succeeds.",
+      "sources": [
+        {
+          "url": "https://www.irishtimes.com/ireland/2025/06/17/tii-expects-to-seek-planning-permission-for-2bn-m20-cork-limerick-motorway-next-year/",
+          "title": "TII expects to seek planning permission for €2bn M20 Cork-Limerick motorway next year — Howard quote",
+          "publisher": "The Irish Times",
+          "retrievedAt": "2026-05-25",
+          "confidence": "high"
+        },
+        {
+          "url": "https://corklimerick.ie/june-2025-update/",
+          "title": "June 2025 Update — N/M20 Cork to Limerick",
+          "publisher": "N/M20 Project Office",
+          "retrievedAt": "2026-05-25",
+          "confidence": "high"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.tii.ie/en/roads-tolling/projects-and-improvements/n-m20-cork-to-limerick/",
+        "title": "N-M20 Cork to Limerick — TII project page",
+        "publisher": "Transport Infrastructure Ireland",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://corklimerick.ie/",
+        "title": "N/M20 Cork to Limerick — Project Office",
+        "publisher": "N/M20 Project Office (Limerick City and County Council, Cork County Council, Cork City Council, TII, Department of Transport)",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.tii.ie/en/news/press-releases/n-m20-cork-to-limerick-announce/",
+        "title": "Preferred Transport Solution For N/M20 Cork To Limerick Announced (30 March 2022)",
+        "publisher": "Transport Infrastructure Ireland",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.tii.ie/en/news/press-releases/nm20-cork-to-limerick-project-update/",
+        "title": "N/M20 Cork to Limerick Project Development Update (24 June 2024)",
+        "publisher": "Transport Infrastructure Ireland",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://corklimerick.ie/june-2025-update/",
+        "title": "June 2025 Update — N/M20 Cork to Limerick",
+        "publisher": "N/M20 Project Office",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://assets.gov.ie/296414/7a06bae1-4c1c-4cdc-ac36-978e3119362e.pdf",
+        "title": "Climate Action Plan 2024",
+        "publisher": "Department of the Environment, Climate and Communications",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://assets.gov.ie/301092/e716ec64-4732-48ed-97cf-4395af2fb1f7.pdf",
+        "title": "All-Island Strategic Rail Review — Final Report (July 2024)",
+        "publisher": "Department of Transport (Ireland) / Department for Infrastructure (Northern Ireland)",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      }
+    ],
+    "asOf": "2026-05-25",
+    "methodologyVersion": "projects-1.0.0",
+    "contextLayers": [
+      "rail-network",
+      "motorways",
+      "cities",
+      "counties"
+    ]
+  }
+}

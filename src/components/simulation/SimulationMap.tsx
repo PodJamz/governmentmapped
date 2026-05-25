@@ -31,6 +31,9 @@ import MapBase, { type MapBaseHandle, type Extent } from '@/components/simulatio
 import { AlignmentLayer } from './layers/AlignmentLayer';
 import { WaypointLayer } from './layers/WaypointLayer';
 import { BiodiversityLayer } from './layers/BiodiversityLayer';
+import { SchoolsLayer } from './layers/SchoolsLayer';
+import { CountyChoroplethLayer } from './layers/CountyChoroplethLayer';
+import { ContextLayers } from './layers/ContextLayers';
 import type { ProjectWaypoint } from '@/types/projects';
 import type { GeoJSON } from 'geojson';
 
@@ -101,6 +104,33 @@ export interface SimulationMapProps {
    * (or any other) for projects with no geographic alignment.
    */
   extent?: Extent;
+  /** GeoJSON FeatureCollection of primary school points for the schools layer. */
+  primarySchoolsGeojson?: GeoJSON.FeatureCollection | null;
+  /** GeoJSON FeatureCollection of post-primary school points. */
+  postPrimarySchoolsGeojson?: GeoJSON.FeatureCollection | null;
+  /** Whether to show the schools layer. @default false */
+  showSchools?: boolean;
+  /** County polygon FeatureCollection (26 RoI counties with geometry). */
+  countiesGeojson?: GeoJSON.FeatureCollection | null;
+  /** County statistics FeatureCollection (NCSE data by county). */
+  countyStatsGeojson?: GeoJSON.FeatureCollection | null;
+  /** Whether to show the county choropleth layer. @default false */
+  showCountyChoropleth?: boolean;
+  // Context overlay layers (national background — rail, motorways, cities, counties)
+  /** IÉ/Luas rail network GeoJSON. */
+  railGeojson?: GeoJSON.FeatureCollection | null;
+  /** Major motorways GeoJSON. */
+  motorwaysGeojson?: GeoJSON.FeatureCollection | null;
+  /** Top-50 cities/towns GeoJSON. */
+  citiesGeojson?: GeoJSON.FeatureCollection | null;
+  /** Whether to show the rail context layer. @default true */
+  showRail?: boolean;
+  /** Whether to show the motorways context layer. @default true */
+  showMotorways?: boolean;
+  /** Whether to show the cities context layer. @default true */
+  showCities?: boolean;
+  /** Whether to show the county outlines context layer. @default true */
+  showContextCounties?: boolean;
 }
 
 export { DUBLIN_NAVAN_EXTENT, IRELAND_EXTENT };
@@ -145,6 +175,19 @@ export function SimulationMap({
   highlightedAssetIds,
   onFeatureHover,
   extent = DUBLIN_NAVAN_EXTENT,
+  primarySchoolsGeojson,
+  postPrimarySchoolsGeojson,
+  showSchools = false,
+  countiesGeojson,
+  countyStatsGeojson,
+  showCountyChoropleth = false,
+  railGeojson,
+  motorwaysGeojson,
+  citiesGeojson,
+  showRail = true,
+  showMotorways = true,
+  showCities = true,
+  showContextCounties = true,
 }: SimulationMapProps) {
   return (
     <div className={className} style={{ width: '100%', height: '100%' }}>
@@ -152,7 +195,36 @@ export function SimulationMap({
       ref={mapRef}
       extent={extent}
     >
-      {/* Biodiversity polygons — rendered first so alignment sits on top */}
+      {/* National context layers — county outlines, motorways, rail, cities */}
+      <ContextLayers
+        railGeojson={railGeojson}
+        motorwaysGeojson={motorwaysGeojson}
+        citiesGeojson={citiesGeojson}
+        countiesGeojson={countiesGeojson}
+        showRail={showRail}
+        showMotorways={showMotorways}
+        showCities={showCities}
+        showCounties={showContextCounties}
+        onHover={onFeatureHover}
+      />
+
+      {/* County choropleth — education data fill, above context outline */}
+      <CountyChoroplethLayer
+        countiesGeojson={countiesGeojson}
+        countyStatsGeojson={countyStatsGeojson}
+        visible={showCountyChoropleth}
+        onHover={onFeatureHover}
+      />
+
+      {/* School dots — above choropleth fill, below alignment */}
+      <SchoolsLayer
+        primaryGeojson={primarySchoolsGeojson}
+        postPrimaryGeojson={postPrimarySchoolsGeojson}
+        visible={showSchools}
+        onHover={onFeatureHover}
+      />
+
+      {/* Biodiversity polygons — rendered above choropleth so alignment sits on top */}
       <BiodiversityLayer
         sac={sacGeojson}
         spa={spaGeojson}

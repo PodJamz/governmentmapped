@@ -62,7 +62,14 @@ const IRELAND_EXTENT: [[number, number], [number, number]] = [
 // GeoJSON fetch helpers
 // ---------------------------------------------------------------------------
 
-async function fetchGeoJson(url: string): Promise<GeoJSON.FeatureCollection | null> {
+// When deployed under 8gi.org/policy/ireland via Vercel rewrite, relative
+// /geodata/* URLs would resolve to 8gi.org/geodata/... (not this app).
+// NEXT_PUBLIC_ASSET_HOST (set in Vercel to the govmapped deployment URL)
+// makes public-folder fetches absolute so they always hit the right origin.
+const ASSET_HOST = process.env.NEXT_PUBLIC_ASSET_HOST ?? '';
+
+async function fetchGeoJson(path: string): Promise<GeoJSON.FeatureCollection | null> {
+  const url = path.startsWith('http') ? path : `${ASSET_HOST}${path}`;
   try {
     const res = await fetch(url);
     if (!res.ok) return null;
@@ -127,6 +134,34 @@ function pickingInfoToTooltip(info: PickingInfo): TooltipState | null {
   }
   if (obj.served === false) subtitleParts.push('bypassed by this alignment');
 
+  // Schools layer — enrich with special class count
+  const specialClassCount = props['specialClassCount'];
+  const isSpecialSchool = props['specialSchoolFlag'];
+  if (typeof specialClassCount === 'number') {
+    if (isSpecialSchool) {
+      subtitleParts.push('Designated special school');
+    } else if (specialClassCount > 0) {
+      subtitleParts.push(`${specialClassCount} sanctioned special class${specialClassCount !== 1 ? 'es' : ''} (NCSE 2024/25)`);
+    } else {
+      subtitleParts.push('No sanctioned special classes');
+    }
+    const county = propStr('county');
+    if (county) subtitleParts.push(county);
+  }
+
+  // County choropleth layer — enrich with county stats
+  const countyStats = props['_countyStats'] as Record<string, unknown> | null | undefined;
+  if (countyStats) {
+    const classes = countyStats['sanctionedClasses2024_25'];
+    const growth = countyStats['yoyGrowthPct'];
+    if (typeof classes === 'number') {
+      subtitleParts.push(`${classes} sanctioned classes 2024/25`);
+    }
+    if (typeof growth === 'number') {
+      subtitleParts.push(`+${growth.toFixed(1)}% year-on-year`);
+    }
+  }
+
   return {
     x: info.x,
     y: info.y,
@@ -153,6 +188,25 @@ interface SimulationInnerProps {
   historicGeoJsonExpected: boolean;
   /** Whether this project opted into the NPWS biodiversity layers. */
   biodiversityExpected: boolean;
+  /** Primary school points GeoJSON. */
+  primarySchoolsGeoJson: GeoJSON.FeatureCollection | null;
+  /** Post-primary school points GeoJSON. */
+  postPrimarySchoolsGeoJson: GeoJSON.FeatureCollection | null;
+  /** County statistics GeoJSON (NCSE data). */
+  countyStatsGeoJson: GeoJSON.FeatureCollection | null;
+  /** County polygon GeoJSON (26 RoI counties). */
+  countiesGeoJson: GeoJSON.FeatureCollection | null;
+  /** Whether this project opted into the schools layer. */
+  schoolsExpected: boolean;
+  /** Whether this project opted into the county choropleth. */
+  countyChoroplethExpected: boolean;
+  // Context overlay data
+  railGeoJson: GeoJSON.FeatureCollection | null;
+  motorwaysGeoJson: GeoJSON.FeatureCollection | null;
+  citiesGeoJson: GeoJSON.FeatureCollection | null;
+  contextCountiesGeoJson: GeoJSON.FeatureCollection | null;
+  /** Which context layers the project opted into. */
+  contextLayerKeys: import('@/types/projects').ContextLayerKey[];
 }
 
 function SimulationInner({
@@ -166,6 +220,17 @@ function SimulationInner({
   alignmentGeoJsonExpected,
   historicGeoJsonExpected,
   biodiversityExpected,
+  primarySchoolsGeoJson,
+  postPrimarySchoolsGeoJson,
+  countyStatsGeoJson,
+  countiesGeoJson,
+  schoolsExpected,
+  countyChoroplethExpected,
+  railGeoJson,
+  motorwaysGeoJson,
+  citiesGeoJson,
+  contextCountiesGeoJson,
+  contextLayerKeys,
 }: SimulationInnerProps) {
   const {
     milestones,
@@ -181,6 +246,12 @@ function SimulationInner({
   } = useSimulation();
 
   const [showBiodiversity, setShowBiodiversity] = useState(true);
+  const [showSchools, setShowSchools] = useState(true);
+  const [showCountyChoropleth, setShowCountyChoropleth] = useState(true);
+  const [showRail, setShowRail] = useState(true);
+  const [showMotorways, setShowMotorways] = useState(true);
+  const [showCities, setShowCities] = useState(true);
+  const [showContextCounties, setShowContextCounties] = useState(true);
   const [tooltip, setTooltip] = useState<TooltipState | null>(null);
   const [highlightedAssetIds, setHighlightedAssetIds] = useState<string[]>([]);
 
@@ -333,7 +404,9 @@ function SimulationInner({
   const isLoadingGeo =
     (expectsAlignment && !alignmentGeoJson) ||
     (expectsHistoric && !historicGeoJson) ||
-    (expectsBiodiversity && (!sacGeoJson || !spaGeoJson || !nhaGeoJson));
+    (expectsBiodiversity && (!sacGeoJson || !spaGeoJson || !nhaGeoJson)) ||
+    (schoolsExpected && !primarySchoolsGeoJson) ||
+    (countyChoroplethExpected && !countyStatsGeoJson);
   const loadingMessage = isLoadingGeo
     ? 'Map data loading.'
     : 'Map ready.';
@@ -501,6 +574,68 @@ function SimulationInner({
             {showBiodiversity ? 'Hide' : 'Show'} protected areas
           </button>
           )}
+
+          {/* Schools toggle — only render when the project opted in */}
+          {schoolsExpected && (
+          <button
+            type="button"
+            onClick={() => setShowSchools((v) => !v)}
+            aria-pressed={showSchools}
+            aria-label={showSchools ? 'Hide schools overlay' : 'Show schools overlay'}
+            className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '0.4rem',
+              minWidth: 44,
+              minHeight: 44,
+              padding: '0.5rem 0.9rem',
+              fontFamily: 'var(--font-cinzel, "Cinzel", serif)',
+              fontSize: '0.72rem',
+              letterSpacing: '0.12em',
+              textTransform: 'uppercase',
+              color: 'var(--codex-ink, #1c1612)',
+              background: 'var(--codex-parchment, #e8dcc4)',
+              border: `1px solid ${showSchools ? 'var(--codex-gold, #a67c2a)' : 'var(--codex-border, #8c7a5e)'}`,
+              borderRadius: '4px',
+              cursor: 'pointer',
+              boxShadow: '0 1px 4px rgba(0,0,0,0.15)',
+            }}
+          >
+            {showSchools ? 'Hide' : 'Show'} schools
+          </button>
+          )}
+
+          {/* County choropleth toggle */}
+          {countyChoroplethExpected && (
+          <button
+            type="button"
+            onClick={() => setShowCountyChoropleth((v) => !v)}
+            aria-pressed={showCountyChoropleth}
+            aria-label={showCountyChoropleth ? 'Hide county data overlay' : 'Show county data overlay'}
+            className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '0.4rem',
+              minWidth: 44,
+              minHeight: 44,
+              padding: '0.5rem 0.9rem',
+              fontFamily: 'var(--font-cinzel, "Cinzel", serif)',
+              fontSize: '0.72rem',
+              letterSpacing: '0.12em',
+              textTransform: 'uppercase',
+              color: 'var(--codex-ink, #1c1612)',
+              background: 'var(--codex-parchment, #e8dcc4)',
+              border: `1px solid ${showCountyChoropleth ? 'var(--codex-gold, #a67c2a)' : 'var(--codex-border, #8c7a5e)'}`,
+              borderRadius: '4px',
+              cursor: 'pointer',
+              boxShadow: '0 1px 4px rgba(0,0,0,0.15)',
+            }}
+          >
+            {showCountyChoropleth ? 'Hide' : 'Show'} county data
+          </button>
+          )}
         </div>
 
         {/* ---------------------------------------------------------------- */}
@@ -530,6 +665,19 @@ function SimulationInner({
             onFeatureHover={handleFeatureHover}
             className="w-full h-full"
             extent={alignmentGeoJsonExpected ? undefined : IRELAND_EXTENT}
+            primarySchoolsGeojson={primarySchoolsGeoJson}
+            postPrimarySchoolsGeojson={postPrimarySchoolsGeoJson}
+            showSchools={schoolsExpected && showSchools}
+            countiesGeojson={countiesGeoJson ?? contextCountiesGeoJson}
+            countyStatsGeojson={countyStatsGeoJson}
+            showCountyChoropleth={countyChoroplethExpected && showCountyChoropleth}
+            railGeojson={railGeoJson}
+            motorwaysGeojson={motorwaysGeoJson}
+            citiesGeojson={citiesGeoJson}
+            showRail={contextLayerKeys.includes('rail-network') && showRail}
+            showMotorways={contextLayerKeys.includes('motorways') && showMotorways}
+            showCities={contextLayerKeys.includes('cities') && showCities}
+            showContextCounties={contextLayerKeys.includes('counties') && showContextCounties}
           />
           {/* Tooltip lives inside the map's positioned wrapper so (x, y) are
               relative to the canvas origin. */}
@@ -594,12 +742,26 @@ const PROJECT_GEODATA: Record<
     historicUrl?: string;
     /** Show NPWS SAC/SPA/NHA polygons. Defaults to false. */
     biodiversity?: boolean;
+    /** Primary school points GeoJSON URL. */
+    primarySchoolsUrl?: string;
+    /** Post-primary school points GeoJSON URL. */
+    postPrimarySchoolsUrl?: string;
+    /** County statistics GeoJSON URL (NCSE data, null geometry). */
+    countyStatsUrl?: string;
+    /** National context overlay keys to fetch (rail-network, motorways, cities, counties). */
+    contextLayers?: import('@/types/projects').ContextLayerKey[];
   }
 > = {
   'navan-rail': {
     alignmentUrl: '/geodata/rail/navan-rail-epr-2026.geojson',
     historicUrl: '/geodata/rail/dublin-navan-1958.geojson',
     biodiversity: true,
+    contextLayers: ['rail-network', 'cities', 'counties'],
+  },
+  'special-education-classes': {
+    primarySchoolsUrl: '/geodata/education/schools-primary.geojson',
+    postPrimarySchoolsUrl: '/geodata/education/schools-postprimary.geojson',
+    countyStatsUrl: '/geodata/education/waiting-list-by-county.json',
   },
 };
 
@@ -611,6 +773,17 @@ export default function ProjectSimulation({ project, onClose }: ProjectSimulatio
   const [sacGeoJson, setSacGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
   const [spaGeoJson, setSpaGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
   const [nhaGeoJson, setNhaGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+  const [primarySchoolsGeoJson, setPrimarySchoolsGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+  const [postPrimarySchoolsGeoJson, setPostPrimarySchoolsGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+  const [countyStatsGeoJson, setCountyStatsGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+  const [countiesGeoJson, setCountiesGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+  // Context overlay layers
+  const [railGeoJson, setRailGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+  const [motorwaysGeoJson, setMotorwaysGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+  const [citiesGeoJson, setCitiesGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+  const [contextCountiesGeoJson, setContextCountiesGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+
+  const ctxLayers = geoConfig.contextLayers ?? [];
 
   useEffect(() => {
     if (geoConfig.alignmentUrl) {
@@ -624,7 +797,32 @@ export default function ProjectSimulation({ project, onClose }: ProjectSimulatio
       fetchGeoJson('/geodata/ireland-spa.geojson').then(setSpaGeoJson);
       fetchGeoJson('/geodata/ireland-nha.geojson').then(setNhaGeoJson);
     }
-  }, [geoConfig.alignmentUrl, geoConfig.historicUrl, geoConfig.biodiversity]);
+    if (geoConfig.primarySchoolsUrl) {
+      fetchGeoJson(geoConfig.primarySchoolsUrl).then(setPrimarySchoolsGeoJson);
+    }
+    if (geoConfig.postPrimarySchoolsUrl) {
+      fetchGeoJson(geoConfig.postPrimarySchoolsUrl).then(setPostPrimarySchoolsGeoJson);
+    }
+    if (geoConfig.countyStatsUrl) {
+      fetchGeoJson(geoConfig.countyStatsUrl).then(setCountyStatsGeoJson);
+      // Also load county polygons for choropleth join
+      fetchGeoJson('/geodata/places/counties.geojson').then(setCountiesGeoJson);
+    }
+    // Context overlay layers — only fetch what the project opted into
+    if (ctxLayers.includes('rail-network')) {
+      fetchGeoJson('/geodata/transport/rail-network.geojson').then(setRailGeoJson);
+    }
+    if (ctxLayers.includes('motorways')) {
+      fetchGeoJson('/geodata/transport/motorways.geojson').then(setMotorwaysGeoJson);
+    }
+    if (ctxLayers.includes('cities')) {
+      fetchGeoJson('/geodata/places/cities.geojson').then(setCitiesGeoJson);
+    }
+    if (ctxLayers.includes('counties')) {
+      fetchGeoJson('/geodata/places/counties.geojson').then(setContextCountiesGeoJson);
+    }
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [project.id]);
 
   // Stable onClose to avoid re-renders inside SimulationInner
   const stableOnClose = useCallback(onClose, [onClose]);
@@ -642,6 +840,17 @@ export default function ProjectSimulation({ project, onClose }: ProjectSimulatio
         alignmentGeoJsonExpected={Boolean(geoConfig.alignmentUrl)}
         historicGeoJsonExpected={Boolean(geoConfig.historicUrl)}
         biodiversityExpected={Boolean(geoConfig.biodiversity)}
+        primarySchoolsGeoJson={primarySchoolsGeoJson}
+        postPrimarySchoolsGeoJson={postPrimarySchoolsGeoJson}
+        countyStatsGeoJson={countyStatsGeoJson}
+        countiesGeoJson={countiesGeoJson}
+        schoolsExpected={Boolean(geoConfig.primarySchoolsUrl)}
+        countyChoroplethExpected={Boolean(geoConfig.countyStatsUrl)}
+        railGeoJson={railGeoJson}
+        motorwaysGeoJson={motorwaysGeoJson}
+        citiesGeoJson={citiesGeoJson}
+        contextCountiesGeoJson={contextCountiesGeoJson}
+        contextLayerKeys={ctxLayers}
       />
     </SimulationProvider>
   );

@@ -668,6 +668,7 @@
         "confidence": "high"
       }
     ],
+    "contextLayers": ["rail-network", "cities", "counties"],
     "asOf": "2026-05-24",
     "methodologyVersion": "projects-1.0.0"
   }
