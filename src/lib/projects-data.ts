@@ -12,6 +12,7 @@ import navanRailJson from "../../data/projects/navan-rail.json";
 import metrolinkJson from "../../data/projects/metrolink.json";
 import childrensHospitalJson from "../../data/projects/childrens-hospital.json";
 import busConnectsDublinJson from "../../data/projects/bus-connects-dublin.json";
+import dartPlusProgrammeJson from "../../data/projects/dart-plus-programme.json";
 import nationalBroadbandPlanJson from "../../data/projects/national-broadband-plan.json";
 import disabilityCapacityReviewJson from "../../data/projects/disability-capacity-review.json";
 import occupiedTerritoriesBillJson from "../../data/projects/occupied-territories-bill.json";
@@ -23,6 +24,7 @@ const FILES: ProjectFile[] = [
   metrolinkJson as ProjectFile,
   childrensHospitalJson as ProjectFile,
   busConnectsDublinJson as ProjectFile,
+  dartPlusProgrammeJson as ProjectFile,
   nationalBroadbandPlanJson as ProjectFile,
   disabilityCapacityReviewJson as ProjectFile,
   occupiedTerritoriesBillJson as ProjectFile,

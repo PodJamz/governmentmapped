@@ -47,12 +47,6 @@ const COMING_SOON: ComingSoonEntry[] = [
       "The government's flagship housing strategy: targets, Land Development Agency output, Help-to-Buy costs, social housing delivery versus promise.",
   },
   {
-    name: "DART+ & DART Underground",
-    sector: "Transport",
-    tagline:
-      "A €9 billion electrification and city-centre tunnel project 20+ years in planning. Scoping, cost escalation, and the case for and against the underground option.",
-  },
-  {
     name: "Mica & Pyrite Redress Scheme",
     sector: "Housing · Rights",
     tagline:
