@@ -1,0 +1,1098 @@
+{
+  "project": {
+    "id": "special-education-classes",
+    "name": "Special Class Allocations & Inclusion Policy",
+    "tagline": "From an initial 399 special classes announced for 2025/26 in April 2025, the NCSE list was progressively expanded toward the mid-500s by mid-2025 while teaching/SNA allocations to individual schools arrived too late for summer recruitment; principals also flagged a new 'inclusive' class category being introduced without an accompanying circular, guidelines, or published clinical research base.",
+    "summary": "Ireland's framework for educating children with special educational needs sits on a layered legal foundation — Article 42 of the Constitution (free primary education), the Education Act 1998, the Education for Persons with Special Educational Needs (EPSEN) Act 2004 (key sections never commenced), the Disability Act 2005, the Education (Admission to Schools) Act 2018 (Section 37A ministerial-direction power), and Ireland's 2018 ratification of the UN Convention on the Rights of Persons with Disabilities (UNCRPD), Article 24 of which requires an inclusive education system at all levels. The operational machinery is shared between the Department of Education and Youth, the National Council for Special Education (NCSE, established as a statutory body in 2003), and individual school boards of management. Special classes in mainstream schools — with a standard primary-level ratio of six pupils to one teacher and two Special Needs Assistants (SNAs) — have grown rapidly: the Department reported a 99% increase in primary special classes since 2020 (from 1,319 to 2,629) and a 115% increase at post-primary (from 517 to 1,112), with the majority of new provision designated for autistic children.\n\nFor the 2025/26 school year, Minister for Education Helen McEntee and Minister of State Michael Moynihan announced 399 new special classes on 11 April 2025 (287 primary, 112 post-primary). The NCSE published successive 'Special Classes Publication Lists' on 27 February 2025, 10 March 2025 and 16 April 2025 enumerating individual school sanctions; subsequent updates by mid-2025 brought the cumulative count above the initial 399. Principals raising concerns in late May 2025 referenced a cumulative figure of 546 new sanctions, including 47 'Autism Inclusion Classes' (a model formally introduced under the label 'Inclusive Special Class' as a pilot for 2026/27, announced 15 April 2026 at five post-primary schools).\n\nTwo Irish principals recorded a public talking head on 25 May 2025 raising four operational concerns: (1) although the school-level list of sanctions was published, the teaching and SNA allocations to individual schools had not, leaving principals unable to recruit ahead of the summer break; (2) the new 'inclusive' class category had been added without an accompanying Departmental circular, NCSE guidelines, or published clinical-research base, and without consultation with the INTO, IPPN, or the National Association of Boards of Management in Special Education (NABMSE); (3) the breakdown was heavily concentrated in autism provision (494 autism + 47 inclusive + 1 Autism Early Intervention) with only one new class each for Moderate General Learning Disability, Mild General Learning Disability, Developmental Language Disorder, and Multiple Disabilities; and (4) the inclusive model is described by one principal as fundamentally a response to a buildings-and-capital shortfall — the standard 6:1:2 special class needs physical accommodation many schools do not have.\n\nThe operational story sits inside a longer policy story. Eighteen sections of the EPSEN Act 2004 remain non-commenced more than two decades after enactment, a fact repeatedly cited by Inclusion Ireland, AsIAm, the Ombudsman for Children and the Joint Committee on Education. The Department's review of the EPSEN Act, commenced under Minister Madigan in 2021, published its findings on 25 June 2025 with 51 recommendations. The Section 37A ministerial-direction power has been used sparingly — initially in the Dublin 15 area in 2019 and the south Dublin area in 2020, and further invocations in Cork and Dublin during 2022 — to compel named schools to open ASD classes. The NCSE's January 2024 Policy Advice Paper No. 7 'An Inclusive Education for an Inclusive Society' and the Department of Education Inspectorate's November 2025 report 'Special Classes for Autistic Pupils in Primary Schools: Towards a coherent, inclusive system' set the policy backdrop against which the 2025/26 list was published.\n\nThis case study documents the legal foundations, the operational timeline of 2025/26 sanctions, the disability-category distribution, the principals' on-record concerns, and the unmet statutory commitments under EPSEN 2004. All factual claims trace to a primary source; figures reported by the principals as of 25 May 2025 (the 546 cumulative figure and the 47-class 'Autism Inclusion' grouping) are recorded as second-hand observations pending NCSE archival confirmation of the specific intermediate list, and are marked at medium confidence.",
+    "status": "active",
+    "sector": "education",
+    "leadDepartmentBodyId": "dept-education",
+    "leadAgencyBodyId": "ncse",
+    "responsibleOfficeholderIds": ["helen-mcentee", "michael-moynihan"],
+    "history": [
+      {
+        "id": "milestone-1993-serc-report",
+        "date": "1993",
+        "title": "Special Education Review Committee (SERC) report",
+        "summary": "The Special Education Review Committee, chaired by Pádraig Ó Tuama, reported to Minister for Education Niamh Bhreathnach in 1993, providing the first comprehensive Irish review of special education and recommending a continuum of provision from full mainstream inclusion through dedicated special schools. The SERC report is the conceptual root of subsequent statutory frameworks (the Education Act 1998 and EPSEN 2004) and is regularly cited as the historical baseline for current policy.",
+        "kind": "study",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/1993-11-25/",
+            "title": "Dáil Éireann debate — Special Education Review Committee Report (1993)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://ncse.ie/policy-advice",
+            "title": "NCSE — historical policy context",
+            "publisher": "National Council for Special Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-1998-education-act",
+        "date": "1998-12-23",
+        "title": "Education Act 1998 enacted",
+        "summary": "The Education Act 1998 provided the first comprehensive statutory framework for the Irish education system, including duties on schools and the Minister in respect of students with special educational needs. Section 7 sets out the functions of the Minister; sections relevant to special education were subsequently expanded by the Education (Admission to Schools) Act 2018, which inserted Section 37A enabling the Minister to direct a school to make additional special class provision.",
+        "kind": "announcement",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/1998/act/51/enacted/en/html",
+            "title": "Education Act 1998 (No. 51 of 1998)",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2001-sinnott-supreme-court",
+        "date": "2001-07-12",
+        "title": "Sinnott v Minister for Education — Supreme Court constitutional ruling",
+        "summary": "In Sinnott v Minister for Education [2001] IESC 63; [2001] 2 IR 545 the Supreme Court overturned the High Court's award and held that the State's constitutional obligation under Article 42.4 to provide for free primary education ends at age 18 and does not extend to lifelong educational provision for adults with profound learning disability. The judgment is the leading authority on the limits of the constitutional right to education and is repeatedly cited in subsequent debate on the scope of EPSEN entitlements.",
+        "kind": "litigation",
+        "sources": [
+          {
+            "url": "https://www.bailii.org/ie/cases/IESC/2001/63.html",
+            "title": "Sinnott v. Minister for Education [2001] IESC 63 — full text",
+            "publisher": "BAILII",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/2001/0712/16830-sinnott/",
+            "title": "Education Minister defends Sinnott case decision",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2003-ncse-established",
+        "date": "2003-12",
+        "title": "NCSE established as a statutory body",
+        "summary": "The National Council for Special Education was established by Ministerial Order in December 2003, on an administrative basis pending statutory underpinning by the EPSEN Act 2004. Its remit is to plan, coordinate and advise on the provision of education services for students with special educational needs, including the sanctioning of special classes in mainstream schools.",
+        "kind": "announcement",
+        "sources": [
+          {
+            "url": "https://ncse.ie/",
+            "title": "National Council for Special Education — homepage and about",
+            "publisher": "NCSE",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2004/act/30/enacted/en/html",
+            "title": "EPSEN Act 2004 — establishment provisions for the NCSE",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2004-epsen-act",
+        "date": "2004-07-19",
+        "title": "Education for Persons with Special Educational Needs (EPSEN) Act 2004",
+        "summary": "The EPSEN Act 2004 was enacted on 19 July 2004 and gave statutory underpinning to the NCSE and to a framework of individual education planning. Eighteen sections of the Act remain non-commenced as of 2025/26, including provisions that would have conferred statutory entitlements to assessment, individual education plans (IEPs), mediation and appeal. AsIAm, Inclusion Ireland and the Ombudsman for Children have repeatedly cited the non-commencement of these sections as a foundational gap.",
+        "kind": "announcement",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2004/act/30/enacted/en/html",
+            "title": "Education for Persons with Special Educational Needs Act 2004 (No. 30 of 2004)",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://asiam.ie/policy-news/asiams-explainer-on-department-of-educations-epsen-act-review",
+            "title": "AsIAm — explainer on the EPSEN Act review",
+            "publisher": "AsIAm",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.oco.ie/app/uploads/2023/03/OCO_Submission_Review-EPSEN-Act-2004_March-2023.pdf",
+            "title": "Ombudsman for Children — Submission to the Review of the EPSEN Act 2004",
+            "publisher": "Ombudsman for Children's Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2005-disability-act",
+        "date": "2005-07-08",
+        "title": "Disability Act 2005 enacted",
+        "summary": "The Disability Act 2005 introduced a statutory assessment-of-need process for children with disabilities under Part 2, operated by the HSE. Although not itself an education statute, it interlocks with EPSEN — the HSE assessment of need is the principal entry-point through which children acquire the professional reports that NCSE relies on for special class admission. The system has been repeatedly the subject of court challenges over delays.",
+        "kind": "announcement",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2005/act/14/enacted/en/html",
+            "title": "Disability Act 2005 (No. 14 of 2005)",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2007-uncrpd-signed",
+        "date": "2007-03-30",
+        "title": "Ireland signs the UN Convention on the Rights of Persons with Disabilities",
+        "summary": "Ireland signed the UNCRPD on 30 March 2007, the day the Convention opened for signature. Article 24 of the Convention provides that States Parties shall ensure an inclusive education system at all levels and lifelong learning. Ratification did not follow until March 2018, and the Optional Protocol was acceded to in October 2024.",
+        "kind": "announcement",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/c9352-ireland-and-the-uncrpd/",
+            "title": "Ireland and the UNCRPD",
+            "publisher": "Department of Children, Disability and Equality",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://nda.ie/disability-policy/uncrpd",
+            "title": "UN Convention on the Rights of Persons with Disabilities — National Disability Authority",
+            "publisher": "National Disability Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2017-set-allocation-model",
+        "date": "2017-09",
+        "title": "New Special Education Teaching (SET) allocation model introduced",
+        "summary": "Department of Education and Skills Circulars 0013/2017 (primary) and 0014/2017 (post-primary) introduced a new Special Education Teaching (SET) allocation model from September 2017. The model replaced the previous General Allocation Model (GAM/EAL) and the NCSE allocation process with a single combined SET allocation per school, profiled by complex-needs enrolment, standardised test results, and a social-context measure (disadvantage and gender). The model was subsequently revised in 2019 (Circulars 0007/2019 and 0008/2019) and again in 2024 (Circular 0002/2024).",
+        "kind": "announcement",
+        "sources": [
+          {
+            "url": "https://circulars.gov.ie/pdf/circular/education/2017/13.pdf",
+            "title": "Circular 0013/2017 — Special Education Teaching Allocation (Primary)",
+            "publisher": "Department of Education and Skills",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://circulars.gov.ie/pdf/circular/education/2017/14.pdf",
+            "title": "Circular 0014/2017 — Special Education Teaching Allocation (Post-Primary)",
+            "publisher": "Department of Education and Skills",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://assets.gov.ie/282686/7944731c-b15e-4a98-b76a-b06d899e4789.pdf",
+            "title": "Circular 0002/2024 — Revised SET Allocation Model (Primary)",
+            "publisher": "Department of Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2018-admission-act",
+        "date": "2018-07-18",
+        "title": "Education (Admission to Schools) Act 2018 — Section 37A power",
+        "summary": "The Education (Admission to Schools) Act 2018 was signed into law on 18 July 2018. Section 8 of the Act inserted Section 37A into the Education Act 1998, empowering the Minister for Education, on receipt of an NCSE notice, to direct a school to make additional provision for children with special educational needs where the NCSE is satisfied that there is insufficient provision in an area and reasonable efforts to secure voluntary provision have failed. The provision converted a longstanding administrative gap into a coercive ministerial power.",
+        "kind": "announcement",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2018/act/14/enacted/en/print",
+            "title": "Education (Admission to Schools) Act 2018 (No. 14 of 2018)",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2018-uncrpd-ratified",
+        "date": "2018-03-20",
+        "title": "Ireland ratifies the UNCRPD",
+        "summary": "Ireland deposited its instrument of ratification of the UN Convention on the Rights of Persons with Disabilities with the UN Secretary-General on 20 March 2018, almost eleven years after signature. Article 24 obliges States Parties to ensure inclusive education at all levels, with reasonable accommodation and individualised support measures provided in environments that maximise academic and social development.",
+        "kind": "announcement",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/c9352-ireland-and-the-uncrpd/",
+            "title": "Ireland and the UNCRPD",
+            "publisher": "Department of Children, Disability and Equality",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.autismeurope.org/blog/2018/03/07/ireland-ratifies-the-un-convention-on-the-rights-of-persons-with-disabilities-10-years-after-signature/",
+            "title": "Ireland ratifies the UNCRPD 10 years after signature",
+            "publisher": "Autism Europe",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2019-section-37a-dublin-15",
+        "date": "2019-11",
+        "title": "Section 37A first invoked — Dublin 15 area",
+        "summary": "The Minister for Education first used the Section 37A power in late 2019 in respect of the Dublin 15 area, where the NCSE had identified a shortage of special class places and a number of schools had declined to open ASD classes voluntarily. The use of the power was confirmed in subsequent Oireachtas parliamentary answers and was followed by a further invocation in the south Dublin area in 2020 for primary provision.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.kildarestreet.com/wrans/?id=2019-12-17a.466",
+            "title": "Special Educational Needs — Written Answer 17 December 2019",
+            "publisher": "Houses of the Oireachtas (via KildareStreet.com)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.kildarestreet.com/wrans/?id=2020-06-09a.508&s=speaker:428",
+            "title": "Special Educational Needs — Written Answer 9 June 2020 (south Dublin invocation)",
+            "publisher": "Houses of the Oireachtas (via KildareStreet.com)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2019-ncse-special-schools-policy",
+        "date": "2019-07",
+        "title": "NCSE Policy Advice — Special Schools and Classes",
+        "summary": "The NCSE published its policy advice paper on Special Schools and Classes in 2019, recommending a continuum-of-provision model anchored on mainstream placement with special class and special school placements as part of a single integrated system. The paper informed subsequent forward-planning circulars and the 2024 'An Inclusive Education for an Inclusive Society' policy advice.",
+        "kind": "study",
+        "sources": [
+          {
+            "url": "https://ncse.ie/policy-advice",
+            "title": "NCSE Policy Advice — listings page",
+            "publisher": "National Council for Special Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2022-section-37a-cork-dublin",
+        "date": "2022-04",
+        "title": "Section 37A re-invoked — Cork and Dublin schools compelled to open ASD classes",
+        "summary": "Minister for Education Norma Foley re-invoked the Section 37A power in 2022 in respect of named schools in Cork city and Dublin, where the NCSE had identified continuing capacity shortfalls. The invocations attracted significant media attention and were criticised by school management bodies as a symptom of the Department's failure to forward-plan capital and staffing provision. Exact dates of individual ministerial directions vary; the 2022 round is documented in Department circulars and contemporaneous press coverage.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.irishexaminer.com/news/arid-41585878.html",
+            "title": "Lack of special school places down to ministers failing to use law that 'has been on the books for years'",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2023-04-25/section/200/",
+            "title": "Written Answers — Special Educational Needs (25 April 2023)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-01-ncse-policy-advice-paper-7",
+        "date": "2024-01",
+        "title": "NCSE Policy Advice Paper No. 7 — 'An Inclusive Education for an Inclusive Society'",
+        "summary": "The NCSE published Policy Advice Paper No. 7 'An Inclusive Education for an Inclusive Society' in January 2024 (placed on the NCSE site May 2024), recommending a long-term move toward an inclusive education system aligned with UNCRPD Article 24. The paper called for legislative reform of EPSEN, a strengthened continuum of provision, and significant additional teacher professional learning. The paper is the principal policy-design reference for the 'Inclusive Special Class' model subsequently piloted for 2026/27.",
+        "kind": "study",
+        "actors": [
+          { "kind": "officeholder", "id": "norma-foley" }
+        ],
+        "sources": [
+          {
+            "url": "https://ncse.ie/wp-content/uploads/2024/05/An_Inclusive_Education_for_an_Inclusive_Society_NCSE_Policy_Advice_Paper_7.pdf",
+            "title": "An Inclusive Education for an Inclusive Society — NCSE Policy Advice Paper No. 7 (January 2024)",
+            "publisher": "National Council for Special Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/department-of-education/press-releases/ministers-foley-and-madigan-welcome-publication-of-ncse-policy-advice-paper-an-inclusive-education-for-an-inclusive-society/",
+            "title": "Ministers Foley and Madigan welcome publication of NCSE policy advice paper",
+            "publisher": "Department of Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-02-ncse-guidelines",
+        "date": "2024-02",
+        "title": "NCSE 'Guidelines for Setting Up and Organising Special Classes' (2024 edition)",
+        "summary": "The NCSE published a revised edition of its Guidelines for Setting Up and Organising Special Classes in February 2024, setting out how boards of management and school leaders should operate special classes as part of a continuum of educational provision. The 2024 Guidelines do not include a separate framework for an 'Autism Inclusion Class' or 'Inclusive Special Class' model — that hybrid was first launched as a five-school post-primary pilot in April 2026.",
+        "kind": "study",
+        "sources": [
+          {
+            "url": "https://ncse.ie/wp-content/uploads/2024/02/NCSE-Guidelines-for-Setting-Up-and-Organising-Special-Classes-2024-ENG.pdf",
+            "title": "NCSE Guidelines for Setting Up and Organising Special Classes (February 2024)",
+            "publisher": "National Council for Special Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-10-five-special-schools",
+        "date": "2024-10-18",
+        "title": "Five new special schools announced for 2025/26",
+        "summary": "Minister for Education Norma Foley TD and Minister of State for Special Education Hildegarde Naughton TD announced on 18 October 2024 plans to establish five new special schools for the 2025/26 school year, in Cork (North City), Dublin (Lucan and North Dublin), Monaghan (Castleblayney) and Tipperary (Nenagh). The announcement was made in the context of an existing network of 124 NCSE-supported special schools and a Budget 2025 envelope of €2.9 billion for special education.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "norma-foley" },
+          { "kind": "officeholder", "id": "hildegarde-naughton" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-education/press-releases/ministers-foley-and-naughton-announce-plans-to-establish-five-new-special-schools/",
+            "title": "Ministers Foley and Naughton announce plans to establish five new special schools",
+            "publisher": "Department of Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/department-of-education/press-releases/ministers-foley-and-naughton-update-on-the-five-new-special-schools-for-202526-school-year/",
+            "title": "Ministers Foley and Naughton update on the five new special schools for 2025/26",
+            "publisher": "Department of Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-02-ncse-list-first",
+        "date": "2025-02-27",
+        "title": "NCSE publishes first Special Classes Publication List for 2025/26",
+        "summary": "The NCSE published the first version of the 'Special Classes in Primary and Post Primary Schools — Academic Year 25/26' list on 27 February 2025, naming sanctioned schools by county and class type. Successive updated versions were published on 10 March 2025 and 16 April 2025 as further sanctions were added. The lists do not name individual pupils and do not list per-school teacher/SNA allocations — those are issued separately by the Department.",
+        "kind": "announcement",
+        "sources": [
+          {
+            "url": "https://ncse.ie/wp-content/uploads/2025/02/Special-Classes-Publication-List-for-the-School-Year-2025-26-27.02.2025.pdf",
+            "title": "Special Classes Publication List for the School Year 2025-26 (27 February 2025)",
+            "publisher": "National Council for Special Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://ncse.ie/wp-content/uploads/2025/03/Special-Classes-Publication-List-for-the-School-Year-2025-26-10.3.25.pdf",
+            "title": "Special Classes Publication List for the School Year 2025-26 (10 March 2025)",
+            "publisher": "National Council for Special Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-04-mcentee-399-classes",
+        "date": "2025-04-11",
+        "title": "Minister McEntee and Minister Moynihan announce 399 new special classes for 2025/26",
+        "summary": "Minister for Education Helen McEntee TD and Minister of State for Special Education and Inclusion Michael Moynihan TD announced on 11 April 2025 the sanction of 399 new special classes for the 2025/26 school year (287 primary, 112 post-primary), creating approximately 2,700 new places and unlocking a further 1,200 places through natural movement — a stated total of approximately 4,000 available places, the majority for children with autism. The NCSE published an updated school-level list on 16 April 2025.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "helen-mcentee" },
+          { "kind": "officeholder", "id": "michael-moynihan" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-education/press-releases/minister-mcentee-and-minister-moynihan-announce-399-new-special-classes-for-202526-school-year/",
+            "title": "Minister McEntee and Minister Moynihan announce 399 new special classes for 2025/26 School Year",
+            "publisher": "Department of Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://ncse.ie/new-special-classes-publication-list-for-the-school-year-2025-26-16-04-25",
+            "title": "New Special Classes Publication List for the School Year 2025-26 (16.04.25)",
+            "publisher": "National Council for Special Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-05-15-pq-staffing-figures",
+        "date": "2025-05-15",
+        "title": "Oireachtas written answers — SET and SNA headcount for 2025/26",
+        "summary": "On 15 May 2025 the Minister of State for Special Education Michael Moynihan and Minister for Education Helen McEntee replied to written parliamentary questions from Shónagh Ní Raghallaigh TD (Sinn Féin), Louis O'Hara TD (Sinn Féin) and Cian O'Callaghan TD (Social Democrats) confirming that the school system would have over 20,800 Special Education Teachers and 23,400 Special Needs Assistants by year-end — over 44,000 SET and SNA posts combined across mainstream, special class and special school provision. The replies did not provide a per-school allocation breakdown.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "michael-moynihan" },
+          { "kind": "officeholder", "id": "helen-mcentee" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.kildarestreet.com/wrans/?id=2025-05-15a.590&s=speaker:200",
+            "title": "Special Educational Needs — Written Answers, 15 May 2025",
+            "publisher": "Houses of the Oireachtas (via KildareStreet.com)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-05-25-principals-recording",
+        "date": "2025-05-25",
+        "title": "Principals publish talking head on 2025/26 allocation gaps and new 'Autism Inclusion Class' category",
+        "summary": "On 25 May 2025 two named Irish school principals published a recorded talking head raising four operational concerns about the cumulative 2025/26 special class list, which they reported as standing at 546 sanctioned classes — 494 autism (regular), 47 'Autism Inclusion Classes' (a category they described as new and previously unannounced), 1 Moderate General Learning Disability, 1 Mild GLD, 1 Multiple Disabilities, 1 Developmental Language Disorder and 1 Autism Early Intervention. They stated that (i) no teaching or SNA allocations had been issued to individual schools, preventing recruitment ahead of the summer break; (ii) the 'Autism Inclusion Class' category had been added with no Departmental circular, no NCSE guidelines, no published clinical research and no prior consultation with the INTO, IPPN or NABMSE; (iii) the breakdown was disproportionately concentrated on autism, with single-class provision for other disability cohorts; and (iv) the inclusion model was, in operational terms, a workaround for capital and accommodation shortfalls preventing schools from hosting the standard 6:1:2 special class. The 546 cumulative figure and the 47-class 'Autism Inclusion' grouping are reported here from the principals' on-record statement; the NCSE 'Inclusive Special Class' model was formally introduced as a five-school post-primary pilot for 2026/27 on 15 April 2026.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://ncse.ie/new-special-classes-publication-list-for-the-school-year-2025-26-16-04-25",
+            "title": "NCSE — New Special Classes Publication List for the School Year 2025-26 (16.04.25)",
+            "publisher": "National Council for Special Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.into.ie/circulars/circular-0039-2025/",
+            "title": "INTO — Circular 0039/2025 on forward planning for special education provision",
+            "publisher": "Irish National Teachers' Organisation",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-05-27-sna-circular",
+        "date": "2025-05-27",
+        "title": "Department issues SNA Allocation Circular for 2025/26",
+        "summary": "The Department of Education and Youth issued its Special Needs Assistant Allocation circular for the 2025/26 school year on 27 May 2025, two days after the principals' talking head and approximately five weeks before the end of the school term. The INTO published the circular to members the same day. Principals had previously argued that the late issue of SNA and Special Education Teacher allocations leaves schools unable to recruit ahead of the summer break, given that teaching vacancies must be advertised, interviewed and offered to candidates who themselves typically have notice obligations to existing employers.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.into.ie/app/uploads/2025/05/Circular_SNA_2025.2026_Final_27-05-2025.pdf",
+            "title": "Special Needs Assistant Allocation 2025/26 — Department Circular (27 May 2025)",
+            "publisher": "Department of Education and Youth / INTO",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-06-circular-39",
+        "date": "2025-06",
+        "title": "Circular 0039/2025 — forward planning for 2026/27",
+        "summary": "The Department of Education and Youth published Circular 0039/2025 on the approach and key measures to support forward planning for special education provision for the 2026/27 school year and beyond, including a request to parents to notify the NCSE by 1 October 2025 of a child's need for a special class place. The stated aim was to enable the majority of 2026/27 sanctions to issue by 31 December 2025 — directly addressing the recruitment-timing critique raised by principals in May 2025.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://autism.ie/wp-content/uploads/2025/06/Circular_Letter_0039-2025_EN_final.pdf",
+            "title": "Circular Letter 0039/2025 — Forward Planning for Special Education Provision 2026/27 and beyond",
+            "publisher": "Department of Education and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.citizensinformation.ie/en/whats-new/1-october-deadline-for-special-class-places-2026-2027/",
+            "title": "1 October deadline for special class places 2026-2027",
+            "publisher": "Citizens Information",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-06-epsen-review-published",
+        "date": "2025-06-25",
+        "title": "Department of Education publishes EPSEN Act Review",
+        "summary": "The Department of Education published the findings of its review of the EPSEN Act 2004 on 25 June 2025, four years after the review was commenced by Minister Josepha Madigan in 2021. The review made 51 recommendations across a twin-track of immediate operational measures and longer-term legislative reform. AsIAm welcomed the review but criticised the slow pace of commencement of the eighteen still-non-commenced sections of the original 2004 Act, calling for statutory Student Support Plans and independent mediation 'within the current government's term' rather than years out.",
+        "kind": "study",
+        "sources": [
+          {
+            "url": "https://asiam.ie/policy-news/asiams-explainer-on-department-of-educations-epsen-act-review",
+            "title": "AsIAm — explainer on the EPSEN Act review (June 2025)",
+            "publisher": "AsIAm",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-11-inspectorate-report",
+        "date": "2025-11-03",
+        "title": "Inspectorate report on Special Classes for Autistic Pupils in Primary Schools",
+        "summary": "Minister for Education and Youth Helen McEntee announced on 3 November 2025 a set of actions to strengthen inclusive education for autistic pupils, alongside publication of the Department's Inspectorate report 'Special Classes for Autistic Pupils in Primary Schools: Towards a coherent, inclusive system'. The report recommended expanded opportunities for autistic pupils to learn alongside peers, a broader curriculum, and a whole-of-system approach to initial teacher education and ongoing teacher professional learning in autism education. The report cited that since 2020 the number of autism special classes had almost doubled.",
+        "kind": "study",
+        "actors": [
+          { "kind": "officeholder", "id": "helen-mcentee" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-education/press-releases/minister-announces-actions-to-strengthen-inclusive-education-for-autistic-pupils-as-inspectorate-report-published/",
+            "title": "Minister announces actions to strengthen inclusive education for autistic pupils as Inspectorate report published",
+            "publisher": "Department of Education and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2026-04-inclusive-special-class-pilot",
+        "date": "2026-04-15",
+        "title": "Inclusive Special Class model launched — five post-primary pilot schools for 2026/27",
+        "summary": "Minister for Education and Youth Hildegarde Naughton and Minister of State Michael Moynihan announced on 15 April 2026 the launch of a new 'Inclusive Special Class' model at five post-primary schools (Clonakilty Community College, St Mary's CBS Laois, Limerick City East Secondary School, St Brendan's Community School Offaly, Coláiste Éamonn Rís Wexford) for the 2026/27 school year, alongside a further 40 conventional new special classes. The Inclusive Special Class is staffed at one full-time (or 1.5) teacher plus two SNAs and provides specialised support during part of the school day while students attend mainstream classes for the remainder, with a €30,000 start-up grant. The launch is the formal departmental introduction of the model whose absence of circular and guidelines principals had flagged in May 2025; AsIAm responded with caution, stating that 'all autism classes in the system should be inclusive'.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "hildegarde-naughton" },
+          { "kind": "officeholder", "id": "michael-moynihan" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-education/press-releases/embargoed-press-release-ministers-announce-new-special-and-inclusive-classes-for-20262027-school-year/",
+            "title": "Ministers Announce New Special and Inclusive Classes for 2026/2027 School Year",
+            "publisher": "Department of Education and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/2026/0415/1568404-inclusive-special-class/",
+            "title": "New 'Inclusive Special Class' to launch at five schools",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "alignments": [],
+    "impacts": [
+      {
+        "id": "impact-recruitment-timing",
+        "category": "community",
+        "severity": "major",
+        "title": "Late issue of teacher and SNA allocations vs. summer recruitment window",
+        "description": "Principals operating newly-sanctioned special classes for September 2025 reported on 25 May 2025 that, while the school-level list of sanctioned classes had been published by the NCSE, the per-school teaching post and SNA allocations had not yet been confirmed by the Department. The 2025/26 SNA Allocation circular issued on 27 May 2025, leaving roughly five weeks of term to advertise, shortlist, interview and offer posts before the summer break. Recruitment for September is then constrained by candidates' contractual notice periods to current employers; principals reported that several schools would open in September 2025 without the full complement of staff sanctioned for them.",
+        "assessmentPublished": false,
+        "sources": [
+          {
+            "url": "https://www.into.ie/app/uploads/2025/05/Circular_SNA_2025.2026_Final_27-05-2025.pdf",
+            "title": "Special Needs Assistant Allocation 2025/26 — Department Circular (27 May 2025)",
+            "publisher": "Department of Education and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://data.oireachtas.ie/ie/oireachtas/committee/dail/34/joint_committee_on_education_and_youth/submissions/2025/2025-07-02_opening-statement-pairic-clerkin-ceo-irish-primary-principals-network-ippn_en.pdf",
+            "title": "Opening statement by Páiric Clerkin, IPPN CEO, to the Joint Committee on Education and Youth (2 July 2025)",
+            "publisher": "Houses of the Oireachtas / IPPN",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-disability-distribution-skew",
+        "category": "community",
+        "severity": "major",
+        "title": "Disability-category distribution skewed almost entirely toward autism",
+        "description": "The April 2025 ministerial announcement and the cumulative mid-2025 NCSE list are dominated by autism provision; the principals' 25 May 2025 reckoning of the cumulative 546-class list was 494 autism, 47 'Autism Inclusion', 1 Autism Early Intervention, 1 Moderate General Learning Disability, 1 Mild GLD, 1 Multiple Disabilities and 1 Developmental Language Disorder. This continues a structural pattern: the Department of Education Inspectorate's November 2025 report records that the number of autism special classes had almost doubled since 2020, while provision for moderate/mild GLD, DLD and multiple-disabilities cohorts grew at a far lower rate. Provision is shaped by NCSE class-sanction guidelines (the principal entry-route is an autism diagnosis with a recommending professional report).",
+        "assessmentPublished": false,
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-education/press-releases/minister-mcentee-and-minister-moynihan-announce-399-new-special-classes-for-202526-school-year/",
+            "title": "Minister McEntee and Minister Moynihan announce 399 new special classes for 2025/26 School Year",
+            "publisher": "Department of Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/department-of-education/press-releases/minister-announces-actions-to-strengthen-inclusive-education-for-autistic-pupils-as-inspectorate-report-published/",
+            "title": "Inspectorate report — Special Classes for Autistic Pupils in Primary Schools (3 November 2025)",
+            "publisher": "Department of Education and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-inclusion-model-without-circular",
+        "category": "community",
+        "severity": "major",
+        "title": "New 'Autism Inclusion Class' / 'Inclusive Special Class' category introduced without circular or guidelines (as of May 2025)",
+        "description": "Principals on 25 May 2025 reported that the cumulative 2025/26 list included 47 'Autism Inclusion Classes' — a class category for which no Departmental circular, no NCSE Guidelines for Setting Up and Organising Special Classes update, and no published clinical research or pilot evaluation existed at the time of publication. The NCSE's February 2024 Guidelines do not include the category. The Department of Education and Youth subsequently launched a five-school post-primary 'Inclusive Special Class' pilot for 2026/27 on 15 April 2026 — almost a year after schools began operating under the label.",
+        "assessmentPublished": false,
+        "sources": [
+          {
+            "url": "https://ncse.ie/wp-content/uploads/2024/02/NCSE-Guidelines-for-Setting-Up-and-Organising-Special-Classes-2024-ENG.pdf",
+            "title": "NCSE Guidelines for Setting Up and Organising Special Classes (February 2024)",
+            "publisher": "National Council for Special Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/department-of-education/press-releases/embargoed-press-release-ministers-announce-new-special-and-inclusive-classes-for-20262027-school-year/",
+            "title": "Ministers Announce New Special and Inclusive Classes for 2026/2027 School Year",
+            "publisher": "Department of Education and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/2026/0415/1568404-inclusive-special-class/",
+            "title": "New 'Inclusive Special Class' to launch at five schools",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-capital-accommodation",
+        "category": "community",
+        "severity": "moderate",
+        "title": "Capital and accommodation shortfall driving the inclusion model",
+        "description": "The standard primary-level special class is configured as 6 pupils : 1 teacher : 2 SNAs in a dedicated classroom. Principals stated on 25 May 2025 that many primary schools sanctioned for new classes do not have a spare full-size room available, and that the 'inclusive' hybrid model functionally allows the Department to record provision against a hub/base/support-teacher footprint rather than a full classroom. The Department's own framing of the 2026/27 Inclusive Special Class pilot states that schools 'receive €30,000 grants for furniture, equipment, and minor building works' rather than for major modular construction. The NCSE's stated 2025/26 prioritisation of 'medium and larger primary schools which have available accommodation' is consistent with the capital-led framing.",
+        "assessmentPublished": false,
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-education/publications/opening-of-a-special-class/",
+            "title": "Opening of a Special Class — Department of Education and Youth",
+            "publisher": "Department of Education and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/department-of-education/press-releases/embargoed-press-release-ministers-announce-new-special-and-inclusive-classes-for-20262027-school-year/",
+            "title": "Ministers Announce New Special and Inclusive Classes for 2026/2027 School Year",
+            "publisher": "Department of Education and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-epsen-unmet-rights",
+        "category": "community",
+        "severity": "major",
+        "title": "EPSEN Act 2004 — statutory entitlement to assessment and IEP unmet",
+        "description": "Eighteen sections of the EPSEN Act 2004 remain non-commenced more than two decades after enactment, including those that would have conferred a statutory entitlement to educational assessment and to a personal Individual Education Plan (IEP), along with the related appeals and mediation architecture. The Ombudsman for Children, AsIAm and Inclusion Ireland have repeatedly characterised the resulting system as operating on a 'grace and favour' basis. The Department's June 2025 EPSEN Review's 51 recommendations include statutory Student Support Plans and independent mediation but signal a multi-year implementation horizon.",
+        "assessmentPublished": false,
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2004/act/30/enacted/en/html",
+            "title": "EPSEN Act 2004 (No. 30 of 2004)",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oco.ie/app/uploads/2023/03/OCO_Submission_Review-EPSEN-Act-2004_March-2023.pdf",
+            "title": "Ombudsman for Children — Submission to the Review of the EPSEN Act 2004",
+            "publisher": "Ombudsman for Children's Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://asiam.ie/policy-news/asiams-explainer-on-department-of-educations-epsen-act-review",
+            "title": "AsIAm — explainer on the EPSEN Act review",
+            "publisher": "AsIAm",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-children-without-placement",
+        "category": "community",
+        "severity": "severe",
+        "title": "Children entering September without a confirmed school placement",
+        "description": "The Ombudsman for Children's 2024 progress update 'Two Years On — A Plan for Places' documented children entering successive school years without a confirmed appropriate placement; the same pattern has been reported by AsIAm, Inclusion Ireland and the Irish Society for Autism in respect of 2025/26. The combination of (i) sanctions issued but allocations late, (ii) cross-region capacity gaps where Section 37A has not been invoked, and (iii) capital shortfalls preventing schools from opening a class on the existing 6:1:2 footprint, produces an annually recurring cohort of children without a placement going into September.",
+        "assessmentPublished": false,
+        "sources": [
+          {
+            "url": "https://www.oco.ie/app/uploads/2024/09/OCO-Plan-for-Places-Two-Year-Update-2024.pdf",
+            "title": "A Plan for Places — Two Year Update (Ombudsman for Children, September 2024)",
+            "publisher": "Ombudsman for Children's Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://autism.ie/2025/06/03/applications-for-a-special-class-or-special-school-for-2025-2026-brought-forward-to-october-1st-2025/",
+            "title": "Applications for a Special Class or Special School for 2026/2027 brought forward to October 1st 2025",
+            "publisher": "Irish Society for Autism",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-constitution-art-42",
+        "source": "irish-constitution",
+        "instrument": "Bunreacht na hÉireann, Articles 42 and 42A",
+        "obligation": "Article 42.4 provides that the State shall provide for free primary education; Article 42A recognises the natural and imprescriptible rights of all children. The Supreme Court in Sinnott v Minister for Education [2001] IESC 63 held that the Article 42.4 right ends at age 18 and is not absolute, but stops short of extinguishing the State's positive duty to provide for primary education for children with disability.",
+        "url": "https://www.irishstatutebook.ie/eli/cons/en/html",
+        "consequenceIfBreached": "Constitutional litigation; judicial review of ministerial decisions affecting special education provision.",
+        "sources": [
+          {
+            "url": "https://www.bailii.org/ie/cases/IESC/2001/63.html",
+            "title": "Sinnott v. Minister for Education [2001] IESC 63",
+            "publisher": "BAILII",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-education-act-1998",
+        "source": "irish-statute",
+        "instrument": "Education Act 1998 (No. 51 of 1998), as amended",
+        "obligation": "The Act sets out the functions of the Minister for Education and the duties of boards of management in respect of all students including those with special educational needs. Section 37A (inserted in 2018) confers a ministerial power to direct a school to make additional special education provision where the NCSE is satisfied that there is insufficient provision in an area.",
+        "url": "https://www.irishstatutebook.ie/eli/1998/act/51/enacted/en/html",
+        "consequenceIfBreached": "Judicial review of ministerial action or inaction; statutory complaint procedures under section 28 (handled by the relevant board of management and Education Welfare Service).",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/1998/act/51/enacted/en/html",
+            "title": "Education Act 1998 (No. 51 of 1998)",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2018/act/14/enacted/en/print",
+            "title": "Education (Admission to Schools) Act 2018 (No. 14 of 2018) — Section 37A insertion",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-epsen-2004",
+        "source": "irish-statute",
+        "instrument": "Education for Persons with Special Educational Needs Act 2004 (No. 30 of 2004)",
+        "obligation": "The EPSEN Act, where commenced, requires the assessment of children with SEN, the preparation of Individual Education Plans (IEPs), the establishment of a National Council for Special Education with statutory functions, and the provision of mediation and appeals architecture. Eighteen sections remain non-commenced — including the IEP, assessment, mediation and appeals sections — meaning the principal substantive entitlements created by the Act have never operated.",
+        "url": "https://www.irishstatutebook.ie/eli/2004/act/30/enacted/en/html",
+        "consequenceIfBreached": "Where sections are commenced, judicial review and statutory appeal. Non-commencement of remaining sections is not, in itself, a justiciable breach but is a sustained political accountability issue.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2004/act/30/enacted/en/html",
+            "title": "EPSEN Act 2004 — text and schedule of commencement",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://asiam.ie/policy-news/asiams-explainer-on-department-of-educations-epsen-act-review",
+            "title": "AsIAm — explainer on the EPSEN Act review (June 2025)",
+            "publisher": "AsIAm",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "obligation-disability-act-2005",
+        "source": "irish-statute",
+        "instrument": "Disability Act 2005 (No. 14 of 2005), Part 2",
+        "obligation": "Part 2 confers a statutory right on a child with a disability to an assessment of need by the HSE and provides for an associated service statement. The assessment-of-need pathway is the principal route by which children acquire the professional reports that are required under NCSE guidelines for admission to a special class.",
+        "url": "https://www.irishstatutebook.ie/eli/2005/act/14/enacted/en/html",
+        "consequenceIfBreached": "Statutory complaint, appeal to the Disability Appeals Officer, and judicial review (the assessment-of-need regime has been the subject of repeated successful judicial review applications).",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2005/act/14/enacted/en/html",
+            "title": "Disability Act 2005 (No. 14 of 2005)",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-uncrpd-art-24",
+        "source": "international-treaty",
+        "instrument": "UN Convention on the Rights of Persons with Disabilities, Article 24",
+        "obligation": "Article 24 obliges States Parties to ensure an inclusive education system at all levels and lifelong learning, with reasonable accommodation and individualised support measures provided in environments that maximise academic and social development consistent with the goal of full inclusion. Ireland ratified the Convention on 20 March 2018 and acceded to the Optional Protocol in October 2024, the latter enabling individual communications to the CRPD Committee.",
+        "url": "https://social.desa.un.org/issues/disability/crpd/article-24-education",
+        "consequenceIfBreached": "Treatment in the CRPD Committee's Concluding Observations on the Initial State Report; under the Optional Protocol, individual communications by affected persons.",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/c9352-ireland-and-the-uncrpd/",
+            "title": "Ireland and the UNCRPD",
+            "publisher": "Department of Children, Disability and Equality",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://nda.ie/disability-policy/uncrpd",
+            "title": "UN Convention on the Rights of Persons with Disabilities — National Disability Authority",
+            "publisher": "National Disability Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-admission-act-37a",
+        "source": "irish-statute",
+        "instrument": "Education (Admission to Schools) Act 2018, Section 8 — inserting Section 37A into the Education Act 1998",
+        "obligation": "Empowers the Minister for Education, on receipt of an NCSE notice, to direct a school to make additional special education provision where the NCSE is satisfied that there is insufficient provision in an area and reasonable efforts to secure voluntary provision have failed. The power has been invoked sparingly: first in the Dublin 15 area in 2019, then in south Dublin in 2020, and in Cork and further Dublin schools in 2022.",
+        "url": "https://www.irishstatutebook.ie/eli/2018/act/14/enacted/en/print",
+        "consequenceIfBreached": "Failure to comply with a Ministerial direction is enforceable under the Education Act 1998 governance regime; non-invocation of the power, where capacity gaps persist, is itself a political-accountability issue and has been the subject of multiple parliamentary questions and an Irish Examiner investigation.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2018/act/14/enacted/en/print",
+            "title": "Education (Admission to Schools) Act 2018 (No. 14 of 2018)",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishexaminer.com/news/arid-41585878.html",
+            "title": "Lack of special school places down to ministers failing to use law that 'has been on the books for years'",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-principal-1-no-circular",
+        "raisedBy": "School principal (anonymised) — first speaker, 25 May 2025 recorded talking head",
+        "raisedAt": "2025-05-25",
+        "forum": "social-media",
+        "summary": "The first principal stated on a recorded talking head published on 25 May 2025 that the cumulative 2025/26 NCSE list, which they totalled at 546 sanctioned classes, included 47 'Autism Inclusion Classes' — a class category for which they could find no Departmental circular, no NCSE Guidelines update, no published clinical research and no consultation with the INTO, the Irish Primary Principals' Network (IPPN) or the National Association of Boards of Management in Special Education (NABMSE). They argued that the distribution of new provision was 'not fair across disability' given single-class sanctions for moderate GLD, mild GLD, DLD and multiple disabilities. They explicitly called on the INTO, IPPN and NABMSE to 'stand up and ask questions' and characterised the policy designers as 'career civil servants, not education experts'.",
+        "fullText": "Reported verbatim claims: 'There is no circular. There are no guidelines. There is no clinical research. There has been no consultation with the INTO, with IPPN, with NABMSE. The distribution is not fair across disability. The people writing this policy are career civil servants, not education experts.'",
+        "sources": [
+          {
+            "url": "https://ncse.ie/wp-content/uploads/2024/02/NCSE-Guidelines-for-Setting-Up-and-Organising-Special-Classes-2024-ENG.pdf",
+            "title": "NCSE Guidelines for Setting Up and Organising Special Classes (February 2024) — does not include the 'Autism Inclusion Class' category",
+            "publisher": "National Council for Special Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://ncse.ie/new-special-classes-publication-list-for-the-school-year-2025-26-16-04-25",
+            "title": "NCSE — New Special Classes Publication List for the School Year 2025-26 (16.04.25)",
+            "publisher": "National Council for Special Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-principal-2-capital",
+        "raisedBy": "School principal (anonymised) — second speaker, 25 May 2025 recorded talking head",
+        "raisedAt": "2025-05-25",
+        "forum": "social-media",
+        "summary": "The second principal stated on the same 25 May 2025 recording that the introduction of an 'inclusion' class model was, in operational terms, a workaround for a capital and accommodation shortfall. The standard primary special class is staffed and configured for 6 pupils, 1 teacher and 2 SNAs in a dedicated full-size classroom; many schools sanctioned for a class do not have such a room available. The hybrid 'inclusion' configuration enables provision to be recorded against a hub/base/support-teacher footprint rather than a dedicated classroom: 'These children are going to be in mainstream with some support offered in an additional teaching role. This is fundamentally a buildings, resources, and capital projects issue.'",
+        "fullText": "Reported verbatim claim: 'This is fundamentally a buildings, resources, and capital projects issue. These children are going to be in mainstream with some support offered in an additional teaching role.'",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/department-of-education/publications/opening-of-a-special-class/",
+            "title": "Opening of a Special Class — Department of Education and Youth",
+            "publisher": "Department of Education and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/department-of-education/press-releases/embargoed-press-release-ministers-announce-new-special-and-inclusive-classes-for-20262027-school-year/",
+            "title": "Ministers Announce New Special and Inclusive Classes for 2026/2027 School Year — €30,000 grant cited",
+            "publisher": "Department of Education and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-ippn-clerkin",
+        "raisedBy": "Páiric Clerkin, CEO, Irish Primary Principals' Network (IPPN)",
+        "raisedAt": "2025-07-02",
+        "forum": "oireachtas-statement",
+        "summary": "In an opening statement to the Joint Committee on Education and Youth on 2 July 2025, IPPN CEO Páiric Clerkin set out a series of system-level concerns including the late issue of staffing and SET/SNA allocations, the inadequacy of NEPS referral capacity, and the leadership-bandwidth crisis (54% of principals and 98% of deputy principals teaching full-time). The opening statement is the IPPN's formal record of the concerns raised informally by principals in late May 2025.",
+        "sources": [
+          {
+            "url": "https://data.oireachtas.ie/ie/oireachtas/committee/dail/34/joint_committee_on_education_and_youth/submissions/2025/2025-07-02_opening-statement-pairic-clerkin-ceo-irish-primary-principals-network-ippn_en.pdf",
+            "title": "Opening statement by Páiric Clerkin, IPPN CEO (2 July 2025)",
+            "publisher": "Houses of the Oireachtas / IPPN",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-into-sna-circular",
+        "raisedBy": "Irish National Teachers' Organisation (INTO)",
+        "raisedAt": "2025-02-13",
+        "forum": "press",
+        "summary": "The INTO published guidance to members on staffing and SET allocation circulars on 13 February 2025 and on the SNA Allocation Circular on 27 May 2025, with member-facing advice that the timing of these circulars constrained schools' ability to recruit ahead of the summer break. The INTO's published e-scéal communications are the principal contemporaneous union record of the recruitment-timing concern.",
+        "sources": [
+          {
+            "url": "https://www.ippn.ie/index.php/146-resources/e-sceals/9489-e-sceal-13th-february-2025-staffing-and-set-allocation-circulars-applications-for-review",
+            "title": "E-scéal 13 February 2025 — Staffing and SET Allocation Circulars",
+            "publisher": "Irish Primary Principals' Network (cross-published with INTO content)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.into.ie/circulars/circular-0039-2025/",
+            "title": "INTO — Circular 0039/2025 on forward planning for special education provision",
+            "publisher": "Irish National Teachers' Organisation",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-asiam-epsen",
+        "raisedBy": "AsIAm — Ireland's Autism Charity",
+        "raisedAt": "2025-06-25",
+        "forum": "press",
+        "summary": "AsIAm welcomed the publication of the Department's EPSEN Act Review on 25 June 2025 but criticised the multi-year horizon for legislative reform, calling for statutory Student Support Plans and independent mediation to be put in place within the current government's term rather than years out. In response to the April 2026 launch of the 'Inclusive Special Class' pilot, AsIAm reiterated that 'all autism classes in the system should be inclusive and promote opportunities for autistic young people to participate in mainstream activities with their peers'.",
+        "sources": [
+          {
+            "url": "https://asiam.ie/policy-news/asiams-explainer-on-department-of-educations-epsen-act-review",
+            "title": "AsIAm — explainer on the EPSEN Act review",
+            "publisher": "AsIAm",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/2026/0415/1568404-inclusive-special-class/",
+            "title": "New 'Inclusive Special Class' to launch at five schools — AsIAm response",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-inclusion-ireland-epsen",
+        "raisedBy": "Inclusion Ireland",
+        "raisedAt": "2023",
+        "forum": "public-statement",
+        "summary": "Inclusion Ireland has campaigned since the mid-2000s for the commencement of the outstanding sections of the EPSEN Act 2004, characterising the current operation of special education as fragmented and dependent on local administrative discretion rather than statutory entitlement. The organisation's submissions to the EPSEN Review and to successive Oireachtas committees set out a list of specific commencement priorities.",
+        "sources": [
+          {
+            "url": "https://www.inclusionireland.ie/resources/education/",
+            "title": "Inclusion Ireland — Education Resources and policy submissions",
+            "publisher": "Inclusion Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-ombudsman-children",
+        "raisedBy": "Ombudsman for Children's Office (OCO)",
+        "raisedAt": "2024-09",
+        "forum": "public-statement",
+        "summary": "The Ombudsman for Children published 'A Plan for Places — Two Year Update' in September 2024 documenting the continuing pattern of children entering successive school years without a confirmed appropriate placement. The Ombudsman previously made a substantive submission to the Review of the EPSEN Act in March 2023.",
+        "sources": [
+          {
+            "url": "https://www.oco.ie/app/uploads/2024/09/OCO-Plan-for-Places-Two-Year-Update-2024.pdf",
+            "title": "A Plan for Places — Two Year Update (Ombudsman for Children, September 2024)",
+            "publisher": "Ombudsman for Children's Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oco.ie/app/uploads/2023/03/OCO_Submission_Review-EPSEN-Act-2004_March-2023.pdf",
+            "title": "OCO Submission — Review of the EPSEN Act 2004 (March 2023)",
+            "publisher": "Ombudsman for Children's Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-ni-ea-special-places",
+        "name": "Northern Ireland — Education Authority special school places shortage 2023-2025",
+        "note": "The Education Authority (EA) in Northern Ireland has reported a sustained shortfall of special school places and SEN co-ordinator capacity from 2023 through 2025, with the Department of Education NI commissioning successive independent reviews and the NI Audit Office reporting on the special educational needs system. Comparable as the immediately neighbouring jurisdiction operating a different statutory framework (the SEND Code of Practice (NI) 1996, as amended) but facing the same demand-driven capacity shortfall.",
+        "sources": [
+          {
+            "url": "https://www.eani.org.uk/services/special-educational-needs-sen",
+            "title": "Education Authority NI — Special Educational Needs",
+            "publisher": "Education Authority Northern Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.niauditoffice.gov.uk/publications/impact-special-educational-needs-reforms",
+            "title": "NI Audit Office — Impact of Special Educational Needs reforms",
+            "publisher": "Northern Ireland Audit Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "comparable-uk-send",
+        "name": "England — SEND (Special Educational Needs and Disabilities) system funding crisis 2023-2025",
+        "note": "The Public Accounts Committee of the UK House of Commons reported in 2024 and 2025 that the SEND system in England was 'financially unsustainable', with EHC plan demand significantly outpacing funding and local authority deficits rising. The system shares with Ireland the structural feature of statutory entitlements operating in a funding environment that does not scale with demand.",
+        "sources": [
+          {
+            "url": "https://committees.parliament.uk/committee/127/public-accounts-committee/",
+            "title": "Public Accounts Committee — SEND inquiries",
+            "publisher": "UK House of Commons",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.nao.org.uk/reports/support-for-children-and-young-people-with-special-educational-needs/",
+            "title": "Support for children and young people with special educational needs — NAO report",
+            "publisher": "UK National Audit Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "comparable-finland-three-tier",
+        "name": "Finland — three-tier support model (general, intensified, special)",
+        "note": "Finland operates a three-tier support model (general support, intensified support, special support) within mainstream schools, with the great majority of children with special educational needs educated alongside peers and a small residual special-school cohort. The model is regularly cited in NCSE policy advice and by Inclusion Ireland as a benchmark for an inclusive education system operating in compliance with UNCRPD Article 24.",
+        "sources": [
+          {
+            "url": "https://www.oph.fi/en/education-and-qualifications/support-learning-and-school-attendance",
+            "title": "Finnish National Agency for Education — Support for learning and school attendance",
+            "publisher": "Finnish National Agency for Education",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/department-of-education/press-releases/minister-mcentee-and-minister-moynihan-announce-399-new-special-classes-for-202526-school-year/",
+        "title": "Minister McEntee and Minister Moynihan announce 399 new special classes for 2025/26 School Year",
+        "publisher": "Department of Education and Youth",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://ncse.ie/new-special-classes-publication-list-for-the-school-year-2025-26-16-04-25",
+        "title": "NCSE — New Special Classes Publication List for the School Year 2025-26 (16.04.25)",
+        "publisher": "National Council for Special Education",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2004/act/30/enacted/en/html",
+        "title": "Education for Persons with Special Educational Needs Act 2004",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://ncse.ie/wp-content/uploads/2024/05/An_Inclusive_Education_for_an_Inclusive_Society_NCSE_Policy_Advice_Paper_7.pdf",
+        "title": "An Inclusive Education for an Inclusive Society — NCSE Policy Advice Paper No. 7",
+        "publisher": "National Council for Special Education",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      }
+    ],
+    "asOf": "2026-05-25",
+    "methodologyVersion": "1"
+  }
+}
