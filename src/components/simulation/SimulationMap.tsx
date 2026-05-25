@@ -31,6 +31,8 @@ import MapBase, { type MapBaseHandle, type Extent } from '@/components/simulatio
 import { AlignmentLayer } from './layers/AlignmentLayer';
 import { WaypointLayer } from './layers/WaypointLayer';
 import { BiodiversityLayer } from './layers/BiodiversityLayer';
+import { SchoolsLayer } from './layers/SchoolsLayer';
+import { CountyChoroplethLayer } from './layers/CountyChoroplethLayer';
 import type { ProjectWaypoint } from '@/types/projects';
 import type { GeoJSON } from 'geojson';
 
@@ -101,6 +103,18 @@ export interface SimulationMapProps {
    * (or any other) for projects with no geographic alignment.
    */
   extent?: Extent;
+  /** GeoJSON FeatureCollection of primary school points for the schools layer. */
+  primarySchoolsGeojson?: GeoJSON.FeatureCollection | null;
+  /** GeoJSON FeatureCollection of post-primary school points. */
+  postPrimarySchoolsGeojson?: GeoJSON.FeatureCollection | null;
+  /** Whether to show the schools layer. @default false */
+  showSchools?: boolean;
+  /** County polygon FeatureCollection (26 RoI counties with geometry). */
+  countiesGeojson?: GeoJSON.FeatureCollection | null;
+  /** County statistics FeatureCollection (NCSE data by county). */
+  countyStatsGeojson?: GeoJSON.FeatureCollection | null;
+  /** Whether to show the county choropleth layer. @default false */
+  showCountyChoropleth?: boolean;
 }
 
 export { DUBLIN_NAVAN_EXTENT, IRELAND_EXTENT };
@@ -145,6 +159,12 @@ export function SimulationMap({
   highlightedAssetIds,
   onFeatureHover,
   extent = DUBLIN_NAVAN_EXTENT,
+  primarySchoolsGeojson,
+  postPrimarySchoolsGeojson,
+  showSchools = false,
+  countiesGeojson,
+  countyStatsGeojson,
+  showCountyChoropleth = false,
 }: SimulationMapProps) {
   return (
     <div className={className} style={{ width: '100%', height: '100%' }}>
@@ -152,7 +172,23 @@ export function SimulationMap({
       ref={mapRef}
       extent={extent}
     >
-      {/* Biodiversity polygons — rendered first so alignment sits on top */}
+      {/* County choropleth — bottom layer, under everything */}
+      <CountyChoroplethLayer
+        countiesGeojson={countiesGeojson}
+        countyStatsGeojson={countyStatsGeojson}
+        visible={showCountyChoropleth}
+        onHover={onFeatureHover}
+      />
+
+      {/* School dots — above choropleth fill, below alignment */}
+      <SchoolsLayer
+        primaryGeojson={primarySchoolsGeojson}
+        postPrimaryGeojson={postPrimarySchoolsGeojson}
+        visible={showSchools}
+        onHover={onFeatureHover}
+      />
+
+      {/* Biodiversity polygons — rendered above choropleth so alignment sits on top */}
       <BiodiversityLayer
         sac={sacGeojson}
         spa={spaGeojson}
