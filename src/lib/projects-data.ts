@@ -18,6 +18,8 @@ import occupiedTerritoriesBillJson from "../../data/projects/occupied-territorie
 import shannonUsMilitaryStopoversJson from "../../data/projects/shannon-us-military-stopovers.json";
 import irishDualUseExportRegimeJson from "../../data/projects/irish-dual-use-export-regime.json";
 import specialEducationClassesJson from "../../data/projects/special-education-classes.json";
+import grangegormanJson from "../../data/projects/grangegorman.json";
+import corkLightRailJson from "../../data/projects/cork-light-rail.json";
 import defenceAmendmentActJson from "../../data/projects/defence-amendment-act.json";
 
 const FILES: ProjectFile[] = [
@@ -32,6 +34,8 @@ const FILES: ProjectFile[] = [
   irishDualUseExportRegimeJson as ProjectFile,
   specialEducationClassesJson as ProjectFile,
   defenceAmendmentActJson as ProjectFile,
+  grangegormanJson as ProjectFile,
+  corkLightRailJson as ProjectFile,
 ];
 
 /** Every project case study, in declaration order. */

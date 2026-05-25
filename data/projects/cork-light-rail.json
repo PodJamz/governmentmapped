@@ -1,0 +1,837 @@
+{
+  "project": {
+    "id": "cork-light-rail",
+    "name": "Luas Cork (Cork Light Rail)",
+    "tagline": "An 18.6 km east-west light rail line from Ballincollig to Mahon Point — committed in CMATS 2040, with an Emerging Preferred Route published April 2025, revised April 2026, cost re-stated as €1.8–€2.5 bn, Railway Order targeted 2028, construction 2031, first trams 2036.",
+    "summary": "Luas Cork is the proposed light rail line for Ireland's second city. A light-rail corridor through Cork was first formally proposed in the 2008 Cork Area Strategic Plan (CASP) update and was carried into the Cork Metropolitan Area Transport Strategy (CMATS) 2040, published by the National Transport Authority (NTA) with Transport Infrastructure Ireland (TII), Cork City Council and Cork County Council on 6 March 2020. CMATS identified an East–West Transit Corridor 'best served through the provision of a new Light Rail Transit (LRT) tram system' running from Ballincollig to Mahon via Cork city centre. TII appointed international consultant Jacobs to run the alignment option selection and feasibility study; an Emerging Preferred Route (EPR) was published on 14 April 2025 for an eight-week non-statutory public consultation closing 9 June 2025 — a 17–18 km line with around 25 stops, including a new public-transport bridge linking Kent Station to Kennedy Quay, a 1,000-vehicle park-and-ride at Clash, and a mobility hub at Mahon Point. The 2025 EPR was costed informally at '€1 bn-plus'; on 17 April 2026 TII and the NTA published a revised preferred route of 18.6 km with 27 stops, and TII's head of light rail projects Paolo Carbone confirmed the budget had moved to a €1.8–€2.5 bn range, citing a unit cost of €90–€120 m per km. The 2026 revision rerouted the line in Bishopstown — turning north before Cork University Hospital and running through residential estates near Bishopstown GAA and Highfield Rugby Club — drawing immediate political pushback from Cork city councillors. Carbone publicly tied the schedule to a Railway Order application in 2028, construction start in 2031, and first trams by 2036 — hoping to begin works 'before the 100th anniversary of the last trams running in Cork' on 30 September 1931. The project sits alongside BusConnects Cork (Cabinet-approved 29 October 2025, €2.3–€3.5 bn) and the Cork Area Commuter Rail Phase 1 / 2 (€1.8 bn) as the three legs of CMATS public-transport delivery. The Cork-versus-Dublin transit gap is the load-bearing accountability theme: Dublin's Luas Red and Green Lines opened in 2004 and the Cross-City extension in 2017, while the Cork equivalent — proposed in 2008, committed in 2020 — is not currently scheduled to carry passengers until 2036, a 32-year delivery gap behind Dublin's first lines.",
+    "status": "design",
+    "sector": "transport",
+    "leadDepartmentBodyId": "dept-transport",
+    "leadAgencyBodyId": "tii",
+    "responsibleOfficeholderIds": ["darragh-obrien"],
+    "history": [
+      {
+        "id": "milestone-2008-casp-update",
+        "date": "2008",
+        "title": "Cork Area Strategic Plan (CASP) update proposes east-west LRT corridor",
+        "summary": "The 2008 Cork Area Strategic Plan update proposed an east-west rapid-transit corridor from Ballincollig to Mahon and a north-south corridor from Cork Airport to the city centre. This is the originating planning document behind every subsequent Cork light-rail proposal. The 2009 Cork County Development Plan kept light rail or bus rapid transit on the menu of options for the east-west corridor.",
+        "kind": "study",
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Proposed_light_rail_developments_for_Cork_City",
+            "title": "Proposed light rail developments for Cork City — Wikipedia",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-25",
+            "confidence": "low"
+          }
+        ],
+        "cameraTarget": { "lat": 51.8985, "lon": -8.4756, "zoom": 11 }
+      },
+      {
+        "id": "milestone-2019-cmats-draft",
+        "date": "2019-05",
+        "title": "NTA publishes draft Cork Metropolitan Area Transport Strategy 2040",
+        "summary": "The NTA, with TII and the two Cork local authorities, published the draft Cork Metropolitan Area Transport Strategy (CMATS) 2040 in May 2019 with a headline €3.5 bn investment envelope. The draft identified a €1 bn, 17 km light-rail system with 25 stops from Ballincollig to Mahon Point via St Patrick's Street and Kent Station, with construction 'not expected to commence until 2031 at earliest' and a forecast of up to 46 million passenger journeys per year at maturity. A 27-minute Ballincollig-to-city-centre journey time was published. An October 2019 public consultation followed.",
+        "kind": "consultation",
+        "actors": [
+          { "kind": "body", "id": "nta" },
+          { "kind": "body", "id": "tii" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/wp-content/uploads/2019/05/Cork_Met_Area_Transport_Stategy__May19_SCREEN.pdf",
+            "title": "Cork Metropolitan Area Draft Transport Strategy 2040",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishexaminer.com/breakingnews/ireland/corks-1bn-light-rail-system-will-not-start-until-2031-at-earliest-923765.html",
+            "title": "Cork's €1bn light rail system will not start until 2031 at earliest",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 51.898, "lon": -8.475, "zoom": 12 }
+      },
+      {
+        "id": "milestone-2020-cmats-final",
+        "date": "2020-03-06",
+        "title": "Final CMATS 2040 adopted; LRT formally committed as east-west corridor",
+        "summary": "On 6 March 2020 the NTA published the final CMATS 2040 with TII, Cork City Council and Cork County Council. The strategy formally determined that the East-West Transit Corridor was 'best served through the provision of a new Light Rail Transit (LRT) tram system' running from Ballincollig to Mahon via Cork city centre. The same press release confirmed that TII would begin appointing an engineering team in April 2020 to begin route analysis and initial design. The strategy was framed around a projected 50–60% population growth for the Cork Metropolitan Area by 2040. €200 m was allocated under the National Development Plan for the parallel BusConnects Cork programme.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "body", "id": "nta" },
+          { "kind": "body", "id": "tii" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/news/revised-transport-strategy-for-cork-published/",
+            "title": "Revised Transport Strategy for Cork Published",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.nationaltransport.ie/wp-content/uploads/2021/06/Cork-Metropolitan-Area-Transport-Strategy-CMATS-2040.pdf",
+            "title": "Cork Metropolitan Area Transport Strategy 2040 (final)",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 51.8985, "lon": -8.4756, "zoom": 11 }
+      },
+      {
+        "id": "milestone-2022-jacobs-appointment",
+        "date": "2022",
+        "title": "TII appoints Jacobs to lead alignment option selection and feasibility study",
+        "summary": "Transport Infrastructure Ireland appointed international consultant Jacobs to run the alignment option selection study for Luas Cork — covering scheme feasibility, transport modelling, environmental assessment, engineering design and associated surveys. The Jacobs commission is the basis for both the 2025 Emerging Preferred Route and the 2026 revised preferred route. By mid-2023 the NTA confirmed over €700,000 had been spent on Luas Cork development to date.",
+        "kind": "study",
+        "actors": [{ "kind": "body", "id": "tii" }],
+        "sources": [
+          {
+            "url": "https://www.jacobs.com/newsroom/news/jacobs-contributes-proposed-light-rail-transit-scheme-irelands-cork-city",
+            "title": "Jacobs Contributes to Proposed Light Rail Transit Scheme for Ireland's Cork City",
+            "publisher": "Jacobs Engineering",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishexaminer.com/news/munster/arid-40862543.html",
+            "title": "Over €700,000 spent so far on development of Cork Luas network",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 51.898, "lon": -8.476, "zoom": 12 }
+      },
+      {
+        "id": "milestone-2024-pq-rail-network",
+        "date": "2024-03-21",
+        "title": "Cork TDs raise Luas Cork progress in Dáil parliamentary questions",
+        "summary": "On 21 March 2024 Luas Cork progress was the subject of a Dáil parliamentary question on rail network development, with the Minister for Transport responding on TII/NTA programme status. The question is part of a sustained pattern of Oireachtas scrutiny throughout 2024–2025 on whether Cork's commitments under CMATS were being matched by funding and delivery pace.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/2024-03-21/98/",
+            "title": "Rail Network — Parliamentary Question, 21 March 2024",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ],
+        "cameraTarget": { "lat": 51.898, "lon": -8.474, "zoom": 12 }
+      },
+      {
+        "id": "milestone-2025-epr-published",
+        "date": "2025-04-14",
+        "title": "Emerging Preferred Route published; eight-week public consultation opens",
+        "summary": "On 14 April 2025 TII and the NTA jointly published the Emerging Preferred Route for Luas Cork — an approximately 18 km line from Ballincollig to Mahon Point with around 25 stops, a new public-transport bridge linking Kent Station to Kennedy Quay, a 1,000-vehicle park-and-ride at Clash, and a mobility hub at Mahon. The route resolved a long-standing engineering dispute by routing the tram left from Washington Street onto St Patrick's Street. Taoiseach Micheál Martin described the project as 'a significant infrastructure project that will both modernise and improve transport and connectivity in this city'. Transport Minister Darragh O'Brien said the system would 'encourage a shift away from private car use'. A non-statutory public consultation ran to 5:30pm on 9 June 2025. The informal cost estimate at this stage was '€1 bn-plus'.",
+        "kind": "consultation",
+        "actors": [
+          { "kind": "body", "id": "tii" },
+          { "kind": "body", "id": "nta" },
+          { "kind": "officeholder", "id": "darragh-obrien" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/cork/cork-light-rail/",
+            "title": "Cork | Light Rail — Emerging Preferred Routes Selected",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishexaminer.com/news/munster/arid-41613178.html",
+            "title": "Draft route for 'long-awaited' €1bn Cork Luas light rail system unveiled",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.newcivilengineer.com/latest/preferred-route-selected-for-18km-light-rail-line-in-cork-17-04-2025/",
+            "title": "Preferred route selected for 18km light rail line in Cork",
+            "publisher": "New Civil Engineer",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 51.8985, "lon": -8.473, "zoom": 13 }
+      },
+      {
+        "id": "milestone-2025-busconnects-approval",
+        "date": "2025-10-29",
+        "title": "Cabinet approves BusConnects Cork (€2.3–€3.5 bn) as parallel CMATS programme",
+        "summary": "On 29 October 2025 Cabinet approved BusConnects Cork — 11 sustainable transport corridors with 90 km of segregated bus lanes and 95 km of segregated cycle routes, costed at €2.3–€3.5 bn. Transport Minister Darragh O'Brien said: 'Today's approval of BusConnects Cork is another example of the Government meeting its commitments to invest in sustainable transport.' Planning applications to An Coimisiún Pleanála are to follow in 2026. BusConnects is designed to be delivered in close coordination with Luas Cork as the bus-feeder network around the light-rail spine.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "darragh-obrien" },
+          { "kind": "body", "id": "nta" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.echolive.ie/corknews/arid-41732958.html",
+            "title": "'Significant step for transport in Cork' as multi-billion euro BusConnects project granted approval",
+            "publisher": "Echo Live (Evening Echo)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/analysis-and-comment/2026/0523/1574778-cork-transport/",
+            "title": "Significant Cork transport upgrades coming down the line",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 51.898, "lon": -8.475, "zoom": 11 }
+      },
+      {
+        "id": "milestone-2025-ndp-review",
+        "date": "2025-11-26",
+        "title": "NDP Review Sectoral Investment Plan confirms Luas Cork in 2026–2030 pipeline",
+        "summary": "The NDP Review Sectoral Investment Plan for Transport, published on 26 November 2025, confirmed that Luas Cork is 'progressing through the planning process' and that the Cork Area Commuter Rail Programme remains the lead Cork public-transport project in Phase 1. The plan ring-fenced an additional €2 bn from the Infrastructure, Climate and Nature Fund specifically for Dublin's MetroLink, against a 'more than €1 bn' allocation for the Cork commuter rail upgrade — a disparity that has driven much of the Cork-vs-Dublin commentary. The overall transport envelope for 2026–2030 is €24.3 bn.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "darragh-obrien" },
+          { "kind": "body", "id": "dept-transport" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.rte.ie/documents/news/2025/11/ndp-review-2025-sectoral-investment-plan-for-transport.pdf",
+            "title": "NDP Sectoral Implementation Plan 1 — National Development Plan Review 2025 (Transport)",
+            "publisher": "Department of Transport",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/politics/2025/1126/1545975-transport/",
+            "title": "Cork rail project among priorities in Govt transport plan",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishexaminer.com/news/munster/arid-41749095.html",
+            "title": "Revised National Development Plan delivers €1bn for Cork rail expansion and new stations",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 51.898, "lon": -8.475, "zoom": 10 }
+      },
+      {
+        "id": "milestone-2026-revised-route",
+        "date": "2026-04-17",
+        "title": "Revised preferred route published — 18.6 km, 27 stops, Bishopstown reroute",
+        "summary": "On 17 April 2026 TII and the NTA published a revised preferred route of 18.6 km with 27 stops. Significant changes from the 2025 EPR included: a Bishopstown reconfiguration past Bishopstown Community School, Ballinaspig Lawn, Bishopstown GAA, Highfield Rugby Club, Coláiste an Spioraid Naoimh and Saint Columba's Convent before reaching Cork University Hospital; a westward shift in Ballincollig onto Flynn's Road; Station Road modifications to minimise impact on the Church of St Mary and St John; a new Victoria Cross stop; and UCC stop relocation closer to the main gates at Donovan Road. Taoiseach Micheál Martin and Minister O'Brien restated political commitment. A non-statutory public consultation ran to 5:30pm on 12 June 2026, with four open days in May 2026.",
+        "kind": "consultation",
+        "actors": [
+          { "kind": "body", "id": "tii" },
+          { "kind": "body", "id": "nta" },
+          { "kind": "officeholder", "id": "darragh-obrien" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/munster/2026/0417/1568659-luas-cork-route/",
+            "title": "Luas Cork route to connect Ballincollig to Mahon Point",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.luascork.ie/",
+            "title": "Luas Cork — official project portal",
+            "publisher": "Transport Infrastructure Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishexaminer.com/news/munster/arid-41829026.html",
+            "title": "New Luas Cork route unveiled with 27 stops as public consultation opens until June",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 51.8985, "lon": -8.473, "zoom": 13 }
+      },
+      {
+        "id": "milestone-2026-cost-doubles",
+        "date": "2026-04-18",
+        "title": "TII confirms cost has moved to €1.8–€2.5 bn (more than double 2019 estimate)",
+        "summary": "On 18 April 2026 TII's head of light rail projects Paolo Carbone confirmed that the Cork Luas project budget had moved into a €1.8–€2.5 bn range — more than double the €1 bn figure published in the 2019 draft CMATS — based on unit construction cost of €90–€120 m per km for a route just over 20 km long. Carbone re-stated the delivery sequence: Railway Order application in 2028, construction start in 2031, first trams by 2036. He framed the start-date target as wanting to begin construction 'before the 100th anniversary of the last trams running in Cork' on 30 September 1931. Service hours were indicated as 06:00 to 01:00.",
+        "kind": "statement",
+        "actors": [{ "kind": "body", "id": "tii" }],
+        "sources": [
+          {
+            "url": "https://www.irishexaminer.com/news/munster/arid-41829542.html",
+            "title": "Cork light rail timeline revealed as Luas project cost more than doubles to €2.5bn",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.echolive.ie/corknews/arid-41829986.html",
+            "title": "Cork could have Luas running within a decade, as cost more than doubles to €2.5bn",
+            "publisher": "Echo Live (Evening Echo)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 51.898, "lon": -8.474, "zoom": 12 }
+      },
+      {
+        "id": "milestone-2026-bishopstown-objections",
+        "date": "2026-04-22",
+        "title": "Cork city councillors flag Bishopstown estates and GAA/rugby reroute concerns",
+        "summary": "Within days of the April 2026 revised route publication, Cork City Council members publicly questioned the new northerly Bishopstown alignment cutting through residential estates west of Cork University Hospital and onto sporting facilities. Fianna Fáil councillor Terry Coleman said: 'These are major alterations which will have serious real-life consequences for local residents, and we deserve to be treated with more respect than this.' Labour councillor Peter Horgan, chair of the council's transport committee, said: 'If we want Cork Luas to work, then a shock switch to a route barrelling through housing estates needs to be communicated properly if we want to retain public confidence.' Bishopstown GAA chair Suzanne O'Sullivan said the club had received no formal proposals at the time of reporting.",
+        "kind": "statement",
+        "sources": [
+          {
+            "url": "https://www.echolive.ie/corknews/arid-41821229.html",
+            "title": "Revised Cork light rail plans may impact Bishopstown homes and clubs",
+            "publisher": "Echo Live (Evening Echo)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ],
+        "cameraTarget": { "lat": 51.886, "lon": -8.515, "zoom": 14, "focusWaypointId": "wp-cuh" }
+      }
+    ],
+    "alignments": [
+      {
+        "id": "alignment-2026-preferred-route",
+        "label": "2026 revised preferred route (Ballincollig – Mahon Point, 18.6 km, 27 stops)",
+        "variant": "current",
+        "totalLengthKm": 18.6,
+        "waypoints": [
+          { "id": "wp-ballincollig", "name": "Ballincollig (Clash Park & Ride)", "kind": "terminus", "lat": 51.8857, "lon": -8.5942, "served": true, "note": "Western terminus with 1,000-vehicle park-and-ride at Clash, west of the N22." },
+          { "id": "wp-ballincollig-town", "name": "Ballincollig town centre", "kind": "station", "lat": 51.8878, "lon": -8.5852, "served": true, "note": "Route shifted in 2026 onto Flynn's Road, further west than the 2025 EPR." },
+          { "id": "wp-mtu", "name": "Munster Technological University (MTU) Bishopstown", "kind": "station", "lat": 51.8847, "lon": -8.5350, "served": true, "note": "Serves MTU Bishopstown campus and Cork Science Park." },
+          { "id": "wp-bishopstown", "name": "Bishopstown (revised 2026 reroute)", "kind": "station", "lat": 51.8868, "lon": -8.5195, "served": true, "note": "2026 reroute runs north past Bishopstown Community School, Ballinaspig Lawn, Bishopstown GAA, Highfield Rugby Club, Coláiste an Spioraid Naoimh and Saint Columba's Convent. Focus of April 2026 councillor objections." },
+          { "id": "wp-cuh", "name": "Cork University Hospital (CUH)", "kind": "station", "lat": 51.8821, "lon": -8.5158, "served": true, "note": "2026 revision approaches CUH from the north rather than along Bishopstown Road." },
+          { "id": "wp-victoria-cross", "name": "Victoria Cross", "kind": "station", "lat": 51.8939, "lon": -8.4974, "served": true, "note": "New stop added in 2026 revision." },
+          { "id": "wp-ucc", "name": "UCC (Donovan Road)", "kind": "station", "lat": 51.8929, "lon": -8.4922, "served": true, "note": "Stop moved closer to UCC main gates at Donovan Road in 2026 revision." },
+          { "id": "wp-western-road", "name": "Western Road", "kind": "station", "lat": 51.8961, "lon": -8.4863, "served": true },
+          { "id": "wp-grand-parade", "name": "Grand Parade / Washington Street", "kind": "station", "lat": 51.8975, "lon": -8.4747, "served": true, "note": "Engineering pinch-point: tram turns left from Washington Street onto St Patrick's Street." },
+          { "id": "wp-patrick-street", "name": "St Patrick's Street", "kind": "station", "lat": 51.8990, "lon": -8.4726, "served": true, "note": "Cork's primary retail street; central stop on the line." },
+          { "id": "wp-maccurtain-street", "name": "MacCurtain Street", "kind": "station", "lat": 51.9009, "lon": -8.4702, "served": true },
+          { "id": "wp-kent-station", "name": "Kent Station", "kind": "station", "lat": 51.9013, "lon": -8.4615, "served": true, "note": "Integrated interchange with Iarnród Éireann mainline and Cork Area Commuter Rail; new public-transport bridge over the Lee to Kennedy Quay." },
+          { "id": "wp-docklands", "name": "Cork Docklands (Kennedy Quay)", "kind": "station", "lat": 51.8975, "lon": -8.4548, "served": true, "note": "New stop serving the planned 20,000-home Docklands SDZ regeneration area." },
+          { "id": "wp-pairc-ui-chaoimh", "name": "Páirc Uí Chaoimh", "kind": "station", "lat": 51.8943, "lon": -8.4451, "served": true, "note": "Stadium-event capacity stop on the Marina." },
+          { "id": "wp-blackrock", "name": "Blackrock", "kind": "station", "lat": 51.8889, "lon": -8.4290, "served": true },
+          { "id": "wp-mahon", "name": "Mahon", "kind": "station", "lat": 51.8867, "lon": -8.4196, "served": true },
+          { "id": "wp-mahon-point", "name": "Mahon Point", "kind": "terminus", "lat": 51.8830, "lon": -8.4060, "served": true, "note": "Eastern terminus with mobility hub (bus interchange, bike parking, taxi drop-off)." }
+        ],
+        "sources": [
+          {
+            "url": "https://www.luascork.ie/",
+            "title": "Luas Cork — official project portal (2026 revised preferred route)",
+            "publisher": "Transport Infrastructure Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/munster/2026/0417/1568659-luas-cork-route/",
+            "title": "Luas Cork route to connect Ballincollig to Mahon Point",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.nationaltransport.ie/cork/cork-light-rail/",
+            "title": "Cork | Light Rail",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "alignment-2019-cmats-draft",
+        "label": "2019 draft CMATS LRT alignment (17 km, 25 stops, €1 bn)",
+        "variant": "historic",
+        "totalLengthKm": 17.0,
+        "waypoints": [
+          { "id": "wph-ballincollig", "name": "Ballincollig (2019)", "kind": "terminus", "lat": 51.8857, "lon": -8.5942, "served": true },
+          { "id": "wph-cuh", "name": "CUH (2019, via Bishopstown Road)", "kind": "station", "lat": 51.8821, "lon": -8.5158, "served": true, "note": "2019/2025 alignment approached CUH along Bishopstown Road; 2026 revision rerouted to the north." },
+          { "id": "wph-ucc", "name": "UCC (2019)", "kind": "station", "lat": 51.8939, "lon": -8.4925, "served": true },
+          { "id": "wph-patrick-street", "name": "St Patrick's Street (2019)", "kind": "station", "lat": 51.8990, "lon": -8.4726, "served": true },
+          { "id": "wph-kent", "name": "Kent Station (2019)", "kind": "station", "lat": 51.9013, "lon": -8.4615, "served": true },
+          { "id": "wph-mahon-point", "name": "Mahon Point (2019)", "kind": "terminus", "lat": 51.8830, "lon": -8.4060, "served": true }
+        ],
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/wp-content/uploads/2019/05/Cork_Met_Area_Transport_Stategy__May19_SCREEN.pdf",
+            "title": "Cork Metropolitan Area Draft Transport Strategy 2040",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "impacts": [
+      {
+        "id": "impact-modal-shift",
+        "category": "transport-modal",
+        "severity": "major",
+        "title": "First mass-transit spine for Ireland's second city; CMATS forecasts up to 46 m journeys/year",
+        "description": "Luas Cork would provide the first urban mass-transit spine for Cork — a city whose last trams ran on 30 September 1931. The 2019 draft CMATS forecast up to 46 million passenger journeys per year at maturity (since revised downward in early design work to a lower band by the Cork Commuter Coalition's reading), with a 27-minute Ballincollig-to-city-centre journey time. The line is designed to anchor BusConnects Cork's 11 sustainable transport corridors and integrate at Kent Station with the Cork Area Commuter Rail Phase 1 (eight new stations, electrification, €1.8 bn). CMATS targets 30% of people and 60% of jobs in the enlarged Cork city region within walking catchment of a Luas stop.",
+        "mitigation": "N/A — modal shift is the project's primary stated benefit. Design integration with BusConnects Cork and Cork Area Commuter Rail is intended to maximise interchange.",
+        "assessmentPublished": true,
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/wp-content/uploads/2021/06/Cork-Metropolitan-Area-Transport-Strategy-CMATS-2040.pdf",
+            "title": "Cork Metropolitan Area Transport Strategy 2040",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.nationaltransport.ie/cork/cork-light-rail/",
+            "title": "Cork | Light Rail (Luas Cork)",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-equity-vs-dublin",
+        "category": "community",
+        "severity": "major",
+        "title": "32-year transit delivery gap behind Dublin's first Luas lines",
+        "description": "Dublin's Luas Red Line opened on 26 September 2004 and the Green Line on 30 June 2004; the Cross-City extension joined them in the city centre on 9 December 2017. The Luas network now carries approximately 165,000 passengers daily across 42.1 km and 67 stops. Cork's equivalent project, formally committed in CMATS in March 2020 and scheduled (TII, April 2026) for first trams in 2036, would arrive 32 years after Dublin's first lines. The 2025 NDP Review reinforced the disparity in active investment: an additional €2 bn from the Infrastructure, Climate and Nature Fund was ring-fenced for Dublin's MetroLink while the equivalent ring-fenced Cork allocation is the 'more than €1 bn' Cork Area Commuter Rail upgrade. Luas Cork itself remains pre-Railway-Order with no construction funding allocated.",
+        "mitigation": "Inclusion in NDP Review 2026–2030 transport sectoral plan; political commitment by Taoiseach Micheál Martin (a Cork TD) and Transport Minister Darragh O'Brien. No statutory funding decision yet.",
+        "assessmentPublished": true,
+        "sources": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Luas",
+            "title": "Luas — Wikipedia (opening dates and ridership)",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-25",
+            "confidence": "low"
+          },
+          {
+            "url": "https://cwmf.gov.ie/en/cwmf-in-action/luas-cross-city/",
+            "title": "LUAS Cross City, Dublin",
+            "publisher": "Construction Works Management Framework / OGP",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/documents/news/2025/11/ndp-review-2025-sectoral-investment-plan-for-transport.pdf",
+            "title": "NDP Sectoral Implementation Plan 1 — Transport (NDP Review 2025)",
+            "publisher": "Department of Transport",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishexaminer.com/news/munster/arid-41829542.html",
+            "title": "Cork light rail timeline revealed as Luas project cost more than doubles to €2.5bn",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-fiscal-cost-doubling",
+        "category": "fiscal",
+        "severity": "major",
+        "title": "Cost envelope rose from €1 bn (2019) to €1.8–€2.5 bn (2026) before Railway Order",
+        "description": "The 2019 draft CMATS priced the light-rail scheme at approximately €1 bn for 17 km / 25 stops. The 2025 EPR was characterised informally as '€1 bn-plus' (with media reporting €2–€3 bn). On 18 April 2026 TII's head of light rail projects Paolo Carbone formally re-stated the budget as €1.8–€2.5 bn — more than double the 2019 figure — derived from a unit cost of €90–€120 m per km. The escalation has occurred entirely pre-Railway-Order, against a backdrop of MetroLink's parallel rise to a P95 worst case of €23.39 bn (briefed to Minister O'Brien in March 2025). NDP-Review provision for Luas Cork has not been disaggregated from the broader €24.3 bn 2026–2030 transport envelope.",
+        "mitigation": "Public Spending Code gating (Strategic Assessment, Preliminary Business Case, Final Business Case); Cabinet approval required before Railway Order submission targeted for 2028; PAC oversight of all major projects > €100 m.",
+        "assessmentPublished": false,
+        "sources": [
+          {
+            "url": "https://www.irishexaminer.com/news/munster/arid-41829542.html",
+            "title": "Cork light rail timeline revealed as Luas project cost more than doubles to €2.5bn",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.echolive.ie/corknews/arid-41829986.html",
+            "title": "Cork could have Luas running within a decade, as cost more than doubles to €2.5bn",
+            "publisher": "Echo Live (Evening Echo)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.irishexaminer.com/breakingnews/ireland/corks-1bn-light-rail-system-will-not-start-until-2031-at-earliest-923765.html",
+            "title": "Cork's €1bn light rail system will not start until 2031 at earliest (2019 baseline)",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-displacement-bishopstown",
+        "category": "displacement",
+        "severity": "moderate",
+        "title": "Bishopstown residential estates and sports grounds in 2026 reroute footprint",
+        "description": "The 2026 revised preferred route rerouted the alignment north of Cork University Hospital, taking it through residential estates west of CUH and onto land at Bishopstown GAA and Highfield Rugby Club — likely requiring compulsory property acquisitions and/or land transfers. The original 2025 EPR had run east along Bishopstown Road sharing traffic lanes with vehicles near the hospital; the 2026 redesign moved away from on-street running. The change drew immediate political pushback from Cork city councillors of multiple parties and from the affected sporting clubs.",
+        "mitigation": "Non-statutory public consultation on the revised route ran to 12 June 2026; design subject to Railway Order EIA and Appropriate Assessment, with compulsory purchase only after An Coimisiún Pleanála consent. TII has indicated the preferred route may change again before the statutory Railway Order application.",
+        "assessmentPublished": false,
+        "sources": [
+          {
+            "url": "https://www.echolive.ie/corknews/arid-41821229.html",
+            "title": "Revised Cork light rail plans may impact Bishopstown homes and clubs",
+            "publisher": "Echo Live (Evening Echo)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/munster/2026/0417/1568659-luas-cork-route/",
+            "title": "Luas Cork route to connect Ballincollig to Mahon Point",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-climate-modal",
+        "category": "climate",
+        "severity": "moderate",
+        "title": "Climate Action Plan modal-shift contribution",
+        "description": "Luas Cork is one of the named urban public-transport projects underpinning the Climate Action Plan target to reduce transport emissions through modal shift from private car. Transport Minister Darragh O'Brien stated at the April 2025 EPR launch that Luas Cork would 'encourage a shift away from private car use, reducing traffic congestion, lowering carbon emissions, and improving air quality.' The Cork Metropolitan Area is the second-largest urban emitter after Dublin and is projected to grow 50–60% in population by 2040 — without the line, displacement of trips to public transport at the required scale is not credibly modelled.",
+        "mitigation": "Combined CMATS package (Luas Cork + BusConnects Cork + Cork Area Commuter Rail + active travel infrastructure) designed to deliver the corridor capacity.",
+        "assessmentPublished": true,
+        "sources": [
+          {
+            "url": "https://www.irishexaminer.com/news/munster/arid-41613178.html",
+            "title": "Draft route for 'long-awaited' €1bn Cork Luas light rail system unveiled",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/analysis-and-comment/2026/0523/1574778-cork-transport/",
+            "title": "Significant Cork transport upgrades coming down the line",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-cmats-2040",
+        "source": "irish-statute",
+        "instrument": "Cork Metropolitan Area Transport Strategy 2040 (CMATS), Statutory Land Use & Transport Strategy under the Planning and Development Act 2000",
+        "obligation": "CMATS commits the NTA, TII, Cork City Council and Cork County Council to delivering an east-west Light Rail Transit system from Ballincollig to Mahon as the spine of the Cork Metropolitan Area public-transport network. Statutory land-use plans (Cork City Development Plan; Cork County Development Plan) must be consistent with CMATS. Departure from CMATS requires formal review.",
+        "url": "https://www.nationaltransport.ie/wp-content/uploads/2021/06/Cork-Metropolitan-Area-Transport-Strategy-CMATS-2040.pdf",
+        "consequenceIfBreached": "Inconsistency between development consents and CMATS is a ground for judicial review of local-authority plans. Persistent under-delivery would also trigger Oireachtas Committee scrutiny.",
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/news/revised-transport-strategy-for-cork-published/",
+            "title": "Revised Transport Strategy for Cork Published",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.nationaltransport.ie/wp-content/uploads/2021/06/Cork-Metropolitan-Area-Transport-Strategy-CMATS-2040.pdf",
+            "title": "Cork Metropolitan Area Transport Strategy 2040",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-npf-npo64-71",
+        "source": "irish-statute",
+        "instrument": "National Planning Framework / Project Ireland 2040 — National Policy Objectives 64 and 71 (city-region growth)",
+        "obligation": "The NPF designates Cork as the fastest-growing of Ireland's five cities under Project Ireland 2040 with a target of at least 50–60% population growth by 2040. NPO 64 commits to integrated transport solutions in metropolitan areas; NPO 71 requires public-transport investment to enable compact growth. Luas Cork is the lead Cork project cited under these objectives.",
+        "url": "https://www.gov.ie/en/publication/national-planning-framework/",
+        "consequenceIfBreached": "Failure to deliver enabling public transport for Cork's NPF growth target undermines the legal basis for compact-growth zoning decisions; risk of pattern of judicial reviews of housing consents where transport assumptions are unmet.",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/national-planning-framework/",
+            "title": "National Planning Framework — Project Ireland 2040",
+            "publisher": "Department of Housing, Local Government and Heritage",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/analysis-and-comment/2026/0523/1574778-cork-transport/",
+            "title": "Significant Cork transport upgrades coming down the line",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "obligation-planning-act-2000",
+        "source": "irish-statute",
+        "instrument": "Transport (Railway Infrastructure) Act 2001 and Planning and Development Act 2000 (as amended)",
+        "obligation": "Construction of Luas Cork requires a Railway Order under the Transport (Railway Infrastructure) Act 2001 (as amended) granted by An Coimisiún Pleanála. The Railway Order is the statutory consent for construction, operation and ancillary works (including compulsory acquisition); it must be informed by Environmental Impact Assessment and, where Natura 2000 sites are potentially affected (e.g. Cork Harbour SPA at the Mahon/Marina end), an Appropriate Assessment under the Habitats Directive.",
+        "url": "https://www.irishstatutebook.ie/eli/2001/act/55/",
+        "consequenceIfBreached": "Without a Railway Order, no construction works may lawfully commence. Judicial review can quash the order on procedural, EIA, AA or substantive grounds — the pattern seen in N6 Galway Ring Road and other major Irish infrastructure projects.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2001/act/55/",
+            "title": "Transport (Railway Infrastructure) Act 2001",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-eia-directive",
+        "source": "eu-directive",
+        "instrument": "EIA Directive 2011/92/EU as amended by 2014/52/EU",
+        "obligation": "Light-rail systems (Annex II of the EIA Directive) are subject to screening for likely significant environmental effects; where significant effects are likely, full EIA is mandatory. The Railway Order application for Luas Cork must be accompanied by an Environmental Impact Assessment Report.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32011L0092",
+        "consequenceIfBreached": "Railway Order can be quashed by judicial review; risk of CJEU infringement proceedings against Ireland (the Aarhus Convention reinforces public-participation grounds).",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32011L0092",
+            "title": "Directive 2011/92/EU on the assessment of the effects of certain public and private projects on the environment",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-bishopstown-councillors-2026",
+        "raisedBy": "Cork City Council members (Cllr Terry Coleman FF; Cllr Peter Horgan Lab); Bishopstown GAA",
+        "raisedAt": "2026-04-22",
+        "forum": "press",
+        "summary": "Within days of the April 2026 revised preferred route, Cork city councillors publicly objected to the new northerly Bishopstown alignment that cuts through residential estates west of Cork University Hospital and onto Bishopstown GAA and Highfield Rugby Club lands. Fianna Fáil councillor Terry Coleman said the alterations 'will have serious real-life consequences for local residents, and we deserve to be treated with more respect than this.' Labour councillor Peter Horgan, chair of the council's transport committee, said: 'If we want Cork Luas to work, then a shock switch to a route barrelling through housing estates needs to be communicated properly if we want to retain public confidence.' Bishopstown GAA chair Suzanne O'Sullivan stated the club had received no formal proposals at the time of reporting.",
+        "sources": [
+          {
+            "url": "https://www.echolive.ie/corknews/arid-41821229.html",
+            "title": "Revised Cork light rail plans may impact Bishopstown homes and clubs",
+            "publisher": "Echo Live (Evening Echo)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-cork-commuter-coalition-capacity",
+        "raisedBy": "Cork Commuter Coalition (Feljin Jose, Ciarán Meers); Oliver Moran",
+        "raisedAt": "2025",
+        "forum": "press",
+        "summary": "Independent transport advocates argued that subsequent design work cut forecast capacity of Luas Cork from the 46 million annual journeys envisaged in the 2019 draft CMATS to approximately 16 million, while adding eight minutes to the Ballincollig-to-city-centre journey time. Ciarán Meers said the projected 35-minute journey from Ballincollig 'is not competitive with either bus or car.' Oliver Moran said: 'people say Dublin only now has the public transport that Cork needs', highlighting the persistent Cork-vs-Dublin transit gap. Concerns also included on-street running shared with traffic and illegally parked vehicles on MacCurtain Street, and the omission of Douglas and the north-west of the city (including Apple's campus) from the corridor.",
+        "sources": [
+          {
+            "url": "https://tripeanddrisheen.substack.com/p/cork-has-a-luas-plan-now-comes-the",
+            "title": "Cork has a Luas plan; now comes the hard part",
+            "publisher": "Tripe + Drisheen (Cork independent news)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "low"
+          }
+        ]
+      },
+      {
+        "id": "objection-route-gaps-douglas-north",
+        "raisedBy": "Cork TDs and councillors (Dáil debate, 2 July 2025)",
+        "raisedAt": "2025-07-02",
+        "forum": "oireachtas-statement",
+        "summary": "In a Dáil debate on 2 July 2025, Cork TDs argued the project should learn from the Dublin Luas mistake of two disconnected lines and move from a single east-west corridor to two — east-west and north-south — so 'most of the city is served east to west and north to south'. Speakers raised the absence of any planned Luas service to Douglas, Rochestown and Carrigaline (described as 'populous areas with heavy traffic') and to the north of the city, 'which is often neglected in terms of infrastructure.' Speakers also asked whether Iarnród Éireann (a public body) should operate the Cork Luas rather than a private contract operator, as is the case with Transdev on the Dublin Luas.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2025-07-02/15/",
+            "title": "Dáil Éireann debate — Wednesday, 2 July 2025 (Luas Cork)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-luas-cross-city",
+        "name": "Luas Cross City (Dublin)",
+        "delayYears": 0,
+        "note": "The Dublin Luas Cross City extension (5.6 km, 13 new stops, linking Green Line to Broombridge via O'Connell Street) was delivered by TII broadly on schedule: construction June 2013, passenger services 9 December 2017 — roughly four-and-a-half years end-to-end from main works. It is the most relevant Irish precedent for what a Cork light-rail delivery curve should look like once a Railway Order is in place. By contrast Luas Cork has been in design since 2020 with first trams not targeted until 2036 — meaning the pre-construction phase alone (16 years) will already exceed the entire Cross City delivery cycle.",
+        "sources": [
+          {
+            "url": "https://cwmf.gov.ie/en/cwmf-in-action/luas-cross-city/",
+            "title": "LUAS Cross City, Dublin",
+            "publisher": "Construction Works Management Framework / Office of Government Procurement",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Luas",
+            "title": "Luas — Wikipedia",
+            "publisher": "Wikipedia",
+            "retrievedAt": "2026-05-25",
+            "confidence": "low"
+          }
+        ]
+      },
+      {
+        "id": "comparable-busconnects-cork",
+        "name": "BusConnects Cork",
+        "delayYears": 0,
+        "costOverrunEuros": 0,
+        "note": "Approved by Cabinet on 29 October 2025 with a €2.3–€3.5 bn envelope. BusConnects Cork is the parallel CMATS programme — 11 sustainable transport corridors, 90 km of segregated bus lanes, 95 km of segregated cycle routes — designed to function as Luas Cork's feeder network. Planning applications to An Coimisiún Pleanála are scheduled for 2026, putting BusConnects Cork roughly two years ahead of Luas Cork on the statutory consent pathway (Luas Cork's Railway Order is targeted for 2028). This is the most relevant cost / pacing comparable inside the same metropolitan strategy.",
+        "sources": [
+          {
+            "url": "https://www.echolive.ie/corknews/arid-41732958.html",
+            "title": "'Significant step for transport in Cork' as multi-billion euro BusConnects project granted approval",
+            "publisher": "Echo Live (Evening Echo)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/analysis-and-comment/2026/0523/1574778-cork-transport/",
+            "title": "Significant Cork transport upgrades coming down the line",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "comparable-cork-area-commuter-rail",
+        "name": "Cork Area Commuter Rail Programme (Phase 1 + Phase 2)",
+        "delayYears": 0,
+        "note": "Cork Area Commuter Rail is the third CMATS leg: eight new stations (Blarney, Monard, Tivoli, Ballynoe, Carrigtwohill West, Water Rock, plus fast-tracked Blackpool and Dunkettle), electrification and a new depot, costed at €1.8 bn with €300 m already spent on Phase 1. Construction targets May 2028 with stations opening early 2030s. Current commuter capacity is one million journeys per year; the upgrade targets three million. Phase 1 (eight new stations + electrification) was the project explicitly named as the priority Cork public-transport investment in the November 2025 NDP Sectoral Plan — sitting ahead of Luas Cork on the funding queue.",
+        "sources": [
+          {
+            "url": "https://www.irishrail.ie/en-ie/about-us/iarnrod-eireann-projects-and-investments/cork-area-commuter-rail",
+            "title": "Cork Area Commuter Rail",
+            "publisher": "Iarnród Éireann (Irish Rail)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishexaminer.com/news/munster/arid-41749095.html",
+            "title": "Revised National Development Plan delivers €1bn for Cork rail expansion and new stations",
+            "publisher": "Irish Examiner",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/analysis-and-comment/2026/0523/1574778-cork-transport/",
+            "title": "Significant Cork transport upgrades coming down the line",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "cost": {
+      "centralEuros": 2150000000,
+      "lowEuros": 1800000000,
+      "highEuros": 2500000000,
+      "priceBaseYear": 2026,
+      "sources": [
+        {
+          "url": "https://www.irishexaminer.com/news/munster/arid-41829542.html",
+          "title": "Cork light rail timeline revealed as Luas project cost more than doubles to €2.5bn",
+          "publisher": "Irish Examiner",
+          "retrievedAt": "2026-05-25",
+          "confidence": "medium"
+        },
+        {
+          "url": "https://www.echolive.ie/corknews/arid-41829986.html",
+          "title": "Cork could have Luas running within a decade, as cost more than doubles to €2.5bn",
+          "publisher": "Echo Live (Evening Echo)",
+          "retrievedAt": "2026-05-25",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "schedule": {
+      "projectedOpeningYear": 2036,
+      "delayRiskYearsLow": 2,
+      "delayRiskYearsHigh": 6,
+      "delayRationale": "TII (Paolo Carbone, April 2026) targets Railway Order application 2028, construction start 2031, first trams 2036 — 'subject to funding and permission'. Delay risk is bounded on the low end by routine Irish Railway Order JR timelines (≈2 years from grant to delivery start) and on the high end by the broader pattern of Irish infrastructure consenting (e.g. MetroLink: Railway Order applied September 2022, granted October 2025; N6 Galway Ring Road: ≈15 years from initial CJEU finding to final approval). The 2026 Bishopstown reroute already adds material residential CPO exposure that did not exist in the 2025 EPR.",
+      "sources": [
+        {
+          "url": "https://www.irishexaminer.com/news/munster/arid-41829542.html",
+          "title": "Cork light rail timeline revealed as Luas project cost more than doubles to €2.5bn",
+          "publisher": "Irish Examiner",
+          "retrievedAt": "2026-05-25",
+          "confidence": "medium"
+        },
+        {
+          "url": "https://www.echolive.ie/corknews/arid-41829986.html",
+          "title": "Cork could have Luas running within a decade, as cost more than doubles to €2.5bn",
+          "publisher": "Echo Live (Evening Echo)",
+          "retrievedAt": "2026-05-25",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.nationaltransport.ie/cork/cork-light-rail/",
+        "title": "Cork | Light Rail (Luas Cork) — programme page",
+        "publisher": "National Transport Authority",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.luascork.ie/",
+        "title": "Luas Cork — official project portal",
+        "publisher": "Transport Infrastructure Ireland",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.nationaltransport.ie/wp-content/uploads/2021/06/Cork-Metropolitan-Area-Transport-Strategy-CMATS-2040.pdf",
+        "title": "Cork Metropolitan Area Transport Strategy 2040 (final)",
+        "publisher": "National Transport Authority",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.nationaltransport.ie/news/revised-transport-strategy-for-cork-published/",
+        "title": "Revised Transport Strategy for Cork Published (6 March 2020)",
+        "publisher": "National Transport Authority",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.corkcity.ie/en/our-city-is-changing/changing-the-way-we-travel/light-rail/",
+        "title": "Light Rail — Cork City Council",
+        "publisher": "Cork City Council",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.rte.ie/documents/news/2025/11/ndp-review-2025-sectoral-investment-plan-for-transport.pdf",
+        "title": "NDP Sectoral Implementation Plan 1 — Transport (NDP Review 2025)",
+        "publisher": "Department of Transport",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Proposed_light_rail_developments_for_Cork_City",
+        "title": "Proposed light rail developments for Cork City — Wikipedia",
+        "publisher": "Wikipedia",
+        "retrievedAt": "2026-05-25",
+        "confidence": "low"
+      }
+    ],
+    "asOf": "2026-05-25",
+    "methodologyVersion": "projects-1.0.0",
+    "contextLayers": ["rail-network", "cities", "counties"]
+  }
+}
