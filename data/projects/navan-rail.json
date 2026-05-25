@@ -8,7 +8,10 @@
     "sector": "transport",
     "leadDepartmentBodyId": "dept-transport",
     "leadAgencyBodyId": "nta",
-    "responsibleOfficeholderIds": ["darragh-obrien", "sean-canney"],
+    "responsibleOfficeholderIds": [
+      "darragh-obrien",
+      "sean-canney"
+    ],
     "history": [
       {
         "id": "milestone-1958-passenger-closure",
@@ -25,7 +28,11 @@
             "confidence": "low"
           }
         ],
-        "cameraTarget": { "lat": 53.55, "lon": -6.65, "zoom": 10 }
+        "cameraTarget": {
+          "lat": 53.55,
+          "lon": -6.65,
+          "zoom": 10
+        }
       },
       {
         "id": "milestone-1963-track-lifted",
@@ -42,7 +49,12 @@
             "confidence": "low"
           }
         ],
-        "cameraTarget": { "lat": 53.55, "lon": -6.65, "zoom": 10, "bearing": 30 }
+        "cameraTarget": {
+          "lat": 53.55,
+          "lon": -6.65,
+          "zoom": 10,
+          "bearing": 30
+        }
       },
       {
         "id": "milestone-1980s-campaign",
@@ -59,7 +71,11 @@
             "confidence": "medium"
           }
         ],
-        "cameraTarget": { "lat": 53.6528, "lon": -6.6815, "zoom": 13 },
+        "cameraTarget": {
+          "lat": 53.6528,
+          "lon": -6.6815,
+          "zoom": 13
+        },
         "focusWaypointId": "wp-navan-central"
       },
       {
@@ -84,8 +100,14 @@
             "confidence": "medium"
           }
         ],
-        "cameraTarget": { "lat": 53.55, "lon": -6.55, "zoom": 9 },
-        "focusAssetIds": ["asset-dunsany-rewilding"]
+        "cameraTarget": {
+          "lat": 53.55,
+          "lon": -6.55,
+          "zoom": 9
+        },
+        "focusAssetIds": [
+          "asset-dunsany-rewilding"
+        ]
       },
       {
         "id": "milestone-2021-nta-assessment",
@@ -93,7 +115,12 @@
         "title": "NTA publishes Navan Rail Line Assessment Report",
         "summary": "The National Transport Authority published a technical assessment of the Navan Rail Line, examining route options and cost-benefit cases. This became the basis on which the project re-entered the 2022 GDA Transport Strategy.",
         "kind": "study",
-        "actors": [{ "kind": "body", "id": "nta" }],
+        "actors": [
+          {
+            "kind": "body",
+            "id": "nta"
+          }
+        ],
         "sources": [
           {
             "url": "https://www.nationaltransport.ie/wp-content/uploads/2021/11/Navan-Rail-Line-Assessment-Report.pdf",
@@ -103,7 +130,11 @@
             "confidence": "high"
           }
         ],
-        "cameraTarget": { "lat": 53.50, "lon": -6.55, "zoom": 10 }
+        "cameraTarget": {
+          "lat": 53.5,
+          "lon": -6.55,
+          "zoom": 10
+        }
       },
       {
         "id": "milestone-2022-gda-consultation",
@@ -111,7 +142,12 @@
         "title": "GDA Transport Strategy consultation upgrades Navan Rail to medium-term",
         "summary": "The draft Greater Dublin Area Transport Strategy 2022–2042 drew roughly a thousand formal submissions (NTA CEO Anne Graham cited 1,020 to the Oireachtas Joint Committee on Transport on 28 June 2022; the Meath Chronicle's local reporting cited ~4,000 total submissions to the GDA process with about half from Meath). The strategy upgraded Navan Rail from a post-2042 horizon to the 2031–2036 medium-term band. Anne Graham was NTA CEO at the time; Fred Barry was NTA chair.",
         "kind": "consultation",
-        "actors": [{ "kind": "body", "id": "nta" }],
+        "actors": [
+          {
+            "kind": "body",
+            "id": "nta"
+          }
+        ],
         "sources": [
           {
             "url": "https://www.oireachtas.ie/en/debates/debate/joint_committee_on_transport_and_communications/2022-06-28/2/",
@@ -128,7 +164,11 @@
             "confidence": "medium"
           }
         ],
-        "cameraTarget": { "lat": 53.45, "lon": -6.45, "zoom": 9 }
+        "cameraTarget": {
+          "lat": 53.45,
+          "lon": -6.45,
+          "zoom": 9
+        }
       },
       {
         "id": "milestone-2023-citizens-assembly",
@@ -145,8 +185,15 @@
             "confidence": "high"
           }
         ],
-        "cameraTarget": { "lat": 53.55, "lon": -6.55, "zoom": 9 },
-        "focusAssetIds": ["asset-dunsany-rewilding", "asset-annex-iv-bats"]
+        "cameraTarget": {
+          "lat": 53.55,
+          "lon": -6.55,
+          "zoom": 9
+        },
+        "focusAssetIds": [
+          "asset-dunsany-rewilding",
+          "asset-annex-iv-bats"
+        ]
       },
       {
         "id": "milestone-2024-nbap",
@@ -170,8 +217,14 @@
             "confidence": "high"
           }
         ],
-        "cameraTarget": { "lat": 53.55, "lon": -6.55, "zoom": 9 },
-        "focusAssetIds": ["asset-dunsany-rewilding"]
+        "cameraTarget": {
+          "lat": 53.55,
+          "lon": -6.55,
+          "zoom": 9
+        },
+        "focusAssetIds": [
+          "asset-dunsany-rewilding"
+        ]
       },
       {
         "id": "milestone-2026-epr",
@@ -180,10 +233,22 @@
         "summary": "On 20 May 2026 the National Transport Authority and Iarnród Éireann jointly published the Emerging Preferred Route: a 34 km electrified extension from M3 Parkway through new stations at Dunshaughlin, Kilmessan, Navan Central and Navan North, with park-and-ride at three of the four. Trains projected at up to one every 15 minutes peak; ~60-minute journey to Connolly. Minister for Transport Darragh O'Brien and Minister of State Seán Canney attended the launch in Navan. Iarnród Éireann CEO Mary Considine, NTA CEO Anne Shaw, and Meath County Council CEO Kieran Kehoe were named. Cost framed as 'over €1 billion'; non-statutory consultation closes 5 pm Friday 3 July 2026.",
         "kind": "reannouncement",
         "actors": [
-          { "kind": "body", "id": "nta" },
-          { "kind": "body", "id": "irish-rail" },
-          { "kind": "officeholder", "id": "darragh-obrien" },
-          { "kind": "officeholder", "id": "sean-canney" }
+          {
+            "kind": "body",
+            "id": "nta"
+          },
+          {
+            "kind": "body",
+            "id": "irish-rail"
+          },
+          {
+            "kind": "officeholder",
+            "id": "darragh-obrien"
+          },
+          {
+            "kind": "officeholder",
+            "id": "sean-canney"
+          }
         ],
         "sources": [
           {
@@ -208,7 +273,12 @@
             "confidence": "medium"
           }
         ],
-        "cameraTarget": { "lat": 53.55, "lon": -6.55, "zoom": 10, "pitch": 30 }
+        "cameraTarget": {
+          "lat": 53.55,
+          "lon": -6.55,
+          "zoom": 10,
+          "pitch": 30
+        }
       },
       {
         "id": "milestone-2026-toibin-statement",
@@ -216,7 +286,12 @@
         "title": "Tóibín calls for the line to be designated critical infrastructure",
         "summary": "Aontú leader and Meath West TD Peadar Tóibín, on the day of the EPR launch, welcomed the publication but warned of judicial review risk and asked the Government to designate the Navan-to-Dublin Rail Line as a critical infrastructure project under the forthcoming Critical Infrastructure Bill, so as to short-circuit the delay pattern seen on comparable schemes.",
         "kind": "statement",
-        "actors": [{ "kind": "officeholder", "id": "peadar-toibin" }],
+        "actors": [
+          {
+            "kind": "officeholder",
+            "id": "peadar-toibin"
+          }
+        ],
         "sources": [
           {
             "url": "https://aontu.ie/call-for-the-navan-to-dublin-to-be-designated-critical-infrastructure-toibin/",
@@ -226,7 +301,11 @@
             "confidence": "high"
           }
         ],
-        "cameraTarget": { "lat": 53.6528, "lon": -6.6815, "zoom": 12 },
+        "cameraTarget": {
+          "lat": 53.6528,
+          "lon": -6.6815,
+          "zoom": 12
+        },
         "focusWaypointId": "wp-navan-central"
       },
       {
@@ -244,8 +323,17 @@
             "confidence": "medium"
           }
         ],
-        "cameraTarget": { "lat": 53.58, "lon": -6.65, "zoom": 13, "pitch": 30 },
-        "focusAssetIds": ["asset-dunsany-rewilding", "asset-annex-iv-bats", "asset-dunsany-aca"]
+        "cameraTarget": {
+          "lat": 53.58,
+          "lon": -6.65,
+          "zoom": 13,
+          "pitch": 30
+        },
+        "focusAssetIds": [
+          "asset-dunsany-rewilding",
+          "asset-annex-iv-bats",
+          "asset-dunsany-aca"
+        ]
       },
       {
         "id": "milestone-2026-consultation-close",
@@ -262,7 +350,11 @@
             "confidence": "high"
           }
         ],
-        "cameraTarget": { "lat": 53.55, "lon": -6.55, "zoom": 10 }
+        "cameraTarget": {
+          "lat": 53.55,
+          "lon": -6.55,
+          "zoom": 10
+        }
       },
       {
         "id": "milestone-2028-railway-order",
@@ -279,7 +371,11 @@
             "confidence": "high"
           }
         ],
-        "cameraTarget": { "lat": 53.4146, "lon": -6.5269, "zoom": 12 },
+        "cameraTarget": {
+          "lat": 53.4146,
+          "lon": -6.5269,
+          "zoom": 12
+        },
         "focusWaypointId": "wp-m3-parkway"
       },
       {
@@ -297,7 +393,12 @@
             "confidence": "high"
           }
         ],
-        "cameraTarget": { "lat": 53.55, "lon": -6.6, "zoom": 10, "pitch": 30 }
+        "cameraTarget": {
+          "lat": 53.55,
+          "lon": -6.6,
+          "zoom": 10,
+          "pitch": 30
+        }
       }
     ],
     "alignments": [
@@ -307,16 +408,95 @@
         "variant": "current",
         "totalLengthKm": 34,
         "waypoints": [
-          { "id": "wp-m3-parkway", "name": "M3 Parkway (Dunboyne)", "kind": "terminus", "lat": 53.4146, "lon": -6.5269, "served": true, "note": "Existing terminus of the M3 Parkway commuter line; the extension starts here." },
-          { "id": "wp-dunshaughlin", "name": "Dunshaughlin", "kind": "station", "lat": 53.5103, "lon": -6.5450, "served": true, "note": "New station + park-and-ride. Speaker agrees this stop makes sense." },
-          { "id": "wp-kilmessan", "name": "Kilmessan", "kind": "station", "lat": 53.5556, "lon": -6.6586, "served": true, "note": "New station + park-and-ride. Speaker disputes whether this stop is well placed." },
-          { "id": "wp-navan-central", "name": "Navan Central", "kind": "station", "lat": 53.6528, "lon": -6.6839, "served": true },
-          { "id": "wp-navan-north", "name": "Navan North", "kind": "terminus", "lat": 53.6694, "lon": -6.6886, "served": true, "note": "New northern terminus + park-and-ride." },
-          { "id": "wp-ashbourne", "name": "Ashbourne", "kind": "waypoint", "lat": 53.5106, "lon": -6.3958, "served": false, "note": "Bypassed by the EPR; one of the fastest-growing commuter towns in the GDA." },
-          { "id": "wp-ratoath", "name": "Ratoath", "kind": "waypoint", "lat": 53.5061, "lon": -6.4636, "served": false, "note": "Bypassed by the EPR." },
-          { "id": "wp-trim", "name": "Trim", "kind": "waypoint", "lat": 53.5547, "lon": -6.7894, "served": false, "note": "Bypassed by the EPR; Meath's principal tourism town." },
-          { "id": "wp-summerhill", "name": "Summerhill", "kind": "waypoint", "lat": 53.5108, "lon": -6.7300, "served": false, "note": "Bypassed by the EPR." },
-          { "id": "wp-kells", "name": "Kells", "kind": "waypoint", "lat": 53.7261, "lon": -6.8783, "served": false, "note": "Bypassed by the EPR; no rail beyond Navan in the current scheme." }
+          {
+            "id": "wp-m3-parkway",
+            "name": "M3 Parkway (Dunboyne)",
+            "kind": "terminus",
+            "lat": 53.4146,
+            "lon": -6.5269,
+            "served": true,
+            "note": "Existing terminus of the M3 Parkway commuter line; the extension starts here."
+          },
+          {
+            "id": "wp-dunshaughlin",
+            "name": "Dunshaughlin",
+            "kind": "station",
+            "lat": 53.5103,
+            "lon": -6.545,
+            "served": true,
+            "note": "New station + park-and-ride. Speaker agrees this stop makes sense."
+          },
+          {
+            "id": "wp-kilmessan",
+            "name": "Kilmessan",
+            "kind": "station",
+            "lat": 53.5556,
+            "lon": -6.6586,
+            "served": true,
+            "note": "New station + park-and-ride. Speaker disputes whether this stop is well placed."
+          },
+          {
+            "id": "wp-navan-central",
+            "name": "Navan Central",
+            "kind": "station",
+            "lat": 53.6528,
+            "lon": -6.6839,
+            "served": true
+          },
+          {
+            "id": "wp-navan-north",
+            "name": "Navan North",
+            "kind": "terminus",
+            "lat": 53.6694,
+            "lon": -6.6886,
+            "served": true,
+            "note": "New northern terminus + park-and-ride."
+          },
+          {
+            "id": "wp-ashbourne",
+            "name": "Ashbourne",
+            "kind": "waypoint",
+            "lat": 53.5106,
+            "lon": -6.3958,
+            "served": false,
+            "note": "Bypassed by the EPR; one of the fastest-growing commuter towns in the GDA."
+          },
+          {
+            "id": "wp-ratoath",
+            "name": "Ratoath",
+            "kind": "waypoint",
+            "lat": 53.5061,
+            "lon": -6.4636,
+            "served": false,
+            "note": "Bypassed by the EPR."
+          },
+          {
+            "id": "wp-trim",
+            "name": "Trim",
+            "kind": "waypoint",
+            "lat": 53.5547,
+            "lon": -6.7894,
+            "served": false,
+            "note": "Bypassed by the EPR; Meath's principal tourism town."
+          },
+          {
+            "id": "wp-summerhill",
+            "name": "Summerhill",
+            "kind": "waypoint",
+            "lat": 53.5108,
+            "lon": -6.73,
+            "served": false,
+            "note": "Bypassed by the EPR."
+          },
+          {
+            "id": "wp-kells",
+            "name": "Kells",
+            "kind": "waypoint",
+            "lat": 53.7261,
+            "lon": -6.8783,
+            "served": false,
+            "note": "Bypassed by the EPR; no rail beyond Navan in the current scheme."
+          }
         ],
         "sources": [
           {
@@ -340,12 +520,58 @@
         "label": "Historic Dublin–Navan line (closed 1958, lifted 1963)",
         "variant": "historic",
         "waypoints": [
-          { "id": "wph-clonsilla", "name": "Clonsilla", "kind": "junction", "lat": 53.3833, "lon": -6.4214, "served": true, "note": "Junction with the Dublin–Sligo line; surviving on the modern network." },
-          { "id": "wph-dunboyne", "name": "Dunboyne", "kind": "station", "lat": 53.4097, "lon": -6.4761, "served": true, "note": "On the historic line; today served by M3 Parkway." },
-          { "id": "wph-drumree", "name": "Drumree", "kind": "station", "lat": 53.4844, "lon": -6.5786, "served": true, "note": "Intermediate stop on the historic line, not included in the 2026 EPR." },
-          { "id": "wph-dunshaughlin", "name": "Dunshaughlin", "kind": "station", "lat": 53.5103, "lon": -6.5450, "served": true },
-          { "id": "wph-kilmessan", "name": "Kilmessan", "kind": "station", "lat": 53.5556, "lon": -6.6586, "served": true },
-          { "id": "wph-navan-junction", "name": "Navan Junction", "kind": "terminus", "lat": 53.6528, "lon": -6.6900, "served": true, "note": "Historic terminus; the 2026 EPR ends at a different new location (Navan North)." }
+          {
+            "id": "wph-clonsilla",
+            "name": "Clonsilla",
+            "kind": "junction",
+            "lat": 53.3833,
+            "lon": -6.4214,
+            "served": true,
+            "note": "Junction with the Dublin–Sligo line; surviving on the modern network."
+          },
+          {
+            "id": "wph-dunboyne",
+            "name": "Dunboyne",
+            "kind": "station",
+            "lat": 53.4097,
+            "lon": -6.4761,
+            "served": true,
+            "note": "On the historic line; today served by M3 Parkway."
+          },
+          {
+            "id": "wph-drumree",
+            "name": "Drumree",
+            "kind": "station",
+            "lat": 53.4844,
+            "lon": -6.5786,
+            "served": true,
+            "note": "Intermediate stop on the historic line, not included in the 2026 EPR."
+          },
+          {
+            "id": "wph-dunshaughlin",
+            "name": "Dunshaughlin",
+            "kind": "station",
+            "lat": 53.5103,
+            "lon": -6.545,
+            "served": true
+          },
+          {
+            "id": "wph-kilmessan",
+            "name": "Kilmessan",
+            "kind": "station",
+            "lat": 53.5556,
+            "lon": -6.6586,
+            "served": true
+          },
+          {
+            "id": "wph-navan-junction",
+            "name": "Navan Junction",
+            "kind": "terminus",
+            "lat": 53.6528,
+            "lon": -6.69,
+            "served": true,
+            "note": "Historic terminus; the 2026 EPR ends at a different new location (Navan North)."
+          }
         ],
         "sources": [
           {
@@ -371,8 +597,8 @@
             "kind": "rewilding-project",
             "name": "Dunsany Estate rewilding project",
             "designatedBy": "Private (Lord Dunsany)",
-            "lat": 53.5800,
-            "lon": -6.6500,
+            "lat": 53.58,
+            "lon": -6.65,
             "sources": [
               {
                 "url": "https://dunsany.estate/history-of-dunsany-estate/",
@@ -578,7 +804,10 @@
       {
         "id": "objection-toibin-2026-05",
         "raisedBy": "Peadar Tóibín TD (Aontú, Meath West)",
-        "raisedByRef": { "kind": "officeholder", "id": "peadar-toibin" },
+        "raisedByRef": {
+          "kind": "officeholder",
+          "id": "peadar-toibin"
+        },
         "raisedAt": "2026-05-20",
         "forum": "public-statement",
         "summary": "Tóibín welcomed the EPR but warned that without intervention the project will face the same multi-year judicial-review pattern as comparable schemes. He called on the Government to designate the Navan-to-Dublin Rail Line as a critical infrastructure project under the forthcoming Critical Infrastructure Bill, so as to compress the Railway Order / judicial review timeline. This is a procedural — not environmental — objection: it accepts the alignment but disputes the speed.",
@@ -669,6 +898,11 @@
       }
     ],
     "asOf": "2026-05-24",
-    "methodologyVersion": "projects-1.0.0"
+    "methodologyVersion": "projects-1.0.0",
+    "contextLayers": [
+      "rail-network",
+      "cities",
+      "counties"
+    ]
   }
 }

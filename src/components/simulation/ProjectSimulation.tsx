@@ -35,7 +35,7 @@ import React, {
 import dynamic from 'next/dynamic';
 import type { GeoJSON } from 'geojson';
 import type { PickingInfo } from 'deck.gl';
-import type { Project } from '@/types/projects';
+import type { Project, ContextLayerKey } from '@/types/projects';
 import type { MapBaseHandle } from '@/components/simulation/basemap/MapBase';
 import { SimulationProvider, useSimulation } from './SimulationProvider';
 import { MilestoneScrubber } from './controls/MilestoneScrubber';
@@ -64,6 +64,17 @@ async function fetchGeoJson(url: string): Promise<GeoJSON.FeatureCollection | nu
     return null;
   }
 }
+
+// ---------------------------------------------------------------------------
+// Context layer URL map
+// ---------------------------------------------------------------------------
+
+const CONTEXT_LAYER_URLS: Record<ContextLayerKey, string> = {
+  'rail-network': '/geodata/transport/rail-network.geojson',
+  'motorways':    '/geodata/transport/motorways.geojson',
+  'cities':       '/geodata/places/cities.geojson',
+  'counties':     '/geodata/places/counties.geojson',
+};
 
 // ---------------------------------------------------------------------------
 // Tooltip helper — derive a sensible title + subtitle from any deck.gl object
@@ -96,11 +107,13 @@ function pickingInfoToTooltip(info: PickingInfo): TooltipState | null {
     return typeof v === 'string' ? v : undefined;
   };
 
-  // Try the most specific identifier first.
+  // Try the most specific identifier first; include county/ref for context layers.
   const title =
     obj.name ??
     propStr('name') ??
+    propStr('county') ??
     propStr('title') ??
+    propStr('ref') ??
     propStr('designationRef') ??
     'Unnamed feature';
 
@@ -111,6 +124,10 @@ function pickingInfoToTooltip(info: PickingInfo): TooltipState | null {
   if (obj.note) subtitleParts.push(obj.note);
   const designation = propStr('designation');
   const designationRef = propStr('designationRef');
+  const operator = propStr('operator');
+  const population = props['population'];
+  if (operator) subtitleParts.push(operator);
+  if (typeof population === 'number') subtitleParts.push(`Pop. ${population.toLocaleString()}`);
   if (designation && designationRef) {
     subtitleParts.push(`${designation} ${designationRef}`);
   } else if (designation) {
@@ -140,6 +157,11 @@ interface SimulationInnerProps {
   sacGeoJson: GeoJSON.FeatureCollection | null;
   spaGeoJson: GeoJSON.FeatureCollection | null;
   nhaGeoJson: GeoJSON.FeatureCollection | null;
+  // Context layers — only present when project.contextLayers opts them in
+  railGeoJson: GeoJSON.FeatureCollection | null;
+  motorwaysGeoJson: GeoJSON.FeatureCollection | null;
+  citiesGeoJson: GeoJSON.FeatureCollection | null;
+  countiesGeoJson: GeoJSON.FeatureCollection | null;
 }
 
 function SimulationInner({
@@ -150,6 +172,10 @@ function SimulationInner({
   sacGeoJson,
   spaGeoJson,
   nhaGeoJson,
+  railGeoJson,
+  motorwaysGeoJson,
+  citiesGeoJson,
+  countiesGeoJson,
 }: SimulationInnerProps) {
   const {
     milestones,
@@ -167,6 +193,18 @@ function SimulationInner({
   const [showBiodiversity, setShowBiodiversity] = useState(true);
   const [tooltip, setTooltip] = useState<TooltipState | null>(null);
   const [highlightedAssetIds, setHighlightedAssetIds] = useState<string[]>([]);
+
+  // Context layer visibility — all start visible; milestones can override
+  const [showContextRail, setShowContextRail] = useState(true);
+  const [showContextMotorways, setShowContextMotorways] = useState(true);
+  const [showContextCities, setShowContextCities] = useState(true);
+  const [showContextCounties, setShowContextCounties] = useState(true);
+
+  // Which context layers the project has opted into (stable derived set)
+  const optedLayers = useMemo(
+    () => new Set(project.contextLayers ?? []),
+    [project.contextLayers]
+  );
 
   // Imperative handle on the underlying MapBase so we can flyTo on each
   // milestone change.
@@ -203,11 +241,19 @@ function SimulationInner({
 
     // 3. Highlighted biodiversity assets — clear when the milestone doesn't
     // name any so we don't strand a polygon highlight on an unrelated slide.
-    // Intentional setState in effect: we're synchronising local UI state with
-    // a prop-derived value computed from the *current milestone object*, not
-    // from any state we own. Disabling the rule locally with rationale.
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setHighlightedAssetIds(currentMilestone.focusAssetIds ?? []);
+
+    // 4. Milestone-driven context layer visibility overrides.
+    if (currentMilestone.overlayActions && currentMilestone.overlayActions.length > 0) {
+      for (const action of currentMilestone.overlayActions) {
+        const visible = action.action === 'show';
+        if (action.layer === 'rail-network')  setShowContextRail(visible);
+        if (action.layer === 'motorways')     setShowContextMotorways(visible);
+        if (action.layer === 'cities')        setShowContextCities(visible);
+        if (action.layer === 'counties')      setShowContextCounties(visible);
+      }
+    }
   }, [currentMilestone, setActiveWaypointId]);
 
   // -------------------------------------------------------------------------
@@ -308,13 +354,12 @@ function SimulationInner({
   // would read if the heading were shown).
   const dialogTitleId = 'project-simulation-dialog-title';
 
-  // Loading announcement — true while any of the GeoJSON layers are still null.
-  // Surface a polite LiveRegion message so non-sighted users know the map is
-  // still hydrating.
+  // Loading announcement — true while core alignment GeoJSON is still null.
   const isLoadingGeo = !alignmentGeoJson || !historicGeoJson || !sacGeoJson || !spaGeoJson || !nhaGeoJson;
-  const loadingMessage = isLoadingGeo
-    ? 'Map data loading.'
-    : 'Map ready.';
+  const loadingMessage = isLoadingGeo ? 'Map data loading.' : 'Map ready.';
+
+  // Whether any context layer is opted-in AND has data ready
+  const hasContextData = !!(railGeoJson || motorwaysGeoJson || citiesGeoJson || countiesGeoJson);
 
   return (
     <FocusTrap active>
@@ -477,6 +522,94 @@ function SimulationInner({
           >
             {showBiodiversity ? 'Hide' : 'Show'} protected areas
           </button>
+
+          {/* Context layer toggles — shown only for layers the project opts into */}
+          {optedLayers.has('rail-network') && railGeoJson && (
+            <button
+              type="button"
+              onClick={() => setShowContextRail((v) => !v)}
+              aria-pressed={showContextRail}
+              aria-label={showContextRail ? 'Hide rail network overlay' : 'Show rail network overlay'}
+              className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]"
+              style={{
+                display: 'inline-flex', alignItems: 'center', gap: '0.3rem',
+                minWidth: 44, minHeight: 44, padding: '0.5rem 0.75rem',
+                fontFamily: 'var(--font-cinzel, "Cinzel", serif)',
+                fontSize: '0.72rem', letterSpacing: '0.12em', textTransform: 'uppercase',
+                color: 'var(--codex-ink, #1c1612)', background: 'var(--codex-parchment, #e8dcc4)',
+                border: `1px solid ${showContextRail ? '#3c5a8c' : 'var(--codex-border, #8c7a5e)'}`,
+                borderRadius: '4px', cursor: 'pointer', boxShadow: '0 1px 4px rgba(0,0,0,0.15)',
+              }}
+            >
+              <span style={{ display: 'inline-block', width: 10, height: 4, background: '#3c5a8c', borderRadius: 1 }} aria-hidden="true" />
+              Rail
+            </button>
+          )}
+
+          {optedLayers.has('motorways') && motorwaysGeoJson && (
+            <button
+              type="button"
+              onClick={() => setShowContextMotorways((v) => !v)}
+              aria-pressed={showContextMotorways}
+              aria-label={showContextMotorways ? 'Hide motorways overlay' : 'Show motorways overlay'}
+              className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]"
+              style={{
+                display: 'inline-flex', alignItems: 'center', gap: '0.3rem',
+                minWidth: 44, minHeight: 44, padding: '0.5rem 0.75rem',
+                fontFamily: 'var(--font-cinzel, "Cinzel", serif)',
+                fontSize: '0.72rem', letterSpacing: '0.12em', textTransform: 'uppercase',
+                color: 'var(--codex-ink, #1c1612)', background: 'var(--codex-parchment, #e8dcc4)',
+                border: `1px solid ${showContextMotorways ? '#505050' : 'var(--codex-border, #8c7a5e)'}`,
+                borderRadius: '4px', cursor: 'pointer', boxShadow: '0 1px 4px rgba(0,0,0,0.15)',
+              }}
+            >
+              <span style={{ display: 'inline-block', width: 10, height: 4, background: '#505050', borderRadius: 1 }} aria-hidden="true" />
+              Roads
+            </button>
+          )}
+
+          {optedLayers.has('cities') && citiesGeoJson && (
+            <button
+              type="button"
+              onClick={() => setShowContextCities((v) => !v)}
+              aria-pressed={showContextCities}
+              aria-label={showContextCities ? 'Hide cities overlay' : 'Show cities overlay'}
+              className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]"
+              style={{
+                display: 'inline-flex', alignItems: 'center', gap: '0.3rem',
+                minWidth: 44, minHeight: 44, padding: '0.5rem 0.75rem',
+                fontFamily: 'var(--font-cinzel, "Cinzel", serif)',
+                fontSize: '0.72rem', letterSpacing: '0.12em', textTransform: 'uppercase',
+                color: 'var(--codex-ink, #1c1612)', background: 'var(--codex-parchment, #e8dcc4)',
+                border: `1px solid ${showContextCities ? 'var(--codex-border, #8c7a5e)' : 'var(--codex-border, #8c7a5e)'}`,
+                borderRadius: '4px', cursor: 'pointer', boxShadow: '0 1px 4px rgba(0,0,0,0.15)',
+              }}
+            >
+              <span style={{ display: 'inline-block', width: 6, height: 6, background: '#1e1e1e', borderRadius: '50%' }} aria-hidden="true" />
+              Cities
+            </button>
+          )}
+
+          {optedLayers.has('counties') && countiesGeoJson && (
+            <button
+              type="button"
+              onClick={() => setShowContextCounties((v) => !v)}
+              aria-pressed={showContextCounties}
+              aria-label={showContextCounties ? 'Hide county boundaries overlay' : 'Show county boundaries overlay'}
+              className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--codex-gold)]"
+              style={{
+                display: 'inline-flex', alignItems: 'center', gap: '0.3rem',
+                minWidth: 44, minHeight: 44, padding: '0.5rem 0.75rem',
+                fontFamily: 'var(--font-cinzel, "Cinzel", serif)',
+                fontSize: '0.72rem', letterSpacing: '0.12em', textTransform: 'uppercase',
+                color: 'var(--codex-ink, #1c1612)', background: 'var(--codex-parchment, #e8dcc4)',
+                border: `1px solid ${showContextCounties ? '#8c8c8c' : 'var(--codex-border, #8c7a5e)'}`,
+                borderRadius: '4px', cursor: 'pointer', boxShadow: '0 1px 4px rgba(0,0,0,0.15)',
+              }}
+            >
+              Counties
+            </button>
+          )}
         </div>
 
         {/* ---------------------------------------------------------------- */}
@@ -504,6 +637,14 @@ function SimulationInner({
             alignmentPulseTrigger={currentIndex}
             highlightedAssetIds={highlightedAssetIds}
             onFeatureHover={handleFeatureHover}
+            railGeojson={railGeoJson}
+            motorwaysGeojson={motorwaysGeoJson}
+            citiesGeojson={citiesGeoJson}
+            countiesGeojson={countiesGeoJson}
+            showContextRail={showContextRail}
+            showContextMotorways={showContextMotorways}
+            showContextCities={showContextCities}
+            showContextCounties={showContextCounties}
             className="w-full h-full"
           />
           {/* Tooltip lives inside the map's positioned wrapper so (x, y) are
@@ -515,6 +656,24 @@ function SimulationInner({
             title={tooltip?.title ?? ''}
             subtitle={tooltip?.subtitle}
           />
+          {/* OSM attribution — required by ODbL when context layers are visible */}
+          {hasContextData && (
+            <div
+              style={{
+                position: 'absolute',
+                bottom: '8rem',
+                left: '0.5rem',
+                zIndex: 50,
+                fontSize: '0.58rem',
+                color: 'var(--codex-ink-muted, #4a4238)',
+                opacity: 0.75,
+                pointerEvents: 'none',
+                userSelect: 'none',
+              }}
+            >
+              © OpenStreetMap contributors (ODbL)
+            </div>
+          )}
         </div>
 
         {/* ---------------------------------------------------------------- */}
@@ -562,13 +721,25 @@ export default function ProjectSimulation({ project, onClose }: ProjectSimulatio
   const [spaGeoJson, setSpaGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
   const [nhaGeoJson, setNhaGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
 
+  // Context layers — lazily fetched only when the project opts in via contextLayers
+  const [railGeoJson, setRailGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+  const [motorwaysGeoJson, setMotorwaysGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+  const [citiesGeoJson, setCitiesGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+  const [countiesGeoJson, setCountiesGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+
   useEffect(() => {
     fetchGeoJson('/geodata/rail/navan-rail-epr-2026.geojson').then(setAlignmentGeoJson);
     fetchGeoJson('/geodata/rail/dublin-navan-1958.geojson').then(setHistoricGeoJson);
     fetchGeoJson('/geodata/ireland-sac.geojson').then(setSacGeoJson);
     fetchGeoJson('/geodata/ireland-spa.geojson').then(setSpaGeoJson);
     fetchGeoJson('/geodata/ireland-nha.geojson').then(setNhaGeoJson);
-  }, []);
+
+    const wants = new Set(project.contextLayers ?? []);
+    if (wants.has('rail-network')) fetchGeoJson(CONTEXT_LAYER_URLS['rail-network']).then(setRailGeoJson);
+    if (wants.has('motorways'))    fetchGeoJson(CONTEXT_LAYER_URLS['motorways']).then(setMotorwaysGeoJson);
+    if (wants.has('cities'))       fetchGeoJson(CONTEXT_LAYER_URLS['cities']).then(setCitiesGeoJson);
+    if (wants.has('counties'))     fetchGeoJson(CONTEXT_LAYER_URLS['counties']).then(setCountiesGeoJson);
+  }, [project.id, project.contextLayers]);
 
   // Stable onClose to avoid re-renders inside SimulationInner
   const stableOnClose = useCallback(onClose, [onClose]);
@@ -583,6 +754,10 @@ export default function ProjectSimulation({ project, onClose }: ProjectSimulatio
         sacGeoJson={sacGeoJson}
         spaGeoJson={spaGeoJson}
         nhaGeoJson={nhaGeoJson}
+        railGeoJson={railGeoJson}
+        motorwaysGeoJson={motorwaysGeoJson}
+        citiesGeoJson={citiesGeoJson}
+        countiesGeoJson={countiesGeoJson}
       />
     </SimulationProvider>
   );

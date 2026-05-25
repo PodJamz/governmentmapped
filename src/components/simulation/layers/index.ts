@@ -11,3 +11,6 @@ export type { WaypointLayerProps } from './WaypointLayer';
 
 export { BiodiversityLayer } from './BiodiversityLayer';
 export type { BiodiversityLayerProps } from './BiodiversityLayer';
+
+export { ContextLayers } from './ContextLayers';
+export type { ContextLayersProps } from './ContextLayers';

@@ -31,6 +31,7 @@ import MapBase, { type MapBaseHandle, type Extent } from '@/components/simulatio
 import { AlignmentLayer } from './layers/AlignmentLayer';
 import { WaypointLayer } from './layers/WaypointLayer';
 import { BiodiversityLayer } from './layers/BiodiversityLayer';
+import { ContextLayers } from './layers/ContextLayers';
 import type { ProjectWaypoint } from '@/types/projects';
 import type { GeoJSON } from 'geojson';
 
@@ -89,6 +90,23 @@ export interface SimulationMapProps {
    * shared MapTooltip. (Wave E1 — choreography.)
    */
   onFeatureHover?: (info: PickingInfo | null) => void;
+  // ---- Context overlay data (national background layers) ----
+  /** IÉ + Luas rail network FeatureCollection. */
+  railGeojson?: GeoJSON.FeatureCollection | null;
+  /** Major motorways FeatureCollection. */
+  motorwaysGeojson?: GeoJSON.FeatureCollection | null;
+  /** Top 50 cities/towns by population FeatureCollection. */
+  citiesGeojson?: GeoJSON.FeatureCollection | null;
+  /** 26 RoI county boundary polygons FeatureCollection. */
+  countiesGeojson?: GeoJSON.FeatureCollection | null;
+  /** Whether to render the rail network context layer. @default true */
+  showContextRail?: boolean;
+  /** Whether to render the motorways context layer. @default true */
+  showContextMotorways?: boolean;
+  /** Whether to render the cities context layer. @default true */
+  showContextCities?: boolean;
+  /** Whether to render the county boundaries context layer. @default true */
+  showContextCounties?: boolean;
 }
 
 // ---------------------------------------------------------------------------
@@ -130,14 +148,39 @@ export function SimulationMap({
   alignmentPulseTrigger,
   highlightedAssetIds,
   onFeatureHover,
+  railGeojson,
+  motorwaysGeojson,
+  citiesGeojson,
+  countiesGeojson,
+  showContextRail = true,
+  showContextMotorways = true,
+  showContextCities = true,
+  showContextCounties = true,
 }: SimulationMapProps) {
+  const hasContextLayers = !!(railGeojson || motorwaysGeojson || citiesGeojson || countiesGeojson);
+
   return (
     <div className={className} style={{ width: '100%', height: '100%' }}>
     <MapBase
       ref={mapRef}
       extent={DUBLIN_NAVAN_EXTENT}
     >
-      {/* Biodiversity polygons — rendered first so alignment sits on top */}
+      {/* Context layers — rendered first (bottom-most) so alignment sits on top */}
+      {hasContextLayers && (
+        <ContextLayers
+          railGeojson={railGeojson}
+          motorwaysGeojson={motorwaysGeojson}
+          citiesGeojson={citiesGeojson}
+          countiesGeojson={countiesGeojson}
+          showRail={showContextRail}
+          showMotorways={showContextMotorways}
+          showCities={showContextCities}
+          showCounties={showContextCounties}
+          onHover={onFeatureHover}
+        />
+      )}
+
+      {/* Biodiversity polygons — above context layers, below alignment */}
       <BiodiversityLayer
         sac={sacGeojson}
         spa={spaGeojson}

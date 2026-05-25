@@ -48,6 +48,26 @@ export type ProjectSector =
   | "other";
 
 /**
+ * National context overlay keys for the simulation map. These correspond to
+ * lazily-fetched GeoJSON files under /public/geodata/. All data is ODbL 1.0
+ * (© OpenStreetMap contributors); city populations additionally CC-BY 4.0
+ * (© CSO Census 2022).
+ */
+export type ContextLayerKey = 'rail-network' | 'motorways' | 'cities' | 'counties';
+
+/**
+ * Milestone-driven overlay action. When the simulation scrubs to a milestone
+ * that carries `overlayActions`, each action is applied to the named context
+ * layer, overriding the user's current toggle state.
+ */
+export type OverlayAction = {
+  /** Which context layer this action targets. */
+  layer: ContextLayerKey;
+  /** Whether to show or hide the layer when this milestone becomes active. */
+  action: 'show' | 'hide';
+};
+
+/**
  * Camera position for the map to fly to when this milestone becomes active.
  * Wave E1 — choreography. Used by ProjectSimulation to drive `flyTo` on the
  * underlying MapLibre map so that narration and viewport stay in sync.
@@ -213,6 +233,12 @@ export type ProjectMilestone = {
    * when this milestone is active. (Wave E1 — choreography.)
    */
   focusAssetIds?: string[];
+  /**
+   * Optional overlay visibility actions to apply when this milestone becomes
+   * active. Each action shows or hides a named context layer, overriding the
+   * user's current toggle state.
+   */
+  overlayActions?: OverlayAction[];
 };
 
 /** One waypoint (stop, junction, terminus) along a project's alignment. */
@@ -505,6 +531,14 @@ export type Project = {
    * relationships are load-bearing to the accountability narrative.
    */
   commercialNetwork?: CommercialTie[];
+
+  /**
+   * National context overlays to enable behind this project's own alignment
+   * in the interactive simulation. Each key corresponds to a lazily-fetched
+   * GeoJSON file served from /public/geodata/. Only the keys listed here are
+   * fetched and toggled; all four default to visible when loaded.
+   */
+  contextLayers?: ContextLayerKey[];
 
   /** Citations supporting the project record as a whole (top-level press releases / strategic outline business cases). */
   sources: Source[];
