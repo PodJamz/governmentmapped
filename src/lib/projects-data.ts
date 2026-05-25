@@ -20,6 +20,8 @@ import irishDualUseExportRegimeJson from "../../data/projects/irish-dual-use-exp
 import specialEducationClassesJson from "../../data/projects/special-education-classes.json";
 import grangegormanJson from "../../data/projects/grangegorman.json";
 import corkLightRailJson from "../../data/projects/cork-light-rail.json";
+import m20CorkLimerickJson from "../../data/projects/m20-cork-limerick.json";
+import dartPlusProgrammeJson from "../../data/projects/dart-plus-programme.json";
 import defenceAmendmentActJson from "../../data/projects/defence-amendment-act.json";
 
 const FILES: ProjectFile[] = [
@@ -36,6 +38,8 @@ const FILES: ProjectFile[] = [
   defenceAmendmentActJson as ProjectFile,
   grangegormanJson as ProjectFile,
   corkLightRailJson as ProjectFile,
+  m20CorkLimerickJson as ProjectFile,
+  dartPlusProgrammeJson as ProjectFile,
 ];
 
 /** Every project case study, in declaration order. */

@@ -47,12 +47,6 @@ const COMING_SOON: ComingSoonEntry[] = [
       "The government's flagship housing strategy: targets, Land Development Agency output, Help-to-Buy costs, social housing delivery versus promise.",
   },
   {
-    name: "DART+ & DART Underground",
-    sector: "Transport",
-    tagline:
-      "A €9 billion electrification and city-centre tunnel project 20+ years in planning. Scoping, cost escalation, and the case for and against the underground option.",
-  },
-  {
     name: "Mica & Pyrite Redress Scheme",
     sector: "Housing · Rights",
     tagline:
@@ -69,12 +63,6 @@ const COMING_SOON: ComingSoonEntry[] = [
     sector: "Migration · Rights",
     tagline:
       "IPAS accommodation failures, tented camps, processing backlogs, and the community tensions created by an under-resourced system.",
-  },
-  {
-    name: "M20 Cork–Limerick Motorway",
-    sector: "Transport · Environment",
-    tagline:
-      "Ireland's largest road project at over €5 billion. Climate obligations, land acquisition disputes, and whether a motorway is the right answer for the Atlantic corridor.",
   },
   {
     name: "CAMHS & Mental Health Services",

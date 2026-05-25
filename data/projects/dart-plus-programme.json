@@ -1,0 +1,653 @@
+{
+  "project": {
+    "id": "dart-plus-programme",
+    "name": "DART+ Programme & DART Underground",
+    "tagline": "Iarnród Éireann and the NTA's multi-billion-euro electrification of Dublin's suburban rail across four sub-projects, plus the long-running history of the shelved DART Underground tunnel.",
+    "summary": "The DART+ Programme is the National Transport Authority and Iarnród Éireann's flagship rail-electrification capital programme for the Greater Dublin Area, planned to grow the electrified DART network from roughly 50 km to over 150 km across four sub-projects: DART+ West (Connolly/Spencer Dock to Maynooth and M3 Parkway, ~40 km, Railway Order granted by An Bord Pleanála on 18 July 2024 and operative from June 2025 after two judicial reviews were withdrawn); DART+ South West (Hazelhatch & Celbridge to Glasnevin via the Phoenix Park Tunnel, ~20 km, Railway Order granted on 13 November 2024); DART+ Coastal North (Malahide to Drogheda MacBride, ~37 km, Railway Order granted by An Coimisiún Pleanála on 25 August 2025); and DART+ Coastal South (still in preliminary design as of 2026). A separate fleet contract with Alstom for 285 X'trapolis carriages — €670 million across three orders — underpins the new services. Funding includes an €8.8 million EU Connecting Europe Facility grant for the Kildare-line studies (July 2020) and, under the July 2025 National Development Plan Review, a multi-billion allocation that pushed DART+ South West construction from 2026 to '2030+' with procurement in 2028–2029. Running behind the DART+ Programme is the long-running DART Underground / Interconnector proposal: scoped in the 2001 Platform for Change strategy, adopted under Transport 21 in 2005, granted a Railway Order by An Bord Pleanála in December 2011 weeks after Minister for Transport Leo Varadkar deferred funding in the November 2011 Infrastructure and Capital Investment 2012–2016 review, redesigned and then effectively cancelled by Minister Paschal Donohoe in September 2015, mothballed beyond 2042 in the NTA's 2022 Greater Dublin Area Transport Strategy, retained as DART+ Tunnel in the 2024 All-Island Strategic Rail Review, but not in any funded delivery pipeline.",
+    "status": "construction",
+    "sector": "transport",
+    "leadDepartmentBodyId": "dept-transport",
+    "leadAgencyBodyId": "nta",
+    "responsibleOfficeholderIds": [
+      "darragh-obrien",
+      "sean-canney"
+    ],
+    "history": [
+      {
+        "id": "milestone-2001-platform-for-change",
+        "date": "2001-11",
+        "title": "DTO Platform for Change proposes the Interconnector tunnel",
+        "summary": "The Dublin Transportation Office's November 2001 strategy 'A Platform for Change — Outline of an integrated transportation strategy for the Greater Dublin Area 2000–2016' first formally proposed a heavy-rail Interconnector tunnel linking Heuston with the DART network via Pearse, St Stephen's Green and Spencer Dock. This is the originating document behind every subsequent DART Underground / DART+ Tunnel proposal.",
+        "kind": "study",
+        "sources": [
+          {"url": "https://en.wikipedia.org/wiki/DART_Underground", "title": "DART Underground — Wikipedia", "publisher": "Wikipedia", "retrievedAt": "2026-05-25", "confidence": "low"}
+        ],
+        "cameraTarget": {"lat": 53.345, "lon": -6.27, "zoom": 11}
+      },
+      {
+        "id": "milestone-2005-transport-21",
+        "date": "2005-11",
+        "title": "Transport 21 adopts the DART Underground Interconnector",
+        "summary": "The Transport 21 capital programme, announced by Taoiseach Bertie Ahern and Minister for Transport Martin Cullen in November 2005 with a headline cost of €34 bn, formally adopted the DART Interconnector tunnel alongside Metro North as government policy. Delivery responsibility sat with the Railway Procurement Agency (later merged into Transport Infrastructure Ireland) and Iarnród Éireann.",
+        "kind": "announcement",
+        "sources": [
+          {"url": "https://en.wikipedia.org/wiki/DART_Underground", "title": "DART Underground — Wikipedia", "publisher": "Wikipedia", "retrievedAt": "2026-05-25", "confidence": "low"},
+          {"url": "https://en.wikipedia.org/wiki/Transport_21", "title": "Transport 21 — Wikipedia", "publisher": "Wikipedia", "retrievedAt": "2026-05-25", "confidence": "low"}
+        ],
+        "cameraTarget": {"lat": 53.345, "lon": -6.27, "zoom": 11}
+      },
+      {
+        "id": "milestone-2010-dart-underground-ro",
+        "date": "2010-06",
+        "title": "Iarnród Éireann lodges DART Underground Railway Order with An Bord Pleanála",
+        "summary": "In June 2010 Iarnród Éireann submitted a Railway Order application under the Transport (Railway Infrastructure) Act 2001 for the 7.6 km DART Underground tunnel from Inchicore via Heuston, Christchurch, St Stephen's Green and Pearse to Docklands. The estimated cost was €4 bn, with anticipation of 2018 completion if construction began in 2012. An Bord Pleanála's oral hearing ran from late 2010 into 2011 and dealt with roughly 280 objections.",
+        "kind": "planning-decision",
+        "actors": [{"kind": "body", "id": "irish-rail"}],
+        "sources": [
+          {"url": "https://en.wikipedia.org/wiki/DART_Underground", "title": "DART Underground — Wikipedia", "publisher": "Wikipedia", "retrievedAt": "2026-05-25", "confidence": "low"},
+          {"url": "https://www.awnconsulting.com/go/environmental_services/environmental_impact_assessment/key_projects/dart-underground-an-bord-plean-la-oral-hearing", "title": "DART Underground An Bord Pleanála Oral Hearing", "publisher": "AWN Consulting", "retrievedAt": "2026-05-25", "confidence": "medium"}
+        ],
+        "cameraTarget": {"lat": 53.345, "lon": -6.27, "zoom": 12}
+      },
+      {
+        "id": "milestone-2011-11-varadkar-defers",
+        "date": "2011-11-10",
+        "title": "Minister Varadkar defers DART Underground in the 2012–2016 capital review",
+        "summary": "On 10 November 2011 the Fine Gael–Labour government published its Infrastructure and Capital Investment Programme 2012–2016, deferring both DART Underground and Metro North. Transport Minister Leo Varadkar (who had confirmed the cancellation of the A5 Monaghan–Derry road project the day before) signed off on the capital cuts. Taoiseach Enda Kenny framed the choice as 'this is about choosing what the country needs most over the next few years and deferring other projects' until finances improved. Transport capital spending fell from €1.5 bn in 2011 to €0.8 bn by 2016.",
+        "kind": "pause",
+        "actors": [{"kind": "officeholder", "id": "leo-varadkar"}],
+        "sources": [
+          {"url": "https://www.thejournal.ie/childrens-hosptial-to-go-ahead-but-metro-north-and-dart-underground-shelved-276052-Nov2011/", "title": "Children's Hospital to go ahead but Metro North and DART Underground shelved", "publisher": "TheJournal.ie", "retrievedAt": "2026-05-25", "confidence": "medium"},
+          {"url": "https://www.rte.ie/news/2011/0902/305609-transport/", "title": "Uncertainty over Dublin transport projects", "publisher": "RTÉ News", "retrievedAt": "2026-05-25", "confidence": "medium"}
+        ],
+        "cameraTarget": {"lat": 53.345, "lon": -6.27, "zoom": 11, "bearing": 30}
+      },
+      {
+        "id": "milestone-2011-12-dart-underground-granted",
+        "date": "2011-12",
+        "title": "An Bord Pleanála grants the DART Underground Railway Order — weeks after deferral",
+        "summary": "An Bord Pleanála granted the Railway Order for the 7.6 km DART Underground tunnel in December 2011, only weeks after the government had deferred its funding. The order authorised stations at Heuston, Christchurch, St Stephen's Green, Pearse and Docklands and stood as a live consent until 2025; the project never proceeded to construction.",
+        "kind": "planning-decision",
+        "actors": [{"kind": "body", "id": "an-bord-pleanala"}],
+        "sources": [
+          {"url": "https://en.wikipedia.org/wiki/DART_Underground", "title": "DART Underground — Wikipedia", "publisher": "Wikipedia", "retrievedAt": "2026-05-25", "confidence": "low"},
+          {"url": "https://www.irishtimes.com/news/environment/office-plan-scrapped-to-facilitate-shelved-dart-underground-1.3519360", "title": "Office plan scrapped to facilitate shelved DART Underground", "publisher": "Irish Times", "retrievedAt": "2026-05-25", "confidence": "medium"}
+        ],
+        "cameraTarget": {"lat": 53.345, "lon": -6.27, "zoom": 12}
+      },
+      {
+        "id": "milestone-2015-donohoe-redesign",
+        "date": "2015-09",
+        "title": "Minister Donohoe ceases the €3 bn DART Underground in favour of redesign",
+        "summary": "On the recommendation of the NTA, Minister for Transport Paschal Donohoe announced in September 2015 that the €3 bn DART Underground scheme as designed would be ceased and replaced with a 'lower-cost solution', with the Railway Order due to expire on 24 September 2015. The Irish Times reported on 8 September 2015 that Donohoe had briefed Cabinet colleagues the previous week. The 'lower-cost' DART+ programme — surface electrification of the Maynooth, Kildare and Northern lines — became the substitute.",
+        "kind": "cancellation",
+        "actors": [
+          {"kind": "officeholder", "id": "paschal-donohoe"},
+          {"kind": "body", "id": "nta"}
+        ],
+        "sources": [
+          {"url": "https://www.irishtimes.com/business/transport-and-tourism/government-abandons-dart-underground-project-1.2344211", "title": "Government abandons DART Underground project", "publisher": "Irish Times", "retrievedAt": "2026-05-25", "confidence": "medium"},
+          {"url": "https://www.thejournal.ie/dart-underground-2345567-Sep2015/", "title": "Does Dublin 'urgently' need DART Underground?", "publisher": "TheJournal.ie", "retrievedAt": "2026-05-25", "confidence": "medium"},
+          {"url": "https://www.railwaygazette.com/infrastructure/dart-underground-to-be-redesigned-to-reduce-costs/41398.article", "title": "DART Underground to be redesigned to reduce costs", "publisher": "Railway Gazette International", "retrievedAt": "2026-05-25", "confidence": "medium"}
+        ],
+        "cameraTarget": {"lat": 53.345, "lon": -6.27, "zoom": 11}
+      },
+      {
+        "id": "milestone-2020-07-cef-grant",
+        "date": "2020-07-20",
+        "title": "EU Connecting Europe Facility grants €8.8 m for DART+ South West studies",
+        "summary": "On 20 July 2020 the European Commission announced a €8.8 million Connecting Europe Facility (CEF) grant to fund studies into the electrification, re-signalling, station upgrades and bridge replacements on the Kildare line — what would become DART+ South West. Senator James Lawless (Fianna Fáil, Kildare North) welcomed the funding as a 'next step' towards construction.",
+        "kind": "other",
+        "actors": [{"kind": "body", "id": "irish-rail"}],
+        "sources": [
+          {"url": "https://www.fiannafail.ie/news/eu-funding-a-next-step-for-electrification-of-the-kildare-line-lawless", "title": "EU funding a next step for electrification of the Kildare line — Lawless", "publisher": "Fianna Fáil", "retrievedAt": "2026-05-25", "confidence": "medium"},
+          {"url": "https://cinea.ec.europa.eu/programmes/connecting-europe-facility_en", "title": "Connecting Europe Facility", "publisher": "European Climate, Infrastructure and Environment Executive Agency (CINEA)", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ],
+        "cameraTarget": {"lat": 53.305, "lon": -6.55, "zoom": 10},
+        "focusWaypointId": "wp-hazelhatch"
+      },
+      {
+        "id": "milestone-2020-08-dart-plus-launch",
+        "date": "2020-08-26",
+        "title": "NTA publishes the €2.6 bn DART+ programme of surface electrification",
+        "summary": "On 26 August 2020 the National Transport Authority published the DART+ programme: surface electrification of three commuter lines (Northern, Maynooth/M3 Parkway, Kildare) to extend the DART beyond Dublin to Drogheda, Maynooth/M3 Parkway and Hazelhatch/Celbridge, plus an upgrade of the southern line to Greystones. The headline cost was €2 bn–€2.6 bn, with a fleet order of approximately 600 new carriages and elimination of multiple level crossings. The DART+ Tunnel question — successor to DART Underground — was explicitly excluded from the funded plan.",
+        "kind": "announcement",
+        "actors": [
+          {"kind": "body", "id": "nta"},
+          {"kind": "body", "id": "irish-rail"}
+        ],
+        "sources": [
+          {"url": "https://www.irishtimes.com/news/environment/dart-s-2-6bn-extension-plan-beyond-dublin-unveiled-after-15-years-1.4339195", "title": "DART's €2.6 bn extension plan beyond Dublin unveiled after 15 years", "publisher": "Irish Times", "retrievedAt": "2026-05-25", "confidence": "medium"}
+        ],
+        "cameraTarget": {"lat": 53.45, "lon": -6.3, "zoom": 9}
+      },
+      {
+        "id": "milestone-2021-11-gda-strategy",
+        "date": "2021-11-09",
+        "title": "Draft GDA Transport Strategy 2022–2042 mothballs DART Underground beyond 2042",
+        "summary": "The NTA's draft Transport Strategy for the Greater Dublin Area 2022–2042 (published for public consultation on 9 November 2021) confirmed that the underground DART tunnel — successor to the 2011-approved scheme — would not proceed before 2042. NTA CEO Anne Graham stated the corridor would be 'preserved and protected' for delivery beyond the 20-year plan, citing modelling that the net public-transport ridership gain from the tunnel would be only ~10,000 per day on a 1.4 m/day base. The same strategy locked DART+ surface electrification into the 2022–2030 band.",
+        "kind": "consultation",
+        "actors": [{"kind": "body", "id": "nta"}],
+        "sources": [
+          {"url": "https://www.thejournal.ie/dart-underground-metrolink-5596181-Nov2021/", "title": "Underground DART line mothballed for 20 years, according to updated Dublin transport strategy", "publisher": "TheJournal.ie", "retrievedAt": "2026-05-25", "confidence": "medium"},
+          {"url": "https://nationaltransport.ie/wp-content/uploads/2021/11/DART-Tunnel-Route-Options-and-Feasibility.pdf", "title": "DART+ Tunnel Route Options and Feasibility Final Report", "publisher": "National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://www.nationaltransport.ie/planning-and-investment/strategic-planning/greater-dublin-area-transport-strategy/", "title": "Greater Dublin Area Transport Strategy", "publisher": "National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ],
+        "cameraTarget": {"lat": 53.4, "lon": -6.27, "zoom": 10}
+      },
+      {
+        "id": "milestone-2021-12-dart-west-approval-in-principle",
+        "date": "2021-12",
+        "title": "Government grants Approval in Principle for DART+ West",
+        "summary": "In December 2021 the Government granted 'Approval in Principle' for the DART+ West element of the DART+ Programme, enabling Iarnród Éireann to proceed to a Railway Order application. The NTA Board had previously approved the DART+ Programme Preliminary Business Case for submission to the Department of Transport and Department of Public Expenditure and Reform; DART+ South West and DART+ Coastal elements remained subject to separate later approvals.",
+        "kind": "announcement",
+        "actors": [
+          {"kind": "body", "id": "nta"},
+          {"kind": "body", "id": "dept-transport"}
+        ],
+        "sources": [
+          {"url": "https://www.nationaltransport.ie/planning-and-investment/transport-investment/projects/dart-programme/dart-programme-preliminary-business-case/", "title": "DART+ Programme Preliminary Business Case", "publisher": "National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://www.nationaltransport.ie/wp-content/uploads/2022/08/20210910-DART-Programme-Preliminary-Business-Case_Final.pdf", "title": "DART+ Programme Preliminary Business Case (PDF)", "publisher": "National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ],
+        "cameraTarget": {"lat": 53.4, "lon": -6.5, "zoom": 10}
+      },
+      {
+        "id": "milestone-2022-07-dart-west-ro",
+        "date": "2022-07-29",
+        "title": "DART+ West Railway Order lodged with An Bord Pleanála",
+        "summary": "On Friday 29 July 2022 Iarnród Éireann lodged the DART+ West Railway Order application with An Bord Pleanála: 40 km of electrification from Maynooth and M3 Parkway to Connolly/Spencer Dock, twelve stations on the Maynooth line, three on the M3 Parkway line, a new Spencer Dock interchange station, six level-crossing closures and a new depot west of Maynooth. Minister for Transport Éamon Ryan welcomed the lodgement; NTA CEO Anne Graham and Iarnród Éireann CEO Jim Meade made supporting statements. The public consultation ran 5 August – 30 September 2022.",
+        "kind": "planning-decision",
+        "actors": [
+          {"kind": "body", "id": "irish-rail"},
+          {"kind": "body", "id": "nta"},
+          {"kind": "officeholder", "id": "eamon-ryan"}
+        ],
+        "sources": [
+          {"url": "https://www.nationaltransport.ie/news/dart-west-railway-order-to-be-lodged-with-an-bord-pleanala-to-bring-dart-to-maynooth/", "title": "DART+ West Railway Order to be lodged with An Bord Pleanála to bring DART to Maynooth", "publisher": "National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://www.dartplus.ie/en-ie/railwayorder/dartwest", "title": "DART+ West Railway Order Application", "publisher": "Iarnród Éireann / DART+", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ],
+        "cameraTarget": {"lat": 53.38, "lon": -6.59, "zoom": 10, "pitch": 20},
+        "focusWaypointId": "wp-maynooth"
+      },
+      {
+        "id": "milestone-2023-03-dart-south-west-ro",
+        "date": "2023-03-22",
+        "title": "DART+ South West Railway Order lodged with An Bord Pleanála",
+        "summary": "On 22 March 2023 Iarnród Éireann lodged the Railway Order application for DART+ South West: 20 km of electrification, re-signalling and four-tracking from Hazelhatch & Celbridge via Park West / Cherry Orchard and the Phoenix Park Tunnel to Glasnevin, with capacity rising from 5,000 to 20,000 passengers per peak hour per direction. The application is An Bord Pleanála / An Coimisiún Pleanála case reference 316119.",
+        "kind": "planning-decision",
+        "actors": [
+          {"kind": "body", "id": "irish-rail"},
+          {"kind": "body", "id": "an-bord-pleanala"}
+        ],
+        "sources": [
+          {"url": "https://www.dartplus.ie/en-ie/news/2023/dart-south-west-railway-order-application-lodged-with-an-bord-pleanala", "title": "DART+ South West Railway Order application lodged with An Bord Pleanála", "publisher": "Iarnród Éireann / DART+", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://www.pleanala.ie/en-ie/case/316119", "title": "An Coimisiún Pleanála case 316119 — DART+ South West", "publisher": "An Coimisiún Pleanála", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ],
+        "cameraTarget": {"lat": 53.305, "lon": -6.55, "zoom": 11},
+        "focusWaypointId": "wp-hazelhatch"
+      },
+      {
+        "id": "milestone-2024-07-dart-coastal-north-ro",
+        "date": "2024-07-12",
+        "title": "DART+ Coastal North Railway Order lodged — DART extension to Drogheda",
+        "summary": "On 12 July 2024 the DART+ Coastal North Railway Order application was lodged with An Bord Pleanála: 37 km of electrification and re-signalling from Malahide to Drogheda MacBride, with platform reconfiguration at multiple stations and depot modifications to support new battery-electric trains. The application projects near-doubling of peak capacity from approximately 4,800 to 8,800 passengers per direction. Public consultation ran 19 July – 20 September 2024. Minister Éamon Ryan, NTA CEO Anne Graham and Iarnród Éireann CEO Jim Meade made statements.",
+        "kind": "planning-decision",
+        "actors": [
+          {"kind": "body", "id": "irish-rail"},
+          {"kind": "body", "id": "nta"},
+          {"kind": "officeholder", "id": "eamon-ryan"}
+        ],
+        "sources": [
+          {"url": "https://www.nationaltransport.ie/news/dart-coastal-north-railway-order-application-lodged-with-an-bord-pleanala-to-bring-dart-to-drogheda/", "title": "DART+ Coastal North Railway Order application lodged with An Bord Pleanála to bring DART to Drogheda", "publisher": "National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://www.dartplus.ie/en-ie/railwayorder/dart-coastal-north-railway-order-application", "title": "DART+ Coastal North Railway Order Application", "publisher": "Iarnród Éireann / DART+", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ],
+        "cameraTarget": {"lat": 53.55, "lon": -6.27, "zoom": 10},
+        "focusWaypointId": "wp-drogheda"
+      },
+      {
+        "id": "milestone-2024-07-dart-west-approved",
+        "date": "2024-07-18",
+        "title": "An Bord Pleanála grants the DART+ West Railway Order",
+        "summary": "An Bord Pleanála granted the DART+ West Railway Order on 18 July 2024 (case reference 314232), authorising 40 km of electrification, a new Spencer Dock station with Luas Red Line interchange, and a second station entrance at Connolly via Preston Street. The Board attached a condition prohibiting construction of the proposed Maynooth-west depot due to flood-risk concerns, prompting Iarnród Éireann to pursue depot capacity separately under the DART+ Depot project.",
+        "kind": "planning-decision",
+        "actors": [{"kind": "body", "id": "an-bord-pleanala"}],
+        "sources": [
+          {"url": "https://www.rte.ie/news/dublin/2024/0730/1462601-dart-west-approval/", "title": "Plans to extend DART network to Kildare, Meath approved", "publisher": "RTÉ News", "retrievedAt": "2026-05-25", "confidence": "medium"},
+          {"url": "https://www.pleanala.ie/en-ie/case/314232", "title": "An Coimisiún Pleanála case 314232 — DART+ West", "publisher": "An Coimisiún Pleanála", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://irishcycle.com/2024/07/30/an-bord-pleanala-approves-dart-west-track-upgrade-but-project-is-dead-without-a-depot-to-store-new-train/", "title": "An Bord Pleanála approves DART+ West track upgrade, but project is 'dead' without a depot", "publisher": "IrishCycle.com", "retrievedAt": "2026-05-25", "confidence": "medium"}
+        ],
+        "cameraTarget": {"lat": 53.38, "lon": -6.59, "zoom": 10, "pitch": 30},
+        "focusWaypointId": "wp-maynooth"
+      },
+      {
+        "id": "milestone-2024-11-dart-south-west-approved",
+        "date": "2024-11-13",
+        "title": "An Bord Pleanála grants the DART+ South West Railway Order",
+        "summary": "An Bord Pleanála granted statutory approval for DART+ South West on 13 November 2024. The decision authorised electrification, re-signalling and four-tracking between Park West & Cherry Orchard and Heuston, plus services from Hazelhatch & Celbridge via the Phoenix Park Tunnel to Glasnevin. Iarnród Éireann CEO Jim Meade said: 'Today is a great day for the communities of North Kildare and South Dublin, the provision of DART services will transform commuting for the existing and new communities along this railway corridor.'",
+        "kind": "planning-decision",
+        "actors": [{"kind": "body", "id": "an-bord-pleanala"}],
+        "sources": [
+          {"url": "https://www.irishrail.ie/en-ie/news/dart-south-west-approved", "title": "An Bord Pleanála approves DART+ South West Railway Order", "publisher": "Iarnród Éireann", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://www.pleanala.ie/en-ie/case/316119", "title": "An Coimisiún Pleanála case 316119 — DART+ South West", "publisher": "An Coimisiún Pleanála", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ],
+        "cameraTarget": {"lat": 53.305, "lon": -6.55, "zoom": 10, "pitch": 20},
+        "focusWaypointId": "wp-hazelhatch"
+      },
+      {
+        "id": "milestone-2024-11-first-dart-plus-train",
+        "date": "2024-11",
+        "title": "First five-carriage DART+ train unveiled",
+        "summary": "In November 2024 Iarnród Éireann unveiled the first five-carriage train of the new DART+ Fleet, built by Alstom under a framework agreement providing up to 750 electric and battery-electric carriages over a 10-year period. The rolling stock is the operational backbone of every DART+ infrastructure project: surface electrification is only useful once the new trains are in service.",
+        "kind": "other",
+        "actors": [{"kind": "body", "id": "irish-rail"}],
+        "sources": [
+          {"url": "https://www.transportforireland.ie/news/iarnrod-eireann-unveils-first-train-of-brand-new-dart-fleet/", "title": "Iarnród Éireann unveils first train of brand new DART+ Fleet", "publisher": "Transport for Ireland", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://www.irishrail.ie/en-ie/news/first-of-new-dart-trains-unveiled", "title": "First of new DART+ trains unveiled", "publisher": "Iarnród Éireann", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ],
+        "cameraTarget": {"lat": 53.35, "lon": -6.24, "zoom": 11}
+      },
+      {
+        "id": "milestone-2025-06-dart-west-jr-withdrawn",
+        "date": "2025-06-23",
+        "title": "Burke Brothers and Gowan Motor Group withdraw DART+ West judicial reviews",
+        "summary": "Two judicial-review challenges to the DART+ West Railway Order — by Burke Brothers (a hardware and electrical wholesale company near Ashtown) and the Gowan Motor Group — were withdrawn ahead of a three-day High Court hearing scheduled for 23 June 2025 before Mr Justice Garrett Simons. With the JRs gone the Railway Order became operative; Iarnród Éireann signalled enabling works could begin at the end of 2026, with the first of 185 new carriages entering service the same year. Cost was reported as 'around €1 billion'.",
+        "kind": "litigation",
+        "actors": [{"kind": "body", "id": "high-court"}],
+        "sources": [
+          {"url": "https://www.rte.ie/news/regional/2025/0623/1519932-dart-west-project/", "title": "DART network to be extended as judicial reviews withdrawn", "publisher": "RTÉ News", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://www.irishtimes.com/transport/2025/03/04/new-dart-west-extension-to-maynooth-faces-judicial-review-challenges/", "title": "New DART+ West extension to Maynooth faces judicial review challenges", "publisher": "Irish Times", "retrievedAt": "2026-05-25", "confidence": "medium"}
+        ],
+        "cameraTarget": {"lat": 53.385, "lon": -6.35, "zoom": 12}
+      },
+      {
+        "id": "milestone-2025-07-ndp-review",
+        "date": "2025-07",
+        "title": "NDP Review 2025 reaffirms DART+ but slips DART+ South West to 2030+",
+        "summary": "The July 2025 National Development Plan Review allocated multi-billion-euro funding to the DART+ Programme alongside MetroLink, BusConnects and the Western Rail Corridor — Minister for Transport Darragh O'Brien said the funding would 'enable us to progress' DART+ and BusConnects, framing the package against an NDP Sectoral Investment Plan for transport of 'over €10 billion'. However, the revised NDP schedule pushed DART+ South West construction from a previously expected 2026 start to '2030+' with procurement in 2028–2029, prompting criticism from transport economist Brian Caulfield (TCD) and Green Party transport spokesperson Feljin Jose, the latter saying the delay 'flies in the face' of policy on enabling housing infrastructure.",
+        "kind": "statement",
+        "actors": [
+          {"kind": "officeholder", "id": "darragh-obrien"},
+          {"kind": "body", "id": "dept-transport"}
+        ],
+        "sources": [
+          {"url": "https://irishcycle.com/2025/07/25/minister-says-ndp-funding-will-enable-us-to-progress-dart-and-busconnects/", "title": "Minister says NDP funding will 'enable us to progress… DART+ and BusConnects'", "publisher": "IrishCycle.com", "retrievedAt": "2026-05-25", "confidence": "medium"},
+          {"url": "https://www.thejournal.ie/dart-south-west-line-6886810-Nov2025/", "title": "Four-year delay to major upgrade of DART network 'flies in the face' of best practice", "publisher": "TheJournal.ie", "retrievedAt": "2026-05-25", "confidence": "medium"},
+          {"url": "https://www.gov.ie/en/department-of-transport/press-releases/third-order-of-dart-carriages-to-replace-original-carriages-brings-total-dart-fleet-investment-to-670-million/", "title": "Third Order of DART carriages brings total DART Fleet Investment to €670 million", "publisher": "Department of Transport", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ],
+        "cameraTarget": {"lat": 53.35, "lon": -6.27, "zoom": 9}
+      },
+      {
+        "id": "milestone-2025-08-dart-coastal-north-approved",
+        "date": "2025-08-25",
+        "title": "An Coimisiún Pleanála approves DART+ Coastal North",
+        "summary": "An Coimisiún Pleanála (the successor to An Bord Pleanála) approved the DART+ Coastal North Railway Order on 25 August 2025 — the third DART+ project to receive planning consent. The order authorises 37 km of electrification and re-signalling between Malahide and Drogheda MacBride, station reconfiguration at multiple locations and depot modifications. Iarnród Éireann CEO Jim Meade said the DART+ programme 'will truly revolutionise commuting in the Greater Dublin Area'. NTA Interim CEO Hugh Creegan described the decision as 'an important step in delivering a better-connected public transport for the region'. Case reference 320164. Construction projected to take roughly three years from detailed design completion, subject to funding.",
+        "kind": "planning-decision",
+        "actors": [
+          {"kind": "body", "id": "an-bord-pleanala"},
+          {"kind": "body", "id": "nta"},
+          {"kind": "body", "id": "irish-rail"}
+        ],
+        "sources": [
+          {"url": "https://www.nationaltransport.ie/news/an-coimisiun-pleanala-approves-dart-coastal-north-railway-order/", "title": "An Coimisiún Pleanála approves DART+ Coastal North Railway Order", "publisher": "National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://www.irishrail.ie/en-ie/news/an-coimisiun-pleanala-approves-dart-coastal-north", "title": "An Coimisiún Pleanála approves DART+ Coastal North", "publisher": "Iarnród Éireann", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ],
+        "cameraTarget": {"lat": 53.62, "lon": -6.3, "zoom": 10, "pitch": 20},
+        "focusWaypointId": "wp-drogheda"
+      },
+      {
+        "id": "milestone-2025-12-third-fleet-order",
+        "date": "2025-12-22",
+        "title": "Third Alstom carriage order brings DART+ fleet investment to €670 m",
+        "summary": "On 22 December 2025 the Department of Transport announced the third order from Alstom under the Iarnród Éireann framework — bringing total carriages ordered to 285 (57 five-carriage trains) at total fleet investment of €670 million. Minister for Transport Darragh O'Brien framed the order as part of the NDP Sectoral Investment Plan for transport that 'will see over €10 billion of investment in public transport infrastructure'. The new trains are required to actually run the services the DART+ infrastructure consents enable.",
+        "kind": "other",
+        "actors": [
+          {"kind": "body", "id": "dept-transport"},
+          {"kind": "officeholder", "id": "darragh-obrien"}
+        ],
+        "sources": [
+          {"url": "https://www.gov.ie/en/department-of-transport/press-releases/third-order-of-dart-carriages-to-replace-original-carriages-brings-total-dart-fleet-investment-to-670-million/", "title": "Third Order of DART carriages brings total DART Fleet Investment to €670 million", "publisher": "Department of Transport", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://www.alstom.com/press-releases-news/2025/12/alstom-manufacture-additional-100-new-xtrapolis-carriages-irish-rail", "title": "Alstom to manufacture an additional 100 new X'trapolis carriages for Irish Rail", "publisher": "Alstom", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ],
+        "cameraTarget": {"lat": 53.35, "lon": -6.24, "zoom": 11}
+      }
+    ],
+    "alignments": [
+      {
+        "id": "alignment-current-dart",
+        "label": "Current DART network (50 km, electrified)",
+        "variant": "current",
+        "totalLengthKm": 50,
+        "waypoints": [
+          {"id": "wp-malahide", "name": "Malahide", "kind": "terminus", "lat": 53.4517, "lon": -6.1556, "served": true, "note": "Current northern terminus of the DART; DART+ Coastal North extends electrification beyond here to Drogheda."},
+          {"id": "wp-howth", "name": "Howth", "kind": "terminus", "lat": 53.3878, "lon": -6.0633, "served": true, "note": "Branch terminus on the existing DART; included within the DART+ Coastal North scope."},
+          {"id": "wp-howth-junction", "name": "Howth Junction & Donaghmede", "kind": "junction", "lat": 53.3917, "lon": -6.155, "served": true, "note": "Junction of the Howth branch and the Northern line; significant upgrades planned under DART+ Coastal North."},
+          {"id": "wp-connolly", "name": "Dublin Connolly", "kind": "station", "lat": 53.353, "lon": -6.2497, "served": true, "note": "Principal northern Dublin terminus; capacity enhancements planned under DART+ West."},
+          {"id": "wp-pearse", "name": "Pearse", "kind": "station", "lat": 53.343, "lon": -6.2497, "served": true, "note": "City-centre DART station; would have been an underground interchange under DART Underground."},
+          {"id": "wp-bray", "name": "Bray", "kind": "station", "lat": 53.2042, "lon": -6.1097, "served": true, "note": "Existing DART station in north Wicklow."},
+          {"id": "wp-greystones", "name": "Greystones", "kind": "terminus", "lat": 53.1444, "lon": -6.0631, "served": true, "note": "Current southern terminus of the DART; DART+ Coastal South still in preliminary design."}
+        ],
+        "sources": [
+          {"url": "https://www.irishrail.ie/about-us/iarnrod-eireann-services/dart-commuter", "title": "Iarnród Éireann DART and Commuter Services — Dublin", "publisher": "Iarnród Éireann", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://en.wikipedia.org/wiki/Dublin_Area_Rapid_Transit", "title": "Dublin Area Rapid Transit — Wikipedia", "publisher": "Wikipedia", "retrievedAt": "2026-05-25", "confidence": "low"}
+        ]
+      },
+      {
+        "id": "alignment-dart-plus-west",
+        "label": "DART+ West (Connolly/Spencer Dock to Maynooth and M3 Parkway)",
+        "variant": "current",
+        "totalLengthKm": 40,
+        "waypoints": [
+          {"id": "wp-spencer-dock", "name": "Spencer Dock (new)", "kind": "station", "lat": 53.351, "lon": -6.241, "served": true, "note": "New station with Luas Red Line interchange; granted under the DART+ West Railway Order (2024)."},
+          {"id": "wp-connolly-west", "name": "Dublin Connolly", "kind": "junction", "lat": 53.353, "lon": -6.2497, "served": true, "note": "Capacity enhancements approved; second station entrance via Preston Street."},
+          {"id": "wp-ashtown", "name": "Ashtown", "kind": "station", "lat": 53.376, "lon": -6.337, "served": true, "note": "Existing Maynooth-line station; Ashtown Road level-crossing replaced by underpass (basis for Burke Bros / Gowan JRs)."},
+          {"id": "wp-maynooth", "name": "Maynooth", "kind": "terminus", "lat": 53.382, "lon": -6.591, "served": true, "note": "Western terminus on the Maynooth line; new depot west of Maynooth was deleted from the Railway Order on flood-risk grounds."},
+          {"id": "wp-m3-parkway", "name": "M3 Parkway", "kind": "terminus", "lat": 53.4146, "lon": -6.5269, "served": true, "note": "Existing terminus on the M3 Parkway branch; part of the DART+ West electrification scope."}
+        ],
+        "sources": [
+          {"url": "https://www.dartplus.ie/en-ie/projects/dart-west", "title": "DART+ West", "publisher": "Iarnród Éireann / DART+", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://www.pleanala.ie/en-ie/case/314232", "title": "An Coimisiún Pleanála case 314232 — DART+ West", "publisher": "An Coimisiún Pleanála", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ]
+      },
+      {
+        "id": "alignment-dart-plus-south-west",
+        "label": "DART+ South West (Hazelhatch & Celbridge to Glasnevin via Phoenix Park Tunnel)",
+        "variant": "current",
+        "totalLengthKm": 20,
+        "waypoints": [
+          {"id": "wp-hazelhatch", "name": "Hazelhatch & Celbridge", "kind": "terminus", "lat": 53.305, "lon": -6.554, "served": true, "note": "Western terminus of DART+ South West; capacity rising from 5,000 to 20,000 passengers per peak hour per direction."},
+          {"id": "wp-park-west-cherry-orchard", "name": "Park West & Cherry Orchard", "kind": "junction", "lat": 53.336, "lon": -6.371, "served": true, "note": "Start of approved four-tracking under DART+ South West."},
+          {"id": "wp-heuston-west", "name": "Heuston West (proposed)", "kind": "station", "lat": 53.345, "lon": -6.295, "served": false, "note": "Mooted new station to serve Clancy Quay / Island Bridge; final inclusion subject to detailed design (status disputed in current project documentation)."},
+          {"id": "wp-heuston", "name": "Dublin Heuston", "kind": "junction", "lat": 53.346, "lon": -6.291, "served": true, "note": "Through-running enabled via the Phoenix Park Tunnel branch under DART+ South West."},
+          {"id": "wp-glasnevin", "name": "Glasnevin (new interchange)", "kind": "station", "lat": 53.371, "lon": -6.265, "served": true, "note": "New interchange with the Maynooth and Northern lines; MetroLink also targets a station here."}
+        ],
+        "sources": [
+          {"url": "https://www.dartplus.ie/en-ie/projects/dart-south-west", "title": "DART+ South West Project", "publisher": "Iarnród Éireann / DART+", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://www.irishrail.ie/en-ie/news/dart-south-west-approved", "title": "An Bord Pleanála approves DART+ South West Railway Order", "publisher": "Iarnród Éireann", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ]
+      },
+      {
+        "id": "alignment-dart-plus-coastal-north",
+        "label": "DART+ Coastal North (Malahide to Drogheda MacBride)",
+        "variant": "current",
+        "totalLengthKm": 37,
+        "waypoints": [
+          {"id": "wp-malahide-cn", "name": "Malahide", "kind": "junction", "lat": 53.4517, "lon": -6.1556, "served": true, "note": "Existing northern DART terminus; start of new electrification."},
+          {"id": "wp-balbriggan", "name": "Balbriggan", "kind": "station", "lat": 53.6086, "lon": -6.1817, "served": true, "note": "Existing Northern-line station; electrification under DART+ Coastal North."},
+          {"id": "wp-drogheda", "name": "Drogheda MacBride", "kind": "terminus", "lat": 53.7186, "lon": -6.3494, "served": true, "note": "Northern terminus of DART+ Coastal North; nearly doubles peak capacity (4,800 → 8,800 passengers/direction)."}
+        ],
+        "sources": [
+          {"url": "https://www.dartplus.ie/en-ie/projects/dart-north", "title": "DART+ Coastal North Project", "publisher": "Iarnród Éireann / DART+", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://www.nationaltransport.ie/news/an-coimisiun-pleanala-approves-dart-coastal-north-railway-order/", "title": "An Coimisiún Pleanála approves DART+ Coastal North Railway Order", "publisher": "National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ]
+      },
+      {
+        "id": "alignment-dart-plus-coastal-south",
+        "label": "DART+ Coastal South (Bray/Greystones — preliminary design)",
+        "variant": "current",
+        "waypoints": [
+          {"id": "wp-bray-cs", "name": "Bray", "kind": "station", "lat": 53.2042, "lon": -6.1097, "served": true, "note": "Within DART+ Coastal South scope; preliminary design as of 2026."},
+          {"id": "wp-greystones-cs", "name": "Greystones", "kind": "terminus", "lat": 53.1444, "lon": -6.0631, "served": true, "note": "Existing southern terminus; scope of any extension beyond Greystones (e.g. Wicklow) not in current Railway Order pipeline."}
+        ],
+        "sources": [
+          {"url": "https://www.dartplus.ie/", "title": "DART+ Programme", "publisher": "Iarnród Éireann / DART+", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ]
+      },
+      {
+        "id": "alignment-dart-underground-abandoned",
+        "label": "DART Underground / Interconnector (Railway Order 2011, lapsed 2025)",
+        "variant": "abandoned",
+        "totalLengthKm": 7.6,
+        "waypoints": [
+          {"id": "wp-du-inchicore", "name": "Inchicore (western portal)", "kind": "waypoint", "lat": 53.34, "lon": -6.32, "served": true, "note": "Western portal of the proposed tunnel; line would have surfaced to connect with Heuston and the Kildare line."},
+          {"id": "wp-du-heuston", "name": "Heuston (underground)", "kind": "station", "lat": 53.346, "lon": -6.291, "served": true, "note": "Underground DART station beneath Heuston."},
+          {"id": "wp-du-christchurch", "name": "Christchurch (underground)", "kind": "station", "lat": 53.343, "lon": -6.273, "served": true, "note": "Underground station in the medieval core."},
+          {"id": "wp-du-stephens-green", "name": "St Stephen's Green (underground)", "kind": "station", "lat": 53.339, "lon": -6.259, "served": true, "note": "Underground station, intended to interchange with the Luas Green Line and (later) MetroLink."},
+          {"id": "wp-du-pearse", "name": "Pearse (underground)", "kind": "station", "lat": 53.343, "lon": -6.2497, "served": true, "note": "Underground station beneath the existing surface DART platforms."},
+          {"id": "wp-du-docklands", "name": "Docklands / Spencer Dock (eastern portal)", "kind": "terminus", "lat": 53.351, "lon": -6.241, "served": true, "note": "Eastern portal; surface connection to the Northern line."}
+        ],
+        "sources": [
+          {"url": "https://en.wikipedia.org/wiki/DART_Underground", "title": "DART Underground — Wikipedia", "publisher": "Wikipedia", "retrievedAt": "2026-05-25", "confidence": "low"},
+          {"url": "https://www.awnconsulting.com/go/environmental_services/environmental_impact_assessment/key_projects/dart-underground-an-bord-plean-la-oral-hearing", "title": "DART Underground An Bord Pleanála Oral Hearing", "publisher": "AWN Consulting", "retrievedAt": "2026-05-25", "confidence": "medium"}
+        ]
+      }
+    ],
+    "impacts": [
+      {
+        "id": "impact-capacity-uplift",
+        "category": "transport-modal",
+        "severity": "major",
+        "title": "Doubling of Greater Dublin rail capacity",
+        "description": "The combined DART+ Programme is designed to double peak-hour rail capacity in the Greater Dublin Area from approximately 26,000 to 52,000 passengers per direction per hour, with proportionate gains on each sub-project: DART+ West rising from 5,000 to over 13,200; DART+ South West from 5,000 to 20,000; DART+ Coastal North from about 4,800 to 8,800. The intended modal shift away from car commuting is the core climate-policy rationale for the programme.",
+        "assessmentPublished": true,
+        "sources": [
+          {"url": "https://www.irishtimes.com/news/environment/dart-s-2-6bn-extension-plan-beyond-dublin-unveiled-after-15-years-1.4339195", "title": "DART's €2.6 bn extension plan beyond Dublin unveiled after 15 years", "publisher": "Irish Times", "retrievedAt": "2026-05-25", "confidence": "medium"},
+          {"url": "https://www.dartplus.ie/en-ie/projects/dart-south-west", "title": "DART+ South West Project", "publisher": "Iarnród Éireann / DART+", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://www.nationaltransport.ie/news/an-coimisiun-pleanala-approves-dart-coastal-north-railway-order/", "title": "An Coimisiún Pleanála approves DART+ Coastal North Railway Order", "publisher": "National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ]
+      },
+      {
+        "id": "impact-climate",
+        "category": "climate",
+        "severity": "major",
+        "title": "Decarbonisation of suburban rail and substitution for car kilometres",
+        "description": "Replacing diesel commuter rolling stock with battery-electric / overhead-electric carriages on three of the four corridors out of Dublin removes a large fraction of the Iarnród Éireann fleet's tailpipe emissions, and the additional capacity is intended to support modal shift from private cars under the Climate Action Plan's 42–50% transport-emissions reduction target by 2030. The NTA's 2022 GDA Transport Strategy modelled DART+ as a core component of the package projected to deliver a 69% drop in transport emissions by 2042.",
+        "assessmentPublished": true,
+        "sources": [
+          {"url": "https://www.transportforireland.ie/news/transport-emissions-to-fall-by-69-under-ntas-gda-strategy/", "title": "Transport Emissions to fall by 69% under NTA's GDA Strategy", "publisher": "Transport for Ireland", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://www.gov.ie/en/department-of-transport/press-releases/third-order-of-dart-carriages-to-replace-original-carriages-brings-total-dart-fleet-investment-to-670-million/", "title": "Third Order of DART carriages brings total DART Fleet Investment to €670 million", "publisher": "Department of Transport", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ]
+      },
+      {
+        "id": "impact-fiscal",
+        "category": "fiscal",
+        "severity": "major",
+        "title": "Multi-billion-euro exchequer exposure with rising central estimate",
+        "description": "DART+ South West alone was reported in the 2025 NDP Review at 'over €1 billion'; the overall DART+ Programme envelope is in the multi-billion-euro range when the four sub-projects, the €670 m Alstom fleet contract and depot works are aggregated, with funding sequenced over the NDP horizon to 2030 and beyond. The July 2025 NDP Review slipped DART+ South West construction from a 2026 start to '2030+' (procurement 2028–2029), raising real-cost-of-delay risk that compounds with construction-cost inflation.",
+        "assessmentPublished": true,
+        "sources": [
+          {"url": "https://www.thejournal.ie/dart-south-west-line-6886810-Nov2025/", "title": "Four-year delay to major upgrade of DART network 'flies in the face' of best practice", "publisher": "TheJournal.ie", "retrievedAt": "2026-05-25", "confidence": "medium"},
+          {"url": "https://irishcycle.com/2025/07/25/minister-says-ndp-funding-will-enable-us-to-progress-dart-and-busconnects/", "title": "Minister says NDP funding will 'enable us to progress… DART+ and BusConnects'", "publisher": "IrishCycle.com", "retrievedAt": "2026-05-25", "confidence": "medium"},
+          {"url": "https://www.nationaltransport.ie/wp-content/uploads/2022/08/20210910-DART-Programme-Preliminary-Business-Case_Final.pdf", "title": "DART+ Programme Preliminary Business Case (PDF)", "publisher": "National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ]
+      },
+      {
+        "id": "impact-community-level-crossings",
+        "category": "community",
+        "severity": "moderate",
+        "title": "Level-crossing closures and urban-realm interventions on DART+ West",
+        "description": "DART+ West involves the closure of six level crossings along the Maynooth corridor (notably Ashtown Road, replaced with an underpass) and associated road-works on adjoining streets. Affected businesses including Burke Brothers (hardware/electrical wholesale) and the Gowan Motor Group brought judicial-review proceedings in the High Court over land-take and traffic-pattern effects on Mill Lane; both withdrew their challenges in June 2025 before the substantive hearing.",
+        "assessmentPublished": true,
+        "sources": [
+          {"url": "https://www.irishtimes.com/transport/2025/03/04/new-dart-west-extension-to-maynooth-faces-judicial-review-challenges/", "title": "New DART+ West extension to Maynooth faces judicial review challenges", "publisher": "Irish Times", "retrievedAt": "2026-05-25", "confidence": "medium"},
+          {"url": "https://www.rte.ie/news/regional/2025/0623/1519932-dart-west-project/", "title": "DART network to be extended as judicial reviews withdrawn", "publisher": "RTÉ News", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ]
+      },
+      {
+        "id": "impact-dart-underground-foregone",
+        "category": "transport-modal",
+        "severity": "major",
+        "title": "Through-running between south-west and north Dublin foregone — DART Underground unbuilt",
+        "description": "By granting and then not funding the DART Underground Railway Order (2011), redesigning it (2015), and ultimately mothballing it beyond 2042 in the 2022 GDA Transport Strategy, the Irish state has effectively foregone the planned through-running of heavy rail between Heuston/Kildare and the Northern/Maynooth corridors via a city-centre tunnel — a structural constraint the NTA's own 2021 feasibility study acknowledged would need to be addressed 'over the longer term'. Critics of the 2022 strategy (including respondents to its public consultation) disputed the NTA's 10,000-net-new-passengers/day modelling, arguing the journey-quality benefit to tens of thousands of existing public-transport users was undervalued.",
+        "assessmentPublished": true,
+        "sources": [
+          {"url": "https://nationaltransport.ie/wp-content/uploads/2021/11/DART-Tunnel-Route-Options-and-Feasibility.pdf", "title": "DART+ Tunnel Route Options and Feasibility Final Report", "publisher": "National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://www.nationaltransport.ie/wp-content/uploads/2023/01/Public-Consultation-Report.pdf", "title": "NTA Transport Strategy for the GDA — Public Consultation Report", "publisher": "National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://www.irishtimes.com/opinion/editorial/the-irish-times-view-on-the-dart-underground-a-project-worth-another-look-1.4542629", "title": "The Irish Times view on the DART Underground: a project worth another look", "publisher": "Irish Times", "retrievedAt": "2026-05-25", "confidence": "medium"}
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-eia-directive",
+        "source": "eu-directive",
+        "instrument": "EIA Directive 2011/92/EU (as amended by 2014/52/EU)",
+        "obligation": "Member States must ensure that projects likely to have significant effects on the environment are subject to an environmental impact assessment before consent is granted; for rail infrastructure of the type included in DART+ this is a mandatory requirement of any Railway Order under the Transport (Railway Infrastructure) Act 2001.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32011L0092",
+        "consequenceIfBreached": "Railway Order can be quashed on judicial review (the live risk that materialised with the Burke Brothers and Gowan Motor Group proceedings on DART+ West); CJEU infringement proceedings against the State.",
+        "sources": [
+          {"url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32011L0092", "title": "Directive 2011/92/EU on environmental impact assessment", "publisher": "EUR-Lex", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ]
+      },
+      {
+        "id": "obligation-habitats-directive",
+        "source": "eu-directive",
+        "instrument": "Habitats Directive 92/43/EEC, Article 6(3)",
+        "obligation": "Any plan or project not directly connected with the management of a Natura 2000 site, but likely to have a significant effect on it, must be subject to an 'appropriate assessment' of its implications for the site's conservation objectives. Relevant on DART+ Coastal North in particular given proximity to coastal SACs/SPAs north of Dublin.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A31992L0043",
+        "consequenceIfBreached": "Railway Order can be quashed on judicial review; project may only proceed under Imperative Reasons of Overriding Public Interest with compensatory measures (Art 6(4)).",
+        "sources": [
+          {"url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A31992L0043", "title": "Council Directive 92/43/EEC on the conservation of natural habitats and of wild fauna and flora", "publisher": "EUR-Lex", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ]
+      },
+      {
+        "id": "obligation-irish-statute-railway-order",
+        "source": "irish-statute",
+        "instrument": "Transport (Railway Infrastructure) Act 2001",
+        "obligation": "Construction or operation of railway infrastructure of the kind included in DART+ requires a Railway Order made by An Bord Pleanála / An Coimisiún Pleanála under the 2001 Act, following statutory public consultation and (where relevant) an oral hearing. Compulsory Purchase Order powers attach.",
+        "url": "https://www.irishstatutebook.ie/eli/2001/act/55/enacted/en/html",
+        "consequenceIfBreached": "No construction can lawfully proceed without the Order; the Order itself can be challenged by judicial review within statutory time limits.",
+        "sources": [
+          {"url": "https://www.irishstatutebook.ie/eli/2001/act/55/enacted/en/html", "title": "Transport (Railway Infrastructure) Act 2001", "publisher": "Irish Statute Book", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ]
+      },
+      {
+        "id": "obligation-climate-action-act",
+        "source": "irish-statute",
+        "instrument": "Climate Action and Low Carbon Development (Amendment) Act 2021",
+        "obligation": "Public bodies including the Department of Transport, NTA and Iarnród Éireann must perform their functions in a manner consistent with the State's climate objectives — net-zero by 2050 and a 51% cut in emissions by 2030 — and with sectoral emissions ceilings. DART+ is one of the largest single transport-decarbonisation interventions used to justify performance against the transport ceiling.",
+        "url": "https://www.irishstatutebook.ie/eli/2021/act/32/enacted/en/html",
+        "consequenceIfBreached": "Judicial review of decisions inconsistent with the climate objectives; loss of headroom under the binding sectoral ceiling forces other parts of transport policy to compensate.",
+        "sources": [
+          {"url": "https://www.irishstatutebook.ie/eli/2021/act/32/enacted/en/html", "title": "Climate Action and Low Carbon Development (Amendment) Act 2021", "publisher": "Irish Statute Book", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ]
+      },
+      {
+        "id": "obligation-cef-regulation",
+        "source": "eu-regulation",
+        "instrument": "Regulation (EU) 2021/1153 establishing the Connecting Europe Facility (2021–2027)",
+        "obligation": "EU grant funding for trans-European transport network projects (including the €8.8 m CEF grant for DART+ South West/Kildare line studies in 2020) is conditional on compliance with the regulation's eligibility, monitoring and reporting requirements; sub-standard project delivery can trigger clawback.",
+        "url": "https://eur-lex.europa.eu/eli/reg/2021/1153/oj",
+        "consequenceIfBreached": "Clawback of EU funds disbursed; ineligibility for future CEF calls.",
+        "sources": [
+          {"url": "https://cinea.ec.europa.eu/programmes/connecting-europe-facility_en", "title": "Connecting Europe Facility", "publisher": "European Climate, Infrastructure and Environment Executive Agency (CINEA)", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://eur-lex.europa.eu/eli/reg/2021/1153/oj", "title": "Regulation (EU) 2021/1153 — Connecting Europe Facility", "publisher": "EUR-Lex", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ]
+      }
+    ],
+    "relatedCommitments": [
+      {
+        "commitmentId": "pfg-2025-transport-rail-review",
+        "relevance": "DART+ is the central delivery vehicle, alongside MetroLink and BusConnects, for the rail commitments in the 2025 Programme for Government and the All-Island Strategic Rail Review the Government committed to act on."
+      }
+    ],
+    "citizenObjections": [
+      {
+        "id": "objection-burke-bros-jr",
+        "raisedBy": "Burke Brothers (hardware and electrical wholesale company)",
+        "raisedAt": "2025-03",
+        "forum": "litigation",
+        "summary": "Burke Brothers brought a judicial review of An Bord Pleanála's grant of the DART+ West Railway Order, arguing the project would 'significantly affect their operations' through land-take and changes to road layout near Ashtown station (including replacement of the Ashtown Road level crossing with an underpass and anticipated traffic increase on Mill Lane). The challenge was set down for a three-day hearing on 23 June 2025 before Mr Justice Garrett Simons but was withdrawn before the hearing.",
+        "sources": [
+          {"url": "https://www.irishtimes.com/transport/2025/03/04/new-dart-west-extension-to-maynooth-faces-judicial-review-challenges/", "title": "New DART+ West extension to Maynooth faces judicial review challenges", "publisher": "Irish Times", "retrievedAt": "2026-05-25", "confidence": "medium"},
+          {"url": "https://www.rte.ie/news/regional/2025/0623/1519932-dart-west-project/", "title": "DART network to be extended as judicial reviews withdrawn", "publisher": "RTÉ News", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ]
+      },
+      {
+        "id": "objection-gowan-motor-jr",
+        "raisedBy": "Gowan Motor Group",
+        "raisedAt": "2025-03",
+        "forum": "litigation",
+        "summary": "Gowan Motor Group brought a separate judicial review of the DART+ West Railway Order alongside Burke Brothers, on broadly similar grounds — land-take and operational disruption from the Ashtown-area works. The challenge was also withdrawn ahead of the June 2025 hearing.",
+        "sources": [
+          {"url": "https://www.irishtimes.com/transport/2025/03/04/new-dart-west-extension-to-maynooth-faces-judicial-review-challenges/", "title": "New DART+ West extension to Maynooth faces judicial review challenges", "publisher": "Irish Times", "retrievedAt": "2026-05-25", "confidence": "medium"},
+          {"url": "https://www.rte.ie/news/regional/2025/0623/1519932-dart-west-project/", "title": "DART network to be extended as judicial reviews withdrawn", "publisher": "RTÉ News", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ]
+      },
+      {
+        "id": "objection-feljin-jose-2025",
+        "raisedBy": "Feljin Jose (Green Party transport spokesperson)",
+        "raisedAt": "2025-11",
+        "forum": "press",
+        "summary": "Following publication of the NDP Review that pushed DART+ South West construction to 2030+, Green Party transport spokesperson Feljin Jose argued the delay decisions 'fly in the face' of government policy on enabling infrastructure to unlock housing, attributing them to reduced public-transport funding allocations within the revised plan.",
+        "sources": [
+          {"url": "https://www.thejournal.ie/dart-south-west-line-6886810-Nov2025/", "title": "Four-year delay to major upgrade of DART network 'flies in the face' of best practice", "publisher": "TheJournal.ie", "retrievedAt": "2026-05-25", "confidence": "medium"}
+        ]
+      },
+      {
+        "id": "objection-dart-underground-revival",
+        "raisedBy": "Pro-DART-Underground respondents to the 2021 GDA Strategy public consultation",
+        "raisedAt": "2021-11",
+        "forum": "public-consultation",
+        "summary": "Multiple respondents to the NTA's draft Transport Strategy for the GDA 2022–2042 disputed the modelling underpinning the decision to defer DART+ Tunnel beyond 2042 — specifically the NTA's claim that the tunnel would attract only ~10,000 net new public-transport users per day. Respondents argued the journey-quality and reliability benefit to existing public-transport users was undervalued and that the project should not be deferred. The NTA's Public Consultation Report records the dispute but the deferral position was retained.",
+        "sources": [
+          {"url": "https://www.nationaltransport.ie/wp-content/uploads/2023/01/Public-Consultation-Report.pdf", "title": "NTA Transport Strategy for the GDA — Public Consultation Report", "publisher": "National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"},
+          {"url": "https://www.thejournal.ie/dart-underground-metrolink-5596181-Nov2021/", "title": "Underground DART line mothballed for 20 years", "publisher": "TheJournal.ie", "retrievedAt": "2026-05-25", "confidence": "medium"}
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-metrolink",
+        "name": "MetroLink (Dublin)",
+        "delayYears": 15,
+        "note": "The other half of Dublin's 'great unbuilt' heavy-rail project: scoped in the same 2001 Platform for Change strategy, granted a 2011 Railway Order (as Metro North) shelved weeks later in the same November 2011 capital cuts, re-launched 2015 / re-branded MetroLink 2018, finally granted a Railway Order on 2 October 2025. The pattern — long planning, intermittent political will, repeated re-scoping — is the closest domestic analog for the DART Underground story.",
+        "sources": [
+          {"url": "https://www.oireachtas.ie/en/press-centre/press-releases/20230704-committee-of-public-accounts-pac-warns-cost-of-planned-dublin-metrolink-project-must-not-exceed-9-5bn/", "title": "PAC warns cost of planned Dublin MetroLink project must not exceed €9.5 bn", "publisher": "Houses of the Oireachtas", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ]
+      },
+      {
+        "id": "comparable-crossrail",
+        "name": "Crossrail / Elizabeth Line, London",
+        "delayYears": 4,
+        "costOverrunEuros": 4000000000,
+        "note": "Approved late 2007 at £15.9 bn for opening December 2018; delivered in stages from May 2022 (~4 years late) at approximately £18.9 bn (~£3 bn / ~€4 bn over baseline). UK National Audit Office and Public Accounts Committee identified systems-integration underestimation as the principal failure mode — directly analogous to the systems-integration phase the DART+ programme enters post-Railway-Order.",
+        "sources": [
+          {"url": "https://committees.parliament.uk/work/4006/crossrail-inquiry/news/98461/taxpayers-let-down-by-delay-and-climbing-costs-of-crossrail/", "title": "Taxpayers let down by delay and climbing costs of Crossrail", "publisher": "UK Parliament (Public Accounts Committee)", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ]
+      },
+      {
+        "id": "comparable-navan-rail",
+        "name": "Navan Rail Line",
+        "delayYears": 0,
+        "note": "Sister project under the All-Island Strategic Rail Review and 2022 GDA Transport Strategy. The Navan EPR (published 20 May 2026) is the most recent re-announcement on the Dublin commuter rail family; the relationship of DART+ to Navan Rail is that DART+ West's electrification to M3 Parkway is the natural Dublin-end interface for any future Navan extension.",
+        "sources": [
+          {"url": "https://www.nationaltransport.ie/news/plans-for-new-navan-railway-published/", "title": "Plans for new Navan railway published", "publisher": "National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"}
+        ]
+      }
+    ],
+    "cost": {
+      "centralEuros": 5000000000,
+      "lowEuros": 2600000000,
+      "highEuros": 9000000000,
+      "priceBaseYear": 2025,
+      "sources": [
+        {"url": "https://www.irishtimes.com/news/environment/dart-s-2-6bn-extension-plan-beyond-dublin-unveiled-after-15-years-1.4339195", "title": "DART's €2.6 bn extension plan beyond Dublin unveiled after 15 years", "publisher": "Irish Times", "retrievedAt": "2026-05-25", "confidence": "medium"},
+        {"url": "https://www.gov.ie/en/department-of-transport/press-releases/third-order-of-dart-carriages-to-replace-original-carriages-brings-total-dart-fleet-investment-to-670-million/", "title": "Third Order of DART carriages brings total DART Fleet Investment to €670 million", "publisher": "Department of Transport", "retrievedAt": "2026-05-25", "confidence": "high"},
+        {"url": "https://www.thejournal.ie/dart-south-west-line-6886810-Nov2025/", "title": "Four-year delay to major upgrade of DART network 'flies in the face' of best practice", "publisher": "TheJournal.ie", "retrievedAt": "2026-05-25", "confidence": "medium"},
+        {"url": "https://www.nationaltransport.ie/wp-content/uploads/2022/08/20210910-DART-Programme-Preliminary-Business-Case_Final.pdf", "title": "DART+ Programme Preliminary Business Case (PDF)", "publisher": "National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"}
+      ]
+    },
+    "schedule": {
+      "projectedOpeningYear": 2030,
+      "delayRiskYearsLow": 2,
+      "delayRiskYearsHigh": 8,
+      "delayRationale": "DART+ West enabling works are signalled to start in late 2026, with first new Alstom DART+ trains entering service the same year. DART+ South West, despite consent secured in November 2024, has been pushed to '2030+' for construction by the 2025 NDP Review (procurement 2028–2029) — Trinity transport economist Brian Caulfield warned this delivery sequence risks 'fly[ing] in the face' of international best practice on enabling-infrastructure-first delivery. DART+ Coastal North construction is projected at roughly three years from detailed design. Aggregate programme delay risk is bounded on the low end by analogous overruns on Crossrail (~4 years) and on the high end by Irish judicial-review pattern around protected designations and capital re-prioritisation cycles.",
+      "sources": [
+        {"url": "https://www.thejournal.ie/dart-south-west-line-6886810-Nov2025/", "title": "Four-year delay to major upgrade of DART network 'flies in the face' of best practice", "publisher": "TheJournal.ie", "retrievedAt": "2026-05-25", "confidence": "medium"},
+        {"url": "https://www.rte.ie/news/regional/2025/0623/1519932-dart-west-project/", "title": "DART network to be extended as judicial reviews withdrawn", "publisher": "RTÉ News", "retrievedAt": "2026-05-25", "confidence": "high"},
+        {"url": "https://www.nationaltransport.ie/news/an-coimisiun-pleanala-approves-dart-coastal-north-railway-order/", "title": "An Coimisiún Pleanála approves DART+ Coastal North Railway Order", "publisher": "National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"}
+      ]
+    },
+    "sources": [
+      {"url": "https://www.dartplus.ie/", "title": "DART+ Programme — official project portal", "publisher": "Iarnród Éireann / National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"},
+      {"url": "https://www.nationaltransport.ie/planning-and-investment/transport-investment/projects/dart-programme/dart-programme-preliminary-business-case/", "title": "DART+ Programme Preliminary Business Case", "publisher": "National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"},
+      {"url": "https://www.nationaltransport.ie/planning-and-investment/strategic-planning/greater-dublin-area-transport-strategy/", "title": "Greater Dublin Area Transport Strategy 2022–2042", "publisher": "National Transport Authority", "retrievedAt": "2026-05-25", "confidence": "high"},
+      {"url": "https://www.gov.ie/en/department-of-transport/press-releases/third-order-of-dart-carriages-to-replace-original-carriages-brings-total-dart-fleet-investment-to-670-million/", "title": "Third Order of DART carriages brings total DART Fleet Investment to €670 million", "publisher": "Department of Transport", "retrievedAt": "2026-05-25", "confidence": "high"},
+      {"url": "https://assets.gov.ie/265178/a839ee26-16c4-407d-bd5b-327ce0e067f5.pdf", "title": "All-Island Strategic Rail Review — Draft Report (August 2023)", "publisher": "Department of Transport / Department for Infrastructure (NI)", "retrievedAt": "2026-05-25", "confidence": "high"},
+      {"url": "https://en.wikipedia.org/wiki/DART_Underground", "title": "DART Underground — Wikipedia", "publisher": "Wikipedia", "retrievedAt": "2026-05-25", "confidence": "low"}
+    ],
+    "asOf": "2026-05-25",
+    "methodologyVersion": "projects-1.0.0",
+    "contextLayers": ["rail-network", "cities", "counties"]
+  }
+}
