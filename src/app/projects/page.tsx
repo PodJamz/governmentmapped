@@ -71,12 +71,6 @@ const COMING_SOON: ComingSoonEntry[] = [
       "IPAS accommodation failures, tented camps, processing backlogs, and the community tensions created by an under-resourced system.",
   },
   {
-    name: "M20 Cork–Limerick Motorway",
-    sector: "Transport · Environment",
-    tagline:
-      "Ireland's largest road project at over €5 billion. Climate obligations, land acquisition disputes, and whether a motorway is the right answer for the Atlantic corridor.",
-  },
-  {
     name: "CAMHS & Mental Health Services",
     sector: "Health",
     tagline:
