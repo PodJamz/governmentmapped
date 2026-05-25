@@ -62,7 +62,14 @@ const IRELAND_EXTENT: [[number, number], [number, number]] = [
 // GeoJSON fetch helpers
 // ---------------------------------------------------------------------------
 
-async function fetchGeoJson(url: string): Promise<GeoJSON.FeatureCollection | null> {
+// When deployed under 8gi.org/policy/ireland via Vercel rewrite, relative
+// /geodata/* URLs would resolve to 8gi.org/geodata/... (not this app).
+// NEXT_PUBLIC_ASSET_HOST (set in Vercel to the govmapped deployment URL)
+// makes public-folder fetches absolute so they always hit the right origin.
+const ASSET_HOST = process.env.NEXT_PUBLIC_ASSET_HOST ?? '';
+
+async function fetchGeoJson(path: string): Promise<GeoJSON.FeatureCollection | null> {
+  const url = path.startsWith('http') ? path : `${ASSET_HOST}${path}`;
   try {
     const res = await fetch(url);
     if (!res.ok) return null;
