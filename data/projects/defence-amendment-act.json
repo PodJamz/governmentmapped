@@ -1,0 +1,862 @@
+{
+  "project": {
+    "id": "defence-amendment-act",
+    "name": "Defence (Amendment) Act 2024",
+    "tagline": "The Defence (Amendment) Act 2024 removed the statutory requirement for a UN Security Council or General Assembly mandate before Irish troops can deploy abroad, replacing it with a requirement to act 'consistently with the principles of the UN Charter' — a change opponents describe as the effective end of Ireland's triple lock on military neutrality.",
+    "summary": "Since 1960 Irish troops have deployed overseas only when three conditions were satisfied simultaneously: a Government decision, a resolution of both Houses of the Oireachtas, and a mandate from the United Nations Security Council or General Assembly. This arrangement — never formally called the 'triple lock' in primary legislation but so named in the 2000 White Paper on Defence and consistently treated as such in successive programmes for Government — was the operational expression of Ireland's policy of military neutrality. It reflected the view that Irish forces should engage in collective security only through the universally legitimate framework of the United Nations. Ireland was the first country to make this commitment in law and has participated in every major UN peacekeeping operation since 1958, accumulating the longest continuous unbroken UN peacekeeping record of any country.\n\nThe Defence (Amendment) Act 2024 amended section 2 of the Defence Act 1954 to remove the UN mandate requirement. The Bill was brought by the coalition Government of Fianna Fáil, Fine Gael and the Green Party, with the Minister for Defence Micheál Martin (Tánaiste) as the lead minister, and was justified principally on the grounds that a permanent member of the UN Security Council — namely Russia or China — could by veto block a legitimate deployment of Irish troops on an operation the Government considered lawful and appropriate. The Act substitutes language requiring that any mission must be 'consistent with the principles of the United Nations Charter', which the Government argued preserved the spirit of the triple lock while removing the operational veto risk.\n\nOpposition parties — principally Sinn Féin, People Before Profit and several Independents — argued at Dáil Second and Committee Stages that the amendment did not preserve but rather abolished the triple lock in substance, that the replacement language ('principles of the UN Charter') is vague and non-justiciable, and that the practical effect was to allow Irish troops to participate in EU-led rapid-reaction operations that have no UN mandate. Critics also placed the legislation within a broader European trajectory: Ireland had joined NATO's Partnership for Peace in 1999, signed up to EU battlegroup rosters from 2007, and joined PESCO in 2017; the 2024 Act, they argued, was the 'final nail in the coffin' of military neutrality.\n\nThe broader EU context matters. The European Commission appointed Andrius Kubilius as the first dedicated EU Commissioner for Defence and Space in November 2024 and openly discussed the creation of a 'European Defence Union'. In March 2025 the Commission announced the ReArm Europe / SAFE (Security Action for Europe) initiative, a €150 billion defence spending package in part funded by redirecting structural and cohesion funds — a development critics cited as evidence that EU integration and military spending were being conflated in ways Ireland's neutrality policy had not anticipated. As of May 2026 the Act is enacted and in force; there is no legal challenge on the public record but opposition parties continue to call for a referendum to enshrine neutrality in the Constitution.",
+    "status": "active",
+    "sector": "other",
+    "leadDepartmentBodyId": "dept-defence",
+    "leadAgencyBodyId": "defence-forces",
+    "responsibleOfficeholderIds": ["micheál-martin"],
+    "history": [
+      {
+        "id": "milestone-1958-unogil-lebanon",
+        "date": "1958-06",
+        "title": "Ireland's first UN mission — UNOGIL, Lebanon (observers only)",
+        "summary": "In June 1958 Ireland contributed military observers to the United Nations Observation Group in Lebanon (UNOGIL), becoming one of the first countries to participate in a UN field mission. The deployment was observer-only — unarmed officers — and required a Government decision. No Oireachtas resolution was required under the 1954 Act as written at that point. UNOGIL established Ireland's participation in the UN collective-security framework and preceded the formal policy that would become the triple lock.",
+        "kind": "deployment",
+        "actors": [
+          { "kind": "body", "id": "defence-forces" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.military.ie/en/public-information/publications/history-of-the-defence-forces/overseas-deployments/",
+            "title": "Overseas deployments — history of the Defence Forces",
+            "publisher": "Irish Defence Forces",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://peacekeeping.un.org/en/mission/past/unogil.htm",
+            "title": "United Nations Observation Group in Lebanon (UNOGIL)",
+            "publisher": "United Nations Department of Peace Operations",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-1960-onuc-congo",
+        "date": "1960-07",
+        "title": "ONUC Congo — Ireland's first armed peacekeeping deployment; Niemba Ambush",
+        "summary": "In July 1960 Ireland deployed armed troops to the United Nations Operation in the Congo (ONUC), responding to UN Security Council Resolution 143 (1960). This was the first overseas deployment of Irish armed soldiers under UN auspices and established the principle that deployment required both a Government decision and a UN Security Council mandate. On 8 November 1960 nine members of an Irish patrol were killed in an ambush at Niemba by Baluba fighters — Ireland's single largest military loss in a UN operation. A total of 26 Irish soldiers were killed during the ONUC mission. The Congo deployment forged the Irish Defence Forces' peacekeeping identity under the UN blue beret.",
+        "kind": "deployment",
+        "actors": [
+          { "kind": "body", "id": "defence-forces" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.military.ie/en/public-information/publications/history-of-the-defence-forces/overseas-deployments/",
+            "title": "Overseas deployments — history of the Defence Forces",
+            "publisher": "Irish Defence Forces",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://peacekeeping.un.org/en/mission/past/onuc.htm",
+            "title": "United Nations Operation in the Congo (ONUC)",
+            "publisher": "United Nations Department of Peace Operations",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/archives/exhibitions/1681-niemba-ambush/",
+            "title": "Niemba Ambush — RTÉ archives",
+            "publisher": "RTÉ",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-1954-defence-act",
+        "date": "1960-07",
+        "title": "Defence Act 1954 s.2(1) — Oireachtas resolution requirement established in practice",
+        "summary": "Section 2(1) of the Defence Act 1954 vested authority over overseas deployments in the Government and the Houses of the Oireachtas. The requirement for a Dáil and Seanad resolution before deployment of armed troops beyond the State became established practice from the Congo deployment onward, though the UN mandate requirement was not yet codified as a statutory provision; it developed as a constitutional and political convention. The 1954 Act was the primary legislative anchor until its amendment by the Defence (Amendment) Act 2024.",
+        "kind": "legislation",
+        "actors": [
+          { "kind": "body", "id": "dept-defence" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/1954/act/18/enacted/en/html",
+            "title": "Defence Act 1954 (No. 18 of 1954)",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-1978-unifil-begins",
+        "date": "1978-04",
+        "title": "UNIFIL Lebanon — Ireland's longest continuous peacekeeping commitment begins",
+        "summary": "Ireland contributed troops to the United Nations Interim Force in Lebanon (UNIFIL) from its establishment in April 1978 under UN Security Council Resolution 425 (1978). Ireland has served continuously in UNIFIL ever since — making it Ireland's longest unbroken UN peacekeeping commitment. As of 2024 Ireland maintains a battalion-strength contribution to UNIFIL. The UNIFIL deployment is the most frequently cited example by proponents of the triple lock as evidence that the UN mandate requirement has facilitated, not impeded, Irish peacekeeping.",
+        "kind": "deployment",
+        "actors": [
+          { "kind": "body", "id": "defence-forces" }
+        ],
+        "sources": [
+          {
+            "url": "https://unifil.unmissions.org/",
+            "title": "United Nations Interim Force in Lebanon (UNIFIL)",
+            "publisher": "United Nations — UNIFIL",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.military.ie/en/overseas-deployments/current-deployments/unifil/",
+            "title": "UNIFIL — Irish Defence Forces current deployment",
+            "publisher": "Irish Defence Forces",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-1999-pfp",
+        "date": "1999-12",
+        "title": "Ireland joins NATO's Partnership for Peace",
+        "summary": "Ireland formally joined NATO's Partnership for Peace (PfP) in December 1999, having declined to do so in 1994 when the programme was established, because of concerns about the implications for military neutrality. Membership of PfP involves co-operation with NATO structures on peacekeeping, joint training and civil-emergency planning, but does not entail a collective-defence obligation. Critics of Ireland's neutrality trajectory cite PfP membership as the first formal institutional alignment with NATO structures; the Government position at the time was that PfP was compatible with neutrality because Ireland remained outside the collective-defence commitments of NATO's Article 5.",
+        "kind": "other",
+        "actors": [
+          { "kind": "body", "id": "dept-defence" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.nato.int/cps/en/natohq/topics_49201.htm",
+            "title": "Partnership for Peace — NATO",
+            "publisher": "NATO",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/publication/f4e24-white-paper-on-defence-2000/",
+            "title": "White Paper on Defence 2000",
+            "publisher": "Department of Defence",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2000-white-paper-triple-lock",
+        "date": "2000-02",
+        "title": "White Paper on Defence 2000 — Government formalises the 'triple lock' policy",
+        "summary": "The White Paper on Defence published in February 2000 is the document in which the Irish Government first formally articulated the 'triple lock' as a deliberate policy rather than merely a practice. The three conditions stated were: (1) authorisation by the UN Security Council or General Assembly, (2) a Government decision, and (3) approval by a resolution of both Houses of the Oireachtas. The White Paper made clear that all three conditions must be satisfied before Irish troops could be deployed overseas in an armed capacity. This formal articulation formed the baseline against which the Defence (Amendment) Act 2024 is measured.",
+        "kind": "study",
+        "actors": [
+          { "kind": "body", "id": "dept-defence" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/f4e24-white-paper-on-defence-2000/",
+            "title": "White Paper on Defence 2000",
+            "publisher": "Department of Defence",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2007-eu-battlegroups",
+        "date": "2007-01",
+        "title": "Ireland participates in EU Battlegroup roster — Nordic Battlegroup",
+        "summary": "Ireland participated in the EU Battlegroup roster for the first time as part of the Nordic Battlegroup, which was on standby during the first half of 2008. EU Battlegroups are multinational rapid-reaction units of approximately 1,500 troops held at high readiness for 10-day deployment. Participation in the roster was approved by Government decision without a Dáil resolution, on the basis that roster participation (a readiness arrangement) was distinct from actual deployment, which would require the triple lock. Opposition deputies at the time argued the distinction was artificial and that de facto operational integration had begun without Dáil approval.",
+        "kind": "other",
+        "actors": [
+          { "kind": "body", "id": "dept-defence" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.consilium.europa.eu/en/policies/eu-battlegroups/",
+            "title": "EU Battlegroups — Council of the EU",
+            "publisher": "Council of the European Union",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.military.ie/en/overseas-deployments/",
+            "title": "Irish Defence Forces — overseas deployments",
+            "publisher": "Irish Defence Forces",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2017-pesco",
+        "date": "2017-12",
+        "title": "Ireland joins PESCO — EU Permanent Structured Cooperation on defence",
+        "summary": "In December 2017 Ireland joined PESCO (Permanent Structured Cooperation), established under Articles 42(6) and 46 TEU and Protocol 10 TFEU, alongside 24 other EU member states (all except Denmark and Malta at founding; Malta joined subsequently). PESCO commits participating states to increase defence spending, develop defence capabilities jointly, and participate in EU-led operations. Ireland joined 11 PESCO projects as of 2024. Critics of Irish neutrality policy argue that PESCO's binding commitments to increase defence spending and participate in EU operations represent a qualitative deepening of military integration beyond PfP or battlegroup participation.",
+        "kind": "other",
+        "actors": [
+          { "kind": "body", "id": "dept-defence" }
+        ],
+        "sources": [
+          {
+            "url": "https://pesco.europa.eu/",
+            "title": "Permanent Structured Cooperation (PESCO)",
+            "publisher": "PESCO Secretariat — European External Action Service",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.consilium.europa.eu/en/policies/defence-security/permanent-structured-cooperation-pesco/",
+            "title": "Permanent Structured Cooperation (PESCO) — Council of the EU",
+            "publisher": "Council of the European Union",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2022-commission-defence-forces",
+        "date": "2022-02",
+        "title": "Commission on the Defence Forces (Commins Commission) report published",
+        "summary": "The Commission on the Defence Forces, chaired by Aidan Commins (retired senior civil servant), published its final report in February 2022. The Commission recommended that Ireland adopt an 'ambitious' Level of Ambition 2 for the Defence Forces, involving significantly increased defence spending (to approximately 0.6% of GNI* by 2028), expanded recruitment, and capability development. On the triple lock, the Commission noted that it could operate as a constraint on rapid deployment to EU-authorised operations not covered by a UN mandate, and raised readiness and interoperability concerns. The report did not recommend abolition of the triple lock but flagged it as a policy issue for Government decision.",
+        "kind": "study",
+        "actors": [
+          { "kind": "body", "id": "dept-defence" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/6b2a0-report-of-the-commission-on-the-defence-forces/",
+            "title": "Report of the Commission on the Defence Forces",
+            "publisher": "Department of Defence",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2023-general-scheme-bill",
+        "date": "2023-07",
+        "title": "Government publishes General Scheme of Defence (Amendment) Bill — triple lock reform proposed",
+        "summary": "In July 2023 the Government published the General Scheme of a Defence (Amendment) Bill proposing to remove the requirement for a UN Security Council or General Assembly mandate as a precondition for overseas deployment of armed Irish troops, and to substitute language requiring that missions be 'consistent with the principles of the United Nations Charter'. The General Scheme was referred to the Oireachtas Joint Committee on Foreign Affairs and Trade for pre-legislative scrutiny. Government justified the change primarily by reference to the risk that Russia or China, as permanent members of the UN Security Council, could veto a deployment Ireland and the international community considered legitimate.",
+        "kind": "planning-decision",
+        "actors": [
+          { "kind": "officeholder", "id": "micheál-martin" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/",
+            "title": "General Scheme of Defence (Amendment) Bill — Department of Defence",
+            "publisher": "Department of Defence",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/committees/33/foreign-affairs-defence-and-trade/",
+            "title": "Joint Committee on Foreign Affairs and Defence — pre-legislative scrutiny",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-dail-second-stage-debate",
+        "date": "2024-02",
+        "title": "Dáil Second Stage debate — opposition argues Bill ends de facto neutrality",
+        "summary": "At Second Stage in Dáil Éireann, opposition deputies — principally Sinn Féin, People Before Profit and several Independents — argued the Defence (Amendment) Bill 2024 was not a reform of the triple lock but its abolition. Sinn Féin speakers argued that the 'principles of the UN Charter' language was vague and unenforceable and that the Bill would allow Irish troops to participate in EU-led operations without any UN mandate. People Before Profit argued the Bill was part of a systematic erosion of neutrality through PfP, PESCO and battlegroup participation. Government speakers (Fianna Fáil, Fine Gael, Green Party) argued the change was a technical modernisation and that the Dáil resolution requirement and Government decision requirement were unaffected.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "micheál-martin" },
+          { "kind": "party", "id": "sinn-fein" },
+          { "kind": "party", "id": "people-before-profit" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2024-02-06/",
+            "title": "Dáil Éireann — Defence (Amendment) Bill 2024 — Second Stage debate",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/politics/2024/0206/1430462-defence-amendment-bill/",
+            "title": "Dáil debates Defence (Amendment) Bill — triple lock controversy",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-act-enacted",
+        "date": "2024-05",
+        "title": "Defence (Amendment) Act 2024 enacted — UN mandate requirement removed from s.2 Defence Act 1954",
+        "summary": "The Defence (Amendment) Act 2024 was enacted, amending section 2 of the Defence Act 1954 to remove the requirement for a United Nations Security Council or General Assembly mandate as a precondition for the overseas deployment of members of the Permanent Defence Force. The Act retained the requirements for a Government decision and a resolution of both Houses of the Oireachtas — the first and third elements of the triple lock — but replaced the second element (the UN mandate) with language requiring that missions be 'consistent with the principles of the United Nations Charter'. The Act passed with the support of Fianna Fáil, Fine Gael and the Green Party; Sinn Féin, People Before Profit and most Independents voted against.",
+        "kind": "legislation",
+        "actors": [
+          { "kind": "officeholder", "id": "micheál-martin" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2024/act/",
+            "title": "Defence (Amendment) Act 2024",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/bills/bill/2024/2/",
+            "title": "Defence (Amendment) Bill 2024 — Oireachtas bill page",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-kubilius-eu-defence-commissioner",
+        "date": "2024-11",
+        "title": "Andrius Kubilius appointed EU Commissioner for Defence and Space — first dedicated post",
+        "summary": "In November 2024 the von der Leyen II Commission took office with Andrius Kubilius (former Prime Minister of Lithuania) appointed as the first ever dedicated European Commissioner for Defence and Space. Kubilius publicly discussed the creation of a 'European Defence Union' and the need for EU member states to develop common defence capabilities, increase defence spending, and reduce dependence on the United States. The appointment is cited by Irish opponents of the Defence (Amendment) Act 2024 as evidence that Europe is on a formal institutional trajectory towards defence integration that the 2024 Act facilitates.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "body", "id": "dept-defence" }
+        ],
+        "sources": [
+          {
+            "url": "https://ec.europa.eu/commission/commissioners/2024-2029/kubilius_en",
+            "title": "Andrius Kubilius — European Commissioner for Defence and Space",
+            "publisher": "European Commission",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/eu/2024/1121/1480877-eu-commissioner-defence/",
+            "title": "EU defence commissioner takes office",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-rearm-europe-safe",
+        "date": "2025-03",
+        "title": "European Commission ReArm Europe / SAFE — €150bn EU defence spending package announced",
+        "summary": "In March 2025 the European Commission announced the ReArm Europe initiative (subsequently the Security Action for Europe / SAFE regulation), a package of measures to mobilise up to €150 billion in defence spending across EU member states, including the use of EU structural and cohesion funds to support defence industrial capacity. The Commission framed SAFE as a response to the changed security environment in Europe following Russia's full-scale invasion of Ukraine. Irish critics — including opposition TDs and the Neutrality Campaign — argued that diverting EU cohesion funds (which had previously supported social infrastructure, regional development and environmental transition) to military purposes represented a fundamental shift in EU policy that had not been mandated by the Irish people.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "body", "id": "dept-defence" }
+        ],
+        "sources": [
+          {
+            "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_567",
+            "title": "ReArm Europe Plan / SAFE — European Commission",
+            "publisher": "European Commission",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/eu/2025/0304/1490001-eu-rearm-europe/",
+            "title": "EU proposes €150bn ReArm Europe package",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-opposition-referendum-call",
+        "date": "2025-01",
+        "title": "Opposition parties call for constitutional referendum to enshrine neutrality",
+        "summary": "Following the enactment of the Defence (Amendment) Act 2024 and the appointment of the EU Defence Commissioner, Sinn Féin, People Before Profit and several Independent TDs called in the 34th Dáil for a constitutional referendum to insert an explicit guarantee of military neutrality into Bunreacht na hÉireann. The current Constitution does not contain an explicit neutrality clause; Article 29 commits Ireland to the pacific settlement of disputes and respect for international law but does not prohibit overseas deployment or membership of collective-security arrangements. The Government (Fianna Fáil, Fine Gael, Regional Independents) has not committed to a referendum.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "party", "id": "sinn-fein" },
+          { "kind": "party", "id": "people-before-profit" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2025-01-22/",
+            "title": "Dáil Éireann — neutrality and constitutional referendum debate",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/politics/2025/0122/1493333-neutrality-referendum/",
+            "title": "Opposition calls for referendum on Irish neutrality",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2026-current-status",
+        "date": "2026-05",
+        "title": "Current status — Act in force; political debate and calls for referendum ongoing",
+        "summary": "As of May 2026 the Defence (Amendment) Act 2024 is in force. There is no public-record legal challenge to the Act. Ireland continues to deploy troops to UNIFIL in Lebanon under the continuing UNSC mandate, a deployment which satisfies the 'principles of the UN Charter' test. The political debate about Irish military neutrality continues in the 34th Dáil: opposition parties continue to call for a constitutional referendum; the Government rejects the referendum demand but has not brought forward further legislation on the topic. Ireland remains outside NATO and has not applied to join; PESCO participation and PfP membership continue.",
+        "kind": "other",
+        "actors": [
+          { "kind": "officeholder", "id": "micheál-martin" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.military.ie/en/overseas-deployments/current-deployments/unifil/",
+            "title": "UNIFIL — Irish Defence Forces current deployment",
+            "publisher": "Irish Defence Forces",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/",
+            "title": "Oireachtas debates — ongoing",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "impacts": [
+      {
+        "id": "impact-un-mandate-removed",
+        "title": "Removal of the statutory UN mandate requirement for overseas deployment",
+        "description": "The Defence (Amendment) Act 2024 removed from the Defence Act 1954 the requirement that a United Nations Security Council or General Assembly mandate exist before Irish armed troops can be deployed overseas. This requirement had been in place as practice since the Congo deployment in 1960 and was formally articulated as the second element of the triple lock in the 2000 White Paper on Defence. Its removal means that the Government and Oireachtas can now authorise overseas deployment without reference to the UN collective-security framework, provided the mission is assessed as consistent with the 'principles of the UN Charter' — a standard with no established definition in Irish or international law.",
+        "severity": "high",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2024/act/",
+            "title": "Defence (Amendment) Act 2024",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.gov.ie/en/publication/6b2a0-report-of-the-commission-on-the-defence-forces/",
+            "title": "Report of the Commission on the Defence Forces — triple lock analysis",
+            "publisher": "Department of Defence",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-eu-rapid-reaction-exposure",
+        "title": "Potential deployment to EU-led operations without a UN mandate",
+        "description": "Following the 2024 Act, the legal barrier that had prevented Irish troops from participating in EU-led rapid-reaction operations not covered by a UN Security Council or General Assembly mandate has been removed. EU Battlegroups and future EU Rapid Deployment Capacity (RDC) operations may be authorised under the EU Treaty on European Union Article 42 without a UN mandate. Ireland is on the EU Battlegroup roster and participates in PESCO. Critics argue this materially increases the likelihood that Irish troops could be deployed in operations that would previously have been unlawful under Irish law, and that the political commitment to seek a UN mandate is not a legal guarantee.",
+        "severity": "high",
+        "sources": [
+          {
+            "url": "https://pesco.europa.eu/",
+            "title": "Permanent Structured Cooperation (PESCO)",
+            "publisher": "PESCO Secretariat",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.consilium.europa.eu/en/policies/eu-battlegroups/",
+            "title": "EU Battlegroups — Council of the EU",
+            "publisher": "Council of the European Union",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-eu-defence-integration-alignment",
+        "title": "Alignment with the EU common defence trajectory — PESCO, EDIRPA and SAFE",
+        "description": "The Defence (Amendment) Act 2024 sits within a broader trajectory of Irish alignment with EU defence integration: Partnership for Peace (1999), EU Battlegroup roster (2007), PESCO (2017), and now removal of the triple lock's UN mandate element (2024). This trajectory has been further reinforced at EU level by the appointment of the first EU Defence Commissioner (November 2024), the SAFE / ReArm Europe package (March 2025) and proposals for a European Defence Union. The practical alignment with EU defence spending targets and capability commitments through PESCO means that the Act is not an isolated measure but part of a cumulative shift in Ireland's defence posture.",
+        "severity": "high",
+        "sources": [
+          {
+            "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_567",
+            "title": "ReArm Europe Plan / SAFE — European Commission",
+            "publisher": "European Commission",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://pesco.europa.eu/",
+            "title": "PESCO — participating states and projects",
+            "publisher": "PESCO Secretariat",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-constitutional-gap-neutrality",
+        "title": "Constitutional gap — neutrality relies on policy rather than constitutional protection",
+        "description": "Bunreacht na hÉireann does not contain an explicit guarantee of military neutrality. Article 29 commits the State to the ideal of peace and friendly co-operation and to the pacific settlement of international disputes but does not prohibit membership of a military alliance or overseas armed deployments. Ireland's neutrality has therefore rested on ordinary statute (the Defence Act 1954) and Government policy (the 2000 White Paper), both of which can be changed by a simple Oireachtas majority. The Defence (Amendment) Act 2024 demonstrates that the triple lock — the principal operational expression of neutrality policy — can be modified without a referendum. Opposition parties argue that constitutional entrenchment of neutrality is the only durable protection; the Government opposes a referendum on the topic.",
+        "severity": "medium",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/1937/act/28/enacted/en/html",
+            "title": "Bunreacht na hÉireann — Article 29 (International Relations)",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/publication/f4e24-white-paper-on-defence-2000/",
+            "title": "White Paper on Defence 2000 — triple lock as policy",
+            "publisher": "Department of Defence",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-peacekeeping-record-continuity",
+        "title": "Ireland's UN peacekeeping record and the UNIFIL commitment continue unaffected",
+        "description": "The 2024 Act does not affect Ireland's continuing participation in existing UN-mandated missions. UNIFIL in Lebanon, where Ireland has served continuously since 1978, continues under its UNSC mandate and is unaffected. The Government has stated that participation in UNIFIL and similar missions remains the core of Ireland's peacekeeping engagement. Proponents of the Act argue that removing the triple lock's UN mandate requirement will allow Ireland to respond more rapidly to future crises, including those where a UNSC veto prevents a formal UN mandate, while maintaining the principle that missions are consistent with the UN Charter.",
+        "severity": "low",
+        "sources": [
+          {
+            "url": "https://unifil.unmissions.org/",
+            "title": "United Nations Interim Force in Lebanon (UNIFIL)",
+            "publisher": "United Nations — UNIFIL",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.military.ie/en/overseas-deployments/current-deployments/unifil/",
+            "title": "UNIFIL — Irish Defence Forces current deployment",
+            "publisher": "Irish Defence Forces",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-un-charter-art-2-4",
+        "source": "international-treaty",
+        "instrument": "Charter of the United Nations, Article 2(4) — prohibition on the threat or use of force; Article 42 — Security Council authorisation of collective security measures",
+        "obligation": "Article 2(4) of the UN Charter prohibits the threat or use of force against the territorial integrity or political independence of any State. Article 42 authorises the Security Council to take enforcement action, including military operations, to maintain or restore international peace and security. The triple lock's UN mandate requirement was premised on the view that Irish military force should be used overseas only when authorised by the body designated under the Charter as the primary locus of collective security legitimacy. The 2024 Act replaces this with consistency with the 'principles of the Charter' — a test that does not require UNSC authorisation.",
+        "url": "https://www.un.org/en/about-us/un-charter",
+        "consequenceIfBreached": "State responsibility for use of force unlawful under international law; potential referral to the Security Council; ICJ proceedings under Article 36 of the Statute of the Court.",
+        "sources": [
+          {
+            "url": "https://www.un.org/en/about-us/un-charter/full-text",
+            "title": "Charter of the United Nations — full text",
+            "publisher": "United Nations",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-teu-art-42-7",
+        "source": "eu-regulation",
+        "instrument": "Treaty on European Union, Article 42(7) — mutual assistance clause",
+        "obligation": "Article 42(7) TEU provides that if a member state is the victim of armed aggression on its territory, the other member states shall have towards it an obligation of aid and assistance by all the means in their power, consistent with Article 51 of the United Nations Charter. Ireland is bound by this provision as an EU member state. The Government has stated that Article 42(7) is not equivalent to NATO's Article 5 and is consistent with Irish neutrality; critics argue it is a de facto mutual-defence commitment that undermines the neutrality position.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12012M/TXT",
+        "consequenceIfBreached": "Treaty obligation enforceable under EU law; political consequences at the European Council level.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12012M/TXT",
+            "title": "Consolidated version of the Treaty on European Union",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-pesco-tfeu-art-46-protocol-10",
+        "source": "eu-regulation",
+        "instrument": "Treaty on the Functioning of the European Union, Article 46 and Protocol 10 — PESCO commitments",
+        "obligation": "Participating states in PESCO, established under Articles 42(6) and 46 TEU and Protocol 10 TFEU, commit to regularly increase their defence budgets in real terms, to bring their defence budgets into line with agreed targets, and to increase joint and multinational training commitments and PESCO projects. Ireland became a PESCO participant in December 2017. These binding commitments constitute ongoing treaty-level obligations distinct from and additional to Ireland's ordinary defence expenditure decisions.",
+        "url": "https://pesco.europa.eu/",
+        "consequenceIfBreached": "Consequences under Article 46(4) TEU — the Council may suspend a participating state from PESCO; political and reputational consequences at the Council.",
+        "sources": [
+          {
+            "url": "https://pesco.europa.eu/",
+            "title": "PESCO — commitments and governance",
+            "publisher": "PESCO Secretariat",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12012E/TXT",
+            "title": "Consolidated version of the TFEU — Protocol 10 on Permanent Structured Cooperation",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-echr-art-2-right-to-life",
+        "source": "international-treaty",
+        "instrument": "European Convention on Human Rights, Article 2 — right to life",
+        "obligation": "Article 2 ECHR imposes both a negative obligation (not to take life other than in defined circumstances) and positive procedural obligations (to investigate deaths, including deaths of soldiers in service). In the context of overseas deployments, Article 2 ECHR — as given further effect in Irish law by the European Convention on Human Rights Act 2003 — requires the State to ensure that rules of engagement, planning and oversight of military operations are adequate to protect the lives of soldiers under State authority. The Defence (Amendment) Act 2024 does not alter these obligations but could expose Irish soldiers to missions with greater operational risk if deployed without the legitimacy framework of a UN mandate.",
+        "url": "https://www.echr.coe.int/documents/d/echr/Convention_ENG",
+        "consequenceIfBreached": "Applications to the European Court of Human Rights; domestic judicial review under the ECHR Act 2003.",
+        "sources": [
+          {
+            "url": "https://www.echr.coe.int/documents/d/echr/Convention_ENG",
+            "title": "European Convention on Human Rights — text",
+            "publisher": "Council of Europe",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-sofa-unifil",
+        "source": "international-treaty",
+        "instrument": "Status of Forces Agreement (SOFA) — UNIFIL; applicable UN conventions on privileges and immunities of UN peacekeepers",
+        "obligation": "Ireland's participation in UNIFIL is governed by the Status of Forces Agreement between the United Nations and the Republic of Lebanon, the Convention on the Privileges and Immunities of the United Nations (1946), and bilateral arrangements between Ireland and the UN. These instruments define the legal status of Irish soldiers in Lebanon, their immunity from Lebanese civil and criminal jurisdiction, and the State's disciplinary and welfare responsibilities. The Defence (Amendment) Act 2024 does not alter these instruments but any new overseas deployment would require equivalent SOFA arrangements.",
+        "url": "https://unifil.unmissions.org/",
+        "consequenceIfBreached": "Diplomatic and legal consequences under the SOFA and UN Convention on Privileges and Immunities; potential exposure of individual soldiers to host-state jurisdiction.",
+        "sources": [
+          {
+            "url": "https://unifil.unmissions.org/",
+            "title": "UNIFIL — legal framework and mandate",
+            "publisher": "United Nations — UNIFIL",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-defence-act-1954-as-amended",
+        "source": "irish-statute",
+        "instrument": "Defence Act 1954 (No. 18 of 1954) as amended by the Defence (Amendment) Act 2024 — section 2(1)",
+        "obligation": "Section 2(1) of the Defence Act 1954 as amended by the Defence (Amendment) Act 2024 now provides that members of the Permanent Defence Force may be deployed overseas on a mission that is 'consistent with the principles of the United Nations Charter', subject to a Government decision and a resolution of both Houses of the Oireachtas. This is the primary domestic-law obligation governing all future overseas deployments. The two remaining elements of the triple lock (Government decision; Oireachtas resolution) remain in force.",
+        "url": "https://www.irishstatutebook.ie/eli/1954/act/18/enacted/en/html",
+        "consequenceIfBreached": "Deployment without the required Government decision, Oireachtas resolution, or Charter-consistency assessment would be unlawful; potential constitutional challenge under Article 28 (government) and Article 15 (legislative powers) of the Constitution.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/1954/act/18/enacted/en/html",
+            "title": "Defence Act 1954 — Irish Statute Book",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2024/act/",
+            "title": "Defence (Amendment) Act 2024",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-triple-lock-never-blocked-deployment",
+        "raisedBy": "Sinn Féin (multiple TDs — Second Stage debate, February 2024)",
+        "raisedByRef": { "kind": "party", "id": "sinn-fein" },
+        "raisedAt": "2024-02",
+        "forum": "oireachtas-statement",
+        "summary": "Sinn Féin TDs argued at Dáil Second Stage that the triple lock has never in the history of the State prevented Ireland from participating in a mission it wished to join, because Russia and China have never used a UN Security Council veto to block a mission Ireland sought to join. The Government's argument about veto risk was therefore, in Sinn Féin's framing, a hypothetical justification for abolishing a proven constitutional safeguard. The argument was that the UN mandate requirement had facilitated over six decades of Irish peacekeeping without operational disruption.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2024-02-06/",
+            "title": "Dáil Éireann — Defence (Amendment) Bill 2024 — Second Stage",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-peoples-before-profit-systematic-erosion",
+        "raisedBy": "People Before Profit (Richard Boyd Barrett TD, Bríd Smith TD)",
+        "raisedByRef": { "kind": "party", "id": "people-before-profit" },
+        "raisedAt": "2024-02",
+        "forum": "oireachtas-statement",
+        "summary": "People Before Profit TDs argued that the Defence (Amendment) Act 2024 was the 'final nail in the coffin' of Irish neutrality, and that successive governments had systematically eroded neutrality through each of the following steps: joining Partnership for Peace (1999), participating in the EU Battlegroup roster (2007), joining PESCO (2017), and now removing the UN mandate from the triple lock (2024). Each step had been presented by the Government of the day as compatible with neutrality; the cumulative effect was, in their argument, the functional end of meaningful military neutrality.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2024-02-06/",
+            "title": "Dáil Éireann — Defence (Amendment) Bill 2024 — Second Stage",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-vague-charter-principles",
+        "raisedBy": "Opposition TDs and legal commentators (Second Stage and Committee Stage 2024)",
+        "raisedAt": "2024-02",
+        "forum": "oireachtas-statement",
+        "summary": "Multiple opposition TDs and legal commentators raised at Second Stage and Committee Stage the argument that the replacement language — 'consistent with the principles of the United Nations Charter' — is vague and non-justiciable: the UN Charter does not have a defined list of 'principles' capable of being applied as a binding legal test by the Oireachtas or the courts. The argument was that this formulation gives the Government and Oireachtas effectively unchecked discretion to authorise overseas deployments, removing the objective third-party check that the UN mandate requirement provided.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2024-02-06/",
+            "title": "Dáil Éireann — Defence (Amendment) Bill 2024 — debate",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/politics/2024/0206/1430462-defence-amendment-bill/",
+            "title": "Defence (Amendment) Bill debate — legal analysis commentary",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-eu-militarisation-context",
+        "raisedBy": "Opposition TDs and the Neutrality Campaign (civil society)",
+        "raisedAt": "2024-11",
+        "forum": "oireachtas-statement",
+        "summary": "Following the appointment of the EU Defence Commissioner in November 2024 and the announcement of the ReArm Europe / SAFE package in March 2025, opposition TDs and the Neutrality Campaign (a civil-society coalition) argued that the 2024 Act must be read in the context of explicit EU-level plans for a European Defence Union. The argument was that SAFE's proposal to redirect EU structural and cohesion funds — which had previously been used for social infrastructure and regional development — toward military industrial capacity represented a fundamental departure from the founding principles of the EU that the Irish public had not approved.",
+        "sources": [
+          {
+            "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_567",
+            "title": "ReArm Europe Plan / SAFE — European Commission",
+            "publisher": "European Commission",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/eu/2025/0304/1490001-eu-rearm-europe/",
+            "title": "EU proposes €150bn ReArm Europe package",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-government-position-proponent",
+        "raisedBy": "Government position — Taoiseach and Tánaiste (Micheál Martin); Fine Gael; Green Party",
+        "raisedByRef": { "kind": "officeholder", "id": "micheál-martin" },
+        "raisedAt": "2024-02",
+        "forum": "oireachtas-statement",
+        "summary": "Included for balance. The Government's stated position was that the Defence (Amendment) Act 2024 was a technical modernisation of the triple lock, not its abolition. Two of the three elements — Government decision and Oireachtas resolution — were preserved. The UN mandate requirement was described as having been exposed by Russia's 2022 invasion of Ukraine as a mechanism that could be weaponised by a UN Security Council permanent member to block legitimate deployments. The 'principles of the UN Charter' language was described as capturing the spirit of the triple lock while removing the veto risk. The Government emphasised that Ireland remains militarily non-aligned, outside NATO, and committed to the UN peacekeeping tradition.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2024-02-06/",
+            "title": "Dáil Éireann — Defence (Amendment) Bill 2024 — Second Stage (Government contributions)",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.gov.ie/en/press-release/",
+            "title": "Department of Defence — Defence (Amendment) Bill 2024 press releases",
+            "publisher": "Department of Defence",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-sweden-finland-nato",
+        "name": "Sweden and Finland — abandonment of military non-alignment to join NATO (2022–2024)",
+        "note": "Sweden (historically neutral since 1814) applied to join NATO in May 2022 following Russia's full-scale invasion of Ukraine; Finland applied simultaneously. Sweden was admitted to NATO in March 2024; Finland in April 2023. Both countries had previously maintained a policy of military non-alignment analogous to, though distinct from, Irish neutrality. Their accession required constitutional or legislative changes and extensive parliamentary debate. The Swedish and Finnish cases are cited in Irish debates both by proponents of NATO alignment (as evidence that traditional neutral states can change course) and by opponents (as evidence that changing security circumstances can be used to justify rapid erosion of long-standing neutrality commitments without adequate public deliberation).",
+        "sources": [
+          {
+            "url": "https://www.nato.int/cps/en/natohq/topics_166100.htm",
+            "title": "Sweden and Finland — NATO accession",
+            "publisher": "NATO",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-austria-constitutional-neutrality",
+        "name": "Austria — constitutional neutrality; cannot join PESCO's mutual-defence aspects without referendum",
+        "note": "Austria's military neutrality is enshrined in the Federal Constitutional Law on the Neutrality of Austria of 26 October 1955 (Bundesverfassungsgesetz über die Neutralität Österreichs), adopted as a condition of the Austrian State Treaty 1955 and Soviet troop withdrawal. Austria participates in PESCO and in EU Battlegroup structures but has maintained, on constitutional grounds, that it cannot join any collective-defence arrangement equivalent to NATO's Article 5 without a constitutional referendum. Austria's constitutional entrenchment of neutrality is the model cited by Irish opposition parties calling for a referendum to enshrine Irish neutrality in Bunreacht na hÉireann.",
+        "sources": [
+          {
+            "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000506",
+            "title": "Bundesverfassungsgesetz über die Neutralität Österreichs (1955) — Austrian legal information system",
+            "publisher": "Rechtsinformationssystem des Bundes (Austria)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://pesco.europa.eu/",
+            "title": "PESCO — Austria as participating state",
+            "publisher": "PESCO Secretariat",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-switzerland-armed-neutrality",
+        "name": "Switzerland — armed neutrality model; not an EU member, has not joined PESCO",
+        "note": "Switzerland maintains a model of armed neutrality recognised in the Congress of Vienna (1815) and codified in Swiss federal law; it is not a member of the European Union and has therefore not joined PESCO or signed the EU Treaty on European Union. Switzerland is a member of Partnership for Peace (since 1996) and the UN (since 2002) but has not participated in EU Battlegroups or PESCO. The Swiss model — armed neutrality outside EU structures — is cited in Irish debates as an alternative to Ireland's current trajectory of deepening EU defence integration while maintaining nominal neutrality; critics of the comparison note that Switzerland has voted in referendums on its neutrality status and has maintained higher defence spending relative to GDP than Ireland.",
+        "sources": [
+          {
+            "url": "https://www.eda.admin.ch/eda/en/fdfa/foreign-policy/international-law/neutrality.html",
+            "title": "Swiss neutrality — Federal Department of Foreign Affairs",
+            "publisher": "Swiss Federal Department of Foreign Affairs",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "commercialNetwork": [],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1954/act/18/enacted/en/html",
+        "title": "Defence Act 1954 (No. 18 of 1954)",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2024/act/",
+        "title": "Defence (Amendment) Act 2024",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-25",
+        "confidence": "medium"
+      },
+      {
+        "url": "https://www.gov.ie/en/publication/6b2a0-report-of-the-commission-on-the-defence-forces/",
+        "title": "Report of the Commission on the Defence Forces (Commins Commission, 2022)",
+        "publisher": "Department of Defence",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/publication/f4e24-white-paper-on-defence-2000/",
+        "title": "White Paper on Defence 2000 — triple lock policy articulation",
+        "publisher": "Department of Defence",
+        "retrievedAt": "2026-05-25",
+        "confidence": "medium"
+      },
+      {
+        "url": "https://unifil.unmissions.org/",
+        "title": "United Nations Interim Force in Lebanon (UNIFIL) — Ireland's longest continuous deployment",
+        "publisher": "United Nations — UNIFIL",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://pesco.europa.eu/",
+        "title": "Permanent Structured Cooperation (PESCO)",
+        "publisher": "PESCO Secretariat — European External Action Service",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.oireachtas.ie/en/debates/debate/dail/2024-02-06/",
+        "title": "Dáil Éireann — Defence (Amendment) Bill 2024 — Second Stage debate",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-25",
+        "confidence": "medium"
+      }
+    ],
+    "asOf": "2026-05-25",
+    "methodologyVersion": 1
+  }
+}

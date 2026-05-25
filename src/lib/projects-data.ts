@@ -18,6 +18,7 @@ import occupiedTerritoriesBillJson from "../../data/projects/occupied-territorie
 import shannonUsMilitaryStopoversJson from "../../data/projects/shannon-us-military-stopovers.json";
 import irishDualUseExportRegimeJson from "../../data/projects/irish-dual-use-export-regime.json";
 import specialEducationClassesJson from "../../data/projects/special-education-classes.json";
+import defenceAmendmentActJson from "../../data/projects/defence-amendment-act.json";
 
 const FILES: ProjectFile[] = [
   navanRailJson as ProjectFile,
@@ -30,6 +31,7 @@ const FILES: ProjectFile[] = [
   shannonUsMilitaryStopoversJson as ProjectFile,
   irishDualUseExportRegimeJson as ProjectFile,
   specialEducationClassesJson as ProjectFile,
+  defenceAmendmentActJson as ProjectFile,
 ];
 
 /** Every project case study, in declaration order. */
