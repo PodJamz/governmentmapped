@@ -51,6 +51,13 @@ const SimulationMap = dynamic(
   { ssr: false },
 );
 
+// Ireland-wide extent for projects that have no geographic alignment data
+// (defence policy, education provision, etc.).
+const IRELAND_EXTENT: [[number, number], [number, number]] = [
+  [-10.6, 51.4],
+  [-5.4, 55.5],
+];
+
 // ---------------------------------------------------------------------------
 // GeoJSON fetch helpers
 // ---------------------------------------------------------------------------
@@ -140,6 +147,12 @@ interface SimulationInnerProps {
   sacGeoJson: GeoJSON.FeatureCollection | null;
   spaGeoJson: GeoJSON.FeatureCollection | null;
   nhaGeoJson: GeoJSON.FeatureCollection | null;
+  /** Whether this project opted into an alignment layer. */
+  alignmentGeoJsonExpected: boolean;
+  /** Whether this project opted into a historic alignment layer. */
+  historicGeoJsonExpected: boolean;
+  /** Whether this project opted into the NPWS biodiversity layers. */
+  biodiversityExpected: boolean;
 }
 
 function SimulationInner({
@@ -150,6 +163,9 @@ function SimulationInner({
   sacGeoJson,
   spaGeoJson,
   nhaGeoJson,
+  alignmentGeoJsonExpected,
+  historicGeoJsonExpected,
+  biodiversityExpected,
 }: SimulationInnerProps) {
   const {
     milestones,
@@ -308,10 +324,16 @@ function SimulationInner({
   // would read if the heading were shown).
   const dialogTitleId = 'project-simulation-dialog-title';
 
-  // Loading announcement — true while any of the GeoJSON layers are still null.
-  // Surface a polite LiveRegion message so non-sighted users know the map is
-  // still hydrating.
-  const isLoadingGeo = !alignmentGeoJson || !historicGeoJson || !sacGeoJson || !spaGeoJson || !nhaGeoJson;
+  // Loading announcement — true while any geodata layer the project opted into
+  // is still null. Projects with no alignment / biodiversity layers are never
+  // in the loading state.
+  const expectsAlignment = Boolean(alignmentGeoJsonExpected);
+  const expectsHistoric = Boolean(historicGeoJsonExpected);
+  const expectsBiodiversity = Boolean(biodiversityExpected);
+  const isLoadingGeo =
+    (expectsAlignment && !alignmentGeoJson) ||
+    (expectsHistoric && !historicGeoJson) ||
+    (expectsBiodiversity && (!sacGeoJson || !spaGeoJson || !nhaGeoJson));
   const loadingMessage = isLoadingGeo
     ? 'Map data loading.'
     : 'Map ready.';
@@ -445,7 +467,8 @@ function SimulationInner({
             Access
           </button>
 
-          {/* Biodiversity toggle */}
+          {/* Biodiversity toggle — only render when the project opted in */}
+          {biodiversityExpected && (
           <button
             type="button"
             onClick={() => setShowBiodiversity((v) => !v)}
@@ -477,6 +500,7 @@ function SimulationInner({
           >
             {showBiodiversity ? 'Hide' : 'Show'} protected areas
           </button>
+          )}
         </div>
 
         {/* ---------------------------------------------------------------- */}
@@ -496,7 +520,7 @@ function SimulationInner({
             historicGeojson={historicGeoJson}
             waypoints={project.alignments[0]?.waypoints ?? []}
             activeWaypointId={activeWaypointId}
-            showBiodiversity={showBiodiversity}
+            showBiodiversity={biodiversityExpected && showBiodiversity}
             sacGeojson={sacGeoJson}
             spaGeojson={spaGeoJson}
             nhaGeojson={nhaGeoJson}
@@ -505,6 +529,7 @@ function SimulationInner({
             highlightedAssetIds={highlightedAssetIds}
             onFeatureHover={handleFeatureHover}
             className="w-full h-full"
+            extent={alignmentGeoJsonExpected ? undefined : IRELAND_EXTENT}
           />
           {/* Tooltip lives inside the map's positioned wrapper so (x, y) are
               relative to the canvas origin. */}
@@ -555,7 +580,32 @@ export interface ProjectSimulationProps {
   onClose: () => void;
 }
 
+/**
+ * Per-project geodata configuration. Each project opts in to the layers it
+ * needs — projects without rail / biodiversity data simply omit them. Until
+ * this was project-keyed, every simulation (defence, special education, etc.)
+ * was fetching the Navan rail alignment by default and bleeding it into the
+ * map.
+ */
+const PROJECT_GEODATA: Record<
+  string,
+  {
+    alignmentUrl?: string;
+    historicUrl?: string;
+    /** Show NPWS SAC/SPA/NHA polygons. Defaults to false. */
+    biodiversity?: boolean;
+  }
+> = {
+  'navan-rail': {
+    alignmentUrl: '/geodata/rail/navan-rail-epr-2026.geojson',
+    historicUrl: '/geodata/rail/dublin-navan-1958.geojson',
+    biodiversity: true,
+  },
+};
+
 export default function ProjectSimulation({ project, onClose }: ProjectSimulationProps) {
+  const geoConfig = PROJECT_GEODATA[project.id] ?? {};
+
   const [alignmentGeoJson, setAlignmentGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
   const [historicGeoJson, setHistoricGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
   const [sacGeoJson, setSacGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
@@ -563,12 +613,18 @@ export default function ProjectSimulation({ project, onClose }: ProjectSimulatio
   const [nhaGeoJson, setNhaGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
 
   useEffect(() => {
-    fetchGeoJson('/geodata/rail/navan-rail-epr-2026.geojson').then(setAlignmentGeoJson);
-    fetchGeoJson('/geodata/rail/dublin-navan-1958.geojson').then(setHistoricGeoJson);
-    fetchGeoJson('/geodata/ireland-sac.geojson').then(setSacGeoJson);
-    fetchGeoJson('/geodata/ireland-spa.geojson').then(setSpaGeoJson);
-    fetchGeoJson('/geodata/ireland-nha.geojson').then(setNhaGeoJson);
-  }, []);
+    if (geoConfig.alignmentUrl) {
+      fetchGeoJson(geoConfig.alignmentUrl).then(setAlignmentGeoJson);
+    }
+    if (geoConfig.historicUrl) {
+      fetchGeoJson(geoConfig.historicUrl).then(setHistoricGeoJson);
+    }
+    if (geoConfig.biodiversity) {
+      fetchGeoJson('/geodata/ireland-sac.geojson').then(setSacGeoJson);
+      fetchGeoJson('/geodata/ireland-spa.geojson').then(setSpaGeoJson);
+      fetchGeoJson('/geodata/ireland-nha.geojson').then(setNhaGeoJson);
+    }
+  }, [geoConfig.alignmentUrl, geoConfig.historicUrl, geoConfig.biodiversity]);
 
   // Stable onClose to avoid re-renders inside SimulationInner
   const stableOnClose = useCallback(onClose, [onClose]);
@@ -583,6 +639,9 @@ export default function ProjectSimulation({ project, onClose }: ProjectSimulatio
         sacGeoJson={sacGeoJson}
         spaGeoJson={spaGeoJson}
         nhaGeoJson={nhaGeoJson}
+        alignmentGeoJsonExpected={Boolean(geoConfig.alignmentUrl)}
+        historicGeoJsonExpected={Boolean(geoConfig.historicUrl)}
+        biodiversityExpected={Boolean(geoConfig.biodiversity)}
       />
     </SimulationProvider>
   );
