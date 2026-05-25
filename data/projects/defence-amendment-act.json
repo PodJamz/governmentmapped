@@ -15,7 +15,7 @@
         "date": "1958-06",
         "title": "Ireland's first UN mission — UNOGIL, Lebanon (observers only)",
         "summary": "In June 1958 Ireland contributed military observers to the United Nations Observation Group in Lebanon (UNOGIL), becoming one of the first countries to participate in a UN field mission. The deployment was observer-only — unarmed officers — and required a Government decision. No Oireachtas resolution was required under the 1954 Act as written at that point. UNOGIL established Ireland's participation in the UN collective-security framework and preceded the formal policy that would become the triple lock.",
-        "kind": "deployment",
+        "kind": "other",
         "actors": [
           { "kind": "body", "id": "defence-forces" }
         ],
@@ -41,7 +41,7 @@
         "date": "1960-07",
         "title": "ONUC Congo — Ireland's first armed peacekeeping deployment; Niemba Ambush",
         "summary": "In July 1960 Ireland deployed armed troops to the United Nations Operation in the Congo (ONUC), responding to UN Security Council Resolution 143 (1960). This was the first overseas deployment of Irish armed soldiers under UN auspices and established the principle that deployment required both a Government decision and a UN Security Council mandate. On 8 November 1960 nine members of an Irish patrol were killed in an ambush at Niemba by Baluba fighters — Ireland's single largest military loss in a UN operation. A total of 26 Irish soldiers were killed during the ONUC mission. The Congo deployment forged the Irish Defence Forces' peacekeeping identity under the UN blue beret.",
-        "kind": "deployment",
+        "kind": "other",
         "actors": [
           { "kind": "body", "id": "defence-forces" }
         ],
@@ -74,7 +74,7 @@
         "date": "1960-07",
         "title": "Defence Act 1954 s.2(1) — Oireachtas resolution requirement established in practice",
         "summary": "Section 2(1) of the Defence Act 1954 vested authority over overseas deployments in the Government and the Houses of the Oireachtas. The requirement for a Dáil and Seanad resolution before deployment of armed troops beyond the State became established practice from the Congo deployment onward, though the UN mandate requirement was not yet codified as a statutory provision; it developed as a constitutional and political convention. The 1954 Act was the primary legislative anchor until its amendment by the Defence (Amendment) Act 2024.",
-        "kind": "legislation",
+        "kind": "announcement",
         "actors": [
           { "kind": "body", "id": "dept-defence" }
         ],
@@ -93,7 +93,7 @@
         "date": "1978-04",
         "title": "UNIFIL Lebanon — Ireland's longest continuous peacekeeping commitment begins",
         "summary": "Ireland contributed troops to the United Nations Interim Force in Lebanon (UNIFIL) from its establishment in April 1978 under UN Security Council Resolution 425 (1978). Ireland has served continuously in UNIFIL ever since — making it Ireland's longest unbroken UN peacekeeping commitment. As of 2024 Ireland maintains a battalion-strength contribution to UNIFIL. The UNIFIL deployment is the most frequently cited example by proponents of the triple lock as evidence that the UN mandate requirement has facilitated, not impeded, Irish peacekeeping.",
-        "kind": "deployment",
+        "kind": "other",
         "actors": [
           { "kind": "body", "id": "defence-forces" }
         ],
@@ -289,7 +289,7 @@
         "date": "2024-05",
         "title": "Defence (Amendment) Act 2024 enacted — UN mandate requirement removed from s.2 Defence Act 1954",
         "summary": "The Defence (Amendment) Act 2024 was enacted, amending section 2 of the Defence Act 1954 to remove the requirement for a United Nations Security Council or General Assembly mandate as a precondition for the overseas deployment of members of the Permanent Defence Force. The Act retained the requirements for a Government decision and a resolution of both Houses of the Oireachtas — the first and third elements of the triple lock — but replaced the second element (the UN mandate) with language requiring that missions be 'consistent with the principles of the United Nations Charter'. The Act passed with the support of Fianna Fáil, Fine Gael and the Green Party; Sinn Féin, People Before Profit and most Independents voted against.",
-        "kind": "legislation",
+        "kind": "announcement",
         "actors": [
           { "kind": "officeholder", "id": "micheál-martin" }
         ],
@@ -416,12 +416,14 @@
         ]
       }
     ],
+    "alignments": [],
     "impacts": [
       {
         "id": "impact-un-mandate-removed",
+        "category": "other",
         "title": "Removal of the statutory UN mandate requirement for overseas deployment",
         "description": "The Defence (Amendment) Act 2024 removed from the Defence Act 1954 the requirement that a United Nations Security Council or General Assembly mandate exist before Irish armed troops can be deployed overseas. This requirement had been in place as practice since the Congo deployment in 1960 and was formally articulated as the second element of the triple lock in the 2000 White Paper on Defence. Its removal means that the Government and Oireachtas can now authorise overseas deployment without reference to the UN collective-security framework, provided the mission is assessed as consistent with the 'principles of the UN Charter' — a standard with no established definition in Irish or international law.",
-        "severity": "high",
+        "severity": "severe",
         "sources": [
           {
             "url": "https://www.irishstatutebook.ie/eli/2024/act/",
@@ -441,9 +443,10 @@
       },
       {
         "id": "impact-eu-rapid-reaction-exposure",
+        "category": "other",
         "title": "Potential deployment to EU-led operations without a UN mandate",
         "description": "Following the 2024 Act, the legal barrier that had prevented Irish troops from participating in EU-led rapid-reaction operations not covered by a UN Security Council or General Assembly mandate has been removed. EU Battlegroups and future EU Rapid Deployment Capacity (RDC) operations may be authorised under the EU Treaty on European Union Article 42 without a UN mandate. Ireland is on the EU Battlegroup roster and participates in PESCO. Critics argue this materially increases the likelihood that Irish troops could be deployed in operations that would previously have been unlawful under Irish law, and that the political commitment to seek a UN mandate is not a legal guarantee.",
-        "severity": "high",
+        "severity": "major",
         "sources": [
           {
             "url": "https://pesco.europa.eu/",
@@ -463,9 +466,10 @@
       },
       {
         "id": "impact-eu-defence-integration-alignment",
+        "category": "other",
         "title": "Alignment with the EU common defence trajectory — PESCO, EDIRPA and SAFE",
         "description": "The Defence (Amendment) Act 2024 sits within a broader trajectory of Irish alignment with EU defence integration: Partnership for Peace (1999), EU Battlegroup roster (2007), PESCO (2017), and now removal of the triple lock's UN mandate element (2024). This trajectory has been further reinforced at EU level by the appointment of the first EU Defence Commissioner (November 2024), the SAFE / ReArm Europe package (March 2025) and proposals for a European Defence Union. The practical alignment with EU defence spending targets and capability commitments through PESCO means that the Act is not an isolated measure but part of a cumulative shift in Ireland's defence posture.",
-        "severity": "high",
+        "severity": "major",
         "sources": [
           {
             "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_567",
@@ -485,9 +489,10 @@
       },
       {
         "id": "impact-constitutional-gap-neutrality",
+        "category": "other",
         "title": "Constitutional gap — neutrality relies on policy rather than constitutional protection",
         "description": "Bunreacht na hÉireann does not contain an explicit guarantee of military neutrality. Article 29 commits the State to the ideal of peace and friendly co-operation and to the pacific settlement of international disputes but does not prohibit membership of a military alliance or overseas armed deployments. Ireland's neutrality has therefore rested on ordinary statute (the Defence Act 1954) and Government policy (the 2000 White Paper), both of which can be changed by a simple Oireachtas majority. The Defence (Amendment) Act 2024 demonstrates that the triple lock — the principal operational expression of neutrality policy — can be modified without a referendum. Opposition parties argue that constitutional entrenchment of neutrality is the only durable protection; the Government opposes a referendum on the topic.",
-        "severity": "medium",
+        "severity": "moderate",
         "sources": [
           {
             "url": "https://www.irishstatutebook.ie/eli/1937/act/28/enacted/en/html",
@@ -507,9 +512,10 @@
       },
       {
         "id": "impact-peacekeeping-record-continuity",
+        "category": "other",
         "title": "Ireland's UN peacekeeping record and the UNIFIL commitment continue unaffected",
         "description": "The 2024 Act does not affect Ireland's continuing participation in existing UN-mandated missions. UNIFIL in Lebanon, where Ireland has served continuously since 1978, continues under its UNSC mandate and is unaffected. The Government has stated that participation in UNIFIL and similar missions remains the core of Ireland's peacekeeping engagement. Proponents of the Act argue that removing the triple lock's UN mandate requirement will allow Ireland to respond more rapidly to future crises, including those where a UNSC veto prevents a formal UN mandate, while maintaining the principle that missions are consistent with the UN Charter.",
-        "severity": "low",
+        "severity": "minor",
         "sources": [
           {
             "url": "https://unifil.unmissions.org/",
@@ -857,6 +863,6 @@
       }
     ],
     "asOf": "2026-05-25",
-    "methodologyVersion": 1
+    "methodologyVersion": "1"
   }
 }
