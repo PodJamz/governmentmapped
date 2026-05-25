@@ -1,0 +1,537 @@
+{
+  "project": {
+    "id": "slaintegare",
+    "name": "Sláintecare",
+    "tagline": "Sláintecare is Ireland's 10-year cross-party plan to move from a two-tier, insurance-dependent health system to a universal single-tier service. Passed by the Oireachtas Health Committee in May 2017, it remains only partially implemented: waiting lists exceeded 900,000 in 2022 and the planned regional health structures remain in transition.",
+    "summary": "Sláintecare is the name given to the 10-year plan for universal healthcare in Ireland, adopted in May 2017 by the Oireachtas Committee on the Future of Healthcare. The plan was the product of cross-party negotiations and proposed moving away from a two-tier system — in which private insurance determines speed and quality of access — toward a single-tier system where care is universal, based on need rather than ability to pay, and delivered through integrated community and hospital networks. The report recommended phased elimination of private practice from public hospitals, expansion of primary care, and sustained capital investment over the decade to 2027.\n\nImplementation has been incremental and contested. In August 2018 the Department of Health established a dedicated Sláintecare Implementation Office. In January 2021 a full Implementation Strategy was published setting out priority actions under seven themes: the right care, the right time, the right place. A Sláintecare Advisory Council was established under Professor Tom Keane to oversee progress. Annual funding of €20 million per annum was committed from 2019, rising in subsequent budgets. Key reforms include the extension of free GP care to additional cohorts, expansion of free contraception, and the roll-out of Sláintecare Integration Funds to local community partnerships.\n\nWaiting lists remained a central failure benchmark: in 2022 published HSE data showed over 900,000 people on outpatient waiting lists, including more than 137,000 waiting longer than 18 months. The Elective Hospitals network — three dedicated elective-only facilities in Cork, Galway and Dublin — was announced to separate scheduled care from emergency pressures; the first was under development from 2024. HSE structural reform, including the abolition of the HSE directorate model in favour of six new Regional Health Areas aligned with Sláintecare's local-first principles, was the subject of legislation in 2022 and the Health (Amendment) (No. 2) Bill 2024. As of May 2026 the programme remains in progress, with universal access targets only partially met.",
+    "status": "announced",
+    "sector": "health",
+    "leadDepartmentBodyId": "dept-health",
+    "leadAgencyBodyId": "hse",
+    "responsibleOfficeholderIds": ["stephen-donnelly"],
+    "history": [
+      {
+        "id": "milestone-2017-committee-report",
+        "date": "2017-05",
+        "title": "Oireachtas Committee on the Future of Healthcare publishes Sláintecare report",
+        "summary": "The All-Party Oireachtas Committee on the Future of Healthcare, chaired by Roisín Shortall TD, published its final report in May 2017 recommending a 10-year plan to transition Ireland to a universal single-tier health service. The 84-page report, reached by cross-party consensus, called for the phased removal of private practice from public hospitals, expansion of community and primary care, increased capital investment, and the creation of a dedicated implementation body. The report was agreed by Fianna Fáil, Fine Gael, Sinn Féin, Labour, the Social Democrats and others — an exceptional level of parliamentary consensus.",
+        "kind": "study",
+        "actors": [
+          { "kind": "body", "id": "dept-health" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/committees/32/future-of-healthcare/",
+            "title": "Report of the Committee on the Future of Healthcare — Sláintecare 2017",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2018-implementation-office",
+        "date": "2018-08",
+        "title": "Sláintecare Implementation Office established within Department of Health",
+        "summary": "In August 2018 the Department of Health established a dedicated Sláintecare Implementation Office, headed by Laura Magahy as Executive Director. The Office was to drive cross-departmental implementation of the committee's recommendations, coordinate with the HSE, and report to the Minister for Health. The establishment of the office was seen as a signal of political commitment following the initial report, though critics noted that funding commitments remained below the €2.6 billion per annum the committee had costed.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "body", "id": "dept-health" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/press-release/b8e3f-minister-harris-announces-establishment-of-slaintecare-implementation-office/",
+            "title": "Minister Harris announces establishment of Sláintecare Implementation Office",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2019-fund-announced",
+        "date": "2019-01",
+        "title": "Sláintecare Integration Fund — €20m per annum committed",
+        "summary": "The Government committed €20 million per annum through the Sláintecare Integration Fund to support community-based integrated care projects across the country. The fund was designed to shift the balance of care from acute hospitals to primary and community services — a central pillar of the 2017 report. Over subsequent years the fund supported more than 100 community care initiatives including community intervention teams, frailty-at-home programmes and social prescribing.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "stephen-donnelly" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/press-release/slaintecare-integration-fund/",
+            "title": "Sláintecare Integration Fund — Department of Health",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.hse.ie/eng/about/who/strategic-programmes-office/slaintecare/",
+            "title": "Sláintecare — HSE Strategic Programmes Office",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2020-donnelly-appointed",
+        "date": "2020-06",
+        "title": "Stephen Donnelly appointed Minister for Health — lead Sláintecare minister from June 2020",
+        "summary": "Stephen Donnelly TD (Fianna Fáil) was appointed Minister for Health in June 2020 following the formation of the Fianna Fáil–Fine Gael–Green Party coalition government. Donnelly became the lead minister responsible for Sláintecare implementation, replacing Simon Harris. The Programme for Government 2020 explicitly committed to Sláintecare as the overarching framework for health policy, making it the first time the programme had been endorsed as binding Government policy by all three coalition parties.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "stephen-donnelly" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/press-release/programme-for-government-2020/",
+            "title": "Programme for Government 2020 — Our Shared Future",
+            "publisher": "Department of the Taoiseach",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2021-implementation-strategy",
+        "date": "2021-01",
+        "title": "Sláintecare Implementation Strategy and Action Plan 2021–2023 published",
+        "summary": "The Department of Health published the Sláintecare Implementation Strategy and Action Plan 2021–2023 in January 2021, setting out 30 priority actions under seven strategic objectives. The Strategy prioritised the establishment of the new Regional Health Areas, expansion of community healthcare teams, development of the Elective Hospitals network, expansion of free GP care to additional age cohorts, and digital health investment. An Implementation Advisory Council, chaired by Professor Tom Keane, was established concurrently to provide independent oversight.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "stephen-donnelly" },
+          { "kind": "body", "id": "dept-health" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/slaintecare-implementation-strategy-2021/",
+            "title": "Sláintecare Implementation Strategy and Action Plan 2021–2023",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2021-advisory-council-resignation",
+        "date": "2021-07",
+        "title": "Sláintecare Advisory Council chair and executive director resign over implementation pace",
+        "summary": "In July 2021 both the chair of the Sláintecare Implementation Advisory Council, Professor Tom Keane, and the executive director of the Sláintecare Implementation Office, Laura Magahy, resigned, citing frustration with the pace of change and political obstacles to implementation. In a public statement, Magahy said the system was resistant to the kind of reform Sláintecare demanded. The resignations received significant media attention and were interpreted as a sign that vested interests within the health system — including private hospital operators and consultants with dual private/public contracts — were slowing reform.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "body", "id": "dept-health" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/health/2021/0707/1234520-slaintecare-resignations/",
+            "title": "Sláintecare advisory body chair and executive director resign",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2021-07-08/",
+            "title": "Dáil Éireann — Sláintecare resignations — Minister's statement",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2022-waiting-lists-900k",
+        "date": "2022-06",
+        "title": "HSE published waiting list data — over 900,000 patients on outpatient lists",
+        "summary": "HSE published waiting list figures in 2022 showing over 900,000 patients on outpatient waiting lists, with more than 137,000 waiting longer than 18 months. The figures, published in the National Treatment Purchase Fund monthly data, were cited by the Sláintecare Implementation Advisory Council's annual report as evidence that the central target of eliminating waiting lists had not been achieved five years into the 10-year programme. The Government's response included additional NTPF funding to commission procedures from private hospitals, a measure critics described as contrary to the single-tier ambition of Sláintecare.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "body", "id": "hse" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.ntpf.ie/home/nwld.htm",
+            "title": "National Waiting List Data — National Treatment Purchase Fund",
+            "publisher": "National Treatment Purchase Fund",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.hse.ie/eng/services/publications/performancereports/",
+            "title": "HSE Performance Reports 2022",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2022-health-miscellaneous-provisions-act",
+        "date": "2022-07",
+        "title": "Health (Miscellaneous Provisions) Act 2022 — HSE governance reforms enacted",
+        "summary": "The Health (Miscellaneous Provisions) Act 2022 enacted changes to HSE governance as a step toward the Sláintecare structural reform agenda, including provisions to facilitate the move to Regional Health Areas. The Act amended the Health Act 2004 to enable the creation of the new regional structures recommended in the 2019 Sláintecare Implementation Advisory Council report and the subsequent Siún Coyle-led structural review. The transition to six Regional Health Areas began in 2023.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "stephen-donnelly" },
+          { "kind": "body", "id": "dept-health" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2022/act/",
+            "title": "Health (Miscellaneous Provisions) Act 2022",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2023-healthy-communities",
+        "date": "2023-03",
+        "title": "Sláintecare Healthy Communities Programme — 26 areas designated",
+        "summary": "In 2023 the Department of Health expanded the Sláintecare Healthy Communities Programme, designating 26 community areas for integrated social prescribing, health promotion and early intervention services. The programme, building on the €20 million Sláintecare Integration Fund, aimed to address health inequalities at community level by embedding health workers in GP practices, schools and community centres. Independent evaluation of pilot sites showed reductions in emergency department attendances in targeted areas.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "stephen-donnelly" },
+          { "kind": "body", "id": "hse" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/press-release/slaintecare-healthy-communities/",
+            "title": "Sláintecare Healthy Communities Programme — Department of Health",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-elective-hospitals",
+        "date": "2024-02",
+        "title": "Elective Hospital network — planning consents progressed for Cork, Galway, Dublin sites",
+        "summary": "Planning consents for the three dedicated elective hospitals forming the Sláintecare Elective Hospitals network were progressed in 2024. The hospitals, to be located in Cork, Galway and Dublin (Connolly), are designed as elective-only facilities to separate scheduled surgery from emergency demand, addressing a structural inefficiency in the Irish acute hospital system. Capital costs were estimated at over €1 billion per facility. The first groundbreaking was targeted for 2025 with projected operational dates from 2029.",
+        "kind": "planning-decision",
+        "actors": [
+          { "kind": "officeholder", "id": "stephen-donnelly" },
+          { "kind": "body", "id": "hse" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/press-release/elective-hospitals-slaintecare/",
+            "title": "Elective Hospitals Network — Department of Health",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-regional-health-areas",
+        "date": "2025-01",
+        "title": "Six Regional Health Areas operational — HSE directorate model dissolved",
+        "summary": "From January 2025 the six new Regional Health Areas (RHAs) established under the Health (Amendment) Act 2024 became the primary operational unit of the HSE, replacing the former directorate-based national management model. Each RHA is led by a Regional Executive Officer accountable to the HSE CEO and the Department of Health. The reform aligns with the Sláintecare recommendation for local accountability and integration of hospital, primary care and social care within geographic regions. Critics noted the transition carried significant management disruption risk.",
+        "kind": "construction",
+        "actors": [
+          { "kind": "body", "id": "hse" },
+          { "kind": "officeholder", "id": "stephen-donnelly" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.hse.ie/eng/about/who/regional-health-areas/",
+            "title": "Regional Health Areas — HSE",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2026-current-status",
+        "date": "2026-05",
+        "title": "Current status — Sláintecare in progress; waiting lists remain a central challenge",
+        "summary": "As of May 2026 Sláintecare remains in progress. The programme has delivered several structural reforms — Regional Health Areas, the Elective Hospitals network in development, expanded free GP care, the Sláintecare Healthy Communities Programme — but core targets including the elimination of private beds from public hospitals and achievement of European average hospital beds per capita remain unmet. Waiting list volumes, though reduced from the 2022 peak, remain above pre-pandemic levels. The total cumulative investment in Sláintecare is estimated at over €22 billion across health and social care since 2017, though the programme has never received the full annual investment the 2017 report recommended.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "stephen-donnelly" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/organisation/department-of-health/",
+            "title": "Department of Health — Sláintecare updates",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.ntpf.ie/home/nwld.htm",
+            "title": "National Waiting List Data — NTPF",
+            "publisher": "National Treatment Purchase Fund",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "alignments": [],
+    "impacts": [
+      {
+        "id": "impact-universal-access",
+        "category": "community",
+        "title": "Universal single-tier access — shift from insurance-based to need-based care",
+        "description": "Sláintecare's primary intended impact is the elimination of a two-tier health system in which private health insurance determines the speed and quality of access to care. Approximately 45% of the Irish population held private health insurance in 2022, with insured patients accessing consultants and elective procedures faster than public patients. Full implementation of Sláintecare would remove this differential, making access dependent solely on clinical need. As of 2026 the two-tier system remains operational; private practice in public hospitals has not been eliminated.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/committees/32/future-of-healthcare/",
+            "title": "Sláintecare Report 2017 — Committee on the Future of Healthcare",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-waiting-lists",
+        "category": "community",
+        "title": "Persistent waiting lists — 900,000+ outpatients in 2022",
+        "description": "The most visible failure metric for Sláintecare implementation is the persistent size of waiting lists. In 2022 over 900,000 patients were on outpatient waiting lists, with more than 137,000 waiting longer than 18 months — figures cited by the Sláintecare Advisory Council as evidence of systemic under-delivery. The plan had committed to eliminating waiting lists within the 10-year period to 2027. NTPF monthly data showed year-on-year growth in waiting lists from 2018 to 2022; figures improved marginally in 2023–2024 but remained above pre-pandemic baselines.",
+        "severity": "severe",
+        "sources": [
+          {
+            "url": "https://www.ntpf.ie/home/nwld.htm",
+            "title": "National Waiting List Data — NTPF",
+            "publisher": "National Treatment Purchase Fund",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.hse.ie/eng/services/publications/performancereports/",
+            "title": "HSE Performance Reports",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-gp-capacity",
+        "category": "community",
+        "title": "GP workforce shortfall and access constraints in primary care",
+        "description": "Sláintecare placed primary care at the centre of its model, envisaging GP practices as the first point of contact for the vast majority of health needs, reducing pressure on emergency departments and acute hospitals. However, a persistent shortage of GPs — with an estimated deficit of 500–1,000 GPs nationally as of 2024 — has constrained the plan's primary care ambitions. Many urban and rural areas reported waiting times of several weeks for GP appointments. The free GP care extension to additional age cohorts, while widening access in principle, increased demand on a system already under capacity pressure.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.icgp.ie/",
+            "title": "Irish College of General Practitioners — GP workforce data",
+            "publisher": "Irish College of General Practitioners",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-fiscal-investment",
+        "category": "fiscal",
+        "title": "Cumulative public investment — estimated €22bn+ since 2017",
+        "description": "The Sláintecare report estimated an additional €2.6 billion per annum above baseline health spending would be required to deliver the full programme over 10 years. Successive Health budgets increased health spending substantially: the HSE's annual budget rose from approximately €14.5 billion in 2017 to over €22 billion by 2024. However, critics including the Sláintecare Implementation Advisory Council argued that increases in baseline spending (driven by pay restoration, demographic growth and Covid-19 response) were not additional Sláintecare investment, and that ring-fenced Sláintecare reform funding remained well below the committed level. The total cumulative public health and social care spend since 2017 attributable to Sláintecare reforms is disputed.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/slaintecare-implementation-strategy-2021/",
+            "title": "Sláintecare Implementation Strategy 2021",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/publication/expenditure-report/",
+            "title": "Expenditure Reports — Department of Public Expenditure and Reform",
+            "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-health-act-2004",
+        "source": "irish-statute",
+        "instrument": "Health Act 2004 (No. 42 of 2004) as amended — establishing the HSE and its functions",
+        "obligation": "The Health Act 2004 established the Health Service Executive (HSE) as the statutory body responsible for delivering health and personal social services in Ireland. The Act sets out the HSE's functions, governance obligations, and accountability to the Minister for Health and the Oireachtas. All Sláintecare reforms that affect the delivery structure of the health service must be implemented through or in compliance with the Health Act 2004 framework, as amended. Subsequent Acts (including the Health (Amendment) Act 2022 and Health (Amendment) (No. 2) Act 2024) have modified the HSE's governance to facilitate the transition to Regional Health Areas.",
+        "url": "https://www.irishstatutebook.ie/eli/2004/act/42/enacted/en/html",
+        "consequenceIfBreached": "Failure to comply with the Health Act 2004 framework could expose the HSE or Department to judicial review; ministerial accountability to the Oireachtas under the Health Act's reporting obligations.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2004/act/42/enacted/en/html",
+            "title": "Health Act 2004",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-epsr",
+        "source": "eu-regulation",
+        "instrument": "European Pillar of Social Rights — Principles 16–18 (healthcare, long-term care, housing and assistance for the homeless)",
+        "obligation": "The European Pillar of Social Rights (proclaimed by the European Parliament, Council and Commission in November 2017) includes Principle 16: Everyone has the right to timely access to affordable, preventive and curative healthcare of good quality. Principle 18 addresses long-term care. Ireland endorsed the EPSR at the Porto Social Summit in May 2021 and is bound by the associated Action Plan targets, including increased healthcare coverage and reduced unmet medical needs. While not directly justiciable in Irish courts, EPSR principles inform EU funding conditions under the European Structural Funds and are referenced in country-specific recommendations by the European Commission.",
+        "url": "https://ec.europa.eu/info/strategy/priorities-2019-2024/economy-works-people/jobs-growth-and-investment/european-pillar-social-rights_en",
+        "consequenceIfBreached": "European Commission country-specific recommendations under the European Semester; conditions on access to EU cohesion and social funds.",
+        "sources": [
+          {
+            "url": "https://ec.europa.eu/info/strategy/priorities-2019-2024/economy-works-people/jobs-growth-and-investment/european-pillar-social-rights/european-pillar-social-rights-20-principles_en",
+            "title": "European Pillar of Social Rights — 20 Principles",
+            "publisher": "European Commission",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-slaintecare-advisory-council",
+        "source": "irish-statute",
+        "instrument": "Sláintecare Implementation Advisory Council — statutory advisory function under Health Act 2004 framework",
+        "obligation": "The Sláintecare Implementation Advisory Council was established on a non-statutory basis in 2019 (later placed on a more formal footing) to provide independent oversight and annual reporting on Sláintecare implementation. The Council produces an annual progress report that is laid before the Oireachtas and made public. While the Council's recommendations are advisory rather than legally binding, the Minister for Health is obliged to respond formally to the annual report, creating an accountability mechanism in the Oireachtas.",
+        "url": "https://www.gov.ie/en/publication/slaintecare-advisory-council/",
+        "consequenceIfBreached": "Political accountability through Oireachtas scrutiny of the Advisory Council's annual report; reputational consequences for failure to implement commitments.",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/slaintecare-advisory-council/",
+            "title": "Sláintecare Implementation Advisory Council — Reports",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-two-tier-system-persists",
+        "raisedBy": "Social Democrats, People Before Profit, Sinn Féin (Dáil debates 2021–2024)",
+        "raisedAt": "2021-07",
+        "forum": "oireachtas-statement",
+        "summary": "Multiple opposition parties argued in Dáil debates from 2021 onward that the two-tier health system had not been meaningfully dismantled. The resignations of the Sláintecare executive director and advisory council chair in July 2021 were cited as evidence that vested interests — including private hospital operators and consultants with dual public/private contracts — were preventing the structural changes the report required. Opposition speakers argued the Government was using Sláintecare as a branding exercise while continuing to fund private capacity through the NTPF.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2021-07-08/",
+            "title": "Dáil Éireann — Sláintecare resignations debate",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-waiting-list-failure",
+        "raisedBy": "Sláintecare Implementation Advisory Council annual reports; Patients Together Ireland",
+        "raisedAt": "2022-06",
+        "forum": "public-statement",
+        "summary": "The Sláintecare Implementation Advisory Council's 2022 annual report stated that waiting list targets had not been met and that the pace of progress was insufficient to achieve the programme's goals by the 2027 end-date. Patient advocacy groups including Patients Together Ireland argued publicly that for families with children on waiting lists for specialist assessments, the 10-year plan had produced no tangible benefit, with waiting times in some specialties exceeding five years.",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/slaintecare-advisory-council/",
+            "title": "Sláintecare Implementation Advisory Council Annual Report 2022",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-private-hospital-subsidies",
+        "raisedBy": "IMPACT (now Fórsa), Irish Nurses and Midwives Organisation (INMO)",
+        "raisedAt": "2022-01",
+        "forum": "public-statement",
+        "summary": "The Irish Nurses and Midwives Organisation and Fórsa trade union argued that the Government's continued commissioning of private hospital capacity through the National Treatment Purchase Fund — paying private hospitals to treat public patients — was structurally incompatible with the Sláintecare single-tier vision. They argued this approach sustained the private hospital sector's dependence on public funding while failing to increase public capacity, and that the 2020 pandemic-era agreement to take over private hospital capacity was abandoned too quickly before public capacity was built.",
+        "sources": [
+          {
+            "url": "https://www.inmo.ie/",
+            "title": "Irish Nurses and Midwives Organisation — public statements",
+            "publisher": "INMO",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-scotland-nhs",
+        "name": "NHS Scotland — publicly funded universal single-tier system",
+        "note": "NHS Scotland operates as a universal single-tier system with no parallel private health insurance market of comparable scale to Ireland's. The Scottish model is frequently cited in Irish health policy debates as evidence that a single-tier system is achievable within a comparable small-country, mixed-economy context. Wait times in NHS Scotland and NHS England are frequently compared with Irish waiting list data to benchmark Sláintecare progress.",
+        "sources": [
+          {
+            "url": "https://www.nhsinform.scot/",
+            "title": "NHS Inform — Scotland's national health information service",
+            "publisher": "NHS Scotland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-netherlands-mandatory-insurance",
+        "name": "Netherlands — regulated mandatory health insurance model",
+        "note": "The Netherlands operates a universal health system through a regulated mandatory health insurance model, in which all residents are required to hold basic insurance from competing private insurers, with government subsidies for low-income households. The Dutch model is cited in Irish debates as an alternative to the Sláintecare tax-funded model, and was the basis of earlier Fine Gael proposals (the 'Evita' scheme) for health reform. The comparison illustrates the policy choice between tax-funded universal models and regulated insurance-based universal models.",
+        "sources": [
+          {
+            "url": "https://www.government.nl/topics/health-insurance",
+            "title": "Health insurance — Dutch Government",
+            "publisher": "Government of the Netherlands",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oireachtas.ie/en/committees/32/future-of-healthcare/",
+        "title": "Sláintecare Report — Committee on the Future of Healthcare (May 2017)",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/publication/slaintecare-implementation-strategy-2021/",
+        "title": "Sláintecare Implementation Strategy and Action Plan 2021–2023",
+        "publisher": "Department of Health",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.hse.ie/eng/about/who/strategic-programmes-office/slaintecare/",
+        "title": "Sláintecare — HSE Strategic Programmes Office",
+        "publisher": "Health Service Executive",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.ntpf.ie/home/nwld.htm",
+        "title": "National Waiting List Data — National Treatment Purchase Fund",
+        "publisher": "National Treatment Purchase Fund",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/publication/slaintecare-advisory-council/",
+        "title": "Sláintecare Implementation Advisory Council — Annual Reports",
+        "publisher": "Department of Health",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.hse.ie/eng/about/who/regional-health-areas/",
+        "title": "Regional Health Areas — HSE",
+        "publisher": "Health Service Executive",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      }
+    ],
+    "asOf": "2026-05-25",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}

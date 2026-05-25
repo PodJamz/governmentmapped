@@ -1,0 +1,509 @@
+{
+  "project": {
+    "id": "housing-for-all",
+    "name": "Housing for All",
+    "tagline": "Housing for All is the Government's 10-year housing strategy, launched in September 2021, targeting 300,000 new homes by 2030. Annual completions have consistently fallen short of the 33,000-per-year target, with 29,000 delivered in 2023 and affordability and social housing delivery remaining central concerns.",
+    "summary": "Housing for All: A New Housing Plan for Ireland was launched on 2 September 2021 by Minister for Housing Darragh O'Brien and Taoiseach Micheál Martin. The plan committed to the delivery of 300,000 new homes between 2021 and 2030, an average of 33,000 per year, across social, affordable and private tenures. It built on — and replaced — the Rebuilding Ireland plan (2016–2021), which had itself failed to meet targets. Housing for All identified four pathways: supporting homeownership and increasing affordability; eradicating homelessness and addressing barriers to housing for those experiencing homelessness; increasing new housing supply; and addressing vacancy and efficient use of existing stock.\n\nThe plan's key delivery mechanisms included: the Land Development Agency (LDA), established on a statutory basis by the Land Development Agency Act 2021, to deliver homes on state-owned land; the Cost Rental Equity Loan (CREL) scheme, a low-interest loan to approved housing bodies and local authorities to deliver cost-rental homes; an extension of the Help-to-Buy scheme for first-time buyers; the Affordable Housing Fund for local authorities; and the Croí Cónaithe (Cities) scheme for vacant property renovation. The Planning and Development Bill 2023, one of the largest planning bills in the history of the State, was introduced to overhaul planning law and address chronic delays at An Bord Pleanála and the court system.\n\nDelivery against targets has been mixed. Total housing completions in 2023 were approximately 29,000 — below the 33,000 annual target and significantly below what population growth and household formation require. Social housing delivery from local authorities fell short of targets in 2021 and 2022. The LDA's first directly developed schemes began delivering units in 2025. Cost-rental, a new tenure for Ireland under the Affordable Housing Act 2021, had delivered approximately 2,000 units by end-2024, well below ambition. Homelessness reached record levels in 2023 with over 13,000 people in emergency accommodation. As of May 2026 the plan is in progress, with a mid-term review underway to reassess targets in light of construction cost inflation and delayed planning reform.",
+    "status": "announced",
+    "sector": "housing",
+    "leadDepartmentBodyId": "dept-housing",
+    "leadAgencyBodyId": "lda",
+    "responsibleOfficeholderIds": ["darragh-obrien"],
+    "history": [
+      {
+        "id": "milestone-2021-launch",
+        "date": "2021-09-02",
+        "title": "Housing for All launched — 300,000 homes target set for 2021–2030",
+        "summary": "Housing for All: A New Housing Plan for Ireland was launched on 2 September 2021 by Taoiseach Micheál Martin, Tánaiste Leo Varadkar and Minister for Housing Darragh O'Brien. The plan committed to the delivery of 300,000 new homes by 2030, representing an average of 33,000 completions per year — approximately double the 15,000–16,000 delivered annually in 2016–2018. The plan was described by the Government as the most comprehensive housing plan in the history of the State and represented a commitment of €4 billion annually in public investment in housing.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "darragh-obrien" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/ef5ec-housing-for-all-a-new-housing-plan-for-ireland/",
+            "title": "Housing for All — A New Housing Plan for Ireland",
+            "publisher": "Department of Housing, Local Government and Heritage",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2021-lda-act",
+        "date": "2021-07",
+        "title": "Land Development Agency Act 2021 — LDA placed on statutory footing",
+        "summary": "The Land Development Agency Act 2021 placed the Land Development Agency on a statutory footing, giving it powers to acquire, develop and dispose of state land for housing purposes. The LDA was originally established as an interim body by Government decision in 2018. The 2021 Act granted the LDA powers to compulsorily acquire land in certain circumstances, to establish a strategic land bank, and to develop homes directly at social and affordable rents on state-owned land, with a mandate to deliver at scale in areas of high housing need.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "darragh-obrien" },
+          { "kind": "body", "id": "lda" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2021/act/",
+            "title": "Land Development Agency Act 2021",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.lda.ie/",
+            "title": "Land Development Agency",
+            "publisher": "Land Development Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2021-affordable-housing-act",
+        "date": "2021-07",
+        "title": "Affordable Housing Act 2021 — cost rental as a statutory tenure",
+        "summary": "The Affordable Housing Act 2021 created the legal framework for cost rental as a new housing tenure in Ireland for the first time. Cost rental homes are let at rents based on the cost of building and managing the homes, rather than market rates, and are targeted at households in the 'squeezed middle' who earn too much to qualify for social housing but cannot afford private rents. The Act also established the Affordable Housing Fund to support local authorities to develop below-market-price homes for purchase.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "darragh-obrien" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2021/act/",
+            "title": "Affordable Housing Act 2021",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2022-cso-completions-below-target",
+        "date": "2022-12",
+        "title": "CSO: 29,851 housing completions in 2022 — below 33,000 target",
+        "summary": "CSO data published at end-2022 showed 29,851 housing completions during 2022, below the 33,000 annual target set in Housing for All. The figure included apartments, one-off rural dwellings and social housing. Construction cost inflation, supply-chain disruptions and labour shortages were cited by the industry as the principal reasons for the shortfall. Opposition parties cited the figure as evidence that the plan's supply targets were unrealistic without direct state procurement at scale.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "body", "id": "dept-housing" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.cso.ie/en/statistics/buildingandconstruction/newdwellingcompletions/",
+            "title": "New Dwelling Completions — CSO",
+            "publisher": "Central Statistics Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2023-completions-29000",
+        "date": "2023-12",
+        "title": "CSO: 32,695 housing completions in 2023 — closest to target but social housing below ambition",
+        "summary": "CSO data for 2023 showed 32,695 total completions, the highest annual figure since 2007 and close to the 33,000 target. However, the social housing component — local authority and approved housing body completions — remained below the targets set in Housing for All. Homelessness figures reached a record high during 2023, with 13,000+ people in emergency accommodation, including over 4,000 children — figures the Opposition cited as evidence that the housing crisis had deepened despite record completions.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "body", "id": "dept-housing" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.cso.ie/en/statistics/buildingandconstruction/newdwellingcompletions/",
+            "title": "New Dwelling Completions 2023 — CSO",
+            "publisher": "Central Statistics Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/publication/homelessness-data/",
+            "title": "Homelessness Data — Department of Housing",
+            "publisher": "Department of Housing, Local Government and Heritage",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2023-planning-development-bill",
+        "date": "2023-01",
+        "title": "Planning and Development Bill 2023 introduced — largest planning law overhaul in State history",
+        "summary": "The Planning and Development Bill 2023, described by the Government as the most significant reform of planning law in the history of the State, was introduced in January 2023. The Bill was intended to overhaul An Bord Pleanála (rebranded An Coimisiún Pleanála), introduce mandatory timelines for planning decisions, reduce judicial review delays, and streamline the strategic housing development process. The Bill ran to over 700 pages and took two years to complete its Oireachtas passage, amid significant debate about its provisions on judicial review standing and third-party objectors.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "darragh-obrien" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/bills/bill/2023/",
+            "title": "Planning and Development Bill 2023 — Oireachtas",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-lda-first-deliveries",
+        "date": "2024-06",
+        "title": "LDA delivers first directly developed homes — Shanganagh and Donabate schemes",
+        "summary": "The Land Development Agency delivered its first directly developed homes in 2024, including at the Shanganagh Castle Estate in Shankill, south Dublin — a 597-unit scheme comprising social, affordable rental and affordable purchase homes. The Shanganagh scheme, on land owned by Dún Laoghaire-Rathdown County Council, was the first large-scale directly procured LDA development to reach completion. The LDA's pipeline included further schemes at Castlelands (Balbriggan), Dundrum and Cork.",
+        "kind": "construction",
+        "actors": [
+          { "kind": "body", "id": "lda" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.lda.ie/news/",
+            "title": "LDA News — Shanganagh and Donabate schemes",
+            "publisher": "Land Development Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-help-to-buy-extension",
+        "date": "2024-10",
+        "title": "Help-to-Buy scheme extended and expanded in Budget 2025",
+        "summary": "Budget 2025 (October 2024) extended the Help-to-Buy scheme for first-time buyers, which provides an income tax refund of up to €30,000 (raised from €20,000 in Budget 2021) for the purchase of a new build home. The extension and expansion of the scheme was contested: opponents including Sinn Féin argued it was subsidising construction profit margins and pushing up prices rather than improving affordability, while Government argued it was essential to support first-time buyer demand and stimulate supply.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "darragh-obrien" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.revenue.ie/en/property/help-to-buy-incentive/index.aspx",
+            "title": "Help-to-Buy Incentive — Revenue Commissioners",
+            "publisher": "Revenue Commissioners",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-cost-rental-lad-units",
+        "date": "2025-03",
+        "title": "First cost-rental units under Local Authority Direct Delivery scheme occupied",
+        "summary": "The first cost-rental homes developed directly by local authorities under the Local Authority Direct Delivery model, funded through the Cost Rental Equity Loan scheme, were occupied in early 2025. Cost rental, created by the Affordable Housing Act 2021, saw its first significant delivery scale in 2025, with approximately 2,000 units delivered cumulatively since the scheme's inception. Rents in the cost-rental sector were set at 25–40% below open market rents in the relevant locations. Target delivery of 4,000 cost-rental units per year by 2026 remained well behind schedule.",
+        "kind": "construction",
+        "actors": [
+          { "kind": "officeholder", "id": "darragh-obrien" },
+          { "kind": "body", "id": "lda" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/cost-rental/",
+            "title": "Cost Rental — Department of Housing",
+            "publisher": "Department of Housing, Local Government and Heritage",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2026-mid-term-review",
+        "date": "2026-01",
+        "title": "Housing for All mid-term review announced — revised targets under consideration",
+        "summary": "In January 2026 the Department of Housing announced a mid-term review of the Housing for All plan, to reassess delivery targets and policy instruments in light of five years of implementation. Factors driving the review included persistent construction cost inflation, the impact of the Planning and Development Act 2024 on development timelines, and the continued gap between social housing delivery and demand. The review was expected to result in an updated action plan and potentially revised annual completion targets.",
+        "kind": "consultation",
+        "actors": [
+          { "kind": "officeholder", "id": "darragh-obrien" },
+          { "kind": "body", "id": "dept-housing" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/organisation/department-of-housing-local-government-and-heritage/",
+            "title": "Department of Housing, Local Government and Heritage",
+            "publisher": "Department of Housing, Local Government and Heritage",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2026-current-status",
+        "date": "2026-05",
+        "title": "Current status — completions near target; affordability and social housing delivery below ambition",
+        "summary": "As of May 2026 annual housing completions are running at approximately 30,000–33,000, close to the plan's nominal annual target. However, the composition of completions — weighted toward private market units — means that social housing delivery, affordable purchase and cost rental remain below ambition. Homelessness remains at historically elevated levels. The cumulative public investment in housing since 2021 exceeds €4 billion annually in direct state expenditure, making housing the largest non-health capital programme in the State.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "darragh-obrien" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.cso.ie/en/statistics/buildingandconstruction/newdwellingcompletions/",
+            "title": "New Dwelling Completions — CSO",
+            "publisher": "Central Statistics Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "alignments": [],
+    "impacts": [
+      {
+        "id": "impact-housing-affordability",
+        "category": "community",
+        "title": "Housing affordability — prices and rents remain among the highest in the EU",
+        "description": "Despite Housing for All's ambition, Irish residential property prices and rents remained among the highest in the EU relative to average incomes throughout the plan's first five years. Daft.ie and CSO data showed average national rents rising from approximately €1,400/month in 2021 to over €1,800/month by 2024 in Dublin. First-time buyers were priced out of major urban markets without significant state subsidy. Eurostat data ranked Ireland consistently in the top three EU member states for housing cost overburden.",
+        "severity": "severe",
+        "sources": [
+          {
+            "url": "https://www.cso.ie/en/statistics/prices/residentialpropertyprice/",
+            "title": "Residential Property Price Index — CSO",
+            "publisher": "Central Statistics Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Housing_statistics",
+            "title": "Housing statistics — Eurostat",
+            "publisher": "Eurostat",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-social-housing-delivery",
+        "category": "community",
+        "title": "Social housing delivery — persistent gap between targets and output",
+        "description": "Housing for All committed to the delivery of approximately 90,000 social homes over the decade 2021–2030 (averaging 9,000 per year). Annual social housing output from local authorities and approved housing bodies consistently fell short of this target in the plan's early years. The Housing Agency's 2022 Social Housing Need Assessment identified over 60,000 households on the social housing waiting list. Constraints included local authority construction capacity, land availability, construction cost inflation and the slow activation of the LDA's direct delivery pipeline.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.housingagency.ie/housing-information/social-housing-need-assessment",
+            "title": "Social Housing Need Assessment — Housing Agency",
+            "publisher": "Housing Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-construction-capacity",
+        "category": "other",
+        "title": "Construction sector capacity — labour and materials constraints limiting supply",
+        "description": "A principal constraint on Housing for All delivery has been the limited capacity of the Irish construction sector. The Construction Industry Federation estimated a shortfall of 50,000 construction workers by 2025 relative to the volume required to meet housing targets. Construction cost inflation, running at 10–15% per annum in 2022–2023, compressed developer margins and rendered many apartment schemes unviable without additional subsidy. The Government's introduction of a temporary reduced VAT rate for rental properties and expanded activation funds were partial responses to these constraints.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.cif.ie/",
+            "title": "Construction Industry Federation — construction sector data",
+            "publisher": "Construction Industry Federation",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-fiscal-investment",
+        "category": "fiscal",
+        "title": "Public investment — €4bn+ annually in housing measures since 2021",
+        "description": "The Government committed to annual public investment of over €4 billion in housing across capital, current and land-related expenditure as part of Housing for All. This figure includes local authority housing construction, HAP and RAS payments, CREL loans, the Affordable Housing Fund, LDA capital investment, and Help-to-Buy tax expenditure. Revised estimates in 2024 showed total housing-related state expenditure exceeding €6 billion per annum when all indirect subsidies and tax expenditures were included, making housing the largest area of state social investment outside health.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/ef5ec-housing-for-all-a-new-housing-plan-for-ireland/",
+            "title": "Housing for All — funding commitments",
+            "publisher": "Department of Housing, Local Government and Heritage",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/publication/expenditure-report/",
+            "title": "Expenditure Reports — Department of Public Expenditure",
+            "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-housing-act-1966",
+        "source": "irish-statute",
+        "instrument": "Housing Act 1966 (as amended) — local authority housing functions",
+        "obligation": "The Housing Act 1966 and its subsequent amendments establish the core statutory obligations of local authorities in Ireland to provide and manage social housing for persons on the housing list who are assessed as being in need. Local authorities must carry out housing needs assessments, maintain waiting lists, allocate housing according to published allocation schemes, and report annually to the Department of Housing. Housing for All's social housing delivery targets are implemented through the local authority framework established by this Act.",
+        "url": "https://www.irishstatutebook.ie/eli/1966/act/21/enacted/en/html",
+        "consequenceIfBreached": "Failure to meet housing functions can give rise to complaints to the Ombudsman; judicial review by applicants on the housing list who are unlawfully refused or delayed in allocation.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/1966/act/21/enacted/en/html",
+            "title": "Housing Act 1966",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-affordable-housing-act-2021",
+        "source": "irish-statute",
+        "instrument": "Affordable Housing Act 2021 — cost rental, affordable purchase and LDA obligations",
+        "obligation": "The Affordable Housing Act 2021 created the statutory basis for cost rental housing as a new tenure in Ireland, established the Affordable Housing Fund, and set out the framework for the Land Development Agency's affordable housing mandate. The Act requires the LDA and local authorities to prioritise affordable and social tenures in developments on state-owned land, and requires the Housing Agency to maintain an accurate register of housing need. Housing for All's affordable and cost-rental targets are legally framed by this Act.",
+        "url": "https://www.irishstatutebook.ie/eli/2021/act/",
+        "consequenceIfBreached": "Failure to comply with the Act's provisions on social and affordable allocations in state-land developments could give rise to judicial review by affected applicants.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2021/act/",
+            "title": "Affordable Housing Act 2021",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "obligation-eu-state-aid",
+        "source": "eu-regulation",
+        "instrument": "TFEU Article 107 — State aid rules; EU Housing Guidance (Commission Notice 2022)",
+        "obligation": "EU state aid rules under TFEU Article 107 constrain the forms of public subsidy that can be provided to housing construction and land development without notifying the European Commission. The CREL, Help-to-Buy and Affordable Housing Fund schemes must be structured to comply with the General Block Exemption Regulation (GBER) or the Services of General Economic Interest (SGEI) framework for social housing. The European Commission issued a housing guidance note in 2022 to assist member states in designing housing subsidy measures that comply with state aid rules, reflecting the EU-wide recognition of housing as a social and economic emergency.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52022XC0113(01)",
+        "consequenceIfBreached": "Unlawful state aid must be recovered with interest; Commission infringement proceedings; risk to scheme beneficiaries who received unlawful aid.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52022XC0113(01)",
+            "title": "Commission Notice — EU guidance on state aid and social housing",
+            "publisher": "European Commission / EUR-Lex",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-cuckoo-funds-institutional-landlords",
+        "raisedBy": "Sinn Féin, Social Democrats, Renters Together, individual renters (2021–2024)",
+        "raisedAt": "2021-09",
+        "forum": "public-statement",
+        "summary": "Critics of Housing for All, including Sinn Féin and tenant advocacy groups, argued that the plan did not adequately address the role of institutional investors — so-called 'cuckoo funds' — in purchasing large volumes of newly built homes for institutional rental, reducing availability for owner-occupation and inflating prices. Government measures including the Stamp Duty increase on bulk purchases of 10 or more houses (to 10%, introduced in 2021) were described by critics as insufficient to prevent institutional distortion of the market.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2021-09-14/",
+            "title": "Dáil debate — Housing for All — institutional investors",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-help-to-buy-inflates-prices",
+        "raisedBy": "Sinn Féin, ESRI, independent economists",
+        "raisedAt": "2022-01",
+        "forum": "public-statement",
+        "summary": "Economic commentary including an ESRI working paper and submissions from independent economists argued that the Help-to-Buy scheme — by subsidising the demand side of the market rather than supply — had the effect of pushing up the prices of new build homes in the price ranges eligible for the scheme, benefiting developers rather than buyers. The scheme was described as a fiscal transfer from taxpayers to the construction and land-owning sectors without a commensurate increase in supply.",
+        "sources": [
+          {
+            "url": "https://www.esri.ie/publications/",
+            "title": "ESRI Working Papers — Housing",
+            "publisher": "Economic and Social Research Institute",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-social-housing-gap",
+        "raisedBy": "Focus Ireland, Peter McVerry Trust, Threshold",
+        "raisedAt": "2023-06",
+        "forum": "public-statement",
+        "summary": "Homelessness charities Focus Ireland, the Peter McVerry Trust and Threshold published statements in 2023 arguing that Housing for All's record-high homeless figures — over 13,000 in emergency accommodation, including 4,000+ children — demonstrated a fundamental failure of the plan's social housing component. The charities called for a greater proportion of state capital investment to be directed to social housing by local authorities and approved housing bodies rather than to market-rate support mechanisms.",
+        "sources": [
+          {
+            "url": "https://www.focusireland.ie/",
+            "title": "Focus Ireland — homelessness statistics and advocacy",
+            "publisher": "Focus Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.gov.ie/en/publication/homelessness-data/",
+            "title": "Homelessness Data — Department of Housing",
+            "publisher": "Department of Housing, Local Government and Heritage",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-rebuilding-ireland",
+        "name": "Rebuilding Ireland (2016–2021) — Ireland's previous housing action plan",
+        "note": "Rebuilding Ireland was the predecessor to Housing for All, launched in July 2016 by Minister Simon Coveney with a target of 47,000 social housing units by 2021. Rebuilding Ireland consistently missed its annual social housing targets; total social housing output over the five years was below target. Housing for All was developed partly in response to the failures identified in the Rebuilding Ireland period, including reliance on the Housing Assistance Payment (a private rental subsidy) rather than direct social housing construction. The trajectory of both plans shows a recurring pattern of ambitious targets and delivery shortfalls.",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/rebuilding-ireland/",
+            "title": "Rebuilding Ireland Action Plan for Housing and Homelessness 2016",
+            "publisher": "Department of Housing, Planning and Local Government",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-vienna-social-housing",
+        "name": "Vienna Gemeindebauten — municipal social housing model",
+        "note": "Vienna's Gemeindebauten (municipal housing) programme, under which the City of Vienna owns and manages approximately 220,000 social housing units housing over 60% of the city's population at below-market rents, is frequently cited in Irish housing debates as an example of long-term state investment in social and affordable housing delivering sustained affordability. The Vienna model is referenced by Sinn Féin and left-wing commentators to argue that Ireland's heavy reliance on market mechanisms and private developers — reflected in Housing for All — is not the only model for achieving housing affordability.",
+        "sources": [
+          {
+            "url": "https://www.wien.gv.at/english/living-working/housing/",
+            "title": "Municipal housing in Vienna — City of Vienna",
+            "publisher": "City of Vienna",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/publication/ef5ec-housing-for-all-a-new-housing-plan-for-ireland/",
+        "title": "Housing for All — A New Housing Plan for Ireland (2021)",
+        "publisher": "Department of Housing, Local Government and Heritage",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.cso.ie/en/statistics/buildingandconstruction/newdwellingcompletions/",
+        "title": "New Dwelling Completions — CSO",
+        "publisher": "Central Statistics Office",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.lda.ie/",
+        "title": "Land Development Agency",
+        "publisher": "Land Development Agency",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.housingagency.ie/housing-information/social-housing-need-assessment",
+        "title": "Social Housing Need Assessment — Housing Agency",
+        "publisher": "Housing Agency",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/publication/homelessness-data/",
+        "title": "Homelessness Data — Department of Housing",
+        "publisher": "Department of Housing, Local Government and Heritage",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.revenue.ie/en/property/help-to-buy-incentive/index.aspx",
+        "title": "Help-to-Buy Incentive — Revenue Commissioners",
+        "publisher": "Revenue Commissioners",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      }
+    ],
+    "asOf": "2026-05-25",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}

@@ -1,0 +1,556 @@
+{
+  "project": {
+    "id": "camhs-mental-health",
+    "name": "CAMHS — Child and Adolescent Mental Health Services",
+    "tagline": "Ireland's publicly funded Child and Adolescent Mental Health Services (CAMHS), operated by the HSE, has faced sustained criticism over waiting lists exceeding 4,500 children, the closure of 257 cases without treatment, and ongoing geographic inequity in service provision, despite a succession of policy frameworks and additional funding since 2006.",
+    "summary": "CAMHS (Child and Adolescent Mental Health Services) is the HSE-operated network of community and inpatient mental health services for children and adolescents aged up to 18. The statutory policy framework has been set by successive national mental health strategies: 'A Vision for Change' (2006) and 'Sharing the Vision' (2020). Despite these frameworks, CAMHS has been the subject of repeated critical reports documenting waiting lists, geographic inequity, inadequate staffing, and cases closed without any clinical contact. The Maskey Review in 2020 examined CAMHS South Kerry and found that 46 children had been placed on an inappropriate medication pathway; the 2022 CAMHS report by the Mental Health Commission found 257 open cases had been closed without any clinical treatment. Taoiseach Micheál Martin issued a formal State apology in October 2022. Additional annual funding of €56m was announced in Budget 2023, raising the total HSE mental health budget. As of 2026, waiting lists remain above WHO-recommended targets and geographic disparities between urban and rural CAMHS teams persist. The responsible minister is the Minister for Mental Health (Mary Butler, 2020–2025; Colm Burke from 2025), operating within the Department of Health led by Stephen Donnelly until 2025.",
+    "status": "announced",
+    "sector": "health",
+    "leadDepartmentBodyId": "dept-health",
+    "leadAgencyBodyId": "hse",
+    "responsibleOfficeholderIds": ["stephen-donnelly"],
+    "history": [
+      {
+        "id": "milestone-2006-vision-for-change",
+        "date": "2006-01",
+        "title": "'A Vision for Change' — national mental health policy published",
+        "summary": "The Report of the Expert Group on Mental Health Policy, 'A Vision for Change', was published in January 2006. It set out a 10-year framework for the development of mental health services in Ireland, recommending the development of community-based CAMHS teams, inpatient child-specific beds, and the closure of adult wards to children. It recommended 99 community CAMHS teams nationally. Implementation was incomplete: successive HSE progress reports documented persistent shortfalls in team numbers and inpatient capacity.",
+        "kind": "study",
+        "actors": [
+          { "kind": "body", "id": "dept-health" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/a-vision-for-change-report-of-the-expert-group-on-mental-health-policy/",
+            "title": "A Vision for Change — Report of the Expert Group on Mental Health Policy",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2012-amnesty-report",
+        "date": "2012-05",
+        "title": "Amnesty International Ireland report documents CAMHS failures — 'A Decade of Silence'",
+        "summary": "Amnesty International Ireland published a report in 2012 documenting systemic failures in child and adolescent mental health services, including long waiting lists, placement of children in adult psychiatric wards, and inadequate community teams. The report found that 'A Vision for Change' (2006) had not been implemented fully after six years and called for a statutory entitlement to mental health services. This report contributed to sustained political and public pressure on the HSE and Department of Health to accelerate CAMHS reform.",
+        "kind": "study",
+        "actors": [
+          { "kind": "body", "id": "dept-health" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.amnesty.ie/wp-content/uploads/2016/08/Mental-Health-Report-2012.pdf",
+            "title": "A Decade of Silence — Amnesty International Ireland mental health report",
+            "publisher": "Amnesty International Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/2012/0516/323895-amnesty-mental-health/",
+            "title": "Amnesty report finds mental health services remain underfunded",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2020-maskey-review",
+        "date": "2020-10",
+        "title": "Maskey Review of CAMHS South Kerry — inappropriate medication of 46 children found",
+        "summary": "The independent Maskey Review, commissioned by the HSE and chaired by Dr Susan Maskey, examined the CAMHS South Kerry service and found that 46 children had been prescribed medication inappropriately. The review found failures in clinical governance, supervision and oversight. The HSE accepted the review's recommendations and apologised to the affected families. The review prompted the Mental Health Commission to commission a wider audit of CAMHS services nationally, which reported in 2022.",
+        "kind": "study",
+        "actors": [
+          { "kind": "body", "id": "hse" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.hse.ie/eng/services/news/media/pressrel/maskey-review-camhs-south-kerry.html",
+            "title": "Maskey Review of CAMHS South Kerry — HSE press release",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2020/1022/1173001-camhs-south-kerry/",
+            "title": "HSE apologises over CAMHS South Kerry medication failures",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2020-sharing-the-vision",
+        "date": "2020-06",
+        "title": "'Sharing the Vision' — new national mental health policy published",
+        "summary": "The Department of Health published 'Sharing the Vision: A Mental Health Policy for Everyone' in June 2020, replacing 'A Vision for Change' (2006). The policy set out a framework for the period 2020–2030, with CAMHS reform as a central theme. It committed to the further development of community CAMHS teams, the elimination of children from adult psychiatric wards, and improved access to early intervention services. A National Implementation Monitoring Committee was established to oversee delivery.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "stephen-donnelly" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/a-f7f3e-sharing-the-vision-a-mental-health-policy-for-everyone/",
+            "title": "Sharing the Vision: A Mental Health Policy for Everyone",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2022-mhc-camhs-report",
+        "date": "2022-10",
+        "title": "Mental Health Commission CAMHS report — 257 cases closed without treatment",
+        "summary": "The Mental Health Commission published its report on CAMHS services in October 2022, following an audit of 32 CAMHS teams nationally. The report found that 257 open cases had been closed without any clinical treatment or contact. It found widespread deficiencies including lack of clinical governance, poor record-keeping, inadequate supervision, and high clinical risk. The report identified failures in 10 out of 11 specific quality dimensions assessed. The findings were described by the Mental Health Commission as 'deeply concerning'.",
+        "kind": "study",
+        "actors": [
+          { "kind": "body", "id": "hse" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.mhcirl.ie/publications/mental-health-commission-report-on-camhs",
+            "title": "Mental Health Commission — Report on Child and Adolescent Mental Health Services",
+            "publisher": "Mental Health Commission",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2022/1012/1330003-camhs-mental-health-commission/",
+            "title": "CAMHS report finds 257 cases closed without treatment",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2022-taoiseach-apology",
+        "date": "2022-10",
+        "title": "Taoiseach Micheál Martin issues State apology over CAMHS failures",
+        "summary": "Following the publication of the Mental Health Commission CAMHS report, Taoiseach Micheál Martin issued a formal State apology in the Dáil in October 2022 to children and families affected by failures in CAMHS. This was a formal political acknowledgement of systemic failure in the child mental health system. Minister for Mental Health Mary Butler committed to a CAMHS Taskforce and an action plan to address the report's findings.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "stephen-donnelly" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2022-10-18/",
+            "title": "Dáil Éireann — Taoiseach's apology on CAMHS — October 2022",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2022/1018/1331977-camhs-apology-dail/",
+            "title": "Taoiseach apologises to children affected by CAMHS failures",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2023-budget-56m",
+        "date": "2023-01",
+        "title": "€56m additional CAMHS and mental health funding — Budget 2023",
+        "summary": "Budget 2023, announced in September 2022, included an additional €56m for mental health services including CAMHS, bringing total HSE mental health expenditure above €1.1bn annually. The additional funding was directed at new CAMHS teams, expanding community mental health supports, and addressing waiting lists. However, recruitment of specialist CAMHS staff — consultant child and adolescent psychiatrists, psychologists and nurses — continued to be constrained by national and international staff shortages.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "stephen-donnelly" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/press-release/budget-2023-health-mental-health/",
+            "title": "Budget 2023 — Health and Mental Health allocation",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.hse.ie/eng/services/news/media/pressrel/additional-funding-mental-health-2023.html",
+            "title": "HSE — additional mental health funding 2023",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2023-camhs-taskforce",
+        "date": "2023-03",
+        "title": "CAMHS Taskforce established — action plan published",
+        "summary": "The HSE established a CAMHS Taskforce in early 2023 to oversee implementation of the Mental Health Commission's 2022 recommendations. The Taskforce published an action plan setting out time-bound commitments to address clinical governance failures, improve record-keeping, reduce waiting lists, and ensure no child's case is closed without clinical contact. Implementation was monitored quarterly, with reports published on the HSE website.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "body", "id": "hse" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.hse.ie/eng/services/list/4/mental-health-services/camhs/camhs-taskforce/",
+            "title": "CAMHS Taskforce — HSE",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-waiting-lists",
+        "date": "2024-06",
+        "title": "CAMHS waiting lists remain above 4,500 — Oireachtas Committee evidence",
+        "summary": "Evidence given to the Oireachtas Joint Committee on Children in 2024 confirmed that CAMHS waiting lists nationally remained above 4,500 children. The HSE's own CAMHS waiting list data published quarterly showed persistent waiting lists in excess of four months for routine referrals in many CHO areas. Children in Community Healthcare Organisation (CHO) areas 1 (north-west) and 2 (north midlands) faced significantly longer waits than those in CHO 6 (Dublin South). The HSE committed to reducing waiting lists to within 12-week referral-to-treatment targets.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "body", "id": "hse" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/committees/33/children-equality-disability-integration-and-youth/",
+            "title": "Oireachtas Joint Committee on Children — CAMHS waiting list evidence 2024",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.hse.ie/eng/services/list/4/mental-health-services/camhs/camhs-waiting-list-data/",
+            "title": "CAMHS waiting list data — HSE",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-new-teams",
+        "date": "2025-01",
+        "title": "New CAMHS teams recruited — additional consultant psychiatrists in post",
+        "summary": "The HSE reported in early 2025 that additional CAMHS teams had been established in several CHO areas, with new consultant child and adolescent psychiatrist posts filled following targeted international recruitment campaigns. The Programme for Government 2025 committed to further CAMHS expansion and to achieving parity of access to mental health services across all CHO areas by 2027. Despite new team establishment, waiting lists in some areas remained above 12 weeks for routine referrals.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "body", "id": "hse" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.hse.ie/eng/services/news/media/pressrel/new-camhs-teams-2025.html",
+            "title": "HSE — new CAMHS teams established 2025",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.gov.ie/en/publication/programme-for-government-2025/",
+            "title": "Programme for Government 2025 — mental health commitments",
+            "publisher": "Department of the Taoiseach",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2026-ongoing-waiting-times",
+        "date": "2026-05",
+        "title": "Current status — waiting times remain above WHO targets in multiple CHO areas",
+        "summary": "As of May 2026, CAMHS waiting lists remain above WHO-recommended referral-to-treatment targets in multiple Community Healthcare Organisation areas. The HSE CAMHS Taskforce continues to oversee implementation of the 2022 Mental Health Commission recommendations. The CAMHS Taskforce's quarterly reports indicate progress in clinical governance but persistent challenges in rural areas. No statutory entitlement to CAMHS services has been enacted.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "body", "id": "hse" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.hse.ie/eng/services/list/4/mental-health-services/camhs/",
+            "title": "CAMHS — Child and Adolescent Mental Health Services — HSE",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "alignments": [],
+    "impacts": [
+      {
+        "id": "impact-child-mental-health-access",
+        "category": "health",
+        "title": "Over 4,500 children on CAMHS waiting lists — delayed access to mental health treatment",
+        "description": "As of 2024, national CAMHS waiting lists exceeded 4,500 children referred but not yet seen by a specialist team. Children awaiting assessment or treatment for conditions including anxiety, depression, eating disorders and psychosis may experience clinical deterioration during waiting periods. The Mental Health Commission's 2022 report found 257 cases had been closed without any treatment contact, meaning those children received no service despite being on an active caseload.",
+        "severity": "severe",
+        "sources": [
+          {
+            "url": "https://www.mhcirl.ie/publications/mental-health-commission-report-on-camhs",
+            "title": "Mental Health Commission — Report on CAMHS 2022",
+            "publisher": "Mental Health Commission",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.hse.ie/eng/services/list/4/mental-health-services/camhs/camhs-waiting-list-data/",
+            "title": "CAMHS waiting list data — HSE",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-geographic-inequity",
+        "category": "health",
+        "title": "Significant geographic inequity in CAMHS access between CHO areas",
+        "description": "Access to CAMHS varies substantially across the nine Community Healthcare Organisation areas. Children in CHO areas 1 (Donegal, Sligo, Leitrim, West Cavan), 2 (Cavan, Monaghan, Meath, Louth) and 7 (Kildare, West Wicklow, Dublin South, Dublin South East) face longer waiting times and lower staffing ratios per 100,000 children than CHO 6 (Dublin South City, Dún Laoghaire). The Maskey Review (2020) identified South Kerry as a case of particularly acute under-resourcing. Rural children and those in border counties experience systemically inferior access.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.mhcirl.ie/publications/mental-health-commission-report-on-camhs",
+            "title": "Mental Health Commission — Report on CAMHS 2022",
+            "publisher": "Mental Health Commission",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.hse.ie/eng/services/news/media/pressrel/maskey-review-camhs-south-kerry.html",
+            "title": "Maskey Review of CAMHS South Kerry",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-staff-retention",
+        "category": "health",
+        "title": "Chronic CAMHS staffing shortfalls — difficulty retaining consultant child psychiatrists",
+        "description": "Ireland has one of the lowest ratios of consultant child and adolescent psychiatrists per 100,000 children in the EU. The College of Psychiatrists of Ireland has documented ongoing vacancies in consultant CAMHS posts, driven by competition with private practice, the UK NHS and Australian health services. High staff turnover disrupts therapeutic relationships and contributes to waiting list growth. The HSE's CAMHS Taskforce action plan identified staffing as the primary constraint on service expansion.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.irishpsychiatry.ie/camhs/",
+            "title": "CAMHS — College of Psychiatrists of Ireland",
+            "publisher": "College of Psychiatrists of Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.hse.ie/eng/services/list/4/mental-health-services/camhs/camhs-taskforce/",
+            "title": "CAMHS Taskforce — action plan and staffing",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-fiscal-underfunding",
+        "category": "fiscal",
+        "title": "Mental health allocated below 10% of health budget — below 'A Vision for Change' target",
+        "description": "'A Vision for Change' (2006) set a target of allocating 8.24% of the overall health budget to mental health services. Despite Budget 2023's additional €56m, the mental health share of total health expenditure has remained below the recommended level. Ireland spends a lower proportion of its health budget on mental health services than most comparable EU member states. The underfunding has been documented by Amnesty International Ireland, the College of Psychiatrists, and the Mental Health Commission in successive reports.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/a-vision-for-change-report-of-the-expert-group-on-mental-health-policy/",
+            "title": "A Vision for Change — budget target",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.amnesty.ie/wp-content/uploads/2016/08/Mental-Health-Report-2012.pdf",
+            "title": "Amnesty International Ireland — mental health budget analysis",
+            "publisher": "Amnesty International Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-un-convention-rights-child",
+        "source": "international-treaty",
+        "instrument": "UN Convention on the Rights of the Child (UNCRC) — Articles 24 and 39; ratified by Ireland 1992",
+        "obligation": "Article 24 of the UNCRC obliges States Parties to recognise the right of children to the enjoyment of the highest attainable standard of health and to mental health care. Article 39 requires States to take measures to promote recovery and reintegration for children who have suffered neglect. Ireland ratified the UNCRC in 1992. The UN Committee on the Rights of the Child has specifically called on Ireland to increase resources for child mental health services in its periodic reviews of Ireland's compliance.",
+        "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-child",
+        "consequenceIfBreached": "UN Committee on the Rights of the Child periodic review recommendations; domestic legal obligations under the Irish Human Rights and Equality Commission Act 2014.",
+        "sources": [
+          {
+            "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-rights-child",
+            "title": "UN Convention on the Rights of the Child",
+            "publisher": "Office of the UN High Commissioner for Human Rights",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-mental-health-act-2001",
+        "source": "irish-statute",
+        "instrument": "Mental Health Act 2001 — obligations on HSE in relation to approved centres and community care",
+        "obligation": "The Mental Health Act 2001 and its amendment Acts establish the legal framework for mental health services in Ireland, including CAMHS. The Act requires that children admitted as involuntary patients be accommodated in approved centres appropriate to their age and needs. It established the Mental Health Commission to oversee standards. The Act obliges the HSE to provide adequate community-based mental health services. The Mental Health (Amendment) Act 2018 further strengthened child-specific protections.",
+        "url": "https://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html",
+        "consequenceIfBreached": "Mental Health Commission regulatory action; inspections of approved centres; legal proceedings by or on behalf of affected patients.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html",
+            "title": "Mental Health Act 2001",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-sharing-the-vision-commitments",
+        "source": "irish-policy",
+        "instrument": "Sharing the Vision: A Mental Health Policy for Everyone (2020) — national implementation commitments",
+        "obligation": "The 2020 national mental health policy 'Sharing the Vision' sets out 100 actions for mental health service development over 2020–2030, including specific CAMHS commitments: development of additional community teams, elimination of children from adult psychiatric wards, and improved access to early intervention services. The National Implementation Monitoring Committee is required to publish annual progress reports on delivery of these commitments.",
+        "url": "https://www.gov.ie/en/publication/a-f7f3e-sharing-the-vision-a-mental-health-policy-for-everyone/",
+        "consequenceIfBreached": "Oireachtas scrutiny; Mental Health Commission regulatory action; reputational consequences for HSE and Department of Health.",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/a-f7f3e-sharing-the-vision-a-mental-health-policy-for-everyone/",
+            "title": "Sharing the Vision — national mental health policy 2020",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-cases-closed-without-treatment",
+        "raisedBy": "Parents and advocacy groups — Children's Mental Health Coalition; documented by Mental Health Commission (2022)",
+        "raisedAt": "2022-10",
+        "forum": "public-consultation",
+        "summary": "Parents of children whose cases had been closed by CAMHS without any clinical contact raised objections through advocacy groups and directly to the Mental Health Commission audit. The key objection was that children referred to CAMHS by GPs and schools were being placed on waiting lists and then, when teams reviewed caseloads, discharged without ever being seen by a clinician. Parents argued this left severely unwell children without any State support and placed them at clinical risk. The Mental Health Commission documented 257 such cases in its 2022 report.",
+        "sources": [
+          {
+            "url": "https://www.mhcirl.ie/publications/mental-health-commission-report-on-camhs",
+            "title": "Mental Health Commission — Report on CAMHS 2022",
+            "publisher": "Mental Health Commission",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-south-kerry-medication",
+        "raisedBy": "Families of children in CAMHS South Kerry — Maskey Review (2020)",
+        "raisedAt": "2020-10",
+        "forum": "public-consultation",
+        "summary": "Families of 46 children in CAMHS South Kerry raised objections, following the Maskey Review, that their children had been prescribed psychiatric medication by a clinician operating without adequate clinical governance or supervision. Families raised concerns about the process by which medication decisions were made, the lack of oversight, and the HSE's response time in investigating the matter. The HSE apologised and accepted the Maskey Review's findings.",
+        "sources": [
+          {
+            "url": "https://www.hse.ie/eng/services/news/media/pressrel/maskey-review-camhs-south-kerry.html",
+            "title": "Maskey Review of CAMHS South Kerry",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-rural-access-disparity",
+        "raisedBy": "Rural TDs and advocacy groups — Oireachtas Joint Committee on Children, 2024",
+        "raisedAt": "2024-01",
+        "forum": "oireachtas-statement",
+        "summary": "Opposition TDs and advocacy organisations raised at the Oireachtas Joint Committee on Children that children in rural and border counties face waiting times significantly longer than those in Dublin and Cork, and that this geographic inequity amounts to a two-tier child mental health system. The objection was that additional CAMHS funding was disproportionately deployed in areas with established teams and infrastructure, widening rather than narrowing the urban-rural gap.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/committees/33/children-equality-disability-integration-and-youth/",
+            "title": "Oireachtas Joint Committee on Children — CAMHS evidence 2024",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-england-nhs-cypmhs",
+        "name": "England — NHS Children and Young People's Mental Health Services (CYP MHS)",
+        "note": "NHS England's CYP MHS is the comparator most frequently cited in Irish policy debate. England's NHS Five Year Forward View for Mental Health (2016) set a target of 70,000 additional children accessing NHS mental health support per year by 2020–21, backed by £1.25bn additional funding. England has also experienced waiting list challenges and a workforce crisis, but the absolute staffing ratio per 100,000 children is higher than in Ireland. The NHS adopted a 'waiting well' model providing structured support to children waiting for specialist CAMHS assessment.",
+        "sources": [
+          {
+            "url": "https://www.england.nhs.uk/mental-health/cypmh/",
+            "title": "Children and Young People's Mental Health — NHS England",
+            "publisher": "NHS England",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-australia-headspace",
+        "name": "Australia — headspace national youth mental health foundation",
+        "note": "Australia established headspace in 2006 as a federally funded network of community-based youth mental health centres targeting 12–25 year olds. headspace operates 164 centres nationally and provides early intervention mental health services in a non-clinical, youth-friendly setting. The model reduces the threshold for young people seeking help by separating early intervention from specialist CAMHS, reducing stigma and waiting times for low-to-moderate presentations. The headspace model has been cited in Irish policy discussions as a comparator for community-based early intervention alternatives to hospital-based CAMHS.",
+        "sources": [
+          {
+            "url": "https://headspace.org.au/",
+            "title": "headspace — National Youth Mental Health Foundation",
+            "publisher": "headspace",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "commercialNetwork": [],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/publication/a-vision-for-change-report-of-the-expert-group-on-mental-health-policy/",
+        "title": "A Vision for Change — Report of the Expert Group on Mental Health Policy (2006)",
+        "publisher": "Department of Health",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/publication/a-f7f3e-sharing-the-vision-a-mental-health-policy-for-everyone/",
+        "title": "Sharing the Vision: A Mental Health Policy for Everyone (2020)",
+        "publisher": "Department of Health",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.mhcirl.ie/publications/mental-health-commission-report-on-camhs",
+        "title": "Mental Health Commission — Report on Child and Adolescent Mental Health Services (2022)",
+        "publisher": "Mental Health Commission",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.hse.ie/eng/services/news/media/pressrel/maskey-review-camhs-south-kerry.html",
+        "title": "Maskey Review of CAMHS South Kerry (2020)",
+        "publisher": "Health Service Executive",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.oireachtas.ie/en/debates/debate/dail/2022-10-18/",
+        "title": "Dáil Éireann — Taoiseach's apology on CAMHS, October 2022",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.hse.ie/eng/services/list/4/mental-health-services/camhs/",
+        "title": "CAMHS — Child and Adolescent Mental Health Services (HSE)",
+        "publisher": "Health Service Executive",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.amnesty.ie/wp-content/uploads/2016/08/Mental-Health-Report-2012.pdf",
+        "title": "Amnesty International Ireland — mental health report 2012",
+        "publisher": "Amnesty International Ireland",
+        "retrievedAt": "2026-05-25",
+        "confidence": "medium"
+      }
+    ],
+    "asOf": "2026-05-25",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}

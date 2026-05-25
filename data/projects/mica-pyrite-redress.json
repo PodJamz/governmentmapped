@@ -1,0 +1,473 @@
+{
+  "project": {
+    "id": "mica-pyrite-redress",
+    "name": "Mica and Pyrite Defective Concrete Blocks Redress Scheme",
+    "tagline": "An estimated 7,000–10,000 homes in Donegal, Mayo and other counties were built with defective concrete blocks containing mica or pyrrhotite that cause progressive structural collapse. The Government's Enhanced Defective Concrete Blocks Grant Scheme, covering up to 100% of remediation costs, opened in 2022 and is estimated to cost up to €2.7 billion over its lifetime.",
+    "summary": "Defective concrete blocks containing naturally occurring muscovite mica or pyrrhotite (a form of pyrite) were used in the construction of an estimated 7,000 to 10,000 homes in counties Donegal, Mayo, Clare and Limerick, principally between the 1970s and the 2000s. The defect causes progressive expansive cracking in block-built walls and foundation blockwork, leading to structural failure that in severe cases requires total demolition and rebuilding of the affected home. Research from NITI (National Institute for Technology and Innovation, now TUS Midwest) from 2011 onward confirmed that mica in aggregate from specific quarries in Donegal was the primary cause of the Donegal crisis.\n\nFollowing sustained campaigning by affected homeowners, the Government introduced an interim scheme in 2019 covering remediation up to a cap. In August 2021 Minister Darragh O'Brien announced an Enhanced Scheme providing 100% coverage of eligible remediation costs up to defined costings, and the Defective Concrete Blocks Act 2022 placed the scheme on a statutory footing. The scheme opened for applications in March 2022.\n\nAs of May 2026 the scheme is in progress: applications have been assessed, remediation grants are being paid, and the first full demolitions and rebuilds under the enhanced scheme are underway. Homeowners and advocacy groups (including the Mica Action Group) have continued to raise concerns about delays in assessment, the adequacy of the costings methodology used to calculate grants, the exclusion of some block types and construction periods, and the administrative burden placed on affected homeowners. The Mayo element of the scheme, covering a later-identified cohort of affected homes, was added through scheme expansion in 2025. Total scheme cost estimates have risen from an initial €1.5 billion to approximately €2.7 billion.",
+    "status": "announced",
+    "sector": "housing",
+    "leadDepartmentBodyId": "dept-housing",
+    "leadAgencyBodyId": null,
+    "responsibleOfficeholderIds": ["darragh-obrien"],
+    "history": [
+      {
+        "id": "milestone-2011-niti-research",
+        "date": "2011-01",
+        "title": "NITI research confirms mica in Donegal aggregate — structural failure mechanism identified",
+        "summary": "Research conducted at the National Institute for Technology and Innovation (NITI, now TUS Midwest / Atlantic Technological University) from 2011 onward confirmed that muscovite mica present in aggregate sourced from specific quarries in Donegal was causing expansive cracking in blockwork used in domestic construction. The research identified that mica-rich aggregate swells when exposed to moisture cycling, causing progressive structural damage that could not be reversed and in severe cases required demolition of the entire structure. This research formed the scientific basis for subsequent government action and scheme design.",
+        "kind": "study",
+        "actors": [
+          { "kind": "body", "id": "dept-housing" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/donegal/2019/0327/1038400-mica-blocks-donegal/",
+            "title": "Mica-affected homes in Donegal — RTÉ News",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2019-interim-scheme",
+        "date": "2019-06",
+        "title": "Government launches interim Defective Concrete Blocks scheme — capped at 90%",
+        "summary": "Following sustained campaigning by the Mica Action Group in Donegal, the Government launched an interim Defective Concrete Blocks scheme in June 2019. The scheme covered up to 90% of eligible remediation costs (to a maximum total remediation cost determined by the scheme's costings model), with homeowners required to fund the remaining 10% themselves. Critics, including the Mica Action Group and Donegal county councillors, argued the 90% cap was insufficient and that the costings model underestimated actual demolition and rebuild costs. The interim scheme applied to Donegal and Mayo.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "body", "id": "dept-housing" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/press-release/defective-concrete-blocks-scheme-2019/",
+            "title": "Defective Concrete Blocks Grant Scheme launch — Department of Housing",
+            "publisher": "Department of Housing, Local Government and Heritage",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2020-dail-motion",
+        "date": "2020-07",
+        "title": "Dáil motion — all-party support for 100% redress and enhanced scheme",
+        "summary": "In July 2020 the Dáil passed a cross-party motion calling on the Government to introduce a 100% redress scheme for homeowners with defective concrete blocks, removing the 10% homeowner contribution and revising the costings model to reflect actual reconstruction costs. The motion was proposed by Sinn Féin and supported by Fianna Fáil, Fine Gael, the Green Party, Labour and others. The all-party support for 100% redress created the political conditions for the enhanced scheme announced the following year.",
+        "kind": "vote",
+        "actors": [
+          { "kind": "body", "id": "dept-housing" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2020-07-09/",
+            "title": "Dáil Éireann — Defective Concrete Blocks — all-party motion",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2021-enhanced-scheme-100pc",
+        "date": "2021-08",
+        "title": "Minister O'Brien announces Enhanced Scheme — 100% remediation costs covered",
+        "summary": "In August 2021 Minister for Housing Darragh O'Brien announced the Enhanced Defective Concrete Blocks Grant Scheme, providing 100% of eligible remediation costs up to maximum grant levels determined by a revised costings model (the Mulcahy Report). The scheme applied to Donegal and Mayo, covering an estimated 7,000 homes. The maximum grant for a full demolition and rebuild of a standard three-bedroom semi-detached house was set at approximately €227,500 (revised upward in subsequent reviews). The announcement followed sustained campaigning over more than two years.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "darragh-obrien" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/press-release/enhanced-defective-concrete-blocks-scheme-2021/",
+            "title": "Enhanced Defective Concrete Blocks Scheme — Minister O'Brien announcement",
+            "publisher": "Department of Housing, Local Government and Heritage",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2021-defective-concrete-blocks-bill",
+        "date": "2021-11",
+        "title": "Defective Concrete Blocks Bill 2021 introduced — statutory basis for enhanced scheme",
+        "summary": "The Defective Concrete Blocks Bill 2021 was introduced in November 2021 to place the Enhanced Scheme on a statutory footing. The Bill provided for a mandatory testing regime for affected homes, a defined eligibility criterion based on block composition and structural assessment, a grant calculation methodology, and an appeals process. The Bill also established the role of local authorities (principally Donegal County Council and Mayo County Council) as the primary delivery bodies for the scheme, responsible for receiving applications, commissioning assessments and issuing grants.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "darragh-obrien" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/bills/bill/2021/",
+            "title": "Defective Concrete Blocks Bill 2021 — Oireachtas",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2022-scheme-opened",
+        "date": "2022-03",
+        "title": "Defective Concrete Blocks Grant Scheme formally opened for applications",
+        "summary": "The Enhanced Defective Concrete Blocks Grant Scheme formally opened for applications in March 2022 under the Defective Concrete Blocks Act 2022. Homeowners in Donegal and Mayo could apply to their respective county council for an assessment of their home's eligibility. The application process involved a desktop review, a first-stage assessment (IS 465 testing of block samples) and, where positive, a full remediation scope assessment to determine the applicable grant level. Application volumes in the first year were lower than projected, attributed to the complexity of the process and homeowner concern about the adequacy of grant caps.",
+        "kind": "construction",
+        "actors": [
+          { "kind": "officeholder", "id": "darragh-obrien" },
+          { "kind": "body", "id": "dept-housing" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/defective-concrete-blocks-scheme/",
+            "title": "Defective Concrete Blocks Grant Scheme — gov.ie",
+            "publisher": "Department of Housing, Local Government and Heritage",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2023-first-applications-assessed",
+        "date": "2023-06",
+        "title": "First full remediation grants paid — IS 465 testing backlog identified",
+        "summary": "By mid-2023 the first full remediation grants under the Enhanced Scheme had been approved and paid, enabling homeowners to commence demolition and rebuilding works. However, a significant backlog in IS 465 (block testing standard) assessments was identified, with testing laboratory capacity limited and assessment waiting times extending to 12–18 months in some cases. The Mica Action Group raised concerns in Oireachtas committee hearings that the pace of assessment was far too slow relative to the urgency of structural deterioration in the worst-affected homes.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "body", "id": "dept-housing" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/committees/33/housing-local-government-and-heritage/",
+            "title": "Oireachtas Committee on Housing — Mica Scheme progress hearings 2023",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-payments-underway",
+        "date": "2024-01",
+        "title": "Grant payments accelerating — over 1,000 applications at various stages by end-2023",
+        "summary": "By end-2023 and into 2024, grant payments under the scheme were accelerating. Donegal County Council reported over 1,000 applications at various stages of the assessment process, with several hundred grants fully approved. Homeowners who had received grants were at various stages of demolition, foundation works and rebuild. The Department of Housing's monitoring data showed a total committed scheme cost approaching €500 million in approved and projected grants, against a total scheme cost estimate of €2.7 billion if all eligible homes applied.",
+        "kind": "construction",
+        "actors": [
+          { "kind": "officeholder", "id": "darragh-obrien" },
+          { "kind": "body", "id": "dept-housing" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/defective-concrete-blocks-scheme/",
+            "title": "Defective Concrete Blocks Scheme — progress data",
+            "publisher": "Department of Housing, Local Government and Heritage",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-mayo-expansion",
+        "date": "2025-01",
+        "title": "Scheme expanded — Mayo cohort of additional affected homes included",
+        "summary": "In January 2025 the Minister for Housing confirmed that the scheme was being expanded to cover a wider cohort of homes in County Mayo where pyrrhotite (a sulphide mineral related to pyrite) was identified as the causative defect rather than mica. The Mayo expansion followed engineering assessments and lobbying by Mayo homeowner groups who had encountered eligibility difficulties under the original scheme design. Homes in Clare and Limerick were also the subject of ongoing assessment for potential inclusion in a further expansion.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "darragh-obrien" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/press-release/defective-concrete-blocks-mayo-expansion/",
+            "title": "Defective Concrete Blocks Scheme — Mayo expansion",
+            "publisher": "Department of Housing, Local Government and Heritage",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-legal-challenges",
+        "date": "2025-06",
+        "title": "Litigation — homeowners challenge scheme costings methodology in the High Court",
+        "summary": "A number of homeowners, whose properties required remediation but whose actual rebuild costs exceeded the maximum grant levels determined by the scheme's costings model, initiated High Court judicial review proceedings in 2025 challenging the lawfulness of the costings methodology. The proceedings argued that the costings model set grant caps that failed to cover the actual reasonable cost of remediation for larger or more complex properties, and that this was inconsistent with the statutory basis of the scheme and the constitutional right to property. The cases were at case management stage as of mid-2025.",
+        "kind": "litigation",
+        "actors": [
+          { "kind": "body", "id": "dept-housing" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/donegal/2025/0601/mica-legal-challenge/",
+            "title": "Mica homeowners launch legal challenge to scheme costings — RTÉ News",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2026-current-status",
+        "date": "2026-05",
+        "title": "Current status — scheme in progress; total cost estimate €2.7bn; homeowner concerns persist",
+        "summary": "As of May 2026 the Defective Concrete Blocks Grant Scheme is operational. Over 2,000 grants have been approved across Donegal and Mayo, with several hundred homes at demolition, rebuild or completion stage. The total scheme cost estimate has been revised to approximately €2.7 billion over the lifetime of the programme. Outstanding concerns raised by the Mica Action Group and individual homeowners include: delays in IS 465 testing; the adequacy of grant caps for larger properties; the exclusion of certain block types from eligibility; and the stress experienced by affected homeowners during the application and assessment process.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "darragh-obrien" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/defective-concrete-blocks-scheme/",
+            "title": "Defective Concrete Blocks Grant Scheme — current information",
+            "publisher": "Department of Housing, Local Government and Heritage",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "alignments": [],
+    "impacts": [
+      {
+        "id": "impact-homeowner-remediation",
+        "category": "community",
+        "title": "Homeowner remediation — estimated 7,000–10,000 homes requiring demolition or major works",
+        "description": "The primary impact of the defective concrete blocks crisis is on affected homeowners, an estimated 7,000–10,000 of whom face the prospect of demolition and total rebuilding of their homes. For many families, the affected home is their primary asset and the centre of their family life; the process of living through structural deterioration, assessment, application and rebuild — often spanning several years — has caused severe disruption. The scheme provides financial remediation but cannot remove the lived experience of structural failure, temporary relocation and uncertainty about the rebuild timeline.",
+        "severity": "severe",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/defective-concrete-blocks-scheme/",
+            "title": "Defective Concrete Blocks Grant Scheme",
+            "publisher": "Department of Housing, Local Government and Heritage",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-community-displacement",
+        "category": "community",
+        "title": "Community displacement — families relocated during demolition and rebuild",
+        "description": "Affected homeowners whose properties require demolition and rebuild must vacate their homes for the duration of remediation works, typically 18–30 months. While the scheme includes a temporary accommodation allowance, many families in rural Donegal and Mayo have found alternative local accommodation difficult to secure, particularly in areas with low rental stock. The disruption of extended families to different towns or counties during the rebuild period has been cited by the Mica Action Group as a significant harm not fully captured by the financial remediation provided.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/donegal/2022/0601/mica-community-impact/",
+            "title": "Mica homeowners — community impact and displacement — RTÉ Donegal",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-fiscal-cost",
+        "category": "fiscal",
+        "title": "Fiscal cost — €2.7bn estimated total scheme cost to the State",
+        "description": "The Department of Housing's revised estimate of the total lifetime cost of the Defective Concrete Blocks Grant Scheme is approximately €2.7 billion. This represents a significant charge on the public finances, borne entirely by central government (with no contribution required from the quarry operators or block manufacturers who supplied defective materials, a point repeatedly raised by affected homeowners and opposition politicians as an injustice). Annual scheme expenditure from the Department's vote has been rising as the scheme matures and grant approvals accelerate.",
+        "severity": "severe",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/expenditure-report/",
+            "title": "Expenditure Reports — Department of Public Expenditure",
+            "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-mental-health",
+        "category": "community",
+        "title": "Mental health — documented psychological impact on affected homeowners",
+        "description": "Surveys and qualitative research carried out by the Mica Action Group and reported in academic and press sources documented significant mental health impacts on affected homeowners, including elevated rates of anxiety, depression and sleep disturbance attributable to the uncertainty of living in a structurally compromised home, the financial stress of the application process, and the social disruption of displacement. HSE mental health services in Donegal reported increased demand from affected communities. The Irish College of General Practitioners highlighted the crisis as a social determinant of ill-health.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/donegal/2021/0801/mica-mental-health-impact/",
+            "title": "Mica crisis — mental health impact on homeowners — RTÉ Donegal",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-defective-concrete-blocks-act-2022",
+        "source": "irish-statute",
+        "instrument": "Defective Concrete Blocks Act 2022 — statutory basis for the Enhanced Scheme",
+        "obligation": "The Defective Concrete Blocks Act 2022 placed the Enhanced Defective Concrete Blocks Grant Scheme on a statutory footing, defining eligibility criteria (based on IS 465 testing), the grant calculation methodology, the role of local authorities as scheme delivery bodies, and the appeals process for applicants whose applications are refused or whose grant level is disputed. The Act requires local authorities to process applications within defined timeframes and report annually to the Minister. Compliance with the Act's procedural requirements is mandatory for local authorities administering the scheme.",
+        "url": "https://www.irishstatutebook.ie/eli/2022/act/",
+        "consequenceIfBreached": "Failure to comply with the Act's procedural requirements could expose local authorities to judicial review by affected applicants; the High Court has jurisdiction over appeals from the scheme's internal appeals officer.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2022/act/",
+            "title": "Defective Concrete Blocks Act 2022",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "obligation-product-liability-directive",
+        "source": "eu-directive",
+        "instrument": "EU Product Liability Directive 85/374/EEC (as revised by Directive 2024/2853/EU) — manufacturer liability for defective products",
+        "obligation": "EU product liability law imposes strict liability on producers and suppliers of defective products causing damage. The concrete blocks used in the affected homes were defective products within the meaning of the Product Liability Directive. While time limitations have in most cases extinguished individual homeowner product liability claims against block manufacturers (given that the defects often took 20+ years to manifest), the State's decision to bear the full cost of remediation rather than pursue recovery from the manufacturing and quarrying sector raises ongoing questions about the distribution of liability.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31985L0374",
+        "consequenceIfBreached": "Expired limitation periods constrain individual homeowner claims; Government has not pursued civil recovery from manufacturers.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31985L0374",
+            "title": "Product Liability Directive 85/374/EEC",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-building-regulations",
+        "source": "irish-statute",
+        "instrument": "Building Control Act 1990 and Building Regulations (as amended) — standards for building materials and construction",
+        "obligation": "The Building Control Act 1990 and the Building Regulations made under it set minimum standards for the materials and methods used in construction in Ireland. The defective blocks crisis revealed a systemic failure in the enforcement of building standards and material testing requirements during the relevant construction period (1970s–2000s). The Government has pointed to updated building regulations (including mandatory material testing and the Building Control (Amendment) Regulations 2014) as ensuring that the same failure cannot recur, though critics argue the enforcement gap that allowed the original crisis persists.",
+        "url": "https://www.irishstatutebook.ie/eli/1990/act/3/enacted/en/html",
+        "consequenceIfBreached": "Non-compliance with building regulations can result in enforcement notices, prosecution by building control authorities, and civil liability for consequential damage.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/1990/act/3/enacted/en/html",
+            "title": "Building Control Act 1990",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-no-industry-contribution",
+        "raisedBy": "Mica Action Group; Donegal and Mayo TDs across parties",
+        "raisedAt": "2021-08",
+        "forum": "public-statement",
+        "summary": "The Mica Action Group and multiple TDs argued that the quarry operators and block manufacturers who supplied defective materials bore a legal and moral responsibility for the remediation costs and should be required to make a financial contribution to the scheme. The Government's decision to fund 100% remediation from public funds, without pursuing civil or regulatory action against the supply chain, was described as effectively absolving the industry of accountability. Calls for industry levy or civil recovery proceedings were rejected by the Government on the grounds of legal complexity and the need to deliver the scheme to homeowners quickly.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2021-08-24/",
+            "title": "Dáil — Mica Scheme — industry contribution debate",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-grant-caps-inadequate",
+        "raisedBy": "Mica Action Group; individual homeowners in High Court proceedings (2025)",
+        "raisedAt": "2022-06",
+        "forum": "public-statement",
+        "summary": "Affected homeowners and the Mica Action Group consistently argued that the grant cap levels set by the scheme's costings model were insufficient to cover the actual cost of demolition and rebuild for larger or older properties, particularly in rural Donegal where construction costs were higher than the urban benchmarks on which costings were based. This concern was later the subject of High Court judicial review proceedings in 2025 by homeowners whose actual rebuild costs exceeded the scheme maximum.",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/donegal/2022/0901/mica-grant-caps/",
+            "title": "Mica homeowners — grant caps inadequate — RTÉ Donegal",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-assessment-delays",
+        "raisedBy": "Mica Action Group; Oireachtas Housing Committee (2023)",
+        "raisedAt": "2023-06",
+        "forum": "oireachtas-statement",
+        "summary": "The Oireachtas Committee on Housing heard evidence in 2023 that the pace of IS 465 testing and application assessment was far too slow relative to the severity of structural deterioration in the worst-affected homes. Homeowners whose homes were assessed as having severe structural risk were not receiving priority processing under the scheme, and a bottleneck in the accredited testing laboratory system meant assessment waiting times of 12–18 months. The Mica Action Group called for emergency resourcing of the assessment process and priority fast-tracking of the most urgent cases.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/committees/33/housing-local-government-and-heritage/",
+            "title": "Oireachtas Committee on Housing — Mica Scheme hearings 2023",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-pyrite-remediation-scheme",
+        "name": "Pyrite Remediation Scheme — Leinster (2014–present)",
+        "note": "The Pyrite Remediation Scheme, established under the Pyrite Remediation Act 2015, provides grants for the remediation of homes in counties Dublin, Kildare, Offaly and Meath where pyrite in hardcore sub-floor material has caused heave damage to floors. The pyrite scheme is administered by the Pyrite Resolution Board and provides grants covering the full cost of remediation works to the floor and sub-floor. The pyrite scheme is the closest Irish comparator to the mica scheme in terms of mechanism and policy design, though the scale (an estimated 12,500 homes) and cost profile differ from the mica crisis.",
+        "sources": [
+          {
+            "url": "https://www.pyriteboard.ie/",
+            "title": "Pyrite Resolution Board",
+            "publisher": "Pyrite Resolution Board",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-grenfell-cladding-remediation",
+        "name": "UK ACM Cladding Remediation — post-Grenfell Building Safety Act 2022",
+        "note": "Following the Grenfell Tower fire in 2017, the UK Government introduced a broad programme to remediate buildings with aluminium composite material (ACM) and other unsafe cladding systems, culminating in the Building Safety Act 2022 which established a Building Safety Fund, developer remediation obligations and new leaseholder protections. The UK programme is comparable to the Irish mica scheme in the principle that the State bears the cost of remediation for systemic construction defects; a key difference is that in the UK, large developers were required by legislation to make contributions to the remediation fund, whereas in Ireland the State bore the full cost without industry contribution.",
+        "sources": [
+          {
+            "url": "https://www.gov.uk/guidance/building-safety-fund",
+            "title": "Building Safety Fund — UK Government",
+            "publisher": "UK Government (Ministry of Housing, Communities and Local Government)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/publication/defective-concrete-blocks-scheme/",
+        "title": "Defective Concrete Blocks Grant Scheme — gov.ie",
+        "publisher": "Department of Housing, Local Government and Heritage",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2022/act/",
+        "title": "Defective Concrete Blocks Act 2022",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-25",
+        "confidence": "medium"
+      },
+      {
+        "url": "https://www.oireachtas.ie/en/committees/33/housing-local-government-and-heritage/",
+        "title": "Oireachtas Committee on Housing — Mica Scheme hearings",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-25",
+        "confidence": "medium"
+      },
+      {
+        "url": "https://www.rte.ie/news/donegal/",
+        "title": "RTÉ News Donegal — mica crisis coverage",
+        "publisher": "RTÉ News",
+        "retrievedAt": "2026-05-25",
+        "confidence": "medium"
+      },
+      {
+        "url": "https://www.gov.ie/en/press-release/enhanced-defective-concrete-blocks-scheme-2021/",
+        "title": "Enhanced Defective Concrete Blocks Scheme — Minister O'Brien announcement (August 2021)",
+        "publisher": "Department of Housing, Local Government and Heritage",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.pyriteboard.ie/",
+        "title": "Pyrite Resolution Board",
+        "publisher": "Pyrite Resolution Board",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      }
+    ],
+    "asOf": "2026-05-25",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}

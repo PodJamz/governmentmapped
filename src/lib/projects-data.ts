@@ -23,6 +23,16 @@ import corkLightRailJson from "../../data/projects/cork-light-rail.json";
 import m20CorkLimerickJson from "../../data/projects/m20-cork-limerick.json";
 import dartPlusProgrammeJson from "../../data/projects/dart-plus-programme.json";
 import defenceAmendmentActJson from "../../data/projects/defence-amendment-act.json";
+import slaintegareJson from "../../data/projects/slaintegare.json";
+import housingForAllJson from "../../data/projects/housing-for-all.json";
+import micaPyriteRedressJson from "../../data/projects/mica-pyrite-redress.json";
+import motherBabyHomesRedressJson from "../../data/projects/mother-baby-homes-redress.json";
+import internationalProtectionAsylumJson from "../../data/projects/international-protection-asylum.json";
+import camhsMentalHealthJson from "../../data/projects/camhs-mental-health.json";
+import uisceEireannJson from "../../data/projects/uisce-eireann.json";
+import nationalChildcareSchemeJson from "../../data/projects/national-childcare-scheme.json";
+import drugLawReformJson from "../../data/projects/drug-law-reform.json";
+import ruralTransportLocalLinkJson from "../../data/projects/rural-transport-local-link.json";
 
 const FILES: ProjectFile[] = [
   navanRailJson as ProjectFile,
@@ -40,6 +50,16 @@ const FILES: ProjectFile[] = [
   corkLightRailJson as ProjectFile,
   m20CorkLimerickJson as ProjectFile,
   dartPlusProgrammeJson as ProjectFile,
+  slaintegareJson as ProjectFile,
+  housingForAllJson as ProjectFile,
+  micaPyriteRedressJson as ProjectFile,
+  motherBabyHomesRedressJson as ProjectFile,
+  internationalProtectionAsylumJson as ProjectFile,
+  camhsMentalHealthJson as ProjectFile,
+  uisceEireannJson as ProjectFile,
+  nationalChildcareSchemeJson as ProjectFile,
+  drugLawReformJson as ProjectFile,
+  ruralTransportLocalLinkJson as ProjectFile,
 ];
 
 /** Every project case study, in declaration order. */

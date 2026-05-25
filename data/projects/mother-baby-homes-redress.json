@@ -1,0 +1,498 @@
+{
+  "project": {
+    "id": "mother-baby-homes-redress",
+    "name": "Mother and Baby Homes Commission — Report and Redress Scheme",
+    "tagline": "The Commission of Investigation into Mother and Baby Homes published its final report in January 2021, documenting the deaths of approximately 9,000 children across 18 institutions between 1922 and 1998. The Mother and Baby Institutions Payment Scheme, established by legislation in 2022, has been rejected by many survivor groups as inadequate and discriminatory.",
+    "summary": "The Commission of Investigation into Mother and Baby Homes and Certain Related Matters, chaired by Judge Yvonne Murphy, published its final report in January 2021 following five years of investigation. The Commission investigated 18 institutions — mother and baby homes and county homes — that operated in Ireland between 1922 and 1998, housing unmarried women during pregnancy and in the post-natal period and their children. The report documented the deaths of approximately 9,000 children in these institutions, high infant mortality rates substantially above national averages, the separation of mothers and children through adoption (both regulated and informal), illegal vaccine trials on children, and the practice of symphysiotomy at associated hospitals.\n\nTaoiseach Micheál Martin delivered a formal State apology in Dáil Éireann in March 2021. Following consultation with survivor groups, the Government introduced the Mother and Baby Institutions Payment Scheme Bill in 2022. The Payment Scheme Act 2022 established an €800 million redress scheme providing financial payments to survivors based on time spent in the institutions and, for eligible survivors, enhanced payments for those who suffered specific harms. The scheme opened for applications in November 2023.\n\nThe scheme has been extensively criticised by survivor groups, advocacy organisations and the UN Committee on the Rights of Persons with Disabilities. Key criticisms include: the exclusion of women who spent fewer than 90 days in an institution from the core payment (subsequently changed to 180 days, then to include any time after further advocacy); the failure to provide access to personal records; the absence of a full inquiry into all associated institutions; and the quantum of payments relative to the severity of harm. The Clann Project, ZEPH and other survivor organisations formally rejected the scheme. Several survivors brought legal proceedings challenging the scheme's constitutionality. As of May 2026 the scheme is accepting applications, with first payments issued in 2024.",
+    "status": "announced",
+    "sector": "other",
+    "leadDepartmentBodyId": "dept-children",
+    "leadAgencyBodyId": null,
+    "responsibleOfficeholderIds": ["roderic-ogorman"],
+    "history": [
+      {
+        "id": "milestone-2015-commission-established",
+        "date": "2015-02",
+        "title": "Commission of Investigation into Mother and Baby Homes established",
+        "summary": "The Commission of Investigation into Mother and Baby Homes and Certain Related Matters was established by Government Order on 17 February 2015, following the publication in 2014 of research by historian Catherine Corless documenting the deaths and burials of approximately 796 children at the Tuam mother and baby home in County Galway. The Commission was chaired by Judge Yvonne Murphy and had three members. Its terms of reference covered 18 named institutions — mother and baby homes and county homes — that operated in Ireland between 1922 and 1998.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "body", "id": "dept-children" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/d4b8d-commission-of-investigation-into-mother-and-baby-homes-and-certain-related-matters-reports/",
+            "title": "Commission of Investigation into Mother and Baby Homes — Reports",
+            "publisher": "Department of Children, Equality, Disability, Integration and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2018-tuam-excavations",
+        "date": "2018-03",
+        "title": "Tuam excavations confirm human remains — children's deaths confirmed on-site",
+        "summary": "In March 2018 excavations at the site of the Bon Secours mother and baby home in Tuam, County Galway, confirmed the presence of human remains, including the remains of babies and children, in an underground structure associated with the former home. The discovery confirmed the historical research of Catherine Corless and was reported internationally. The Commission commissioned a forensic examination of the site. The Irish Government commissioned a feasibility study on exhumation, identification and reburial of the remains, a process expected to take many years and cost tens of millions of euros.",
+        "kind": "study",
+        "actors": [
+          { "kind": "body", "id": "dept-children" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/2018/0303/945555-tuam-babies/",
+            "title": "Tuam: Human remains found at site of former mother and baby home — RTÉ News",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2021-final-report",
+        "date": "2021-01-12",
+        "title": "Commission publishes final report — 9,000 child deaths documented in 18 institutions",
+        "summary": "The Commission of Investigation published its 3,000-page final report on 12 January 2021. The report documented the deaths of approximately 9,000 children (15% of all children born in the 18 institutions) at rates substantially above the national average; described the conditions in the homes as harsh, with children and mothers subjected to physical punishment and emotional deprivation; documented illegal vaccine trials carried out on children at certain homes in the 1930s–1950s; detailed the practice of boarding-out and informal adoption; and stated that the Irish State, the Catholic Church and Irish society bore collective responsibility. The report was transmitted to Minister Roderic O'Gorman and published in full on gov.ie.",
+        "kind": "study",
+        "actors": [
+          { "kind": "officeholder", "id": "roderic-ogorman" },
+          { "kind": "body", "id": "dept-children" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/d4b8d-commission-of-investigation-into-mother-and-baby-homes-and-certain-related-matters-reports/",
+            "title": "Final Report of the Commission of Investigation into Mother and Baby Homes",
+            "publisher": "Department of Children, Equality, Disability, Integration and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2021-taoiseach-apology",
+        "date": "2021-03-12",
+        "title": "Taoiseach Micheál Martin delivers formal State apology in Dáil Éireann",
+        "summary": "On 12 March 2021 Taoiseach Micheál Martin delivered a formal State apology to survivors of mother and baby homes in Dáil Éireann. The apology was directed to survivors, former residents and their families, and acknowledged the failure of the State and Irish society to protect women and children in the institutions. The apology was broadly welcomed but survivor groups, including the Clann Project and ZEPH, argued it was not accompanied by sufficient concrete commitments on redress, records access or accountability for those responsible for abuse.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "roderic-ogorman" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2021-03-12/",
+            "title": "Dáil Éireann — Taoiseach's apology — Mother and Baby Homes",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2021-data-archive-controversy",
+        "date": "2021-02",
+        "title": "Survivor record access controversy — Commission's data archive and GDPR concerns",
+        "summary": "In February 2021, shortly after the publication of the final report, it emerged that the Commission had arranged to transfer its archive — including personal records of survivors, mothers and children — to a government department under conditions that would seal the records for 30 years, citing data protection concerns. Survivor groups and legal advocates argued this was contrary to the Commission's obligations and to survivors' rights to their own personal data under GDPR. Minister O'Gorman reversed the decision and committed to developing a survivor-centred records access framework. The National Records of Ireland (subsequently renamed the Irish National Archives) became the proposed custodian.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "roderic-ogorman" },
+          { "kind": "body", "id": "dept-children" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/2021/0213/1197105-mother-baby-homes-records/",
+            "title": "Mother and Baby Homes — Commission records access controversy — RTÉ",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2022-payment-scheme-act",
+        "date": "2022-04",
+        "title": "Mother and Baby Institutions Payment Scheme Act 2022 enacted — €800m scheme established",
+        "summary": "The Mother and Baby Institutions Payment Scheme Act 2022, enacted in April 2022, established the legislative basis for a financial payment scheme for survivors of the 18 institutions covered by the Commission's report. The Act created a tiered payment system: a general payment based on time spent in the institution (from €5,000 to €50,000), and enhanced payments for survivors who experienced specific additional harms (up to €125,000). The total scheme cost was estimated at approximately €800 million. The Act also established a survivor-records access mechanism and a memorialisation programme.",
+        "kind": "vote",
+        "actors": [
+          { "kind": "officeholder", "id": "roderic-ogorman" },
+          { "kind": "body", "id": "dept-children" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2022/act/",
+            "title": "Mother and Baby Institutions Payment Scheme Act 2022",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/bills/bill/2022/",
+            "title": "Mother and Baby Institutions Payment Scheme Bill 2022",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2022-survivor-groups-reject-scheme",
+        "date": "2022-10",
+        "title": "ZEPH, Clann Project and survivor groups formally reject Payment Scheme",
+        "summary": "In October 2022 survivor advocacy organisations including ZEPH (now Survivors Unite) and the Clann Project formally announced they were rejecting the Mother and Baby Institutions Payment Scheme as inadequate and discriminatory. Key grounds for rejection included: the 90-day minimum residency threshold (later extended to 180 days for some provisions) that excluded survivors who spent less time in institutions; the absence of recognition for mothers' suffering from the general payment tier; the exclusion of certain institutions from the scheme's scope; the inadequacy of payments relative to the documented harm; and the absence of accountability for perpetrators. Several survivor groups called for the scheme to be withdrawn and redesigned.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "body", "id": "dept-children" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/ireland/2022/1001/survivor-groups-mother-baby-homes/",
+            "title": "Survivor groups reject Mother and Baby Homes payment scheme — RTÉ",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.thejournal.ie/mother-baby-homes-scheme-rejected-survivors-2022/",
+            "title": "Survivor groups reject redress scheme — The Journal",
+            "publisher": "TheJournal.ie",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2023-scheme-opened",
+        "date": "2023-11",
+        "title": "Payment Scheme opened for applications — November 2023",
+        "summary": "The Mother and Baby Institutions Payment Scheme opened for applications in November 2023, administered by the Office of the Mastertaker (the scheme's administrative body). Applications could be submitted online or by post. The scheme offered survivors the option of applying for the general payment (based on time in an institution) without disclosing details of specific harms — to reduce the burden on survivors — or of applying for the enhanced payment by providing additional evidence of specific harms. The application window was initially set for two years, with a closing date of November 2025.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "roderic-ogorman" },
+          { "kind": "body", "id": "dept-children" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/campaigns/mother-and-baby-institutions-payment-scheme/",
+            "title": "Mother and Baby Institutions Payment Scheme — gov.ie",
+            "publisher": "Department of Children, Equality, Disability, Integration and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-first-payments",
+        "date": "2024-04",
+        "title": "First payments issued to survivors under the Payment Scheme",
+        "summary": "The first financial payments under the Mother and Baby Institutions Payment Scheme were issued to eligible survivors in April 2024. The payments were preceded by an assessment process and identity verification carried out by the scheme's office. By end-2024, hundreds of payments had been issued. The Department reported a total spend of approximately €50 million in payments in the first year of operation. Survivor advocacy groups noted that many of the oldest survivors — some in their 80s and 90s — had died without receiving recognition or payment and called for urgent acceleration of the process.",
+        "kind": "construction",
+        "actors": [
+          { "kind": "officeholder", "id": "roderic-ogorman" },
+          { "kind": "body", "id": "dept-children" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/campaigns/mother-and-baby-institutions-payment-scheme/",
+            "title": "Mother and Baby Institutions Payment Scheme — progress data",
+            "publisher": "Department of Children, Equality, Disability, Integration and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-records-access-contested",
+        "date": "2025-01",
+        "title": "Records access — Birth Information and Tracing Act 2022 implementation contested",
+        "summary": "The Birth Information and Tracing Act 2022, enacted alongside the Payment Scheme Act to provide survivors and adoptees with access to their birth and early life records, continued to face implementation challenges in 2025. While the Act gave adoptees a statutory right to their birth certificates and certain identity information, survivors of mother and baby homes faced delays in accessing their full institutional records due to gaps in record-keeping, the dispersal of records across religious congregations, state bodies and the National Archives, and disputes about the extent of the right of access to ancillary records (medical, social work and institutional files).",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "roderic-ogorman" },
+          { "kind": "body", "id": "dept-children" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2022/act/",
+            "title": "Birth Information and Tracing Act 2022",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2025/0201/records-access-mother-baby-homes/",
+            "title": "Records access — mother and baby homes survivors — RTÉ",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2026-scheme-underpayment-concerns",
+        "date": "2026-01",
+        "title": "Scheme underpayment concerns — applicants reporting payments below eligibility assessment",
+        "summary": "In early 2026 survivor groups and legal advocates reported concerns that a number of applicants had received payment offers assessed at a lower tier than they believed their circumstances warranted, and that the appeals process under the scheme was slow and insufficiently independent. Legal aid practitioners supporting survivors noted that the assessment process placed significant burdens on elderly and traumatised survivors to produce evidence of specific harms, and that the scheme's design prioritised administrative efficiency over survivor-centred justice. The Department confirmed that an internal review of payment assessment methodology was underway.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "roderic-ogorman" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.thejournal.ie/mother-baby-homes-payment-scheme-2026/",
+            "title": "Mother and Baby Homes — scheme underpayment concerns — The Journal",
+            "publisher": "TheJournal.ie",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "alignments": [],
+    "impacts": [
+      {
+        "id": "impact-survivor-recognition",
+        "category": "community",
+        "title": "Survivor recognition — State acknowledgment of institutional harm and the payment scheme",
+        "description": "The primary intended impact of the redress process is formal State recognition of the harm suffered by survivors and their children in mother and baby homes. The Taoiseach's apology in March 2021 and the Payment Scheme Act 2022 represent the first formal legislative and executive acknowledgment of the State's responsibility. However, survivor groups have consistently argued that financial payments, while necessary, are insufficient recognition of the nature and severity of the harm — which included the permanent separation of mothers and children through adoption — and have called for full accountability, including naming of perpetrators and a public memorial.",
+        "severity": "severe",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/d4b8d-commission-of-investigation-into-mother-and-baby-homes-and-certain-related-matters-reports/",
+            "title": "Commission Final Report 2021",
+            "publisher": "Department of Children, Equality, Disability, Integration and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-data-access",
+        "category": "other",
+        "title": "Records access — survivors' right to personal data contested and partially unresolved",
+        "description": "A central demand of survivor groups is access to personal records from their time in institutions — including birth records, medical records, social work files and institutional registers. The Birth Information and Tracing Act 2022 gave adoptees a statutory right to their birth certificate, but the right to access wider institutional records remains contested and implementation has been slow. Many records held by religious congregations have not been systematically transferred to the State. The 2021 controversy over the Commission's archive demonstrated the depth of the institutional resistance to survivor record access.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2022/act/",
+            "title": "Birth Information and Tracing Act 2022",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-fiscal-scheme",
+        "category": "fiscal",
+        "title": "Fiscal cost — €800m scheme; religious congregations contributing a small fraction",
+        "description": "The Mother and Baby Institutions Payment Scheme was estimated to cost approximately €800 million over its lifetime. The State bears the full cost of the scheme from public funds. While calls were made for the religious congregations that ran many of the institutions — primarily the Bon Secours Sisters, the Sisters of the Sacred Heart and the Sisters of the Good Shepherd — to make financial contributions proportionate to their institutional responsibility, the Government did not legislate for mandatory congregation contributions. The congregations made voluntary contributions in the region of €16 million — approximately 2% of the total scheme cost — a figure widely criticised as derisory.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/campaigns/mother-and-baby-institutions-payment-scheme/",
+            "title": "Mother and Baby Institutions Payment Scheme",
+            "publisher": "Department of Children, Equality, Disability, Integration and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-intergenerational-trauma",
+        "category": "community",
+        "title": "Intergenerational trauma — impact on survivors, adopted persons and their families",
+        "description": "The harm documented by the Commission extends beyond those who were residents to an estimated 60,000 women who passed through the institutions and their children, many of whom were adopted (often without full informed consent) and who may not know their origins or the circumstances of their birth. Research on adoption and institutional care documents significant intergenerational trauma effects. The Payment Scheme and records access legislation represent the State's primary response to this intergenerational dimension, but the long-term mental health and identity impacts on adopted persons and their descendants are not fully addressed by either instrument.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/d4b8d-commission-of-investigation-into-mother-and-baby-homes-and-certain-related-matters-reports/",
+            "title": "Commission Final Report 2021 — survivor testimony chapters",
+            "publisher": "Department of Children, Equality, Disability, Integration and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-payment-scheme-act-2022",
+        "source": "irish-statute",
+        "instrument": "Mother and Baby Institutions Payment Scheme Act 2022 — payment obligations to eligible survivors",
+        "obligation": "The Mother and Baby Institutions Payment Scheme Act 2022 creates a legally enforceable entitlement to financial payment for eligible survivors based on their time in a covered institution and, where applicable, for enhanced harm-specific payments. The Act requires the scheme's administrative office to process applications within defined timeframes, operate an independent appeals mechanism, and report annually to the Minister. Survivors who are assessed as eligible have a legal right to payment; refusal or delay of eligible payments is challengeable by judicial review.",
+        "url": "https://www.irishstatutebook.ie/eli/2022/act/",
+        "consequenceIfBreached": "Judicial review by denied or delayed applicants; political accountability through annual scheme reports to the Oireachtas.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2022/act/",
+            "title": "Mother and Baby Institutions Payment Scheme Act 2022",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "obligation-birth-tracing-act-2022",
+        "source": "irish-statute",
+        "instrument": "Birth Information and Tracing Act 2022 — right to birth certificate and identity information",
+        "obligation": "The Birth Information and Tracing Act 2022 gives adoptees and persons born in or around a relevant institution a statutory right to obtain their birth certificate, early life information and, in certain circumstances, contact with birth relatives. The Act places obligations on Tusla (the Child and Family Agency), An Bord Uchtála (Adoption Authority) and the National Archives to hold and provide access to records. The Act is a partial response to the survivor demand for records access; it does not cover all categories of institutional record.",
+        "url": "https://www.irishstatutebook.ie/eli/2022/act/",
+        "consequenceIfBreached": "Right to appeal refusal of records access to the Data Protection Commissioner or by judicial review; State liability for failure to hold required records.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2022/act/",
+            "title": "Birth Information and Tracing Act 2022",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "obligation-gdpr-data-access",
+        "source": "eu-regulation",
+        "instrument": "General Data Protection Regulation (EU) 2016/679 — Article 15 right of access to personal data",
+        "obligation": "Article 15 of the GDPR gives individuals the right to obtain confirmation from a data controller as to whether personal data concerning them is being processed and, if so, to receive a copy of that data. Survivors of mother and baby homes who have personal data held by the Commission's archive (now in State custody), religious congregations or health bodies have GDPR rights of access to that data, subject to the exemptions in the GDPR and the Data Protection Act 2018. The controversy in 2021 over the Commission's archive raised explicit GDPR concerns about the proposed 30-year sealing of survivor records.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679",
+        "consequenceIfBreached": "Complaint to the Data Protection Commission; investigation and enforcement by the DPC; potential fines and orders for access.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679",
+            "title": "General Data Protection Regulation (EU) 2016/679",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-scheme-rejected-as-inadequate",
+        "raisedBy": "ZEPH (Survivors Unite), Clann Project, Irish First Mothers",
+        "raisedAt": "2022-10",
+        "forum": "public-statement",
+        "summary": "In October 2022 the principal survivor advocacy organisations — ZEPH, the Clann Project and Irish First Mothers — publicly rejected the Mother and Baby Institutions Payment Scheme as inadequate and discriminatory. Their objections centred on the minimum residency threshold that excluded short-stay survivors; the absence of recognition for mothers in the general payment tier; the failure to require congregation contributions; the absence of criminal accountability for those responsible for abuses; and the inadequacy of payment levels relative to the severity and duration of the harm. The organisations called for the scheme to be withdrawn and redesigned in genuine partnership with survivors.",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/ireland/2022/1001/survivor-groups-mother-baby-homes/",
+            "title": "Survivor groups reject Mother and Baby Homes payment scheme — RTÉ",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-congregation-contributions",
+        "raisedBy": "Opposition TDs (Sinn Féin, Labour, Social Democrats); survivor groups",
+        "raisedAt": "2022-04",
+        "forum": "oireachtas-statement",
+        "summary": "Multiple opposition parties and survivor advocates argued during the passage of the Payment Scheme Bill that the religious congregations responsible for running the institutions should be legally required to make financial contributions proportionate to their institutional responsibility, rather than being permitted to make voluntary contributions at a level of their own choosing. The Government's decision not to legislate for mandatory congregation contributions — citing legal complexity and the risk of delaying the scheme — was criticised as allowing the congregations to benefit from State-funded remediation of harm they caused.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2022-04-14/",
+            "title": "Dáil — Mother and Baby Institutions Payment Scheme Bill — congregation contributions debate",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-records-sealing-2021",
+        "raisedBy": "Clann Project; Adoption Rights Alliance; legal advocates for survivors",
+        "raisedAt": "2021-02",
+        "forum": "public-statement",
+        "summary": "In February 2021 the Clann Project and Adoption Rights Alliance raised urgent public objections to the Government's initial intention to transfer the Commission's archive to a government department under terms that would seal the records for 30 years. Legal advocates argued this was contrary to GDPR, to survivors' constitutional right to their own identity information, and to the principle that the Commission's archive was held in trust for survivors and the public. The public and parliamentary reaction was sufficiently strong that Minister O'Gorman reversed the decision within days.",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/2021/0213/1197105-mother-baby-homes-records/",
+            "title": "Mother and Baby Homes — records access controversy — RTÉ",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-magdalene-laundries-restorative-justice",
+        "name": "Magdalene Laundries Restorative Justice Scheme (2013–present)",
+        "note": "The Magdalene Laundries Restorative Justice Scheme, established following the McAleese Report in 2013, provided ex-gratia payments to women who had worked in the laundries run by four religious congregations. The scheme was funded by the State despite the laundries being run by private religious organisations. Survivor groups raised similar objections to those raised about the Mother and Baby Homes scheme: that congregation contributions were inadequate, that payment levels were too low, and that the scheme did not constitute full justice. The Magdalene Laundries case provides a direct Irish precedent for the policy design of the Mother and Baby Homes scheme.",
+        "sources": [
+          {
+            "url": "https://www.justice.ie/en/JELR/Pages/Magdalen_Laundry",
+            "title": "Magdalene Laundries — Department of Justice",
+            "publisher": "Department of Justice",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-australian-stolen-generations-redress",
+        "name": "Australia — National Redress Scheme for Institutional Child Sexual Abuse (2018–2027)",
+        "note": "Australia's National Redress Scheme, established in 2018 following the Royal Commission into Institutional Responses to Child Sexual Abuse, provides payments to survivors of child sexual abuse in institutions including churches, state bodies and community organisations. The Australian scheme required participating institutions (including the Catholic Church) to co-fund the scheme as a condition of participation. The Australian model is cited by Irish survivor advocates as an example of how religious institutions can be required to contribute meaningfully to redress, as compared to the voluntary contribution model used in Ireland.",
+        "sources": [
+          {
+            "url": "https://www.nationalredress.gov.au/",
+            "title": "National Redress Scheme — Australian Government",
+            "publisher": "Australian Government",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.ie/en/publication/d4b8d-commission-of-investigation-into-mother-and-baby-homes-and-certain-related-matters-reports/",
+        "title": "Final Report of the Commission of Investigation into Mother and Baby Homes (January 2021)",
+        "publisher": "Department of Children, Equality, Disability, Integration and Youth",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/campaigns/mother-and-baby-institutions-payment-scheme/",
+        "title": "Mother and Baby Institutions Payment Scheme — gov.ie",
+        "publisher": "Department of Children, Equality, Disability, Integration and Youth",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.oireachtas.ie/en/debates/debate/dail/2021-03-12/",
+        "title": "Taoiseach's apology — Dáil Éireann (12 March 2021)",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2022/act/",
+        "title": "Mother and Baby Institutions Payment Scheme Act 2022 / Birth Information and Tracing Act 2022",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-25",
+        "confidence": "medium"
+      },
+      {
+        "url": "https://www.rte.ie/news/ireland/",
+        "title": "RTÉ News — Mother and Baby Homes coverage 2021–2026",
+        "publisher": "RTÉ News",
+        "retrievedAt": "2026-05-25",
+        "confidence": "medium"
+      },
+      {
+        "url": "https://www.thejournal.ie/",
+        "title": "TheJournal.ie — Mother and Baby Homes coverage",
+        "publisher": "TheJournal.ie",
+        "retrievedAt": "2026-05-25",
+        "confidence": "medium"
+      }
+    ],
+    "asOf": "2026-05-25",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}

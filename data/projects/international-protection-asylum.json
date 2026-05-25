@@ -1,0 +1,492 @@
+{
+  "project": {
+    "id": "international-protection-asylum",
+    "name": "International Protection and Asylum System (IPAS)",
+    "tagline": "Ireland's international protection system faced a surge in applications from 2022, reaching over 14,000 new applications in that year alone. The International Protection Accommodation Service (IPAS) was overwhelmed: by late 2023 applicants were housed in tented encampments, and by 2026 a backlog of over 32,000 outstanding applications persisted. The EU Migration and Asylum Pact and domestic processing reforms are intended to address systemic delays.",
+    "summary": "The International Protection Accommodation Service (IPAS), operating within the Department of Children, Equality, Disability, Integration and Youth, is the state body responsible for providing accommodation, material supports and services to people who have applied for international protection (asylum) in Ireland. Ireland operates under the 2015 International Protection Act, which transposed the EU recast Asylum Procedures Directive and the Qualification Directive into Irish law. The system provides applicants with accommodation and a weekly allowance (Direct Provision) while their applications are processed through the International Protection Office (IPO) and, on appeal, the International Protection Appeals Tribunal (IPAT).\n\nThe system experienced unprecedented strain from 2022. Russia's full-scale invasion of Ukraine in February 2022 triggered the activation of the EU Temporary Protection Directive, under which Ukrainian displaced persons could access temporary protection and the right to work without going through the standard international protection process. Over 100,000 Ukrainian displaced persons arrived in Ireland under this separate pathway in 2022–2023. Simultaneously, international protection (asylum) applications from other nationalities surged: 14,000+ applications were received in 2022, compared to 2,650 in 2019 and 11,634 in 2021. IPAS accommodation capacity was exhausted by mid-2022, leading to emergency procurement of hotels, guesthouses, holiday villages and, by November 2023, military tents at Citywest campus.\n\nAs of May 2026 the backlog of outstanding applications exceeds 32,000. The EU Migration and Asylum Pact, formally adopted in May 2024, introduces mandatory screening, accelerated procedures and a solidarity mechanism across member states; Ireland opted into key elements of the Pact in 2024. A new International Protection Office processing facility opened at Athlone in 2024 to increase throughput capacity. Debate continues in the Dáil and in public about the pace of processing, the adequacy of accommodation, and the social impact of large concentrations of asylum seekers in particular localities.",
+    "status": "announced",
+    "sector": "other",
+    "leadDepartmentBodyId": "dept-justice",
+    "leadAgencyBodyId": null,
+    "responsibleOfficeholderIds": ["helen-mcentee"],
+    "history": [
+      {
+        "id": "milestone-2015-international-protection-act",
+        "date": "2015-12",
+        "title": "International Protection Act 2015 enacted — single application procedure introduced",
+        "summary": "The International Protection Act 2015 replaced the 1996 Refugee Act and introduced a single application procedure for international protection in Ireland. The Act implemented the EU recast Asylum Procedures Directive (2013/32/EU) and the Qualification Directive (2011/95/EU). The single procedure consolidated refugee status and subsidiary protection assessments into one application process handled by the International Protection Office, reducing the number of separate determinations required. The Act also established the International Protection Appeals Tribunal as the independent body for hearing appeals.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "body", "id": "dept-justice" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2015/act/66/enacted/en/html",
+            "title": "International Protection Act 2015",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2021-white-paper-direct-provision",
+        "date": "2021-02",
+        "title": "White Paper to End Direct Provision — new accommodation system announced",
+        "summary": "In February 2021 the Government published 'A White Paper to End Direct Provision and to Establish a New International Protection Support Service'. The White Paper proposed replacing the Direct Provision system — widely criticised as institutionalising asylum seekers in large centres with inadequate conditions and no right to cook or work — with a two-phase model: a short-term reception and integration centre phase (up to four months) followed by own-door accommodation in the community. Implementation was to be completed by 2024. The surge in applications from 2022 effectively prevented full implementation of the White Paper model.",
+        "kind": "study",
+        "actors": [
+          { "kind": "officeholder", "id": "roderic-ogorman" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/76be8-white-paper-to-end-direct-provision-and-to-establish-a-new-international-protection-support-service/",
+            "title": "White Paper to End Direct Provision (February 2021)",
+            "publisher": "Department of Children, Equality, Disability, Integration and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2022-ukraine-temporary-protection",
+        "date": "2022-03",
+        "title": "EU Temporary Protection Directive activated — Ukrainian displaced persons stream",
+        "summary": "Following Russia's full-scale invasion of Ukraine on 24 February 2022, the EU Council activated the Temporary Protection Directive (2001/55/EC) on 4 March 2022 for the first time in the Directive's history. This allowed Ukrainian displaced persons to access temporary protection and the right to work, education and healthcare across EU member states, including Ireland, without going through the standard international protection procedure. Over 100,000 Ukrainian displaced persons arrived in Ireland under this separate pathway in 2022–2023, creating an accommodation crisis that intersected with the rising international protection application numbers.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "body", "id": "dept-justice" }
+        ],
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32001L0055",
+            "title": "Temporary Protection Directive 2001/55/EC — EUR-Lex",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishimmigration.ie/coming-to-live-in-ireland/temporary-protection/",
+            "title": "Temporary Protection — Irish Immigration Service",
+            "publisher": "Irish Immigration Service (INIS)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2022-applications-surge-14000",
+        "date": "2022-12",
+        "title": "14,000+ international protection applications received in 2022 — highest ever",
+        "summary": "In 2022 Ireland received over 14,000 new international protection applications — the highest annual figure in the history of the State and more than five times the 2019 total. The surge was driven by arrivals from a range of countries including Georgia, Albania, Nigeria, Afghanistan and others, as well as by changed travel patterns following the COVID-19 pandemic. The International Protection Office, IPAS and the wider government system were not resourced for application volumes of this scale. IPAS accommodation capacity was exhausted by mid-2022, requiring emergency procurement of commercial accommodation at scale.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "helen-mcentee" },
+          { "kind": "body", "id": "dept-justice" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishimmigration.ie/about-us/statistics/",
+            "title": "Immigration and International Protection Statistics — Irish Immigration Service",
+            "publisher": "Irish Immigration Service (INIS)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2023-ipas-capacity-crisis",
+        "date": "2023-06",
+        "title": "IPAS accommodation crisis — over 80,000 persons accommodated across 600+ sites",
+        "summary": "By mid-2023 the International Protection Accommodation Service was accommodating over 80,000 persons across more than 600 locations — hotels, holiday parks, student accommodation, modular dwellings and repurposed commercial buildings. The concentration of large numbers of applicants in accommodation sites in rural towns and villages generated community tensions and, in some locations, protests. The Government established an Emergency Response Group to coordinate accommodation procurement. The pace of procurement outstripped the capacity of local planning and community consultation processes.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "helen-mcentee" },
+          { "kind": "body", "id": "dept-justice" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/ipas-accommodation/",
+            "title": "IPAS accommodation — Department of Children",
+            "publisher": "Department of Children, Equality, Disability, Integration and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2023/0601/ipas-accommodation-crisis/",
+            "title": "IPAS accommodation crisis — RTÉ News",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2023-tented-camps",
+        "date": "2023-11",
+        "title": "Tented accommodation deployed at Citywest — system at breaking point",
+        "summary": "In November 2023 the Government confirmed the deployment of military-style tents at the Citywest campus in west Dublin to accommodate international protection applicants for whom no other emergency accommodation could be sourced. The tented accommodation became a focal point of media and political controversy, with Opposition parties arguing it represented a system failure and the Government attributing the shortfall to the scale and pace of the accommodation challenge. The Red Cross and other NGOs provided welfare support at the site. The tents were used during winter 2023–2024 before more permanent emergency accommodation was sourced.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "helen-mcentee" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/ireland/2023/1101/citywest-tents-asylum-seekers/",
+            "title": "Tented accommodation Citywest — asylum seekers — RTÉ",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-eu-migration-pact",
+        "date": "2024-05",
+        "title": "EU Migration and Asylum Pact formally adopted — Ireland opts in to key elements",
+        "summary": "The EU Asylum and Migration Pact — a package of ten legislative instruments reforming the EU's approach to asylum, migration management and border procedures — was formally adopted by the EU Council and European Parliament in May 2024. The Pact includes: the Asylum Procedures Regulation (mandatory screening and accelerated border procedures); the Asylum and Migration Management Regulation (replacing Dublin III with a solidarity mechanism); and the Screening Regulation (mandatory registration and security screening at EU borders within 7 days). Ireland, which had an opt-out from some EU justice and home affairs measures, opted into the key elements of the Pact in 2024 following a Government decision.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "helen-mcentee" },
+          { "kind": "body", "id": "dept-justice" }
+        ],
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1348",
+            "title": "EU Asylum Procedures Regulation (APR) 2024 — EUR-Lex",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishimmigration.ie/",
+            "title": "Irish Immigration Service — EU Migration Pact",
+            "publisher": "Irish Immigration Service (INIS)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-athlone-ipo",
+        "date": "2024-06",
+        "title": "New International Protection Office opened at Athlone — capacity increase",
+        "summary": "A new dedicated International Protection Office processing facility opened at Athlone, County Westmeath, in 2024 to increase the IPO's throughput capacity. The facility was designed to allow parallel processing of applications, reducing the average processing time from its 2022–2023 peak of over 2 years toward the statutory target. Additional IPO staff were recruited, funded by supplementary estimates. The Athlone facility was part of a broader government response to the processing backlog, alongside temporary changes to the accelerated procedure for nationals of designated safe countries.",
+        "kind": "construction",
+        "actors": [
+          { "kind": "officeholder", "id": "helen-mcentee" },
+          { "kind": "body", "id": "dept-justice" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/international-protection/",
+            "title": "International Protection — Irish Immigration Service",
+            "publisher": "Irish Immigration Service (INIS)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-processing-reform",
+        "date": "2025-01",
+        "title": "Processing reform — accelerated procedures for safe country nationals; new minister Jim O'Callaghan",
+        "summary": "In January 2025 Jim O'Callaghan (Fianna Fáil) was appointed as Minister for Justice, replacing Helen McEntee who had led the department since 2020. O'Callaghan announced a package of processing reform measures including: accelerated processing procedures for nationals of countries designated as safe countries of origin; enhanced use of the inadmissibility procedure for applicants who transited a safe third country; and bilateral discussions with the European Commission on returns and readmission agreements. The reforms were framed as necessary to address the backlog and ensure that the international protection system focused its resources on genuine refugees.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "helen-mcentee" },
+          { "kind": "body", "id": "dept-justice" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/press-release/international-protection-processing-reform-2025/",
+            "title": "Processing reform — Department of Justice 2025",
+            "publisher": "Department of Justice",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2026-backlog-32000",
+        "date": "2026-05",
+        "title": "Current status — 32,000+ outstanding applications; EU Pact implementation underway",
+        "summary": "As of May 2026 the backlog of outstanding international protection applications processed by the IPO and pending before the IPAT is estimated at over 32,000. Processing throughput has increased following the Athlone facility opening and staff increases, but new applications continue to outpace decisions. EU Pact instruments are being transposed into Irish law; the Asylum Procedures Regulation's mandatory timeline provisions (12-week first instance processing for safe-country cases) are not yet fully operational in the Irish system. Community tensions around IPAS accommodation sites continue to be managed by local authorities and government.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "officeholder", "id": "helen-mcentee" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishimmigration.ie/about-us/statistics/",
+            "title": "Immigration and International Protection Statistics — Irish Immigration Service",
+            "publisher": "Irish Immigration Service (INIS)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "alignments": [],
+    "impacts": [
+      {
+        "id": "impact-accommodation-shortage",
+        "category": "community",
+        "title": "Accommodation shortage — IPAS system overwhelmed; tented camps deployed November 2023",
+        "description": "The surge in international protection applications from 2022, combined with the concurrent arrival of Ukrainian displaced persons under temporary protection, overwhelmed the International Protection Accommodation Service's capacity. By late 2023 the system was accommodating over 80,000 persons across 600+ locations, with tented accommodation deployed at Citywest campus. The accommodation crisis diverted significant State resources and emergency procurement capacity, compressed availability of commercial accommodation for Irish nationals and EU workers, and generated community tensions in areas where large accommodation sites were established with insufficient community engagement.",
+        "severity": "severe",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/ipas-accommodation/",
+            "title": "IPAS accommodation — Department of Children",
+            "publisher": "Department of Children, Equality, Disability, Integration and Youth",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-processing-delays",
+        "category": "other",
+        "title": "Processing delays — 32,000+ backlog; applicants waiting years for decisions",
+        "description": "The backlog of outstanding international protection applications has grown to over 32,000 as of May 2026. Processing delays — averaging over 24 months for first-instance decisions at the IPO in 2022–2023, and similar at the IPAT — leave applicants in limbo for extended periods, unable to plan for their future. The delays impose welfare costs on the State, which must continue to provide accommodation and support throughout the processing period, and impose psychological and practical hardship on applicants, many of whom are fleeing persecution or armed conflict. The statutory target under the EU Asylum Procedures Regulation is 12 weeks for safe-country cases and 6 months for complex cases.",
+        "severity": "severe",
+        "sources": [
+          {
+            "url": "https://www.irishimmigration.ie/about-us/statistics/",
+            "title": "Immigration Statistics — Irish Immigration Service",
+            "publisher": "Irish Immigration Service (INIS)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-community-tensions",
+        "category": "community",
+        "title": "Community tensions — protests and anti-immigration incidents at accommodation sites",
+        "description": "The rapid establishment of large IPAS accommodation sites in rural towns and villages — in some cases without prior community consultation — generated protests and, in a number of cases, incidents of arson or damage to proposed accommodation sites in 2023–2025. Political parties including Aontú, independent TDs and some Fianna Fáil councillors called for faster processing and greater community engagement before site establishment. Human rights organisations and the Irish Refugee Council documented an increase in racist incidents and online anti-immigrant rhetoric over the same period. The Government attributed community tensions in part to misinformation circulated on social media.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.irishrefugeecouncil.ie/",
+            "title": "Irish Refugee Council — reports on community tensions and refugee rights",
+            "publisher": "Irish Refugee Council",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2023/1201/anti-asylum-protests/",
+            "title": "Anti-asylum seeker protests — RTÉ News",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-fiscal-cost",
+        "category": "fiscal",
+        "title": "Fiscal cost — over €1.5bn annually in international protection and temporary protection supports",
+        "description": "The combined cost of the international protection accommodation system (IPAS), temporary protection supports for Ukrainian displaced persons, and the welfare and healthcare costs of all persons seeking international protection in Ireland exceeded €1.5 billion in annual public expenditure from 2023 onward. The IPAS hotel and emergency accommodation procurement programme alone cost several hundred million euros annually. The fiscal pressure contributed to Supplementary Estimates for the Department of Children in 2022 and 2023 and was a factor in overall Exchequer spending pressure in those years.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/expenditure-report/",
+            "title": "Expenditure Reports — Department of Public Expenditure",
+            "publisher": "Department of Public Expenditure, NDP Delivery and Reform",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-eu-asylum-procedures-regulation",
+        "source": "eu-regulation",
+        "instrument": "EU Asylum Procedures Regulation (EU) 2024/1348 — mandatory processing timelines and screening",
+        "obligation": "The EU Asylum Procedures Regulation (APR), adopted as part of the EU Asylum and Migration Pact in May 2024, replaces the Asylum Procedures Directive 2013/32/EU and introduces binding processing timelines for first-instance asylum decisions: 12 weeks for applicants from safe countries of origin or subject to border procedures, and 6 months for complex cases. Ireland opted into the APR in 2024. The Regulation also requires mandatory screening of all arrivals at the EU external border within 7 days and provides for accelerated procedures at the border. Full transposition into Irish law is required by 2026.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1348",
+        "consequenceIfBreached": "EU infringement proceedings by the European Commission; CJEU referral; risk of sanctions under TFEU Article 260.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1348",
+            "title": "Asylum Procedures Regulation (APR) 2024/1348",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-qualification-directive",
+        "source": "eu-directive",
+        "instrument": "EU Qualification Directive 2011/95/EU (recast) — refugee status and subsidiary protection",
+        "obligation": "The EU Qualification Directive establishes the minimum standards for the qualification of third-country nationals or stateless persons as refugees or persons eligible for subsidiary protection, and the content of the protection granted. Ireland transposed the Directive through the International Protection Act 2015. The Directive requires Ireland to grant refugee status to persons who meet the 1951 Refugee Convention definition, and subsidiary protection to persons who face a real risk of serious harm (death, torture, or serious threat from armed conflict) if returned to their country of origin. Both statuses carry defined rights to residence, travel documents, access to employment, social welfare, education and healthcare.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0095",
+        "consequenceIfBreached": "Failure to grant protection to eligible persons is a breach of EU law and the Refugee Convention; subject to challenge by judicial review in the High Court and referral to the CJEU.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0095",
+            "title": "Qualification Directive 2011/95/EU",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-refugee-convention-1951",
+        "source": "international-treaty",
+        "instrument": "Convention Relating to the Status of Refugees (1951) and Protocol (1967) — non-refoulement obligation",
+        "obligation": "Ireland ratified the 1951 Refugee Convention and the 1967 Protocol. The Convention's non-refoulement principle (Article 33) prohibits the return of any person to a territory where they face persecution on grounds of race, religion, nationality, membership of a particular social group or political opinion. Non-refoulement is considered a peremptory norm of international law (jus cogens). All Irish international protection decision-making — by the IPO, the IPAT and the courts — must comply with the non-refoulement obligation. The Irish Human Rights and Equality Commission monitors compliance.",
+        "url": "https://www.unhcr.org/en/1951-refugee-convention",
+        "consequenceIfBreached": "Breach of international law; UNHCR monitoring and complaint procedures; potential claim against Ireland before international human rights bodies; domestic judicial review and injunction preventing removal.",
+        "sources": [
+          {
+            "url": "https://www.unhcr.org/en/1951-refugee-convention",
+            "title": "Convention Relating to the Status of Refugees 1951 — UNHCR",
+            "publisher": "UNHCR",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-direct-provision-conditions",
+        "raisedBy": "Irish Refugee Council, Nasc, Movement of Asylum Seekers in Ireland (MASI)",
+        "raisedAt": "2022-01",
+        "forum": "public-statement",
+        "summary": "The Irish Refugee Council, Nasc and the Movement of Asylum Seekers in Ireland consistently documented inadequate conditions in Direct Provision centres and emergency IPAS accommodation throughout 2022–2026. Objections focused on the absence of cooking facilities in many emergency sites; overcrowding; the impact of institutional living on children's development and education; the psychological harm of extended waiting periods; and the failure to implement the 2021 White Paper on ending Direct Provision at a pace consistent with the Government's own commitments.",
+        "sources": [
+          {
+            "url": "https://www.irishrefugeecouncil.ie/",
+            "title": "Irish Refugee Council — accommodation conditions reports",
+            "publisher": "Irish Refugee Council",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-community-consultation-absence",
+        "raisedBy": "Rural community groups; local councillors; some TDs across parties",
+        "raisedAt": "2023-06",
+        "forum": "public-statement",
+        "summary": "Councils and community groups in rural areas where large IPAS accommodation sites were established raised objections about the absence of prior community consultation before site procurement and opening. In several cases, communities learned of the opening of accommodation sites accommodating hundreds of asylum seekers through press reports rather than formal government engagement. Local representatives argued that the emergency procurement model was creating community tensions that could have been reduced by adequate advance consultation and integration support.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/committees/33/justice-defence-and-equality/",
+            "title": "Oireachtas Committee on Justice — IPAS accommodation hearings 2023",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-processing-backlog-discrimination",
+        "raisedBy": "UNHCR Ireland; Free Legal Advice Centres (FLAC); Immigrant Council of Ireland",
+        "raisedAt": "2023-01",
+        "forum": "public-statement",
+        "summary": "UNHCR Ireland, FLAC and the Immigrant Council of Ireland argued that the processing backlog — which left applicants waiting years for decisions — constituted a de facto system of discrimination against asylum seekers compared to other categories of migrant, and that the failure to resource the IPO adequately to meet processing targets was a policy choice that breached Ireland's obligations under the EU Asylum Procedures Directive. They called for emergency resourcing of the IPO and IPAT and for interim work permits to be granted to all applicants waiting longer than six months.",
+        "sources": [
+          {
+            "url": "https://www.unhcr.org/ie/",
+            "title": "UNHCR Ireland — international protection system",
+            "publisher": "UNHCR Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.flac.ie/",
+            "title": "FLAC — Free Legal Advice Centres — asylum and immigration",
+            "publisher": "Free Legal Advice Centres",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-germany-asylum-surge-2015",
+        "name": "Germany — 2015–2016 asylum surge (890,000 applications) and integration response",
+        "note": "Germany received approximately 890,000 asylum applications in 2015–2016 following the Syrian civil war and broader displacement crisis, the largest asylum surge in EU history. Germany's response — including the Chancellor's 'Wir schaffen das' (We can manage this) approach followed by a gradual tightening of processing — is the most extensively documented European precedent for a large-scale asylum accommodation and processing emergency. The German experience, including the use of large reception centres (Erstaufnahmeeinrichtungen), the political backlash and the subsequent hardening of asylum policy across the EU, is directly relevant to evaluating Ireland's IPAS response from 2022.",
+        "sources": [
+          {
+            "url": "https://www.bamf.de/EN/Themen/Statistik/statistik-node.html",
+            "title": "Asylum statistics — Federal Office for Migration and Refugees (BAMF), Germany",
+            "publisher": "Federal Office for Migration and Refugees (Germany)",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-uk-rwanda-deportation-policy",
+        "name": "UK Rwanda deportation policy — deterrence approach and its legal challenges",
+        "note": "The UK Government's Rwanda deportation policy — under which asylum seekers who arrived in the UK by irregular means would be relocated to Rwanda for processing — was intended as a deterrence measure to reduce irregular arrivals. The policy was challenged in the UK Supreme Court (R v Secretary of State for the Home Department [2023] UKSC 42), which ruled Rwanda was not a safe third country. A subsequent Treaty with Rwanda was signed in December 2023. The UK experience is cited in Irish debates both by those arguing for stricter deterrence measures and by those arguing that such measures are legally and practically unworkable.",
+        "sources": [
+          {
+            "url": "https://www.supremecourt.uk/cases/uksc-2023-0106.html",
+            "title": "R v Secretary of State for the Home Department — UK Supreme Court judgment 2023",
+            "publisher": "UK Supreme Court",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.irishimmigration.ie/about-us/statistics/",
+        "title": "Immigration and International Protection Statistics — Irish Immigration Service",
+        "publisher": "Irish Immigration Service (INIS)",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2015/act/66/enacted/en/html",
+        "title": "International Protection Act 2015",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/publication/76be8-white-paper-to-end-direct-provision-and-to-establish-a-new-international-protection-support-service/",
+        "title": "White Paper to End Direct Provision (February 2021)",
+        "publisher": "Department of Children, Equality, Disability, Integration and Youth",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1348",
+        "title": "EU Asylum Procedures Regulation 2024/1348 — EUR-Lex",
+        "publisher": "EUR-Lex",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.rte.ie/news/ireland/",
+        "title": "RTÉ News — IPAS and asylum coverage 2022–2026",
+        "publisher": "RTÉ News",
+        "retrievedAt": "2026-05-25",
+        "confidence": "medium"
+      },
+      {
+        "url": "https://www.irishrefugeecouncil.ie/",
+        "title": "Irish Refugee Council — research and advocacy",
+        "publisher": "Irish Refugee Council",
+        "retrievedAt": "2026-05-25",
+        "confidence": "medium"
+      }
+    ],
+    "asOf": "2026-05-25",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}

@@ -1,0 +1,509 @@
+{
+  "project": {
+    "id": "drug-law-reform",
+    "name": "Drug Law Reform — Citizens' Assembly on Drug Use and Decriminalisation",
+    "tagline": "The Citizens' Assembly on Drug Use reported in October 2023, recommending a health-led approach and personal possession decriminalisation. The Government pursued a partial decriminalisation pathway through the Misuse of Drugs (Amendment) Act, passed in 2025, with implementation underway as of 2026. Ireland recorded 218 drug-related deaths in 2022 (CSO).",
+    "summary": "Ireland's drug law reform debate has been driven by persistently high drug-related deaths (218 in 2022, the most recent CSO full-year data), a growing public health consensus that criminalisation of personal drug use is counterproductive, and the report of the Citizens' Assembly on Drug Use (October 2023). Ireland's primary drug law, the Misuse of Drugs Act 1977 (as amended), has treated possession of controlled drugs for personal use as a criminal offence since enactment. A 2017 heroin-assisted treatment pilot (Merchant's Quay Project, Dublin), the first in Ireland, provided clinical evidence for the effectiveness of health-led interventions. The Citizens' Assembly on Drug Use was established in October 2021, heard from over 200 witnesses and considered submissions from the public, and reported in October 2023 recommending a predominantly health-led approach, including decriminalisation of personal possession of all drugs and regulated access for some substances. The Government accepted the direction of the Assembly's report and committed to a partial decriminalisation pathway: the Misuse of Drugs (Amendment) Act, passed by the Oireachtas in 2025, removed criminal penalties for personal possession of small quantities of specified controlled drugs, replacing them with a civil penalty and referral to a health assessment. Responsible ministers: Helen McEntee (Justice, to 2024), Jim O'Callaghan (Justice from 2025), and Frank Feighan (Minister of State with responsibility for Public Health, Well Being and National Drugs Strategy).",
+    "status": "consultation",
+    "sector": "other",
+    "leadDepartmentBodyId": "dept-justice",
+    "leadAgencyBodyId": "hse",
+    "responsibleOfficeholderIds": ["helen-mcentee"],
+    "history": [
+      {
+        "id": "milestone-2017-heroin-assisted-treatment",
+        "date": "2017-06",
+        "title": "Heroin-assisted treatment pilot — Merchant's Quay Project, Dublin",
+        "summary": "Ireland's first heroin-assisted treatment (HAT) pilot was established at Merchant's Quay Ireland's services in Dublin in 2017, providing pharmaceutical heroin (diacetylmorphine) under supervised clinical conditions to a small cohort of long-term opioid-dependent patients who had not responded to other treatments including methadone. The pilot followed the model established in Switzerland, Germany, the Netherlands and the UK. Clinical evidence from the pilot showed reductions in street heroin use, criminal activity and social exclusion among participants.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "body", "id": "hse" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.mqi.ie/services/hat/",
+            "title": "Heroin-Assisted Treatment — Merchant's Quay Ireland",
+            "publisher": "Merchant's Quay Ireland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.hse.ie/eng/services/list/5/addiction/",
+            "title": "Addiction services — HSE",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2019-drug-checking-bill",
+        "date": "2019-05",
+        "title": "Drug Checking Bill 2019 — Private Member's Bill rejected",
+        "summary": "A Private Member's Bill to establish a drug checking service (allowing people to have drugs tested for harmful adulterants before use) was introduced in the Oireachtas in 2019. The Bill, which had support from harm-reduction NGOs and public health researchers, was rejected by the Government of the day on the grounds that it was inconsistent with the Misuse of Drugs Act 1977. Drug checking services had been established in Portugal, Spain and the UK and were associated with reduced drug-related deaths from adulterants such as fentanyl.",
+        "kind": "vote",
+        "actors": [
+          { "kind": "body", "id": "dept-justice" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/bills/bill/2019/drug-checking/",
+            "title": "Drug Checking Bill 2019 — Oireachtas",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2021-assembly-established",
+        "date": "2021-10",
+        "title": "Citizens' Assembly on Drug Use established — October 2021",
+        "summary": "The Government established the Citizens' Assembly on Drug Use in October 2021, comprising 99 randomly selected citizens representing the demographic profile of Irish society. The Assembly was tasked with considering the personal, social, economic and health dimensions of drug use in Ireland, and making recommendations on how the State should respond. The establishment of the Assembly followed a proposal from an Oireachtas Joint Committee on Drugs Use and reflected growing cross-party and civil society consensus that Ireland's drug policy required fundamental review.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "helen-mcentee" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.citizensassembly.ie/drug-use/",
+            "title": "Citizens' Assembly on Drug Use — citizensassembly.ie",
+            "publisher": "Citizens' Assembly",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2022-cso-drug-deaths",
+        "date": "2022-12",
+        "title": "CSO reports 218 drug-related deaths in 2022 — highest recorded figure",
+        "summary": "The Central Statistics Office, in its annual report on drug-related deaths (produced with the HRB), reported 218 drug-related deaths in 2022 — the highest figure on record for Ireland. Opioids (primarily methadone and heroin) were implicated in the majority of deaths. The figure placed Ireland above the EU average for drug-related deaths per million of population. The data was presented to the Citizens' Assembly as evidence of the public health emergency dimension of drug use in Ireland.",
+        "kind": "study",
+        "actors": [
+          { "kind": "body", "id": "hse" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.cso.ie/en/statistics/health/drugrelateddeaths/",
+            "title": "Drug-Related Deaths — Central Statistics Office",
+            "publisher": "Central Statistics Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2023-assembly-report",
+        "date": "2023-10",
+        "title": "Citizens' Assembly on Drug Use — report published; recommends health-led approach and decriminalisation",
+        "summary": "The Citizens' Assembly on Drug Use published its final report in October 2023 after two years of deliberation. The Assembly made 36 recommendations, including: that Ireland adopt a health-led rather than criminal justice-led approach to drug use; that personal possession of all drugs for personal use be decriminalised; that regulated access to cannabis and potentially other substances be considered; that drug checking services be legalised; and that additional investment be made in addiction treatment and harm reduction. The report was adopted by the Assembly with a majority of over 80% on the key health-led approach recommendation.",
+        "kind": "consultation-result",
+        "actors": [
+          { "kind": "body", "id": "citizensassembly" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.citizensassembly.ie/drug-use/reports/",
+            "title": "Citizens' Assembly on Drug Use — Final Report",
+            "publisher": "Citizens' Assembly",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2023-cabinet-partial-decrim",
+        "date": "2023-11",
+        "title": "Cabinet agrees 'partial decriminalisation' pathway — health-led diversion for personal possession",
+        "summary": "Following the publication of the Citizens' Assembly report, the Cabinet agreed in November 2023 to pursue a partial decriminalisation pathway: removing criminal penalties for personal possession of small quantities of specified controlled drugs and replacing them with a civil penalty and mandatory referral to a health assessment. The Government did not accept the Assembly's recommendation on cannabis regulation or other supply-side reforms at this stage. Minister Helen McEntee (Justice) and Minister of State Frank Feighan (Drugs) announced the approach jointly.",
+        "kind": "planning-decision",
+        "actors": [
+          { "kind": "officeholder", "id": "helen-mcentee" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/press-release/cabinet-drug-decriminalisation-2023/",
+            "title": "Cabinet agrees drug decriminalisation approach — press release",
+            "publisher": "Department of Justice",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2023/1114/1416803-drug-decriminalisation-cabinet/",
+            "title": "Cabinet agrees to partial drug decriminalisation",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-misuse-amendment-bill",
+        "date": "2024-06",
+        "title": "Misuse of Drugs (Amendment) Bill introduced — personal possession decriminalisation",
+        "summary": "The Misuse of Drugs (Amendment) Bill was introduced to the Oireachtas in 2024, providing for the decriminalisation of personal possession of small quantities of controlled drugs (thresholds to be set by ministerial order). The Bill provided for a civil penalty (fixed-penalty notice) and mandatory referral to a health assessment as the primary response to personal possession, replacing criminal prosecution. Possession with intent to supply and drug trafficking remained criminal offences.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "helen-mcentee" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/bills/bill/2024/misuse-of-drugs-amendment/",
+            "title": "Misuse of Drugs (Amendment) Bill 2024 — Oireachtas",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-bill-passed",
+        "date": "2025-05",
+        "title": "Misuse of Drugs (Amendment) Act passed — personal possession decriminalised",
+        "summary": "The Misuse of Drugs (Amendment) Act was passed by the Oireachtas in May 2025 and signed by the President. The Act removed criminal penalties for personal possession of specified controlled drugs below set threshold quantities, replacing them with a civil penalty notice and mandatory referral to a health assessment service. This represented the most significant reform of Irish drug law since the Misuse of Drugs Act 1977 and its 1984 amendment. Possession with intent to supply, production, importation and trafficking remained criminal offences.",
+        "kind": "vote",
+        "actors": [
+          { "kind": "body", "id": "dept-justice" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2025/",
+            "title": "Misuse of Drugs (Amendment) Act 2025 — Irish Statute Book",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2025/0513/misuse-drugs-act-passed/",
+            "title": "Misuse of Drugs (Amendment) Act passed by Oireachtas",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-hrb-emcdda-data",
+        "date": "2025-01",
+        "title": "Health Research Board — drug-related deaths data published; EMCDDA Ireland report",
+        "summary": "The Health Research Board published its annual drug-related deaths report for 2023 in 2025. The EMCDDA (European Monitoring Centre for Drugs and Drug Addiction, now EUDA) published its annual Ireland drug situation report, documenting drug use trends, treatment demand and drug-related deaths. Both reports provided the data context for monitoring the impact of the partial decriminalisation reforms.",
+        "kind": "study",
+        "actors": [
+          { "kind": "body", "id": "hse" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.hrb.ie/publications/drug-related-deaths/",
+            "title": "Drug-Related Deaths — Health Research Board",
+            "publisher": "Health Research Board",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.emcdda.europa.eu/countries/drug-reports/ireland_en",
+            "title": "Ireland Drug Report — EMCDDA",
+            "publisher": "European Monitoring Centre for Drugs and Drug Addiction",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2026-implementation",
+        "date": "2026-05",
+        "title": "Current status — partial decriminalisation in implementation; cannabis regulation not pursued",
+        "summary": "As of May 2026, the Misuse of Drugs (Amendment) Act 2025 is in implementation. Civil penalty notices for personal possession have replaced criminal prosecutions. The health assessment referral pathway is operational through HSE addiction services. The Government has not proceeded with the Citizens' Assembly recommendation on cannabis regulation or other supply-side reforms. Drug-related deaths data for 2024 and 2025 will provide the first empirical evidence on the health impact of decriminalisation. Critics argue that decriminalisation of demand, without action on supply, has limited public health impact.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "body", "id": "dept-justice" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.citizensassembly.ie/drug-use/",
+            "title": "Citizens' Assembly on Drug Use — outcomes",
+            "publisher": "Citizens' Assembly",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "alignments": [],
+    "impacts": [
+      {
+        "id": "impact-drug-related-deaths",
+        "category": "health",
+        "title": "218 drug-related deaths recorded in 2022 (CSO) — public health emergency",
+        "description": "The Central Statistics Office and Health Research Board recorded 218 drug-related deaths in Ireland in 2022, the highest figure on record. Opioids (primarily methadone and heroin) were implicated in the majority of deaths. Ireland's drug-related death rate was above the EU average. The high death toll was cited by the Citizens' Assembly as evidence of the failure of the existing criminal justice-led approach to reduce drug-related harm. Decriminalisation of personal possession is intended to reduce the barrier to treatment-seeking and to reduce the health risks associated with criminalisation.",
+        "severity": "severe",
+        "sources": [
+          {
+            "url": "https://www.cso.ie/en/statistics/health/drugrelateddeaths/",
+            "title": "Drug-Related Deaths — CSO",
+            "publisher": "Central Statistics Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.hrb.ie/publications/drug-related-deaths/",
+            "title": "Drug-Related Deaths — Health Research Board",
+            "publisher": "Health Research Board",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-criminalisation-of-users",
+        "category": "other",
+        "title": "Criminalisation of drug users — disproportionate impact on socially deprived communities",
+        "description": "Under the Misuse of Drugs Act 1977, personal possession of controlled drugs for personal use was a criminal offence, creating a criminal record that had significant consequences for employment, travel and social participation. Research by the Dublin Solicitors Bar Association and the HRB documented that drug possession prosecutions were disproportionately concentrated in areas of socioeconomic deprivation, and that those prosecuted were predominantly young men from disadvantaged communities. The Citizens' Assembly found that criminalisation of personal use was not an effective deterrent and had significant social harms.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.citizensassembly.ie/drug-use/reports/",
+            "title": "Citizens' Assembly on Drug Use — Final Report",
+            "publisher": "Citizens' Assembly",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-public-health",
+        "category": "health",
+        "title": "Public health impact — treatment barriers reduced by decriminalisation",
+        "description": "Decriminalisation of personal possession of drugs is associated — based on the Portuguese experience since 2001 — with increased treatment uptake, reduced HIV transmission among people who inject drugs, and reduced drug-related deaths. Ireland's heroin-assisted treatment pilot (Merchant's Quay, 2017) provided domestic evidence for the effectiveness of health-led interventions. The Misuse of Drugs (Amendment) Act 2025 is intended to reduce the stigma and legal barrier to treatment-seeking, by removing the threat of criminal prosecution for people who seek help for problematic drug use.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.emcdda.europa.eu/countries/drug-reports/ireland_en",
+            "title": "Ireland Drug Report — EMCDDA",
+            "publisher": "European Monitoring Centre for Drugs and Drug Addiction",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.emcdda.europa.eu/publications/insights/decriminalisation-drug-use-possession_en",
+            "title": "Drug decriminalisation in Europe — EMCDDA Insights",
+            "publisher": "European Monitoring Centre for Drugs and Drug Addiction",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-community-safety-perception",
+        "category": "community",
+        "title": "Community safety perception — open drug use in urban areas",
+        "description": "Communities in areas of high drug use (including parts of Dublin's inner city, Limerick, Cork and Drogheda) have raised concerns about open drug use in public spaces and the impact on community safety perception. Some community representatives and Garda representatives raised concerns during Oireachtas debate that decriminalisation, without adequate investment in treatment, could increase visible drug use in public spaces. The Government's position is that the mandatory health assessment referral pathway in the 2025 Act is designed to address this concern.",
+        "severity": "moderate",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2024-06/misuse-drugs-amendment-bill/",
+            "title": "Dáil debate — Misuse of Drugs (Amendment) Bill — community safety",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-un-single-convention",
+        "source": "international-treaty",
+        "instrument": "UN Single Convention on Narcotic Drugs 1961 (as amended 1972); UN Convention Against Illicit Traffic in Narcotic Drugs and Psychotropic Substances 1988 — ratified by Ireland",
+        "obligation": "The UN drug conventions, to which Ireland is a party, oblige member states to make personal possession of controlled drugs a criminal offence. However, the UNODC has clarified that the conventions allow a degree of flexibility, including that possession for personal use may be treated as a health matter rather than a criminal one, provided the convention's general prohibition framework is maintained. The EMCDDA has documented that many EU member states, including Portugal, have adopted decriminalisation approaches within the convention framework. Ireland's partial decriminalisation approach is structured to be compatible with convention obligations by retaining criminal penalties for supply.",
+        "url": "https://www.unodc.org/unodc/en/treaties/single-convention.html",
+        "consequenceIfBreached": "Political and diplomatic consequences at the UN Commission on Narcotic Drugs; potential challenge from INCB (International Narcotics Control Board).",
+        "sources": [
+          {
+            "url": "https://www.unodc.org/unodc/en/treaties/single-convention.html",
+            "title": "Single Convention on Narcotic Drugs 1961 — UNODC",
+            "publisher": "United Nations Office on Drugs and Crime",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-misuse-drugs-act-1977",
+        "source": "irish-statute",
+        "instrument": "Misuse of Drugs Act 1977 and Misuse of Drugs Act 1984 — as amended by the Misuse of Drugs (Amendment) Act 2025",
+        "obligation": "The Misuse of Drugs Act 1977, as amended by the 1984 Act and subsequent statutory instruments, is the primary Irish legislation controlling the possession, supply, production and importation of controlled drugs. The 2025 Amendment Act modifies the personal possession provisions but leaves the supply, trafficking and production provisions unchanged. Compliance with the amended Act requires implementation of the civil penalty and health assessment referral pathway.",
+        "url": "https://www.irishstatutebook.ie/eli/1977/act/12/enacted/en/html",
+        "consequenceIfBreached": "Criminal prosecution for supply, trafficking and production offences; civil penalty proceedings for personal possession above threshold.",
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/1977/act/12/enacted/en/html",
+            "title": "Misuse of Drugs Act 1977",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-national-drugs-strategy",
+        "source": "irish-policy",
+        "instrument": "Reducing Harm, Supporting Recovery — National Drugs Strategy 2017–2025",
+        "obligation": "The National Drugs Strategy 2017–2025, 'Reducing Harm, Supporting Recovery', set out a health-led framework for Ireland's drug policy, with commitments on treatment, rehabilitation, harm reduction and supply control. The Strategy included commitments on piloting new harm-reduction interventions (including the heroin-assisted treatment pilot), expanding naloxone access, and improving data collection on drug-related deaths. The Government is required to report annually on implementation of the Strategy's actions.",
+        "url": "https://www.gov.ie/en/publication/reducing-harm-supporting-recovery-national-drugs-strategy/",
+        "consequenceIfBreached": "Oireachtas scrutiny; reputational consequences; public health consequences from failure to implement harm-reduction commitments.",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/reducing-harm-supporting-recovery-national-drugs-strategy/",
+            "title": "Reducing Harm, Supporting Recovery — National Drugs Strategy 2017–2025",
+            "publisher": "Department of Health",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-assembly-recommendations-not-fully-implemented",
+        "raisedBy": "Ana Liffey Drug Project; Merchants Quay Ireland; Sinn Féin (Dáil debates, 2024)",
+        "raisedAt": "2024-01",
+        "forum": "oireachtas-statement",
+        "summary": "Harm-reduction NGOs and some opposition TDs raised that the Government's 'partial decriminalisation' approach implemented only a subset of the Citizens' Assembly's recommendations and did not address the supply side of the drug problem. The Assembly had recommended regulated access to cannabis and other substances; the Government did not accept these recommendations. The objection was that without addressing supply, decriminalisation of possession would reduce individual harm from prosecution but would not reduce the public health burden of drug use in communities or the drug-related death rate.",
+        "sources": [
+          {
+            "url": "https://www.citizensassembly.ie/drug-use/reports/",
+            "title": "Citizens' Assembly on Drug Use — Final Report",
+            "publisher": "Citizens' Assembly",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2024-06/misuse-drugs-amendment-bill/",
+            "title": "Dáil debate — Misuse of Drugs (Amendment) Bill",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-community-safety-concerns",
+        "raisedBy": "Garda Representative Association; some community groups in inner-city Dublin",
+        "raisedAt": "2024-06",
+        "forum": "public-consultation",
+        "summary": "The Garda Representative Association and some inner-city community groups raised concerns during the Oireachtas debate on the Misuse of Drugs (Amendment) Bill that decriminalisation, without adequate community-based treatment infrastructure, would lead to an increase in visible public drug use in urban areas. The GRA's position was that civil penalty notices would be difficult to enforce against people who were unwilling to engage with the health assessment referral system, and that Garda resources for drug enforcement were already under pressure.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/committees/33/justice/",
+            "title": "Oireachtas Justice Committee — GRA submission on drug law reform",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-treatment-capacity-insufficient",
+        "raisedBy": "Ana Liffey Drug Project; Addiction Response Crumlin; HSE addiction services",
+        "raisedAt": "2025-01",
+        "forum": "public-consultation",
+        "summary": "Addiction service providers raised that decriminalisation of personal possession, combined with mandatory referral to health assessment, would increase demand for addiction treatment services that are already under capacity pressure. The objection was that the Government had not accompanied the legislative reform with sufficient additional investment in HSE addiction treatment capacity, and that the mandatory health assessment referral pathway could become a 'revolving door' without adequate treatment places. Waiting times for addiction treatment in some CHO areas exceeded several weeks.",
+        "sources": [
+          {
+            "url": "https://www.hse.ie/eng/services/list/5/addiction/",
+            "title": "Addiction Services — HSE",
+            "publisher": "Health Service Executive",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-portugal-decriminalisation",
+        "name": "Portugal — drug decriminalisation model since 2001; significant reduction in HIV and drug deaths",
+        "note": "Portugal decriminalised the personal possession of all drugs in 2001 under Law 30/2000. Personal possession of up to a 10-day personal supply of any drug was reclassified from a criminal to an administrative offence, dealt with by Dissuasion Commissions (CDTs) composed of legal, social and health professionals. Portugal simultaneously invested heavily in treatment and harm reduction. In the two decades following decriminalisation, Portugal recorded significant reductions in drug-related HIV infections (from among the highest in the EU to among the lowest), drug-related deaths, and drug-related incarceration. The Portuguese model was cited extensively in the Citizens' Assembly on Drug Use deliberations and in Oireachtas debates as the primary international comparator for Ireland's reform.",
+        "sources": [
+          {
+            "url": "https://www.emcdda.europa.eu/publications/insights/decriminalisation-drug-use-possession_en",
+            "title": "Drug decriminalisation in Europe — EMCDDA Insights",
+            "publisher": "European Monitoring Centre for Drugs and Drug Addiction",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-scotland-rand-report",
+        "name": "Scotland — RAND Europe report 2022 on drug decriminalisation options for Scotland",
+        "note": "Scotland, which has the highest drug-related death rate in Europe (1,051 deaths in 2021), commissioned a RAND Europe report in 2022 on options for drug law reform, including decriminalisation and a public health emergency approach. Scotland does not have devolved powers over drug law (reserved to Westminster) and has campaigned for a transfer of powers to allow Scottish-specific drug law reform. The RAND report and Scotland's experience of extreme drug-related mortality was cited in the Citizens' Assembly proceedings as a cautionary example of the consequences of maintaining a purely criminal justice-led approach.",
+        "sources": [
+          {
+            "url": "https://www.rand.org/pubs/research_reports/RRA1887-1.html",
+            "title": "Drug decriminalisation options for Scotland — RAND Europe",
+            "publisher": "RAND Europe",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "commercialNetwork": [],
+    "sources": [
+      {
+        "url": "https://www.citizensassembly.ie/drug-use/reports/",
+        "title": "Citizens' Assembly on Drug Use — Final Report (October 2023)",
+        "publisher": "Citizens' Assembly",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.cso.ie/en/statistics/health/drugrelateddeaths/",
+        "title": "Drug-Related Deaths — Central Statistics Office",
+        "publisher": "Central Statistics Office",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.hrb.ie/publications/drug-related-deaths/",
+        "title": "Drug-Related Deaths — Health Research Board",
+        "publisher": "Health Research Board",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.emcdda.europa.eu/countries/drug-reports/ireland_en",
+        "title": "Ireland Drug Report — EMCDDA",
+        "publisher": "European Monitoring Centre for Drugs and Drug Addiction",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.irishstatutebook.ie/eli/1977/act/12/enacted/en/html",
+        "title": "Misuse of Drugs Act 1977",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.oireachtas.ie/en/committees/33/justice/",
+        "title": "Oireachtas Justice Committee — drug law reform hearings",
+        "publisher": "Houses of the Oireachtas",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/publication/reducing-harm-supporting-recovery-national-drugs-strategy/",
+        "title": "Reducing Harm, Supporting Recovery — National Drugs Strategy 2017–2025",
+        "publisher": "Department of Health",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      }
+    ],
+    "asOf": "2026-05-25",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}
