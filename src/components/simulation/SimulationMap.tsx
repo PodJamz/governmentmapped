@@ -38,10 +38,16 @@ import type { GeoJSON } from 'geojson';
 // Constants
 // ---------------------------------------------------------------------------
 
-/** Default map extent covering the Dublin–Navan corridor. */
+/** Default map extent covering the Dublin–Navan corridor (legacy default). */
 const DUBLIN_NAVAN_EXTENT: Extent = [
   [-6.9, 53.4],
   [-6.3, 53.85],
+];
+
+/** Ireland-wide extent — used as a fallback for projects with no alignment geometry. */
+const IRELAND_EXTENT: Extent = [
+  [-10.6, 51.4],
+  [-5.4, 55.5],
 ];
 
 // ---------------------------------------------------------------------------
@@ -89,7 +95,15 @@ export interface SimulationMapProps {
    * shared MapTooltip. (Wave E1 — choreography.)
    */
   onFeatureHover?: (info: PickingInfo | null) => void;
+  /**
+   * Map extent (south-west and north-east corners). Defaults to the Dublin–Navan
+   * corridor when the project supplies rail alignment data; pass `IRELAND_EXTENT`
+   * (or any other) for projects with no geographic alignment.
+   */
+  extent?: Extent;
 }
+
+export { DUBLIN_NAVAN_EXTENT, IRELAND_EXTENT };
 
 // ---------------------------------------------------------------------------
 // Component
@@ -130,12 +144,13 @@ export function SimulationMap({
   alignmentPulseTrigger,
   highlightedAssetIds,
   onFeatureHover,
+  extent = DUBLIN_NAVAN_EXTENT,
 }: SimulationMapProps) {
   return (
     <div className={className} style={{ width: '100%', height: '100%' }}>
     <MapBase
       ref={mapRef}
-      extent={DUBLIN_NAVAN_EXTENT}
+      extent={extent}
     >
       {/* Biodiversity polygons — rendered first so alignment sits on top */}
       <BiodiversityLayer
