@@ -107,12 +107,6 @@ const COMING_SOON: ComingSoonEntry[] = [
       "Feasibility study for a LUAS-style light rail network for Ireland's second city — a city that has waited for mass transit while Dublin has been built up around it.",
   },
   {
-    name: "Grangegorman Development",
-    sector: "Education · Urban",
-    tagline:
-      "Europe's largest urban regeneration project: TU Dublin's city campus, the national forensic hospital, and the slow delivery of promised public amenities.",
-  },
-  {
     name: "Rural Transport & Local Link",
     sector: "Transport · Rural",
     tagline:
