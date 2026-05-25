@@ -200,6 +200,13 @@ interface SimulationInnerProps {
   schoolsExpected: boolean;
   /** Whether this project opted into the county choropleth. */
   countyChoroplethExpected: boolean;
+  // Context overlay data
+  railGeoJson: GeoJSON.FeatureCollection | null;
+  motorwaysGeoJson: GeoJSON.FeatureCollection | null;
+  citiesGeoJson: GeoJSON.FeatureCollection | null;
+  contextCountiesGeoJson: GeoJSON.FeatureCollection | null;
+  /** Which context layers the project opted into. */
+  contextLayerKeys: import('@/types/projects').ContextLayerKey[];
 }
 
 function SimulationInner({
@@ -219,6 +226,11 @@ function SimulationInner({
   countiesGeoJson,
   schoolsExpected,
   countyChoroplethExpected,
+  railGeoJson,
+  motorwaysGeoJson,
+  citiesGeoJson,
+  contextCountiesGeoJson,
+  contextLayerKeys,
 }: SimulationInnerProps) {
   const {
     milestones,
@@ -236,6 +248,10 @@ function SimulationInner({
   const [showBiodiversity, setShowBiodiversity] = useState(true);
   const [showSchools, setShowSchools] = useState(true);
   const [showCountyChoropleth, setShowCountyChoropleth] = useState(true);
+  const [showRail, setShowRail] = useState(true);
+  const [showMotorways, setShowMotorways] = useState(true);
+  const [showCities, setShowCities] = useState(true);
+  const [showContextCounties, setShowContextCounties] = useState(true);
   const [tooltip, setTooltip] = useState<TooltipState | null>(null);
   const [highlightedAssetIds, setHighlightedAssetIds] = useState<string[]>([]);
 
@@ -652,9 +668,16 @@ function SimulationInner({
             primarySchoolsGeojson={primarySchoolsGeoJson}
             postPrimarySchoolsGeojson={postPrimarySchoolsGeoJson}
             showSchools={schoolsExpected && showSchools}
-            countiesGeojson={countiesGeoJson}
+            countiesGeojson={countiesGeoJson ?? contextCountiesGeoJson}
             countyStatsGeojson={countyStatsGeoJson}
             showCountyChoropleth={countyChoroplethExpected && showCountyChoropleth}
+            railGeojson={railGeoJson}
+            motorwaysGeojson={motorwaysGeoJson}
+            citiesGeojson={citiesGeoJson}
+            showRail={contextLayerKeys.includes('rail-network') && showRail}
+            showMotorways={contextLayerKeys.includes('motorways') && showMotorways}
+            showCities={contextLayerKeys.includes('cities') && showCities}
+            showContextCounties={contextLayerKeys.includes('counties') && showContextCounties}
           />
           {/* Tooltip lives inside the map's positioned wrapper so (x, y) are
               relative to the canvas origin. */}
@@ -725,12 +748,15 @@ const PROJECT_GEODATA: Record<
     postPrimarySchoolsUrl?: string;
     /** County statistics GeoJSON URL (NCSE data, null geometry). */
     countyStatsUrl?: string;
+    /** National context overlay keys to fetch (rail-network, motorways, cities, counties). */
+    contextLayers?: import('@/types/projects').ContextLayerKey[];
   }
 > = {
   'navan-rail': {
     alignmentUrl: '/geodata/rail/navan-rail-epr-2026.geojson',
     historicUrl: '/geodata/rail/dublin-navan-1958.geojson',
     biodiversity: true,
+    contextLayers: ['rail-network', 'cities', 'counties'],
   },
   'special-education-classes': {
     primarySchoolsUrl: '/geodata/education/schools-primary.geojson',
@@ -751,6 +777,13 @@ export default function ProjectSimulation({ project, onClose }: ProjectSimulatio
   const [postPrimarySchoolsGeoJson, setPostPrimarySchoolsGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
   const [countyStatsGeoJson, setCountyStatsGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
   const [countiesGeoJson, setCountiesGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+  // Context overlay layers
+  const [railGeoJson, setRailGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+  const [motorwaysGeoJson, setMotorwaysGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+  const [citiesGeoJson, setCitiesGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+  const [contextCountiesGeoJson, setContextCountiesGeoJson] = useState<GeoJSON.FeatureCollection | null>(null);
+
+  const ctxLayers = geoConfig.contextLayers ?? [];
 
   useEffect(() => {
     if (geoConfig.alignmentUrl) {
@@ -772,17 +805,24 @@ export default function ProjectSimulation({ project, onClose }: ProjectSimulatio
     }
     if (geoConfig.countyStatsUrl) {
       fetchGeoJson(geoConfig.countyStatsUrl).then(setCountyStatsGeoJson);
-      // Also load county polygons so we can render the choropleth
+      // Also load county polygons for choropleth join
       fetchGeoJson('/geodata/places/counties.geojson').then(setCountiesGeoJson);
     }
-  }, [
-    geoConfig.alignmentUrl,
-    geoConfig.historicUrl,
-    geoConfig.biodiversity,
-    geoConfig.primarySchoolsUrl,
-    geoConfig.postPrimarySchoolsUrl,
-    geoConfig.countyStatsUrl,
-  ]);
+    // Context overlay layers — only fetch what the project opted into
+    if (ctxLayers.includes('rail-network')) {
+      fetchGeoJson('/geodata/transport/rail-network.geojson').then(setRailGeoJson);
+    }
+    if (ctxLayers.includes('motorways')) {
+      fetchGeoJson('/geodata/transport/motorways.geojson').then(setMotorwaysGeoJson);
+    }
+    if (ctxLayers.includes('cities')) {
+      fetchGeoJson('/geodata/places/cities.geojson').then(setCitiesGeoJson);
+    }
+    if (ctxLayers.includes('counties')) {
+      fetchGeoJson('/geodata/places/counties.geojson').then(setContextCountiesGeoJson);
+    }
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [project.id]);
 
   // Stable onClose to avoid re-renders inside SimulationInner
   const stableOnClose = useCallback(onClose, [onClose]);
@@ -806,6 +846,11 @@ export default function ProjectSimulation({ project, onClose }: ProjectSimulatio
         countiesGeoJson={countiesGeoJson}
         schoolsExpected={Boolean(geoConfig.primarySchoolsUrl)}
         countyChoroplethExpected={Boolean(geoConfig.countyStatsUrl)}
+        railGeoJson={railGeoJson}
+        motorwaysGeoJson={motorwaysGeoJson}
+        citiesGeoJson={citiesGeoJson}
+        contextCountiesGeoJson={contextCountiesGeoJson}
+        contextLayerKeys={ctxLayers}
       />
     </SimulationProvider>
   );

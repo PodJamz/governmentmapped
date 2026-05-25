@@ -33,6 +33,7 @@ import { WaypointLayer } from './layers/WaypointLayer';
 import { BiodiversityLayer } from './layers/BiodiversityLayer';
 import { SchoolsLayer } from './layers/SchoolsLayer';
 import { CountyChoroplethLayer } from './layers/CountyChoroplethLayer';
+import { ContextLayers } from './layers/ContextLayers';
 import type { ProjectWaypoint } from '@/types/projects';
 import type { GeoJSON } from 'geojson';
 
@@ -115,6 +116,21 @@ export interface SimulationMapProps {
   countyStatsGeojson?: GeoJSON.FeatureCollection | null;
   /** Whether to show the county choropleth layer. @default false */
   showCountyChoropleth?: boolean;
+  // Context overlay layers (national background — rail, motorways, cities, counties)
+  /** IÉ/Luas rail network GeoJSON. */
+  railGeojson?: GeoJSON.FeatureCollection | null;
+  /** Major motorways GeoJSON. */
+  motorwaysGeojson?: GeoJSON.FeatureCollection | null;
+  /** Top-50 cities/towns GeoJSON. */
+  citiesGeojson?: GeoJSON.FeatureCollection | null;
+  /** Whether to show the rail context layer. @default true */
+  showRail?: boolean;
+  /** Whether to show the motorways context layer. @default true */
+  showMotorways?: boolean;
+  /** Whether to show the cities context layer. @default true */
+  showCities?: boolean;
+  /** Whether to show the county outlines context layer. @default true */
+  showContextCounties?: boolean;
 }
 
 export { DUBLIN_NAVAN_EXTENT, IRELAND_EXTENT };
@@ -165,6 +181,13 @@ export function SimulationMap({
   countiesGeojson,
   countyStatsGeojson,
   showCountyChoropleth = false,
+  railGeojson,
+  motorwaysGeojson,
+  citiesGeojson,
+  showRail = true,
+  showMotorways = true,
+  showCities = true,
+  showContextCounties = true,
 }: SimulationMapProps) {
   return (
     <div className={className} style={{ width: '100%', height: '100%' }}>
@@ -172,7 +195,20 @@ export function SimulationMap({
       ref={mapRef}
       extent={extent}
     >
-      {/* County choropleth — bottom layer, under everything */}
+      {/* National context layers — county outlines, motorways, rail, cities */}
+      <ContextLayers
+        railGeojson={railGeojson}
+        motorwaysGeojson={motorwaysGeojson}
+        citiesGeojson={citiesGeojson}
+        countiesGeojson={countiesGeojson}
+        showRail={showRail}
+        showMotorways={showMotorways}
+        showCities={showCities}
+        showCounties={showContextCounties}
+        onHover={onFeatureHover}
+      />
+
+      {/* County choropleth — education data fill, above context outline */}
       <CountyChoroplethLayer
         countiesGeojson={countiesGeojson}
         countyStatsGeojson={countyStatsGeojson}
