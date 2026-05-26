@@ -1,0 +1,549 @@
+{
+  "project": {
+    "id": "uisce-eireann",
+    "name": "Uisce Éireann (Irish Water)",
+    "tagline": "Uisce Éireann (formerly Irish Water) was established under the Water Services Act 2013 as Ireland's national water utility, consolidating services from 34 local authorities. The introduction of domestic water charges in 2014 triggered mass protests, subsequent abolition of charges in 2017, and a decade of restructuring that has left a €13bn NDP capital programme underway against a backdrop of persistent EPA enforcement actions for wastewater non-compliance.",
+    "summary": "Uisce Éireann (Irish Water) was established by the Water Services Act 2013 as a subsidiary of Bord Gáis Éireann (later rebranded Ervia, then Irish Water standalone from 2022) to take over responsibility for public water and wastewater services from 34 local authorities. The establishment of domestic water charges in 2014 — the first time Irish households had paid directly for water since charges were abolished in 1997 — triggered some of the largest street protests in the history of the State, with an estimated 100,000 people marching in Dublin in October 2014. Charges were suspended in 2016 and formally abolished by the Water Services Act 2017 following the formation of the minority Fianna Fáil-supported Fine Gael government. An expert commission (the Kieran Mulvey Commission) examined the future funding model; its report recommended that domestic water supply remain free at the point of use, subject to an Excessive Usage Charge (EUC) above a household allowance. Ireland remains one of very few EU member states that does not charge households for domestic water supply. From 2018, Irish Water was reorganised and its governance restructured. The National Development Plan 2021–2030 committed €13bn in capital investment to upgrade water and wastewater infrastructure, with EPA enforcement actions in respect of wastewater compliance — particularly urban wastewater discharges to rivers and coastal waters — as a continuing compliance driver. Lead remediation, boil-water notices, and source water protection have been additional programme areas. The EPA published a major Urban Wastewater Treatment report in 2022 documenting multiple persistent non-compliant discharges. As of 2026, Uisce Éireann operates as a national public utility under the oversight of the Commission for Regulation of Utilities (CRU) and the EPA.",
+    "status": "announced",
+    "sector": "other",
+    "leadDepartmentBodyId": "dept-housing",
+    "leadAgencyBodyId": "uisce-eireann",
+    "responsibleOfficeholderIds": ["darragh-obrien"],
+    "history": [
+      {
+        "id": "milestone-2013-water-services-act",
+        "date": "2013-07",
+        "title": "Water Services (No. 2) Act 2013 — Uisce Éireann established",
+        "summary": "The Water Services (No. 2) Act 2013 established Irish Water (Uisce Éireann) as a subsidiary of Bord Gáis Éireann, with a mandate to take over responsibility for public water and wastewater services from 34 local authorities. The Act provided for the introduction of domestic water charges and the metering of all households. The transfer of functions from local authorities to Irish Water was to be phased in. Then-Minister for the Environment Phil Hogan was the responsible minister.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "body", "id": "dept-housing" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2013/act/50/enacted/en/html",
+            "title": "Water Services (No. 2) Act 2013",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2014-water-charges",
+        "date": "2014-10",
+        "title": "Domestic water charges introduced — first billing to households",
+        "summary": "Irish Water began billing domestic households for water services from October 2014 under a metered charging regime. Charges were €176 per year for a single adult household and €278 per year for multi-adult households in the first phase, with free allowances for children. This was the first time since 1997 that Irish households faced a direct charge for domestic water supply. The introduction of charges, combined with controversy over Irish Water's governance costs, bonus payments to employees, and PPS number collection, triggered a major public backlash.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "body", "id": "uisce-eireann" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.water.ie/about/news/2014/irish-water-begins-billing.html",
+            "title": "Irish Water begins billing households",
+            "publisher": "Uisce Éireann",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2014/1001/648892-water-charges-begin/",
+            "title": "Water charges introduced — household billing begins",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2014-protests",
+        "date": "2014-10",
+        "title": "Mass protests against water charges — estimated 100,000 in Dublin, 150,000 nationally",
+        "summary": "On 11 October 2014, an estimated 100,000 people marched in Dublin against the introduction of domestic water charges, with simultaneous protests in Cork, Galway, Limerick and other cities bringing the national total to an estimated 150,000. The protests, organised by the Right2Water coalition (which included trade unions SIPTU, Mandate, CWU and Unite, alongside political parties Sinn Féin and People Before Profit), were among the largest street demonstrations in the history of the State. Further protests on 1 November 2014 drew comparable crowds. Public opposition to water charges became a significant factor in the 2016 general election.",
+        "kind": "other",
+        "actors": [
+          { "kind": "body", "id": "dept-housing" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/ireland/2014/1011/651897-water-charges-protest/",
+            "title": "Water charges protests — 100,000 march in Dublin",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishtimes.com/news/politics/water-charges-protest-draws-150-000-across-ireland-1.1965476",
+            "title": "Water charges protest draws 150,000 across Ireland",
+            "publisher": "Irish Times",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2016-charges-suspended",
+        "date": "2016-07",
+        "title": "Water charges suspended pending expert commission report — Oireachtas vote",
+        "summary": "Following the 2016 general election, in which no party won an overall majority and opposition to water charges was a dominant issue, the minority Fine Gael government (supported by Fianna Fáil) agreed to suspend water charges pending the report of an independent expert commission. The Water Services (Amendment) Act 2016 provided for the suspension of charges and the refund of monies already paid. A cross-party Oireachtas committee and the Kieran Mulvey Expert Commission were established to examine the future funding model.",
+        "kind": "pause",
+        "actors": [
+          { "kind": "body", "id": "dept-housing" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2016/act/20/enacted/en/html",
+            "title": "Water Services (Amendment) Act 2016",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2016/0714/804128-water-charges-suspended/",
+            "title": "Water charges suspended — Oireachtas passes suspension legislation",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2017-charges-abolished",
+        "date": "2017-07",
+        "title": "Water Services Act 2017 — domestic water charges formally abolished",
+        "summary": "The Water Services Act 2017 formally abolished domestic water charges for households, following the recommendation of the Mulvey Expert Commission. The Act retained an Excessive Usage Charge (EUC) for households using above a specified free allowance (currently 213,000 litres per year for a household). Ireland became one of very few EU member states that does not charge households for domestic water at the point of use. The Act also provided for full refunds to households that had paid charges. Total refunds paid exceeded €170m.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "darragh-obrien" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishstatutebook.ie/eli/2017/act/29/enacted/en/html",
+            "title": "Water Services Act 2017",
+            "publisher": "Irish Statute Book",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2017/0718/892271-water-charges-abolished/",
+            "title": "Water charges formally abolished — Water Services Act 2017 signed",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2018-restructuring",
+        "date": "2018-01",
+        "title": "Irish Water restructured — separated from Ervia; governance reforms",
+        "summary": "From 2018, Irish Water was progressively restructured and separated from the Ervia group (formerly Bord Gáis Éireann). Governance reforms were introduced in response to criticism of management costs, bonus payments and oversight failures identified in Dáil committee hearings. The Commission for Regulation of Utilities (CRU) was given an enhanced regulatory role over Irish Water's capital programme and pricing. The transformation to Uisce Éireann branding was completed in 2022 when the utility was fully separated from Ervia.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "body", "id": "uisce-eireann" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.water.ie/about/who-we-are/",
+            "title": "Who we are — Uisce Éireann",
+            "publisher": "Uisce Éireann",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2019-lead-pipes",
+        "date": "2019-03",
+        "title": "National lead remediation programme — replacing lead water pipes",
+        "summary": "Uisce Éireann launched its national lead remediation programme in 2019, targeting lead water mains and service connection pipes in older urban areas (principally pre-1970s housing stock in Dublin, Cork and other cities). Lead pipes cause elevated lead concentrations in drinking water, posing particular risks to children's neurological development. The programme committed to replacing lead-containing distribution mains and subsidising householder replacement of internal lead plumbing. The EPA set a target for elimination of lead in drinking water in line with the revised EU Drinking Water Directive (2020/2184).",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "body", "id": "uisce-eireann" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.water.ie/water-supply/water-quality/lead-in-drinking-water/",
+            "title": "Lead in Drinking Water — Uisce Éireann",
+            "publisher": "Uisce Éireann",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.epa.ie/publications/drinking-water/lead-in-drinking-water/",
+            "title": "Lead in Drinking Water — EPA",
+            "publisher": "Environmental Protection Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2022-epa-wastewater",
+        "date": "2022-06",
+        "title": "EPA Urban Wastewater Treatment Report 2022 — multiple persistent non-compliant discharges",
+        "summary": "The EPA published its Urban Wastewater Treatment Report for 2022, documenting that a significant number of urban wastewater treatment plants operated by Uisce Éireann were non-compliant with the Urban Waste Water Treatment Directive (91/271/EEC). Areas with persistent non-compliance included Killarney, Wexford, Athlone and several others, with untreated or partially treated sewage being discharged to rivers and coastal waters. Ireland had been the subject of a European Commission infringement action in respect of Urban Wastewater Directive compliance. The EPA placed Uisce Éireann on its Priority Action List.",
+        "kind": "other",
+        "actors": [
+          { "kind": "body", "id": "epa" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.epa.ie/publications/monitoring--assessment/water/urban-waste-water-treatment-report-2022.php",
+            "title": "Urban Waste Water Treatment Report 2022 — EPA",
+            "publisher": "Environmental Protection Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2021-ndp-13bn",
+        "date": "2021-10",
+        "title": "National Development Plan 2021–2030 — €13bn committed to water and wastewater infrastructure",
+        "summary": "The National Development Plan 2021–2030, published in October 2021, committed €13bn in capital investment over the decade to water supply, water quality and wastewater treatment infrastructure managed by Uisce Éireann. This represented the largest ever single-decade capital allocation to Irish water infrastructure. The investment programme included new water treatment plants, wastewater treatment upgrades, network rehabilitation, lead remediation and drought-resilience infrastructure. The CRU oversees Uisce Éireann's multi-annual revenue determination to fund capital expenditure.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "darragh-obrien" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/774e2-national-development-plan-2021-2030/",
+            "title": "National Development Plan 2021–2030",
+            "publisher": "Department of Public Expenditure and Reform",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-boil-water-notices-declining",
+        "date": "2024-01",
+        "title": "Boil water notices declining — investment in water treatment showing results",
+        "summary": "Uisce Éireann reported in 2024 that the number of boil water notices affecting significant populations had declined compared with the peak years of 2019–2020, reflecting capital investment in water treatment plant upgrades. However, smaller supplies in rural areas continued to carry quality advisories. The EPA's drinking water report for 2023 noted overall compliance rates above 99.9% for treated water supplies serving the majority of the population, while identifying ongoing challenges for smaller private group water schemes.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "body", "id": "uisce-eireann" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.epa.ie/publications/monitoring--assessment/water/drinking-water-report-2023.php",
+            "title": "Drinking Water Report 2023 — EPA",
+            "publisher": "Environmental Protection Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.water.ie/water-supply/water-quality/boil-water-notice/",
+            "title": "Boil Water Notices — Uisce Éireann",
+            "publisher": "Uisce Éireann",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2026-current-status",
+        "date": "2026-05",
+        "title": "Current status — €13bn NDP investment ongoing; wastewater compliance improving; EU Drinking Water Directive transposition in progress",
+        "summary": "As of May 2026, Uisce Éireann is delivering its NDP 2021–2030 capital programme under CRU regulatory oversight. The revised EU Drinking Water Directive (2020/2184/EU), which must be transposed into Irish law, sets a stricter standard for lead in drinking water (5 μg/L by 2036, tightened from 10 μg/L). Uisce Éireann's lead remediation programme is ongoing. EPA enforcement actions in respect of Urban Wastewater Directive compliance continue, with a number of plants under formal enforcement notices. Ireland's wastewater compliance has been the subject of ongoing European Commission monitoring.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "body", "id": "uisce-eireann" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.water.ie/",
+            "title": "Uisce Éireann — official website",
+            "publisher": "Uisce Éireann",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.epa.ie/our-services/monitoring--assessment/water/",
+            "title": "EPA — Water monitoring and assessment",
+            "publisher": "Environmental Protection Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "alignments": [],
+    "impacts": [
+      {
+        "id": "impact-water-quality",
+        "category": "environment",
+        "title": "Water quality improvements from capital investment — but compliance obligations not yet fully met",
+        "description": "The €13bn NDP capital programme has funded significant upgrades to water treatment plants, reducing the number of boil water notices and improving compliance rates for treated water. The EPA's drinking water report for 2023 recorded compliance above 99.9% for large supplies. However, EPA Urban Wastewater Treatment reports have documented persistent non-compliance with the Urban Waste Water Treatment Directive at multiple plants, with untreated and partially treated wastewater discharges to rivers and coastal waters. Ireland remains under European Commission scrutiny for urban wastewater compliance.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.epa.ie/publications/monitoring--assessment/water/urban-waste-water-treatment-report-2022.php",
+            "title": "Urban Waste Water Treatment Report 2022 — EPA",
+            "publisher": "Environmental Protection Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.epa.ie/publications/monitoring--assessment/water/drinking-water-report-2023.php",
+            "title": "Drinking Water Report 2023 — EPA",
+            "publisher": "Environmental Protection Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-lead-pipe-legacy",
+        "category": "health",
+        "title": "Lead pipe legacy — risk of elevated lead in drinking water in older housing stock",
+        "description": "Lead water pipes remain in older housing stock in Dublin, Cork and other pre-1970s urban areas, posing a risk of elevated lead concentrations in drinking water. Lead exposure at any level is harmful to children's neurological development. The EU Drinking Water Directive (2020/2184/EU) requires Ireland to reduce the lead standard in drinking water from 10 μg/L to 5 μg/L by 2036. Uisce Éireann's national lead remediation programme is replacing lead distribution mains and subsidising replacement of internal lead plumbing, but full replacement of all lead-containing infrastructure will take decades.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.water.ie/water-supply/water-quality/lead-in-drinking-water/",
+            "title": "Lead in Drinking Water — Uisce Éireann",
+            "publisher": "Uisce Éireann",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.epa.ie/publications/drinking-water/lead-in-drinking-water/",
+            "title": "Lead in Drinking Water — EPA",
+            "publisher": "Environmental Protection Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-fiscal-13bn",
+        "category": "fiscal",
+        "title": "€13bn capital investment — largest decade allocation to Irish water infrastructure",
+        "description": "The National Development Plan 2021–2030 committed €13bn in capital expenditure to Uisce Éireann's water and wastewater infrastructure programme. This represents one of the single largest infrastructure investment programmes in Irish State history. Funding is sourced from a combination of general taxation (as domestic water charges have been abolished), EU structural funds, and regulated capital allowances via the Commission for Regulation of Utilities. The scale of the programme reflects decades of underinvestment in water infrastructure by local authorities prior to the establishment of Uisce Éireann.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/774e2-national-development-plan-2021-2030/",
+            "title": "National Development Plan 2021–2030",
+            "publisher": "Department of Public Expenditure and Reform",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-wastewater-compliance",
+        "category": "environment",
+        "title": "Persistent wastewater non-compliance — EU infringement risk and ecological damage",
+        "description": "Multiple urban wastewater treatment plants in Ireland continue to discharge untreated or inadequately treated sewage to rivers, lakes and coastal waters, in breach of the Urban Waste Water Treatment Directive (Council Directive 91/271/EEC). The EPA's enforcement action against Uisce Éireann includes formal enforcement notices and Priority Action List designation. Ecological damage to receiving water bodies — including nutrient loading, algal blooms and dissolved oxygen depletion — has been documented by the EPA's water status assessments. Ireland's failure to achieve Water Framework Directive (2000/60/EC) water body status targets is partly attributable to urban wastewater discharges.",
+        "severity": "severe",
+        "sources": [
+          {
+            "url": "https://www.epa.ie/publications/monitoring--assessment/water/urban-waste-water-treatment-report-2022.php",
+            "title": "Urban Waste Water Treatment Report 2022 — EPA",
+            "publisher": "Environmental Protection Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.epa.ie/publications/monitoring--assessment/water/water-quality/irelands-water-quality.php",
+            "title": "Ireland's Water Quality — EPA",
+            "publisher": "Environmental Protection Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-urban-wastewater-directive",
+        "source": "eu-regulation",
+        "instrument": "Council Directive 91/271/EEC — Urban Waste Water Treatment Directive; transposed by SI 684 of 2001",
+        "obligation": "Directive 91/271/EEC requires member states to ensure that urban wastewater entering collecting systems receives secondary treatment (biological treatment) before discharge to receiving waters, and more stringent treatment where waters are sensitive. Ireland must ensure all agglomerations above 2,000 population equivalent have compliant collecting systems and treatment plants. The European Commission has taken infringement action against Ireland in respect of multiple persistently non-compliant agglomerations.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31991L0271",
+        "consequenceIfBreached": "European Commission infringement proceedings; CJEU referral and potential financial penalties; continuing ecological damage to receiving waters.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31991L0271",
+            "title": "Council Directive 91/271/EEC — Urban Waste Water Treatment",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-water-framework-directive",
+        "source": "eu-regulation",
+        "instrument": "Directive 2000/60/EC — Water Framework Directive; transposed by European Communities (Water Policy) Regulations 2003",
+        "obligation": "The Water Framework Directive requires member states to achieve 'good status' for all surface water and groundwater bodies by 2027 (extended from original 2015 deadline). Ireland's River Basin Management Plans — the primary implementation tool — are produced by the Department of Housing, Local Government and Heritage. Uisce Éireann's wastewater discharges are a significant factor in Ireland's failure to achieve the required 'good ecological status' for many river and lake water bodies. Ireland submitted its third River Basin Management Plan for 2022–2027.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000L0060",
+        "consequenceIfBreached": "European Commission infringement proceedings; CJEU referral; failure to achieve WFD environmental objectives.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000L0060",
+            "title": "Directive 2000/60/EC — Water Framework Directive",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-drinking-water-directive-2020",
+        "source": "eu-regulation",
+        "instrument": "Directive (EU) 2020/2184 — Recast Drinking Water Directive; transposition required by January 2023",
+        "obligation": "The recast EU Drinking Water Directive (2020/2184) sets new and stricter standards for drinking water quality, including a reduction of the permissible lead concentration from 10 μg/L to 5 μg/L by 2036, new parameters for endocrine disruptors and microplastics, and access-to-water obligations. Ireland was required to transpose the Directive by January 2023. Uisce Éireann's lead remediation programme and drinking water monitoring regime must be aligned with the new standards.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020L2184",
+        "consequenceIfBreached": "European Commission infringement proceedings; failure to meet new lead standard exposes Irish consumers to elevated lead risk.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020L2184",
+            "title": "Directive (EU) 2020/2184 — Recast Drinking Water Directive",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-water-charges-abolition",
+        "raisedBy": "Right2Water coalition — SIPTU, Mandate, CWU, Unite, Sinn Féin, People Before Profit (2014–2016)",
+        "raisedAt": "2014-10",
+        "forum": "public-consultation",
+        "summary": "The Right2Water coalition argued that water should be a public good and a human right, and that charging households for domestic water supply was a double-tax on citizens who already paid for water through general taxation. The coalition pointed to Article 28 of the Irish Constitution and to the EU's recognition of the human right to water. The scale of public protest — estimated 150,000 nationally on 1 November 2014 — was cited as evidence of democratic opposition to the charges. The objections were ultimately accommodated by the suspension and abolition of charges in 2016–2017.",
+        "sources": [
+          {
+            "url": "https://www.rte.ie/news/ireland/2014/1101/656423-water-charges-protest-november/",
+            "title": "Water charges protests — national march November 2014",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "objection-governance-costs-bonuses",
+        "raisedBy": "Opposition TDs, PAC (Public Accounts Committee) — Dáil 2014–2015",
+        "raisedAt": "2014-12",
+        "forum": "oireachtas-statement",
+        "summary": "Oireachtas Public Accounts Committee hearings in 2014–2015 documented controversies over Irish Water's governance costs, including the cost of an external consultant contract to collect PPS numbers from customers (the 'PR strategy' controversy), bonus payments to Irish Water management at a time of austerity, and the overhead costs of establishing a new national utility. Opposition TDs argued that Irish Water's establishment had been poorly managed and that the governance structure — as a subsidiary of a commercial State company — was inappropriate for what should be a purely public utility.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/committees/31/public-accounts/",
+            "title": "Public Accounts Committee — Irish Water hearings 2014–2015",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-wastewater-discharges",
+        "raisedBy": "Environmental NGOs (An Taisce, Irish Wildlife Trust), Local Communities — EPA consultation, 2022",
+        "raisedAt": "2022-06",
+        "forum": "public-consultation",
+        "summary": "Environmental NGOs and community groups in areas affected by wastewater discharges (including Lough Derg, River Erne and coastal areas in Wexford and Waterford) raised objections that Uisce Éireann's progress on wastewater compliance was insufficient given the scale of the NDP capital programme. The objection was that prioritisation of new water supply infrastructure had come at the expense of wastewater treatment upgrades, and that the resulting ecological damage to river and lake water bodies was incompatible with Ireland's Water Framework Directive and Urban Wastewater Directive obligations.",
+        "sources": [
+          {
+            "url": "https://www.epa.ie/publications/monitoring--assessment/water/urban-waste-water-treatment-report-2022.php",
+            "title": "Urban Waste Water Treatment Report 2022 — EPA",
+            "publisher": "Environmental Protection Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-england-thames-water",
+        "name": "England and Wales — privatised water utilities; Thames Water financial distress (2023–2025)",
+        "note": "England and Wales privatised water and sewerage services in 1989. By 2023–2025, Thames Water (serving 15 million customers) faced severe financial distress, with debt of approximately £16bn, and was placed under special administration consideration. The Thames Water crisis reignited UK debate about the appropriateness of private ownership of water infrastructure. In Ireland, the Right2Water campaign used comparisons with privatised English water companies as arguments against commercialisation of Irish Water and for its retention as a public utility. The Irish model — a public utility without domestic charges — is structurally different from the English private utility model.",
+        "sources": [
+          {
+            "url": "https://www.theguardian.com/environment/2023/jun/27/thames-water-seeks-bailout-government",
+            "title": "Thames Water seeks bailout — financial distress crisis",
+            "publisher": "The Guardian",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "comparable-scotland-scottish-water",
+        "name": "Scotland — Scottish Water; public utility model",
+        "note": "Scottish Water is a publicly owned water and sewerage utility serving the 5.5 million people of Scotland, established by the Water Industry (Scotland) Act 2002 by merging three regional water authorities. Unlike England and Wales, Scotland did not privatise its water services. Scottish Water funds its capital programme through a combination of household bills (Scottish households do pay for water as part of council tax), government grant and borrowing. The Scottish Water model is cited in Irish debates as evidence that a publicly owned national utility can operate effectively with some element of household contribution, contrasting with Ireland's policy of fully general-taxation-funded water provision.",
+        "sources": [
+          {
+            "url": "https://www.scottishwater.co.uk/about-us",
+            "title": "About Scottish Water",
+            "publisher": "Scottish Water",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "commercialNetwork": [],
+    "sources": [
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2013/act/50/enacted/en/html",
+        "title": "Water Services (No. 2) Act 2013",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.irishstatutebook.ie/eli/2017/act/29/enacted/en/html",
+        "title": "Water Services Act 2017 — abolition of domestic water charges",
+        "publisher": "Irish Statute Book",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/publication/774e2-national-development-plan-2021-2030/",
+        "title": "National Development Plan 2021–2030 — water infrastructure investment",
+        "publisher": "Department of Public Expenditure and Reform",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.epa.ie/publications/monitoring--assessment/water/urban-waste-water-treatment-report-2022.php",
+        "title": "Urban Waste Water Treatment Report 2022 — EPA",
+        "publisher": "Environmental Protection Agency",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.water.ie/",
+        "title": "Uisce Éireann — official website",
+        "publisher": "Uisce Éireann",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.rte.ie/news/ireland/2014/1011/651897-water-charges-protest/",
+        "title": "Water charges protests — 100,000 march in Dublin (October 2014)",
+        "publisher": "RTÉ News",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.epa.ie/publications/monitoring--assessment/water/drinking-water-report-2023.php",
+        "title": "Drinking Water Report 2023 — EPA",
+        "publisher": "Environmental Protection Agency",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      }
+    ],
+    "asOf": "2026-05-25",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}

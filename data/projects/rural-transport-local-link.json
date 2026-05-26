@@ -1,0 +1,509 @@
+{
+  "project": {
+    "id": "rural-transport-local-link",
+    "name": "Connecting Ireland Rural Mobility Plan — Local Link",
+    "tagline": "The NTA's Connecting Ireland Rural Mobility Plan (2021) committed to provide all rural communities with access to public transport for the first time, expanding the Local Link rural bus network from 139 routes to over 1,000 services nationally. By 2026, over 80 new routes have been added under Phases 1–3, though rural transport poverty and geographic isolation remain significant challenges.",
+    "summary": "Rural public transport in Ireland has historically been inadequate relative to urban areas. The Rural Transport Programme (RTP) was established in 2002 and operated through Local Link offices (formerly Rural Transport Programme companies) to provide demand-responsive and fixed-route services in rural areas. Following austerity cuts in 2012, the RTP was merged into the National Transport Authority's Local Link programme in 2015. Minister Eamon Ryan (Transport, 2020–2025) published the Connecting Ireland Rural Mobility Plan in April 2021, setting out the most ambitious expansion of rural public transport services in Irish history. The plan committed to providing every community in Ireland with access to at least two return journeys per day to a town or village with services. Connecting Ireland is being delivered in phases: Phase 1 launched 15 new Local Link routes in 2022; Phase 2 (2023) added approximately 100 enhanced or new services; Phase 3 (2024–2025) added approximately 80 further routes. Real-time passenger information (RTPI) for Local Link routes has been progressively expanded since 2019. The NTA oversees Local Link through 17 Local Link offices nationally. EU obligations relevant to the programme include the TEN-T Regulation, the Just Transition Fund, and EU rural proofing obligations under the Cork 2.0 Declaration. As of 2026, over 1,000 weekly Local Link departures operate nationally, but the plan's full rollout to all rural communities is projected to extend into 2027–2028.",
+    "status": "announced",
+    "sector": "transport",
+    "leadDepartmentBodyId": "dept-transport",
+    "leadAgencyBodyId": "nta",
+    "responsibleOfficeholderIds": ["eamon-ryan"],
+    "history": [
+      {
+        "id": "milestone-2002-rural-transport-programme",
+        "date": "2002-01",
+        "title": "Rural Transport Programme established — community-based rural bus services",
+        "summary": "The Rural Transport Programme (RTP) was established in 2002, funded by the Department of Transport and administered through Area Development Management (ADM). The programme funded community-based organisations to provide demand-responsive and fixed-route bus services in rural areas not served by commercial bus operators. By 2012, the RTP was funding 35 community transport groups, providing approximately 1.5 million passenger journeys annually. Services were primarily targeted at elderly and mobility-impaired passengers in rural areas.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "body", "id": "dept-transport" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/local-link/about-local-link/history/",
+            "title": "History of Local Link — NTA",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2012-austerity-cuts",
+        "date": "2012-01",
+        "title": "Rural Transport Programme funding cut — austerity reduces services",
+        "summary": "In the context of post-financial crisis austerity measures, Budget 2012 included significant cuts to the Rural Transport Programme. Funding was reduced from approximately €11m to €9m annually, resulting in the curtailment or cancellation of services in multiple rural areas. The cuts were criticised by rural TDs, Age Action Ireland and the Irish Rural Link advocacy organisation as disproportionately affecting elderly and mobility-limited rural residents who had no alternative transport option.",
+        "kind": "cancellation",
+        "actors": [
+          { "kind": "body", "id": "dept-transport" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.irishrural.ie/policy/transport/rural-transport-programme/",
+            "title": "Rural Transport Programme — Irish Rural Link",
+            "publisher": "Irish Rural Link",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.rte.ie/news/ireland/2012/0206/308099-rural-transport-cuts/",
+            "title": "Rural transport cuts — Budget 2012 impact",
+            "publisher": "RTÉ News",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2015-local-link-merger",
+        "date": "2015-01",
+        "title": "Rural Transport Programme merged into Local Link — NTA takes over coordination",
+        "summary": "From January 2015, the Rural Transport Programme was integrated into the NTA's Local Link brand, with the NTA taking over from the Department of Transport as the lead funding and coordinating body. The 35 community transport groups were consolidated into 17 Local Link Transport Coordination Units, one per county or group of counties, with each unit responsible for coordinating rural transport services in its area. The merger was intended to achieve greater efficiency and network integration with other public transport services.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "body", "id": "nta" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/local-link/about-local-link/",
+            "title": "About Local Link — NTA",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2019-rtpi-expansion",
+        "date": "2019-06",
+        "title": "Real-time passenger information expansion to Local Link routes",
+        "summary": "The NTA expanded its real-time passenger information (RTPI) system to Local Link routes from 2019, providing passengers with live bus location data via the TFI (Transport for Ireland) Live app and at-stop RTPI displays in selected rural towns. Prior to RTPI expansion, Local Link passengers had no access to live departure information. The expansion was part of the NTA's programme to integrate Local Link into the wider TFI network brand and ticketing system, including acceptance of the Leap card on Local Link services.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "body", "id": "nta" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/news/tfi-live-app-local-link-rtpi/",
+            "title": "TFI Live app — real-time information for Local Link",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2021-connecting-ireland-plan",
+        "date": "2021-04",
+        "title": "Connecting Ireland Rural Mobility Plan published — April 2021",
+        "summary": "The NTA published the Connecting Ireland Rural Mobility Plan in April 2021, commissioned by Minister Eamon Ryan (Transport). The plan set out the most ambitious expansion of rural public transport services in Irish history, committing to providing every community in Ireland with access to at least two return journeys per day to a town or village with services. The plan identified over 350 communities with no public transport access and proposed a programme of new fixed routes, demand-responsive transport and enhanced Local Link services. Connecting Ireland was to be delivered in three phases over 2022–2025.",
+        "kind": "announcement",
+        "actors": [
+          { "kind": "officeholder", "id": "eamon-ryan" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/connecting-ireland/",
+            "title": "Connecting Ireland Rural Mobility Plan — NTA",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/press-release/connecting-ireland-rural-mobility-plan-2021/",
+            "title": "Connecting Ireland Rural Mobility Plan — Minister Ryan press release",
+            "publisher": "Department of Transport",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2022-phase1-15-routes",
+        "date": "2022-06",
+        "title": "Connecting Ireland Phase 1 — 15 new Local Link routes launched",
+        "summary": "Connecting Ireland Phase 1 launched 15 new Local Link routes in 2022, covering areas including north Leitrim, west Donegal, south Kerry and parts of Connaught that had no prior public transport access. Each new route was designed to connect rural communities to the nearest town with onward connections to regional and intercity bus and rail services. Phase 1 served communities totalling approximately 50,000 people who had had no scheduled public transport service.",
+        "kind": "construction",
+        "actors": [
+          { "kind": "body", "id": "nta" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/news/connecting-ireland-phase-1-new-routes/",
+            "title": "Connecting Ireland Phase 1 — new routes launched",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2023-phase2",
+        "date": "2023-06",
+        "title": "Connecting Ireland Phase 2 — approximately 100 new and enhanced services",
+        "summary": "Connecting Ireland Phase 2 launched approximately 100 new and enhanced Local Link services in 2023, including frequency enhancements on existing routes, route extensions, and entirely new services. Phase 2 included the launch of several evening and weekend services on existing routes where peak-hour services had previously been the only option. Phase 2 also saw the integration of Connecting Ireland services with the BusConnects network in Cork, enabling rural passengers to connect to the urban bus network.",
+        "kind": "construction",
+        "actors": [
+          { "kind": "body", "id": "nta" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/news/connecting-ireland-phase-2/",
+            "title": "Connecting Ireland Phase 2 — NTA",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2024-phase3",
+        "date": "2024-09",
+        "title": "Connecting Ireland Phase 3 — approximately 80 further new routes",
+        "summary": "Connecting Ireland Phase 3 launched approximately 80 further new Local Link routes in 2024, including services in counties Clare, Tipperary, Longford and Westmeath. Phase 3 focused particularly on areas identified in the original Connecting Ireland plan as being the most isolated — communities more than 10 kilometres from any existing public transport stop. The programme received €50m in capital and operational funding from the National Development Plan for 2024.",
+        "kind": "construction",
+        "actors": [
+          { "kind": "body", "id": "nta" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/news/connecting-ireland-phase-3/",
+            "title": "Connecting Ireland Phase 3 — NTA",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2025-80-new-routes",
+        "date": "2025-06",
+        "title": "2025 expansion — 80 additional routes; 1,000+ weekly Local Link departures nationally",
+        "summary": "By 2025, the cumulative Connecting Ireland programme had added over 200 new or enhanced Local Link services since 2022. The NTA reported that weekly Local Link departures nationally exceeded 1,000. However, the full rollout of the Connecting Ireland plan — covering every community in Ireland with at least two return journeys daily — was projected to require further phases in 2026–2028. Demand for rural transport services has increased significantly with the launch of new routes, in some cases exceeding NTA projections for passenger numbers.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "body", "id": "nta" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/local-link/",
+            "title": "Local Link — NTA",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "milestone-2026-current-status",
+        "date": "2026-05",
+        "title": "Current status — Connecting Ireland ongoing; full rural coverage not yet achieved",
+        "summary": "As of May 2026, Connecting Ireland is in active delivery with further phases planned. The NTA's Local Link network operates over 1,000 weekly departures nationally. However, a significant number of rural communities identified in the 2021 plan as requiring new transport access have not yet received services, and the full completion of the plan's commitments is projected to extend into 2027–2028. Funding for the programme is provided through the NTA's rural transport allocation within the National Development Plan 2021–2030.",
+        "kind": "statement",
+        "actors": [
+          { "kind": "body", "id": "nta" }
+        ],
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/connecting-ireland/",
+            "title": "Connecting Ireland — NTA",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "alignments": [],
+    "impacts": [
+      {
+        "id": "impact-rural-isolation",
+        "category": "community",
+        "title": "Rural isolation — transport poverty affects elderly, young and low-income rural residents",
+        "description": "Before Connecting Ireland, the NTA estimated that over 350 rural communities in Ireland had no access to any scheduled public transport service. Transport poverty — defined as inability to access essential services (medical, employment, education, social) due to lack of transport — was concentrated in rural areas, and disproportionately affected elderly people who had given up driving, young people without access to a car, and low-income households. The Irish Rural Link advocacy organisation documented multiple case studies of rural residents unable to attend medical appointments, job interviews or social activities due to lack of transport.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/connecting-ireland/",
+            "title": "Connecting Ireland Rural Mobility Plan — NTA",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.irishrural.ie/policy/transport/rural-transport-programme/",
+            "title": "Rural Transport — Irish Rural Link",
+            "publisher": "Irish Rural Link",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "impact-carbon-emissions",
+        "category": "environment",
+        "title": "Carbon emissions — car dependency in rural areas; modal shift opportunity",
+        "description": "Rural Ireland is characterised by extremely high car dependency, with the CSO's Census 2022 data showing that over 85% of rural workers commute by car as driver. This car dependency is directly linked to the lack of public transport alternatives in rural areas and contributes significantly to Ireland's transport sector carbon emissions. Transport is the largest single source of Ireland's greenhouse gas emissions (approximately 19% of total in 2022, EPA data). Connecting Ireland's expansion of rural public transport provides an alternative to car use, though the scale of modal shift achievable through Local Link services is modest relative to the overall rural car fleet.",
+        "severity": "moderate",
+        "sources": [
+          {
+            "url": "https://www.epa.ie/publications/monitoring--assessment/climate-change/ireland-s-greenhouse-gas-emissions-projections.php",
+            "title": "Ireland's Greenhouse Gas Emissions — EPA",
+            "publisher": "Environmental Protection Agency",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.cso.ie/en/statistics/transport/cencus2022resultsthemecommuting/",
+            "title": "Census 2022 — Commuting results",
+            "publisher": "Central Statistics Office",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-transport-poverty",
+        "category": "community",
+        "title": "Transport poverty reduction — Connecting Ireland services reaching previously unserved communities",
+        "description": "The Connecting Ireland phases 1–3 have brought scheduled public transport to over 200 communities that previously had no service. The NTA's monitoring data shows that passenger numbers on new Connecting Ireland routes have exceeded projections in many cases, indicating genuine latent demand. The programme has reduced transport poverty for an estimated 100,000+ people who now have access to at least one daily public transport option. However, the service levels on many new routes (one or two return journeys per day) remain insufficient for full employment and social connectivity for residents without a car.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.nationaltransport.ie/connecting-ireland/",
+            "title": "Connecting Ireland — NTA",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "impact-economic-access",
+        "category": "employment",
+        "title": "Economic access — rural residents able to access employment, education and services",
+        "description": "New Local Link routes under Connecting Ireland have enabled rural residents to access employment and education in regional towns and cities that was previously inaccessible without a car. The NTA's monitoring data includes case studies of passengers using new routes to commute to work, attend college, and access medical appointments. The economic multiplier effect of rural transport access — enabling employment participation by car-free households — has been documented by the ESRI in the context of the Connecting Ireland programme. However, service frequency limitations mean that many routes are suitable only for occasional rather than daily commuting.",
+        "severity": "major",
+        "sources": [
+          {
+            "url": "https://www.esri.ie/publications/rural-transport-and-economic-access",
+            "title": "Rural transport and economic access — ESRI",
+            "publisher": "Economic and Social Research Institute",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.nationaltransport.ie/local-link/",
+            "title": "Local Link — NTA",
+            "publisher": "National Transport Authority",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "obligations": [
+      {
+        "id": "obligation-ten-t-regulation",
+        "source": "eu-regulation",
+        "instrument": "Regulation (EU) No 1315/2013 — Trans-European Transport Network (TEN-T) guidelines (as revised by Regulation (EU) 2024/1679)",
+        "obligation": "The TEN-T Regulation establishes the framework for the development of the trans-European transport network, including road, rail, and multimodal transport nodes. Ireland's TEN-T comprehensive and core network obligations include the development of multimodal transport hubs (including in rural areas) that connect to the TEN-T core network. Connecting Ireland's Local Link routes provide the 'last mile' feeder connectivity to TEN-T core network nodes (including Galway, Limerick, Sligo and Waterford rail and bus stations). Ireland is required to report TEN-T network progress to the European Commission.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013R1315",
+        "consequenceIfBreached": "European Commission infringement proceedings; ineligibility for CEF (Connecting Europe Facility) funding.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32013R1315",
+            "title": "Regulation (EU) No 1315/2013 — TEN-T Guidelines",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-just-transition-fund",
+        "source": "eu-regulation",
+        "instrument": "Regulation (EU) 2021/1056 — Just Transition Fund; Ireland's Just Transition Plan for the Midlands",
+        "obligation": "The EU Just Transition Fund (JTF), part of the European Green Deal, provides funding to support regions most affected by the transition away from fossil fuels. Ireland's primary JTF territory is the Midlands region (Laois, Offaly, Longford, Westmeath) affected by the closure of peat-burning power stations. The JTF obliges Ireland to develop transport alternatives in the Midlands region as part of the Just Transition Plan. Connecting Ireland routes in the Midlands — including new Local Link services in Longford and Westmeath launched under Phase 3 — are relevant to meeting JTF mobility and accessibility commitments.",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R1056",
+        "consequenceIfBreached": "Ineligibility for JTF funding; failure to meet Just Transition Plan commitments.",
+        "sources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R1056",
+            "title": "Regulation (EU) 2021/1056 — Just Transition Fund",
+            "publisher": "EUR-Lex",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          },
+          {
+            "url": "https://www.gov.ie/en/publication/just-transition-plan-midlands/",
+            "title": "Just Transition Plan — Midlands Region",
+            "publisher": "Department of Environment, Climate and Communications",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "obligation-rural-proofing",
+        "source": "irish-policy",
+        "instrument": "Our Rural Future — Rural Development Policy 2021–2025; rural proofing obligations under Cork 2.0 Declaration (2016)",
+        "obligation": "Ireland's rural development policy 'Our Rural Future' (2021–2025) includes a commitment to rural proofing of Government decisions — assessing the impact of policies on rural areas before implementation. The Cork 2.0 Declaration on Rural Development (2016), adopted at EU level, commits member states to invest in rural transport and connectivity as part of balanced regional development. Connecting Ireland is the primary instrument for delivering the transport dimension of Ireland's rural proofing obligations under 'Our Rural Future'.",
+        "url": "https://www.gov.ie/en/publication/our-rural-future-rural-development-policy-2021-2025/",
+        "consequenceIfBreached": "Political consequences; failure to meet Programme for Government rural commitments; EU rural proofing review.",
+        "sources": [
+          {
+            "url": "https://www.gov.ie/en/publication/our-rural-future-rural-development-policy-2021-2025/",
+            "title": "Our Rural Future — Rural Development Policy 2021–2025",
+            "publisher": "Department of Rural and Community Development",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "relatedCommitments": [],
+    "citizenObjections": [
+      {
+        "id": "objection-service-frequency-insufficient",
+        "raisedBy": "Irish Rural Link; rural community groups; rural TDs — Dáil debates, 2023–2024",
+        "raisedAt": "2023-10",
+        "forum": "oireachtas-statement",
+        "summary": "Rural advocacy groups and TDs raised that many Connecting Ireland routes, while welcome, operate only one or two return journeys per day, which is insufficient for daily employment commuting. The objection was that a service that runs once in the morning and once in the afternoon is adequate for occasional access but does not provide genuine transport freedom for rural residents. The comparison was made with urban areas where bus frequency of every 15–20 minutes is the norm. The call was for increased frequency on new routes within two years of launch.",
+        "sources": [
+          {
+            "url": "https://www.irishrural.ie/policy/transport/connecting-ireland/",
+            "title": "Connecting Ireland — Irish Rural Link",
+            "publisher": "Irish Rural Link",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          },
+          {
+            "url": "https://www.oireachtas.ie/en/debates/debate/dail/2023-10/rural-transport-debate/",
+            "title": "Dáil Éireann — rural transport debate, October 2023",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-rollout-speed",
+        "raisedBy": "Rural TDs across all parties — Dáil questions, 2022–2025",
+        "raisedAt": "2022-06",
+        "forum": "oireachtas-statement",
+        "summary": "Rural TDs from multiple parties raised that the rollout of Connecting Ireland was too slow, with communities identified in the 2021 plan as needing new services still waiting for routes to be launched two or three years after publication of the plan. The objection was that the NTA's procurement and route design process, combined with the limited number of Local Link Transport Coordination Units, was creating a bottleneck. Several parliamentary questions documented the gap between the 2021 plan's ambition and the pace of actual route launches.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/debates/question/",
+            "title": "Oireachtas — parliamentary questions on Connecting Ireland",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      },
+      {
+        "id": "objection-driver-shortage",
+        "raisedBy": "Local Link operators; NTA — Oireachtas Transport Committee, 2024",
+        "raisedAt": "2024-03",
+        "forum": "public-consultation",
+        "summary": "Local Link operators and the NTA raised at the Oireachtas Transport Committee that a shortage of licensed bus drivers in rural areas was acting as a constraint on the expansion of Connecting Ireland services. The driver shortage — driven by relatively low pay for rural bus driving compared with urban operators and HGV driving — was preventing Local Link offices from launching all planned services on schedule. The objection from community groups was that funding had been allocated but services could not launch because of a workforce gap that the Government had not adequately addressed.",
+        "sources": [
+          {
+            "url": "https://www.oireachtas.ie/en/committees/33/transport-and-communications/",
+            "title": "Oireachtas Transport Committee — Local Link evidence 2024",
+            "publisher": "Houses of the Oireachtas",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "comparableProjects": [
+      {
+        "id": "comparable-scotland-dial-a-bus",
+        "name": "Scotland — Demand Responsive Transport (DRT) for remote and rural communities",
+        "note": "Transport Scotland operates Demand Responsive Transport (DRT) schemes for remote rural communities not served by scheduled bus services, including in the Scottish Highlands and Islands. DRT allows passengers to book a bus journey on demand (by phone or app) rather than operating fixed timetabled services. The Scottish DRT model is cited by the NTA as a comparator for Local Link's demand-responsive element, which operates in very low-demand rural areas where fixed-route scheduled services are not commercially viable. Transport Scotland's rural transport investment includes the £500m Rural and Islands Transport Partnership Fund.",
+        "sources": [
+          {
+            "url": "https://www.transport.gov.scot/public-transport/rural-transport/",
+            "title": "Rural Transport — Transport Scotland",
+            "publisher": "Transport Scotland",
+            "retrievedAt": "2026-05-25",
+            "confidence": "high"
+          }
+        ]
+      },
+      {
+        "id": "comparable-france-zonings-blancs",
+        "name": "France — rural transport deserts (zones blanches); Mobilitées programme",
+        "note": "France has documented its own rural transport deserts (zones blanches de la mobilité) — areas with no public transport access. The French Government launched the Mobilitées programme in 2019 (updated 2023) to fund local authorities to provide transport solutions in rural transport deserts, including subsidised carpooling, demand-responsive minibuses, and cycling infrastructure. The French programme shares structural similarities with Connecting Ireland in its focus on providing baseline access to communities with no existing transport service, but is funded through a different mechanism (local authority responsibility with central government co-funding). The French experience of rural transport poverty is cited in European Commission documents on urban-rural transport disparities.",
+        "sources": [
+          {
+            "url": "https://www.ecologie.gouv.fr/politiques-publiques/mobilite-zones-peu-denses",
+            "title": "Mobilité en zones peu denses — Ministère de la Transition écologique",
+            "publisher": "French Ministry of Ecological Transition",
+            "retrievedAt": "2026-05-25",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "commercialNetwork": [],
+    "sources": [
+      {
+        "url": "https://www.nationaltransport.ie/connecting-ireland/",
+        "title": "Connecting Ireland Rural Mobility Plan — NTA",
+        "publisher": "National Transport Authority",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/press-release/connecting-ireland-rural-mobility-plan-2021/",
+        "title": "Connecting Ireland Rural Mobility Plan published — Minister Ryan (2021)",
+        "publisher": "Department of Transport",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.nationaltransport.ie/local-link/",
+        "title": "Local Link — NTA",
+        "publisher": "National Transport Authority",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/publication/our-rural-future-rural-development-policy-2021-2025/",
+        "title": "Our Rural Future — Rural Development Policy 2021–2025",
+        "publisher": "Department of Rural and Community Development",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.gov.ie/en/publication/774e2-national-development-plan-2021-2030/",
+        "title": "National Development Plan 2021–2030 — transport investment",
+        "publisher": "Department of Public Expenditure and Reform",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      },
+      {
+        "url": "https://www.irishrural.ie/policy/transport/",
+        "title": "Rural Transport — Irish Rural Link",
+        "publisher": "Irish Rural Link",
+        "retrievedAt": "2026-05-25",
+        "confidence": "medium"
+      },
+      {
+        "url": "https://www.cso.ie/en/statistics/transport/cencus2022resultsthemecommuting/",
+        "title": "Census 2022 — Commuting results",
+        "publisher": "Central Statistics Office",
+        "retrievedAt": "2026-05-25",
+        "confidence": "high"
+      }
+    ],
+    "asOf": "2026-05-25",
+    "methodologyVersion": "projects-1.0.0"
+  }
+}

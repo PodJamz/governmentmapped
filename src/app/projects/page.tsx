@@ -33,68 +33,7 @@ type ComingSoonEntry = {
   tagline: string;
 };
 
-const COMING_SOON: ComingSoonEntry[] = [
-  {
-    name: "Sláintecare",
-    sector: "Health",
-    tagline:
-      "Ireland's decade-long plan to build a universal, single-tier health service. Over 900,000 people on waiting lists; GP access rationed; hospital beds still below EU norms.",
-  },
-  {
-    name: "Housing for All",
-    sector: "Housing",
-    tagline:
-      "The government's flagship housing strategy: targets, Land Development Agency output, Help-to-Buy costs, social housing delivery versus promise.",
-  },
-  {
-    name: "Mica & Pyrite Redress Scheme",
-    sector: "Housing · Rights",
-    tagline:
-      "Defective concrete blocks have destroyed thousands of homes in Donegal and Mayo. Redress scheme delays, payment caps, and the households still waiting.",
-  },
-  {
-    name: "Mother and Baby Homes Redress",
-    sector: "Justice · Rights",
-    tagline:
-      "Implementation of payments following the Commission of Investigation report. Who qualifies, who is excluded, and how long survivors are being made to wait.",
-  },
-  {
-    name: "International Protection & Asylum",
-    sector: "Migration · Rights",
-    tagline:
-      "IPAS accommodation failures, tented camps, processing backlogs, and the community tensions created by an under-resourced system.",
-  },
-  {
-    name: "CAMHS & Mental Health Services",
-    sector: "Health",
-    tagline:
-      "Child and adolescent mental health waiting lists, HSE staffing failures, and the gap between A Vision for Change commitments and funded reality.",
-  },
-  {
-    name: "Uisce Éireann — Lead Pipes & Wastewater",
-    sector: "Infrastructure · Environment",
-    tagline:
-      "Thousands of homes still served by lead water mains; EPA enforcement against wastewater discharges into rivers and coasts; the investment timeline.",
-  },
-  {
-    name: "National Childcare Scheme",
-    sector: "Social · Early Years",
-    tagline:
-      "Core Funding model, sector viability, staff pay, and whether childcare affordability reforms are reaching the families who need them most.",
-  },
-  {
-    name: "Drug Law Reform",
-    sector: "Justice · Public Health",
-    tagline:
-      "Citizens' Assembly recommendation for decriminalisation. Government response, the health-led versus criminal-justice divide, and comparative evidence from Portugal.",
-  },
-  {
-    name: "Rural Transport & Local Link",
-    sector: "Transport · Rural",
-    tagline:
-      "Car dependency outside cities, Local Link expansion, and whether the Rural Opportunity transport plan is meeting people without access to public services.",
-  },
-];
+const COMING_SOON: ComingSoonEntry[] = [];
 
 export default function ProjectsIndexPage() {
   return (
