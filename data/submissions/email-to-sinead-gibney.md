@@ -17,6 +17,16 @@ Two things prompted me to get in touch now:
 
 2. **I think the analytical frame would strengthen your position.** You're largely making the case through labour displacement, which is real and urgent. Naming the mechanism as *epistemic capture* — and pairing it with a positive "AI for good" agenda — gives the critique a sharper edge and an answer to the inevitable "so you're just anti-innovation" rejoinder. I've written the argument up here, if it's of interest: ["Epistemic Capture: The Spalding Paradox and the Curb-Cut Fix"](https://8gi.org/blog/epistemic-capture).
 
+A concrete example of what the "curb-cut fix" means in practice — and how it relates to your portfolio: last week I was trying to get my head around the latest government activity on **disability services and special-school placements**. The information was so scattered and opaque that, to understand it at all, I had to build a system to make the complexity legible. That tool then turned out to work for *everything* — it became a full accountability system that lets anyone follow government activity from the macro level down to the individual project, with **accessibility on by default**. It's live at [8gi.org/policy](https://8gi.org/policy). That's the curb cut exactly: built to navigate a disability-rights problem, it ended up serving everyone. AI for good, demonstrated rather than asserted.
+
+A few links you might find useful, given the overlap with your former role at IHREC and your committee work:
+
+- **IHREC — Artificial Intelligence**: https://www.ihrec.ie/topics/artificial-intelligence — your former Commission is now a Designated Authority under Article 77 of the AI Act.
+- **IHREC to the Oireachtas AI Committee** — urging that Ireland's AI approach be "grounded in respect for human rights and equality, not just competitiveness and innovation" (which is the capture point in their words): https://www.ihrec.ie/news-press/commission-urges-strong-human-rights-safeguards-in-irelands-regulation-of-artificial-intelligence
+- **European Disability Forum — what the AI Act means for disabled people**: https://www.edf-feph.org/what-is-the-artificial-intelligence-act/
+- **EDF — Disability-Inclusive AI project**: https://www.edf-feph.org/projects/inclusive-artificial-intelligence-ai/
+- **EDF — the accessibility provision (Article 16) they won in the AI Act**: https://www.edf-feph.org/ai-act-agreement-partial-win-on-accessibility/
+
 If it's useful, I'd welcome a short conversation, or simply to send you the consultation submission and a one-page read-out. Either way, thank you for being one of the clearest voices on this — it's rare and it matters.
 
 Le meas,
@@ -30,4 +40,5 @@ Le meas,
 _Notes before sending:_
 - _Confirm her office email via oireachtas.ie (member profile) — do not guess._
 - _Anchor the two quotes to the Oireachtas AI Committee transcript or Dáil record for the date before sending, so the attribution is exact and primary-sourced. The quotes above are currently press-sourced (Dublin People, Apr/Mar 2026)._
+- _The IHREC and EDF links are live primary/agency sources. The blog and 8gi.org/policy links are your own — give the page a final look to be sure the "accessibility by default" claim holds up on the live site before pointing her at it._
 - _Keep it short on first contact; offer the documents rather than attaching everything._
