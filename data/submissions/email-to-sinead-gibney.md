@@ -15,7 +15,7 @@ Two things prompted me to get in touch now:
 
 1. **The EU's High-Risk AI Guidelines consultation closes on 23 June.** I'm preparing a submission arguing (a) that classification should make an explicit, predictable path for *pro-social* AI, and (b) that the classification process itself is exposed to epistemic capture — particularly in the "general-purpose / complex systems" framing and the worked examples, which lean on the largest providers' vocabulary. I'd be glad to share the draft; some of it may be useful to the Oireachtas AI Committee's own engagement.
 
-2. **I think the analytical frame would strengthen your position.** You're largely making the case through labour displacement, which is real and urgent. Naming the mechanism as *epistemic capture* — and pairing it with a positive "AI for good" agenda — gives the critique a sharper edge and an answer to the inevitable "so you're just anti-innovation" rejoinder.
+2. **I think the analytical frame would strengthen your position.** You're largely making the case through labour displacement, which is real and urgent. Naming the mechanism as *epistemic capture* — and pairing it with a positive "AI for good" agenda — gives the critique a sharper edge and an answer to the inevitable "so you're just anti-innovation" rejoinder. I've written the argument up here, if it's of interest: ["Epistemic Capture: The Spalding Paradox and the Curb-Cut Fix"](https://8gi.org/blog/epistemic-capture).
 
 If it's useful, I'd welcome a short conversation, or simply to send you the consultation submission and a one-page read-out. Either way, thank you for being one of the clearest voices on this — it's rare and it matters.
 
