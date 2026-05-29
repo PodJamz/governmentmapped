@@ -1,3 +1,47 @@
+---
+# NOTE: These keys are conventional content-collection fields (Astro / Next.js /
+# Convex-compatible). The 8gi-governance session should rename to match the
+# real ledger schema (e.g. consultationBody → issuingBody, etc.) — no
+# semantic change required.
+title: "Submission to the EU Draft Guidelines on Classification of High-Risk AI Systems"
+slug: "hrai-guidelines-2026"
+status: "drafting" # drafting | submitted | published
+jurisdiction: "EU"
+consultationName: "Targeted consultation on the draft guidelines for the classification of high-risk AI systems"
+consultationBody: "European Commission, DG CNECT"
+legalBasis: "Article 6, Regulation (EU) 2024/1689 (AI Act)"
+consultationUrl: "https://digital-strategy.ec.europa.eu/en/consultations/targeted-consultation-draft-guidelines-classification-high-risk-artificial-intelligence-systems"
+draftDocsUrl: "https://digital-strategy.ec.europa.eu/en/library/draft-guidelines-high-risk"
+questionnaireUrl: "https://ec.europa.eu/eusurvey/runner/AIhighrisks_2026"
+pressReleaseUrl: "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-guidelines-classification-high-risk-artificial-intelligence-systems"
+contact: "CNECT-A2@ec.europa.eu"
+openedOn: 2026-05-19
+deadline: 2026-06-23T22:00:00+02:00 # 22:00 CET
+submittedBy: "James Spalding — GovernmentMapped / 8gi.org"
+submittedOn: null # ISO date once sent
+tags: ["HRAI", "AIAct", "Article6", "Annex-I", "Annex-III", "epistemic-capture", "AI-for-good", "accessibility", "curb-cut"]
+positionSummary: >
+  Welcomes the draft guidelines and makes two linked arguments: (1)
+  classification should be read purposively — to enable trustworthy,
+  accountability-enhancing AI, not merely catalogue risk — with an
+  explicit, predictable path for pro-social systems; (2) the
+  classification process is itself exposed to epistemic capture
+  through industry-originating framings ("general-purpose / complex
+  systems") and worked examples, and the Commission should publish
+  the provenance of its drafting inputs and balance future examples
+  with civil-society and affected-community panels.
+relatedAllies:
+  - name: "Sinéad Gibney TD"
+    role: "Member, Oireachtas Committee on AI; former Chief Commissioner, IHREC"
+    note: "Has named the substance of epistemic capture without using the term."
+  - name: "European Disability Forum (EDF)"
+    role: "Won the Article 16 accessibility provision in the AI Act"
+    note: "Likely to file an aligned submission; cross-reference to avoid duplication."
+  - name: "Irish Human Rights and Equality Commission (IHREC)"
+    role: "Designated Authority under Article 77 of the AI Act"
+    note: "Told the Oireachtas AI Committee Ireland's AI approach must be grounded in human rights, not just competitiveness — capture critique in primary form."
+---
+
 # Submission: Draft Guidelines on the Classification of High-Risk AI Systems
 
 **To:** European Commission, DG CNECT (CNECT-A2@ec.europa.eu) — via the EU Survey questionnaire
